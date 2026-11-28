@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sudomichael-gizmoanalytics-mcp-97ae051c",
+  "source": {
+    "issue": 7268,
+    "projectUrl": "https://github.com/sudomichael/gizmoanalytics-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y gizmoanalytics-mcp@0.1.5"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}
