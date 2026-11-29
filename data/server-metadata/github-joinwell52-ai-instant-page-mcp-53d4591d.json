@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-joinwell52-ai-instant-page-mcp-53d4591d",
+  "source": {
+    "issue": 7266,
+    "projectUrl": "https://github.com/joinwell52-AI/instant-page-mcp"
+  },
+  "install": {
+    "commands": [
+      "npm install -g instant-page-mcp@0.4.2",
+      "instant-page-mcp-managed",
+      "node <global npm root>/instant-page-mcp/bin/managed.mjs"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex"
+  ]
+}
