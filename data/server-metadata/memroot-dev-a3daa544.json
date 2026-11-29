@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "memroot-dev-a3daa544",
+  "source": {
+    "issue": 7358,
+    "projectUrl": "https://memroot.dev"
+  },
+  "links": {
+    "endpoint": "https://api.memroot.dev/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx memroot setup"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Grok",
+    "Antigravity CLI",
+    "Claude (web",
+    "Desktop",
+    "mobile)",
+    "ChatGPT",
+    "any MCP client with remote Streamable HTTP and OAuth support"
+  ],
+  "license": "Proprietary hosted service (source not public); plugins repo is public at https://github.com/memroot/plugins"
+}
