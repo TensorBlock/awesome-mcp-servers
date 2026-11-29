@@ -8,8 +8,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @meka-im in #7277 under the community profile-claim process.",
-      "Requested profile metadata in #7277: - **Name**: Google Trends for Agent (`gtfa-mcp`) - **Transport**: `stdio` - **Auth**: None required (`$0` unlimited on local IP or custom `HTTPS_PROXY`; optional Apify cloud fallback via `APIFY_TOKEN`) - **Install /..."
+      "Profile claimed by @meka-im in #7277 under the community profile-claim process."
     ]
   },
   "community": {
@@ -18,5 +17,25 @@
     ],
     "verifiedBy": [],
     "claimed": true
-  }
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Optional Apify cloud fallback uses APIFY_TOKEN."
+    ]
+  },
+  "install": {
+    "commands": [
+      "npx -y -p google-trends-for-agent gtfa-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "links": {
+    "docs": "https://meka.im/google-trends-for-agent"
+  },
+  "license": "MIT"
 }
