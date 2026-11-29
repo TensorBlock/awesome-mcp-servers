@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-meka-im-google-trends-for-agent-35ab62cb",
+  "source": {
+    "issue": 7277,
+    "projectUrl": "https://github.com/meka-im/google-trends-for-agent"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @meka-im in #7277 under the community profile-claim process.",
+      "Requested profile metadata in #7277: - **Name**: Google Trends for Agent (`gtfa-mcp`) - **Transport**: `stdio` - **Auth**: None required (`$0` unlimited on local IP or custom `HTTPS_PROXY`; optional Apify cloud fallback via `APIFY_TOKEN`) - **Install /..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@meka-im"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
