@@ -5,21 +5,13 @@
     "issue": 7237,
     "projectUrl": "https://github.com/madebyzan/knovum"
   },
-  "install": {
-    "commands": [
-      "npx"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
-    "stdio",
     "streamable-http"
   ],
   "auth": {
     "type": "unknown",
     "notes": [
-      "No standalone package. The server is built into the desktop app (macOS `.dmg` / Windows installer from the releases page) and serves a Space only while that Space is open in Knovum -- so there is no `npx`/pip entry point to put in a..."
+      "Embedded loopback-only server; available while a Space is open in the Knovum desktop app. No standalone npm or pip package."
     ]
   }
 }
