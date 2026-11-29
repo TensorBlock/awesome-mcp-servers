@@ -5,19 +5,17 @@
     "issue": 7268,
     "projectUrl": "https://github.com/sudomichael/gizmoanalytics-mcp"
   },
-  "install": {
-    "commands": [
-      "npx -y gizmoanalytics-mcp@0.1.5"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "oauth",
+    "notes": [
+      "OAuth discovery and browser consent; an admin API key as a Bearer token is also supported."
+    ]
   },
-  "license": "MIT"
+  "license": "MIT",
+  "links": {
+    "endpoint": "https://gizmoanalytics.io/mcp"
+  }
 }
