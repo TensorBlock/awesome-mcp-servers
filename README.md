@@ -247,4 +247,3 @@ The README is now a lightweight entry point. Browse the full directory in the ca
 | Travel & Transportation | 51 | [Browse](docs/travel--transportation.md) |
 | Utilities & Helpers | 357 | [Browse](docs/utilities--helpers.md) |
 | Version Control | 78 | [Browse](docs/version-control.md) |
-- [Evolving Profile](https://github.com/ccygod/evolving-profile) - Local-first AI Memory OS & live-reloading MCP server (MIT, 0 bytes to cloud): master router + layered maps, 5D conditional preferences (hard guardrails & exceptions), 3-layer scenario summaries, bi-temporal entity graph, tiered Recall (164ms)/Research, independent Agent process memory & 0.5s live Prompt Journey trace graph (94.6% PersonaMem-32K).
