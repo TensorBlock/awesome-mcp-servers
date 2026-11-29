@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kopachelli-x402-mcp",
+  "source": {
+    "projectUrl": "https://github.com/Kopachelli/x402-mcp"
+  },
+  "description": "MCP server exposing the Kopachelli x402 API fleet: 487 pay-per-call data APIs (1,391 endpoints) as 140 curated tools plus a catalog/router. Agents sign USDC payments locally from their own wallet; settlement on Base, Polygon, Arbitrum and World via the Coinbase CDP facilitator.",
+  "category": "Utilities & Helpers",
+  "links": {
+    "docs": "https://github.com/Kopachelli/x402-mcp",
+    "homepage": "https://www.npmjs.com/package/@kopachelli/x402-mcp"
+  },
+  "install": {
+    "commands": ["npx -y @kopachelli/x402-mcp"],
+    "env": ["X402_PRIVATE_KEY", "X402_NETWORK"],
+    "confidence": "high"
+  },
+  "transport": ["stdio"],
+  "auth": {
+    "type": "env-api-key",
+    "notes": ["Paid tools require X402_PRIVATE_KEY (agent's own wallet) and X402_NETWORK (e.g. eip155:8453); catalog and health tools are free."]
+  },
+  "clients": ["Claude Desktop", "Cursor", "any MCP client supporting stdio"],
+  "tools": {
+    "names": ["x402_catalog", "x402_call", "x402_health"],
+    "source": "verified"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "verified",
+    "notes": ["Paid calls verified end-to-end with settled USDC on Base mainnet; 402 responses include Bazaar discovery extensions."]
+  },
+  "community": {
+    "maintainedBy": ["@Kopachelli"],
+    "verifiedBy": [],
+    "claimed": false
+  }
+}
