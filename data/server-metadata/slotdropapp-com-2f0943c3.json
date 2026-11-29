@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "slotdropapp-com-2f0943c3",
+  "source": {
+    "issue": 7296,
+    "projectUrl": "https://slotdropapp.com/"
+  },
+  "links": {
+    "endpoint": "https://slotdropapp.com/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client with remote Streamable HTTP support (e.g. Claude Code",
+    "Cursor",
+    "VS Code)"
+  ],
+  "license": "Hosted service (source not public); site datasets CC BY 4.0"
+}
