@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-transmitly-io-mcp-be6e3791",
+  "source": {
+    "issue": 7346,
+    "projectUrl": "https://github.com/Transmitly-io/mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @swiftnodes in #7346 under the community profile-claim process.",
+      "Requested profile metadata in #7346: Category: Communication & Messaging Transport: stdio Auth: api-key Install confidence: medium License: unknown Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@swiftnodes"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
