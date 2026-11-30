@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-truckerfetch-truckerfetch-mcp-fe7e6362",
+  "source": {
+    "issue": 7397,
+    "projectUrl": "https://github.com/truckerfetch/truckerfetch-mcp"
+  },
+  "links": {
+    "endpoint": "https://truckerfetch.com/api/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT verified. Claude and Cursor static OAuth clients are registered. A local stdio bridge is documented."
+  ],
+  "license": "MIT (local bridge source)"
+}
