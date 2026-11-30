@@ -16,11 +16,11 @@
     "notes": []
   },
   "clients": [
-    "Any MCP client with remote Streamable HTTP support (e.g. Claude",
+    "Claude",
     "ChatGPT",
     "Claude Code",
     "Cursor",
-    "VS Code)"
+    "VS Code"
   ],
   "license": "Hosted service (source not public)"
 }
