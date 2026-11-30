@@ -157,6 +157,10 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
   const normalizedBinary = binary.toLowerCase();
 
   const binaryName = normalizedBinary.split("/").pop();
+  if (binaryName === "999k") {
+    return firstArg === "stdio-mcp";
+  }
+
   if (binaryName === "localcloud" || binaryName === "lc") {
     return firstArg === "mcp" && parts[2] !== "install";
   }
