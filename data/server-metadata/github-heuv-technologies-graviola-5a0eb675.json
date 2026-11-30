@@ -7,7 +7,8 @@
   },
   "links": {
     "endpoint": "https://mcp.graviola.dev/api/mcp",
-    "docs": "https://graviola.dev/docs/connect-your-ai"
+    "docs": "https://graviola.dev/docs/connect-your-ai",
+    "homepage": "https://graviola.dev"
   },
   "transport": [
     "streamable-http"
