@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-fourgit-wavpolish-mcp-3ed55609",
+  "source": {
+    "projectUrl": "https://github.com/fourgit/wavpolish-mcp"
+  },
+  "description": "Offline ITU-R BS.1770-4 LUFS and True Peak loudness meter, Spotify/YouTube/Apple Music/Podcast Loudness Penalty calculator, and 1024-point Hann FFT 16 kHz fake-lossless WAV and AI vocal harshness detector.",
+  "category": "Multimedia Processing",
+  "links": {
+    "docs": "https://github.com/fourgit/wavpolish-mcp#readme",
+    "homepage": "https://wavpolish.com/loudness-penalty?ref=tensorblock-mcp&utm_medium=awesome-list&utm_campaign=mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y https://codeload.github.com/fourgit/wavpolish-mcp/tar.gz/refs/heads/main"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "100% local offline audio DSP; zero API key or account required."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "tools": {
+    "count": 4,
+    "names": [
+      "audit_audio_loudness",
+      "detect_fake_lossless_and_ai_harshness",
+      "calculate_streaming_penalty",
+      "recommend_mastering_chain"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Zero external npm dependencies; verified against ITU-R BS.1770-4 997 Hz 0.0 LUFS test vector."
+    ]
+  }
+}
