@@ -15,11 +15,13 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Hosted server requires an active Pro account and a registered static OAuth public client ID; local stdio bridge uses TRUCKERFETCH_API_KEY."
     ]
   },
   "clients": [
-    "ChatGPT verified. Claude and Cursor static OAuth clients are registered. A local stdio bridge is documented."
+    "ChatGPT",
+    "Claude",
+    "Cursor"
   ],
   "license": "MIT (local bridge source)"
 }
