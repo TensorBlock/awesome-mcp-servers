@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-transmitly-io-mcp-be6e3791",
+  "source": {
+    "issue": 7346,
+    "projectUrl": "https://github.com/Transmitly-io/mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @swiftnodes in #7346 under the community profile-claim process.",
+      "Requested profile metadata in #7346: Category: Communication & Messaging Transport: stdio Auth: api-key Install confidence: medium License: unknown Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@swiftnodes"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "license": "MIT",
+  "category": "Communication & Messaging",
+  "links": {
+    "repo": "https://github.com/Transmitly-io/mcp",
+    "docs": "https://transmitly.io/docs/mcp",
+    "homepage": "https://transmitly.io"
+  },
+  "install": {
+    "commands": [
+      "npx -y @transmitly/mcp"
+    ],
+    "env": [
+      "TRANSMITLY_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Workspace API key; send scope is needed only for inbox replies."
+    ]
+  },
+  "tools": {
+    "count": 16,
+    "source": "self_reported"
+  }
+}
