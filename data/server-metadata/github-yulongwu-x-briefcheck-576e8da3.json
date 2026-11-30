@@ -2,14 +2,14 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-yulongwu-x-briefcheck-576e8da3",
   "source": {
-    "issue": 7309,
+    "issue": 7311,
     "projectUrl": "https://github.com/yulongwu-x/BriefCheck"
   },
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @yulongwu-x in #7309 under the community profile-claim process.",
-      "Requested profile metadata in #7309: Category: Code Analysis & Quality Transport: stdio Auth: unknown Install confidence: medium License: MIT Verification: unknown"
+      "maintainer",
+      "Metadata updated from issue #7311. Source: https://github.com/yulongwu-x/BriefCheck https://yulongwu-x.github.io/BriefCheck/ https://github.com/yulongwu-x/BriefCheck/releases/tag/v0.6.0"
     ]
   },
   "community": {
@@ -18,5 +18,33 @@
     ],
     "verifiedBy": [],
     "claimed": true
+  },
+  "description": "Deterministic diff-citation verifier & PR acceptance auditor — ships as a zero-dependency MCP stdio server (`briefcheck mcp`), Claude Code Stop hook (`briefcheck hook claude-stop`), and zero-API-key GitHub Action (`mode: audit-comments`).",
+  "links": {
+    "docs": "https://yulongwu-x.github.io/BriefCheck/"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/yulongwu-x/BriefCheck briefcheck mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "briefcheck_annotate_diff",
+      "briefcheck_check_citations",
+      "briefcheck_verify_report",
+      "briefcheck_pack_review"
+    ],
+    "source": "self_reported"
   }
 }
