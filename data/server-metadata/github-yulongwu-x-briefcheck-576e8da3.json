@@ -5,16 +5,30 @@
     "issue": 7311,
     "projectUrl": "https://github.com/yulongwu-x/BriefCheck"
   },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "maintainer",
+      "Metadata updated from issue #7311. Source: https://github.com/yulongwu-x/BriefCheck https://yulongwu-x.github.io/BriefCheck/ https://github.com/yulongwu-x/BriefCheck/releases/tag/v0.6.0"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@yulongwu-x"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
   "description": "Deterministic diff-citation verifier & PR acceptance auditor — ships as a zero-dependency MCP stdio server (`briefcheck mcp`), Claude Code Stop hook (`briefcheck hook claude-stop`), and zero-API-key GitHub Action (`mode: audit-comments`).",
   "links": {
     "docs": "https://yulongwu-x.github.io/BriefCheck/"
   },
   "install": {
-    "commands": [],
-    "env": [
-      "none required"
+    "commands": [
+      "uvx --from git+https://github.com/yulongwu-x/BriefCheck briefcheck mcp"
     ],
-    "confidence": "low"
+    "env": [],
+    "confidence": "medium"
   },
   "transport": [
     "stdio"
@@ -32,12 +46,5 @@
       "briefcheck_pack_review"
     ],
     "source": "self_reported"
-  },
-  "verification": {
-    "status": "self_reported",
-    "notes": [
-      "maintainer",
-      "Metadata updated from issue #7311. Source: https://github.com/yulongwu-x/BriefCheck https://yulongwu-x.github.io/BriefCheck/ https://github.com/yulongwu-x/BriefCheck/releases/tag/v0.6.0"
-    ]
   }
 }
