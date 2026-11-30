@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-tiktok-discovery-review-2f3489c6",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/tiktok-discovery-review"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/tiktok-discovery-review",
+    "docs": "https://howthtechnologyfactory.pro/products/tiktok-discovery-review.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--tiktok-discovery-review"
+    ],
+    "source": "self_reported"
+  }
+}

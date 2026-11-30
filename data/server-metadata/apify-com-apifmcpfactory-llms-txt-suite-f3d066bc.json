@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-llms-txt-suite-f3d066bc",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/llms-txt-suite"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/llms-txt-suite",
+    "docs": "https://howthtechnologyfactory.pro/products/llms-txt-suite.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-suite"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--llms-txt-suite"
+    ],
+    "source": "self_reported"
+  }
+}

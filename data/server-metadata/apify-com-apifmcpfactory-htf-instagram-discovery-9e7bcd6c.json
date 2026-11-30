@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-htf-instagram-discovery-9e7bcd6c",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/htf-instagram-discovery"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/htf-instagram-discovery",
+    "docs": "https://howthtechnologyfactory.pro/products/instagram-content-test-planner.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/htf-instagram-discovery"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--htf-instagram-discovery"
+    ],
+    "source": "self_reported"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-dropbox-jobs-api-16a9c48c",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/dropbox-jobs-api"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/dropbox-jobs-api",
+    "docs": "https://howthtechnologyfactory.pro/products/dropbox-jobs-api.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/dropbox-jobs-api"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--dropbox-jobs-api"
+    ],
+    "source": "self_reported"
+  }
+}

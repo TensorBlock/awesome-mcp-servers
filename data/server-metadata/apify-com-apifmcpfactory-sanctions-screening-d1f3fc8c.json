@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-sanctions-screening-d1f3fc8c",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/sanctions-screening"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/sanctions-screening",
+    "docs": "https://howthtechnologyfactory.pro/products/sanctions-screening.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/sanctions-screening"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--sanctions-screening"
+    ],
+    "source": "self_reported"
+  }
+}

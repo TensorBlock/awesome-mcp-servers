@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-domain-health-audit-d4c4a788",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/domain-health-audit"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/domain-health-audit",
+    "docs": "https://howthtechnologyfactory.pro/products/domain-health-audit.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/domain-health-audit"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--domain-health-audit"
+    ],
+    "source": "self_reported"
+  }
+}

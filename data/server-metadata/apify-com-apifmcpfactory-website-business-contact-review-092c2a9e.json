@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-website-business-contact-review-092c2a9e",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/website-business-contact-review"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/website-business-contact-review",
+    "docs": "https://howthtechnologyfactory.pro/products/website-business-contact-review.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/website-business-contact-review"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--website-business-contact-review"
+    ],
+    "source": "self_reported"
+  }
+}

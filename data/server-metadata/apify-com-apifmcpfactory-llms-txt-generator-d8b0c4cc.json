@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-llms-txt-generator-d8b0c4cc",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/llms-txt-generator"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/llms-txt-generator",
+    "docs": "https://howthtechnologyfactory.pro/products/llms-txt-generator.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-generator"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--llms-txt-generator"
+    ],
+    "source": "self_reported"
+  }
+}

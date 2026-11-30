@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-jobs-api-all-sources-6165e7fd",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
+    "docs": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--jobs-api-all-sources"
+    ],
+    "source": "self_reported"
+  }
+}

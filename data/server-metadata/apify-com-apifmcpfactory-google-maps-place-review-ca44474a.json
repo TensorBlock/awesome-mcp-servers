@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-google-maps-place-review-ca44474a",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/google-maps-place-review"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/google-maps-place-review",
+    "docs": "https://howthtechnologyfactory.pro/products/google-maps-place-review.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/google-maps-place-review"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "apifmcpfactory--google-maps-place-review",
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run"
+    ],
+    "source": "self_reported"
+  }
+}

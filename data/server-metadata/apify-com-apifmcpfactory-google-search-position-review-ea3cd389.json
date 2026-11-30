@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-google-search-position-review-ea3cd389",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/google-search-position-review"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/google-search-position-review",
+    "docs": "https://howthtechnologyfactory.pro/products/google-search-position-review.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/google-search-position-review"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--google-search-position-review"
+    ],
+    "source": "self_reported"
+  }
+}

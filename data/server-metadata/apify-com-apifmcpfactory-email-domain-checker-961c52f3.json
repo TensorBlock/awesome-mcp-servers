@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-email-domain-checker-961c52f3",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/email-domain-checker"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/email-domain-checker",
+    "docs": "https://howthtechnologyfactory.pro/products/email-domain-checker.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/email-domain-checker"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "get-actor-run",
+      "get-dataset-items",
+      "get-key-value-store-record",
+      "abort-actor-run",
+      "apifmcpfactory--email-domain-checker"
+    ],
+    "source": "self_reported"
+  }
+}
