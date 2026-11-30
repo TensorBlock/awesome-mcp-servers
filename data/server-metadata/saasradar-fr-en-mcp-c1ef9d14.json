@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "saasradar-fr-en-mcp-c1ef9d14",
+  "source": {
+    "issue": 7374,
+    "projectUrl": "https://www.saasradar.fr/en/mcp"
+  },
+  "links": {
+    "endpoint": "https://www.saasradar.fr/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "any client with Streamable HTTP support"
+  ]
+}
