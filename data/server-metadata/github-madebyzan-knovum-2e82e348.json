@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-madebyzan-knovum-2e82e348",
+  "source": {
+    "issue": 7237,
+    "projectUrl": "https://github.com/madebyzan/knovum"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Embedded loopback-only server; available while a Space is open in the Knovum desktop app. No standalone npm or pip package."
+    ]
+  }
+}
