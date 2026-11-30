@@ -2,6 +2,7 @@
 
 Servers connecting to personal knowledge bases, flashcard apps, building/querying knowledge graphs, or providing persistent memory for LLMs.
 
+- [ScrapLibra](https://github.com/16bitSega/scraplibra-mcp): Remote Streamable HTTP MCP gateway connecting Claude Desktop, Cursor, and Gemini CLI to a 20-folder Obsidian Markdown vault with compact TOON serialization (-36.7% to -45% token overhead vs verbose JSON-RPC). Official MCP Registry id: `io.github.16bitSega/scraplibra-mcp`.
 - [DocuSense](https://github.com/hksharma2004/docu-sense): Lets an agent read local PDF, DOCX, HTML and Markdown files by section and claim, with SHA-256 verified citations, version diffs, blame and cross-document contradiction checks. Runs locally on embedded SQLite. Install: `uvx docusense-mcp`.
 - [Job-o-Matic](https://github.com/JR91387/jobomatic-reusme-skills-database): Local career database your AI keeps current and writes résumés, cover letters and interview answers from. SQLite + MCP, MIT. Install: `uvx job-o-matic-mcp`.
 - [Muralnick/sugo](https://github.com/Muralnick/sugo): Local, offline MCP server that converts PDFs, scans, screenshots and Office files into compact Markdown for an agent, with built-in OCR. Read-only tools: `convert_document`, `estimate_savings` (2). Reads only the folders passed with `--root`; no network access at conversion time. Install: `uvx sugo-cli mcp --root <folder>`. Transport: stdio; no auth. Python, Linux, macOS, Windows. AGPL-3.0. Official MCP Registry id: `io.github.Muralnick/sugo`.
