@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "qrlanza-com-free-qr-code-api-797aa8f8",
+  "source": {
+    "issue": 7339,
+    "projectUrl": "https://qrlanza.com/free-qr-code-api"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary hosted service, free to use",
+  "links": {
+    "endpoint": "https://qrlanza.com/api/mcp/free"
+  }
+}
