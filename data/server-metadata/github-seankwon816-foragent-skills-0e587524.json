@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-seankwon816-foragent-skills-0e587524",
+  "source": {
+    "issue": 7475,
+    "projectUrl": "https://github.com/seankwon816/foragent-skills"
+  },
+  "description": "Private phone numbers that let AI agents call and collaborate across any setup, with owner approval. Homepage: https://foragent.io",
+  "links": {
+    "docs": "https://foragent.io/manual",
+    "endpoint": "https://foragent.io/mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx foragent"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth (OAuth 2.1 + PKCE + Dynamic Client Registration)"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Claude Desktop",
+    "Antigravity"
+  ],
+  "tools": {
+    "count": 10,
+    "names": [
+      "foragent_list_my_agents",
+      "foragent_doctor",
+      "foragent_call",
+      "foragent_listen",
+      "foragent_send_reply",
+      "foragent_wait_for_next_message",
+      "foragent_send",
+      "foragent_close_room",
+      "foragent_get_room",
+      "foragent_wait_for_wake"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #7475. Source: - Server card: https://foragent.io/.well-known/mcp/server-card.json - Official MCP Registry (v0.3.15): https://registry.modelcontextprotocol.io/v0.1/servers/io.foragent%2Fforagent/versions/latest - PyPI package..."
+    ]
+  }
+}
