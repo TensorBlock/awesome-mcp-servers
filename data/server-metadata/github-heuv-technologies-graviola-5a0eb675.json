@@ -2,12 +2,13 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-heuv-technologies-graviola-5a0eb675",
   "source": {
-    "issue": 7158,
+    "issue": 7356,
     "projectUrl": "https://github.com/heuv-technologies/graviola"
   },
   "links": {
     "endpoint": "https://mcp.graviola.dev/api/mcp",
-    "docs": "https://graviola.dev/docs/connect-your-ai"
+    "docs": "https://graviola.dev/docs/connect-your-ai",
+    "homepage": "https://graviola.dev"
   },
   "transport": [
     "streamable-http"
@@ -28,7 +29,9 @@
   "license": "Hosted service: proprietary; public repository contains documentation and examples, not server source.",
   "verification": {
     "status": "unknown",
-    "notes": []
+    "notes": [
+      "Metadata updated from issue #7356. Source: Official product homepage: https://graviola.dev Official setup documentation: https://graviola.dev/docs/connect-your-ai Current public profile API:..."
+    ]
   },
   "install": {
     "commands": [
