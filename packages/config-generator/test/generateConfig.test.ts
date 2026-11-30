@@ -60,6 +60,25 @@ const createEntry = (overrides: Partial<CatalogEntry> = {}): CatalogEntry => ({
 });
 
 describe("generateClientConfig", () => {
+  it("generates a stdio launch command for the P-999K catalog entry", () => {
+    const path = "docs/communication--messaging.md";
+    const docs = new Map([[path, readFileSync(path, "utf8")]]);
+    const catalog = buildCatalogFromMarkdown("", docs, readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-lazy9sascha-p-999k-0a1b9ee2")!;
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+      command: "/absolute/path/to/999k",
+      args: ["stdio-mcp", "--home", "/absolute/path/to/hub-home", "--mailbox", "instinct",
+        "--bearer-file", "/absolute/path/to/private-bearer-file"],
+    });
+  });
+
+  it("keeps 999k setup commands out of the MCP launch config", () => {
+    const entry = createEntry({ install: { commands: ["999k init"], env: [], confidence: "low" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+      command: "<command>", args: ["<args>"],
+    });
+  });
+
   it.each(["localcloud", "lc", "/opt/homebrew/bin/localcloud", "/home/linuxbrew/.linuxbrew/bin/localcloud"])("recognizes %s mcp as a stdio launch command", (command) => {
     const entry = createEntry({ install: { commands: [`${command} mcp`], env: [], confidence: "high" } });
     expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({command, args: ["mcp"]});
