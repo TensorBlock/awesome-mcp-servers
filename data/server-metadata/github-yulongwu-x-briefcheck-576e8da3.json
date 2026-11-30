@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yulongwu-x-briefcheck-576e8da3",
+  "source": {
+    "issue": 7309,
+    "projectUrl": "https://github.com/yulongwu-x/BriefCheck"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @yulongwu-x in #7309 under the community profile-claim process.",
+      "Requested profile metadata in #7309: Category: Code Analysis & Quality Transport: stdio Auth: unknown Install confidence: medium License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@yulongwu-x"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
