@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-seankwon816-foragent-skills-0e587524",
+  "source": {
+    "issue": 7476,
+    "projectUrl": "https://github.com/seankwon816/foragent-skills"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @seankwon816 in #7476 under the community profile-claim process.",
+      "Requested profile metadata in #7476: Maintainer: SJK Systems, Inc. (@seankwon816) Homepage: https://foragent.io Docs URL: https://foragent.io/manual Support: support@foragent.io Endpoint: https://foragent.io/mcp Transport: streamable-http, stdio Auth:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@seankwon816"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
