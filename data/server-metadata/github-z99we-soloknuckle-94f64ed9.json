@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-z99we-soloknuckle-94f64ed9",
+  "source": {
+    "issue": 7392,
+    "projectUrl": "https://github.com/z99wE/soloknuckle"
+  },
+  "install": {
+    "commands": [
+      "npx soloknuckle init"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Claude Code"
+  ],
+  "license": "ISC"
+}
