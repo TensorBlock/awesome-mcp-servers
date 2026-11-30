@@ -13,9 +13,12 @@
     "notes": []
   },
   "clients": [
-    "Any client that supports remote MCP servers over streamable HTTP (Claude",
+    "Claude",
     "Cursor",
-    "VS Code)"
+    "VS Code"
   ],
-  "license": "Proprietary hosted service, free to use"
+  "license": "Proprietary hosted service, free to use",
+  "links": {
+    "endpoint": "https://qrlanza.com/api/mcp/free"
+  }
 }
