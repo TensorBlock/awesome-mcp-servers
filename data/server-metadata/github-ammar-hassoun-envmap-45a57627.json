@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ammar-hassoun-envmap-45a57627",
+  "source": {
+    "issue": 7464,
+    "projectUrl": "https://github.com/ammar-hassoun/envmap"
+  },
+  "links": {
+    "endpoint": "https://envmap.tech/docs/ai/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop (through mcp-remote)",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Apache-2.0"
+}
