@@ -8,14 +8,14 @@
   "category": "Multimedia Processing",
   "links": {
     "docs": "https://github.com/fourgit/wavpolish-mcp#readme",
-    "homepage": "https://wavpolish.com/loudness-penalty?ref=tensorblock-mcp&utm_medium=awesome-list&utm_campaign=mcp"
+    "homepage": "https://wavpolish.com"
   },
   "install": {
     "commands": [
-      "npx -y https://codeload.github.com/fourgit/wavpolish-mcp/tar.gz/refs/heads/main"
+      "npx -y github:fourgit/wavpolish-mcp"
     ],
     "env": [],
-    "confidence": "high"
+    "confidence": "medium"
   },
   "transport": [
     "stdio"
