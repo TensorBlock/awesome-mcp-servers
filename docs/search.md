@@ -2,6 +2,7 @@
 
 Servers providing web search capabilities or interfacing with specialized search APIs/platforms.
 
+- [mcpfinder/mcpfinder](https://github.com/mcpfinder/mcpfinder): Open-source (AGPL-3.0) stdio MCP server for discovering other MCP servers. It downloads a published SQLite snapshot of the Official MCP Registry and Glama and answers searches from that local copy, with no account and no API key. Each result carries warning flags such as single-source-only, archived-repo or deprecated-npm, a confidence score, the client config to apply and the secrets the server needs. It never installs anything itself. Install: `npx -y @mcpfinder/server`. Web directory: https://mcpfinder.dev/.
 - [Job Opportunities API (JOA)](https://github.com/lucagiftzek/joa-mcp): Remote Streamable HTTP MCP server (`https://api.jobopportunitiesapi.org/mcp`) for searching live job postings collected from employers' own career sites, with company hiring trends and a change feed. Free plan; the coverage tool needs no key.
 
 - [FlashData MCP](https://github.com/flashdatadev/flashdata-mcp): Official local stdio and hosted Streamable HTTP MCP server (`https://data.flashdata.dev/mcp`) for real-time Google Search (Web, News, Images, Shopping, Videos, Places), timestamped YouTube transcripts/metadata, and cloud video downloads (free trial, no credit card required).
