@@ -43,6 +43,8 @@ TensorBlock MCP Index turns this community-curated MCP server directory into a h
 
 ## MCP Maintainer Quick Start
 
+- **[joyce5438/HelioVox](https://github.com/joyce5438/HelioVox)** - Native macOS multi-track AI voice, music & podcast studio (14 MB Rust/Tauri app) with 43 live MCP tools for Gemini 3.8 Flash TTS, Google Lyria AI music, zero-key SFX/BGM libraries, timeline editing, and -16 LUFS + SRT export.
+
 If you maintain an MCP server, the index can give your project a public profile, install-config previews, API metadata, and a README badge.
 
 1. Add your server in the best `docs/*.md` category, or use the [Add MCP server issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=add-mcp-server.yml).
