@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mailveri-mailveri-mcp-5a6cea68",
+  "id": "mailveri-com-fa3fed89",
   "source": {
     "issue": 5447,
-    "projectUrl": "https://github.com/mailveri/mailveri-mcp"
+    "projectUrl": "https://mailveri.com"
   },
   "install": {
     "commands": [],
