@@ -2,6 +2,8 @@
 
 Servers enhancing developer workflows, integrating with IDEs, accessing documentation, API exploration, code generation helpers, or general dev utilities.
 
+- [Tekyous](https://tekyous.dev/mcp): Search and compare developer tools from a scored catalogue, browse curated tech stacks, get stack recommendations and draw tech stack diagrams that open editable in the Tekyous builder. Endpoint: `https://mcp.tekyous.dev/mcp`. Transport: streamable-http. Auth: none. Tools: `search_tools`, `get_tool`, `compare_tools`, `search_stacks`, `get_stack`, `recommend_stack`, `compose_diagram`, `revise_diagram`. Free. [Plugin and skills](https://github.com/tekyous/agent-skills).
+
 - [FMF Tools](https://github.com/GeminiGeorge22/fmf-tools): Catalog of remote MCP servers and pay-per-call APIs that agents can search and call. Streamable HTTP MCP at `https://tools.fmf-x402.workers.dev/mcp`. tools/list is free; tools/call is pay-per-call via x402 or MPP, with no account or API key. Transport: streamable-http. Auth: Open for discovery.
 
 - [AgentCostLab x402 MCP](https://github.com/Jettlin927/x402-mcp-agentcost): Multi-turn AI agent O(N²) cost simulation, Pareto-optimal Planner/Worker model routing across 24 LLMs, and `CLAUDE.md`/`mcp.json` prompt cache-buster auditing on Cloudflare Workers. Endpoint: `https://x402-mcp-agentcost.jettlin666.workers.dev/mcp`. Transport: streamable-http. Auth: Open for discovery & `list_models_pricing`; x402 v2 (Base USDC, $0.005–$0.01/call) for simulation & auditing tools. Tools: `list_models_pricing`, `recommend_pareto_route`, `simulate_agent_cost`, `audit_prompt_cache_tax`. License: MIT. [Web Simulator](https://jettlin927.github.io/agentcostlab/).
