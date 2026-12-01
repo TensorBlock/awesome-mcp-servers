@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mishafyi-opendesign-mcp-14c4b85d",
+  "source": {
+    "issue": 7485,
+    "projectUrl": "https://github.com/mishafyi/OpenDesign-MCP"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mishafyi/opendesign-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Zed"
+  ],
+  "license": "MIT"
+}
