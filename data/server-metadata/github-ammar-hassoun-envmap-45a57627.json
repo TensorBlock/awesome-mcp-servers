@@ -23,5 +23,19 @@
     "Cursor",
     "VS Code"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @ammar-hassoun in #7551 under the community profile-claim process.",
+      "Requested profile metadata in #7551: Thanks for listing EnvMap. The install section picked up a piece of the description as the command, so the generated configs show `<command>`. EnvMap is self-hosted and has no package to run: each installation..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@ammar-hassoun"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
