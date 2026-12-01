@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-umutoku-ev-interneti-fatura-karsilastirma-2db6c027",
+  "source": {
+    "issue": 7320,
+    "projectUrl": "https://github.com/Umutoku/ev-interneti-fatura-karsilastirma"
+  },
+  "install": {
+    "commands": [
+      "python -B app.py mcp --documents-dir <local-document-directory>"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Tested with a local stdio client and the packaged MCPB launch arguments. Any suitable client must process inputs and outputs locally."
+  ],
+  "license": "MIT"
+}
