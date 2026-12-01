@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-xsi-hq-google-ads-transparency-mcp-c4ddc587",
+  "source": {
+    "issue": 7547,
+    "projectUrl": "https://github.com/xsi-hq/google-ads-transparency-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @xsi-hq in #7547 under the community profile-claim process.",
+      "Requested profile metadata in #7547: Maintainer: @xsi-hq Docs / homepage: https://tools.xsi-ai.com/google-ads-transparency-mcp/ Install: remote Streamable HTTP, https://xsi-mcp.xsi-ai.workers.dev/gatc/mcp, header Authorization: Bearer <APIFY_TOKEN>..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@xsi-hq"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
