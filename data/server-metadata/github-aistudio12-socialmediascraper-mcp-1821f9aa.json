@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aistudio12-socialmediascraper-mcp-1821f9aa",
+  "source": {
+    "issue": 7429,
+    "projectUrl": "https://github.com/aistudio12/socialmediascraper-mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SOCIALMEDIASCRAPER_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "MCP Python SDK 2.3.0 (real stdio tests)",
+    "no application UI certification claimed."
+  ],
+  "license": "MIT"
+}
