@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-xsi-hq-google-ads-transparency-mcp-c4ddc587",
+  "source": {
+    "issue": 7549,
+    "projectUrl": "https://github.com/xsi-hq/google-ads-transparency-mcp"
+  },
+  "description": "Competitors' Google ads via API or MCP: ad copy, winning, new & stopped ads, promo codes.",
+  "links": {
+    "docs": "https://tools.xsi-ai.com/google-ads-transparency-mcp/"
+  },
+  "install": {
+    "commands": [
+      "docker build -t google-ads-transparency-mcp ."
+    ],
+    "env": [
+      "none required on the remote HTTP server. APIFY_TOKEN (required) only for the Docker stdio bridge",
+      "or as a client-side variable for the Authorization header.",
+      "APIFY_TOKEN",
+      "YOUR_APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "sse",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer, HTTP header Authorization: Bearer <APIFY_TOKEN> (Apify API token from https://console.apify.com/settings/integrations). initialize and tools/list work without it on the workers.dev remote; tools/call requires it. The..."
+    ]
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "find_advertiser",
+      "list_ads",
+      "get_ad_details",
+      "new_ads_since"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #7549. Source: Official MCP Registry (v2.1.16, remotes and transport): https://registry.modelcontextprotocol.io/v0.1/servers/io.github.xsi-hq%2Fgoogle-ads-transparency/versions/latest README (transport, auth header, Docker stdio,..."
+    ]
+  }
+}
