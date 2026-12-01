@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-pdf-toolkit-d7a1c4e0",
+  "source": {
+    "issue": 7489,
+    "projectUrl": "https://apify.com/apifmcpfactory/pdf-toolkit"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}
