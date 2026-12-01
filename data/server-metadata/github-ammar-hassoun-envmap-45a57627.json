@@ -6,7 +6,7 @@
     "projectUrl": "https://github.com/ammar-hassoun/envmap"
   },
   "links": {
-    "endpoint": "https://envmap.tech/docs/ai/mcp/"
+    "docs": "https://envmap.tech/docs/ai/mcp/"
   },
   "transport": [
     "streamable-http"
