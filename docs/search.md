@@ -2,6 +2,8 @@
 
 Servers providing web search capabilities or interfacing with specialized search APIs/platforms.
 
+- [Prowl](https://prowlrank.com): Search and compare APIs, SaaS products and MCP servers by measured benchmark scores (latency, uptime, error handling, schema stability) before integrating one. Hosted Streamable HTTP at `https://prowl.world/mcp`; read tools need no auth. Local stdio: `npx -y mcp-prowl`. Tools: `discover_services`, `discover_semantic`, `get_service_metrics`, `get_verified_metrics`, `get_audit`, `report_feedback`, `register_service`. Docs: https://prowl.world/docs. Official MCP Registry id `io.github.opcastil11/mcp-prowl`.
+
 - [Job Opportunities API (JOA)](https://github.com/lucagiftzek/joa-mcp): Remote Streamable HTTP MCP server (`https://api.jobopportunitiesapi.org/mcp`) for searching live job postings collected from employers' own career sites, with company hiring trends and a change feed. Free plan; the coverage tool needs no key.
 
 - [FlashData MCP](https://github.com/flashdatadev/flashdata-mcp): Official local stdio and hosted Streamable HTTP MCP server (`https://data.flashdata.dev/mcp`) for real-time Google Search (Web, News, Images, Shopping, Videos, Places), timestamped YouTube transcripts/metadata, and cloud video downloads (free trial, no credit card required).
