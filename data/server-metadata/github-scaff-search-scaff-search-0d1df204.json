@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-scaff-search-scaff-search-0d1df204",
+  "source": {
+    "issue": 7452,
+    "projectUrl": "https://github.com/scaff-search/scaff-search"
+  },
+  "links": {
+    "endpoint": "https://search.scaff.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP client"
+  ],
+  "license": "MIT"
+}
