@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-proteuscrypto-wapliss-for-m365-copilot-76bc1eed",
+  "source": {
+    "issue": 7618,
+    "projectUrl": "https://github.com/proteuscrypto/wapliss-for-m365-copilot"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (web",
+    "Desktop",
+    "Code)",
+    "ChatGPT",
+    "Gemini CLI",
+    "GitHub Copilot / VS Code",
+    "Microsoft 365 Copilot",
+    "Cursor",
+    "Grok",
+    "Perplexity"
+  ],
+  "license": "See repository; hosted service is proprietary"
+}
