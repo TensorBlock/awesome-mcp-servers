@@ -6,7 +6,8 @@
     "projectUrl": "https://github.com/alexsofronas/searchmaster-mcp"
   },
   "links": {
-    "endpoint": "https://searchmaster.app/docs/mcp"
+    "docs": "https://searchmaster.app/docs/mcp",
+    "endpoint": "https://oowilxxepsyzpjnubyyk.supabase.co/functions/v1/get-top-competitors"
   },
   "transport": [
     "streamable-http"
