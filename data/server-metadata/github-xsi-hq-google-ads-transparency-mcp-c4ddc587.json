@@ -2,12 +2,13 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-xsi-hq-google-ads-transparency-mcp-c4ddc587",
   "source": {
-    "issue": 7547,
+    "issue": 7549,
     "projectUrl": "https://github.com/xsi-hq/google-ads-transparency-mcp"
   },
   "verification": {
     "status": "self_reported",
     "notes": [
+      "Metadata updated from issue #7549. Source: Official MCP Registry (v2.1.16, remotes and transport): https://registry.modelcontextprotocol.io/v0.1/servers/io.github.xsi-hq%2Fgoogle-ads-transparency/versions/latest README (transport, auth header, Docker stdio,...",
       "Profile claimed by @xsi-hq in #7547 under the community profile-claim process.",
       "Requested profile metadata in #7547: Maintainer: @xsi-hq Docs / homepage: https://tools.xsi-ai.com/google-ads-transparency-mcp/ Install: remote Streamable HTTP, https://xsi-mcp.xsi-ai.workers.dev/gatc/mcp, header Authorization: Bearer <APIFY_TOKEN>..."
     ]
@@ -18,5 +19,35 @@
     ],
     "verifiedBy": [],
     "claimed": true
-  }
+  },
+  "description": "Competitors' Google ads via API or MCP: ad copy, winning, new & stopped ads, promo codes.",
+  "links": {
+    "docs": "https://tools.xsi-ai.com/google-ads-transparency-mcp/",
+    "endpoint": "https://xsi-mcp.xsi-ai.workers.dev/gatc/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Apify API token in Authorization: Bearer <APIFY_TOKEN>. Discovery on the workers.dev endpoint is anonymous; tool calls require the token."
+    ]
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "find_advertiser",
+      "list_ads",
+      "get_ad_details",
+      "new_ads_since"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
 }
