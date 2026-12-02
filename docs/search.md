@@ -130,6 +130,7 @@ Servers providing web search capabilities or interfacing with specialized search
 - [memohib/Web_Search_MCP](https://github.com/memohib/Web_Search_MCP): Enhance AI systems with real-time web search capabilities using the Tavily API integrated with MCP.
 - [leehanchung/bing-search-mcp](https://github.com/leehanchung/bing-search-mcp): Integrates Microsoft Bing Search API with AI assistants for web, news, and image searches.
 - [bitibi/OpenAI-WebSearch-MCP-Server](https://github.com/bitibi/OpenAI-WebSearch-MCP-Server): Facilitates real-time web searches using OpenAI's Responses API through an MCP server implementation.
+- [Home Depot Jobs API | HTF Agentic](https://apify.com/apifmcpfactory/homedepot-jobs-api): Collect Home Depot job listings as JSON or CSV, with change detection and hiring reports. Connect its Apify Streamable HTTP endpoint using OAuth. See the [HTF product guide](https://howthtechnologyfactory.pro/products/homedepot-jobs-api.html). Actor execution may be charged.
 - [qwang07/kimi-mcp](https://github.com/qwang07/kimi-mcp): Kimi-mcp leverages Kimi AI's web search capabilities to communicate with MCP clients via standard input/output.
 - [nkapila6/mcp-local-rag](https://github.com/nkapila6/mcp-local-rag): A local MCP server enabling RAG-like web search model context without relying on external APIs.
 - [tositon/OpenDeepSearch](https://github.com/tositon/OpenDeepSearch): OpenDeepSearch is an open-source research tool leveraging MCP for in-depth analysis and synthesis of complex topics, integrating seamlessly with various MCP clients.
