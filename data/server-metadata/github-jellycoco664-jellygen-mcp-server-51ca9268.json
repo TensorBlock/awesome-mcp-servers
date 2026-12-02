@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jellycoco664-jellygen-mcp-server-51ca9268",
+  "source": {
+    "issue": 7667,
+    "projectUrl": "https://github.com/jellycoco664/jellygen-mcp-server"
+  },
+  "links": {
+    "endpoint": "https://jellygen.ai/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "ChatGPT",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
