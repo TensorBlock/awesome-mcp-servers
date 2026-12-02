@@ -232,6 +232,7 @@ Servers providing web search capabilities or interfacing with specialized search
 - [Lulu / Postal Lookup MCP](https://getlulu.dev/mcps/postal-lookup-mcp): Free, keyless postal/ZIP code lookup: place names, state/region, and coordinates for any supported country, via Zippopotam.us.
 - [Lulu / Air Quality MCP](https://getlulu.dev/mcps/air-quality-mcp): Free, keyless real-time air quality (US AQI, PM2.5, PM10, ozone, NO2, SO2, CO) for any city, via Open-Meteo.
 - [Lulu / Holidays MCP](https://getlulu.dev/mcps/holidays-mcp): Free, keyless public holidays lookup for any country and year, plus single-date holiday checks, via Nager.Date.
+- [Take-Two Jobs API | HTF Agentic](https://apify.com/apifmcpfactory/taketwo-jobs-api): Collect Take-Two job listings as JSON or CSV, with change detection and hiring reports. Connect its Apify Streamable HTTP endpoint using OAuth. See the [HTF product guide](https://howthtechnologyfactory.pro/products/taketwo-jobs-api.html). Actor execution may be charged.
 - [Lulu / FX Converter MCP](https://getlulu.dev/mcps/fx-converter-mcp): Free, keyless real-time currency conversion and exchange rates for any currency pair.
 - [Lulu / Weather MCP](https://getlulu.dev/mcps/weather-mcp): Free, keyless real-time weather and 7-day forecasts for any city worldwide, via Open-Meteo.
 - [Lulu / Lulu Registry MCP](https://getlulu.dev/mcps/registry-mcp): Search and get install details on MCP servers directly from the agent -- a unified, cross-registry marketplace index (official MCP registry, Glama, PulseMCP, Smithery), ranked by trust score.
