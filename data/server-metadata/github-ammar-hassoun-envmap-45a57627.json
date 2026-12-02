@@ -14,7 +14,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "bearer"
+      "Personal bearer token minted in Settings \u2192 AI clients (MCP). Connect to the MCP URL of your own EnvMap installation; there is no shared hosted endpoint."
     ]
   },
   "clients": [
@@ -37,5 +37,10 @@
     ],
     "verifiedBy": [],
     "claimed": true
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "low"
   }
 }
