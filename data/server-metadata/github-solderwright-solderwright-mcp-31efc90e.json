@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-solderwright-solderwright-mcp-31efc90e",
+  "source": {
+    "issue": 7624,
+    "projectUrl": "https://github.com/solderwright/solderwright-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.solderwright.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Cursor",
+    "VS Code",
+    "Claude",
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Grok",
+    "Gemini CLI",
+    "Windsurf",
+    "Cline",
+    "and other Streamable HTTP MCP clients"
+  ],
+  "license": "The public plugins, skills and stdio-bridge repository is MIT. The hosted design service is a hosted tool, not an..."
+}
