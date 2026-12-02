@@ -87,6 +87,7 @@ Servers using mapping APIs, providing geolocation services, address lookups, or 
 - [AidenYangX/mapbox-mcp-server](https://github.com/AidenYangX/mapbox-mcp-server): Facilitates seamless integration with the Mapbox API for navigation and geocoding services.
 - [LoloaBe/weather](https://github.com/LoloaBe/weather): Facilitates note storage and summarization with customizable prompts and tools for managing note resources.
 - [youqingkui/dify_service](https://github.com/youqingkui/dify_service): A server that manages note storage and summarization with custom URI schemes and prompt tools.
+- [Google Maps Place ID Review | HTF Agentic](https://apify.com/apifmcpfactory/google-maps-place-review): Review supplied location rows before linking them to Google Maps. Connect its Apify Streamable HTTP endpoint using OAuth. See the [HTF product guide](https://howthtechnologyfactory.pro/products/google-maps-place-review.html). Actor execution may be charged.
 - [egublog/claude_mcp_weather](https://github.com/egublog/claude_mcp_weather): A TypeScript-based MCP server implementing a notes system with tools for note creation and summarization.
 - [duan-li/mcp-weather-server-example](https://github.com/duan-li/mcp-weather-server-example): A weather server utilizing MCP to manage and summarize note resources with customizable prompts.
 - [danishashko/geocode-mcp](https://github.com/danishashko/geocode-mcp): Geocoding via OpenStreetMap Nominatim: forward and reverse geocoding, place search, and distance between locations. 4 tools, no API key, install via `npx geocode-mcp`.
