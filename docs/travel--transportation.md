@@ -2,6 +2,7 @@
 
 Servers providing data or services related to flights, trains, transportation APIs, or travel planning.
 
+- [IncoDesk MCP Server](https://github.com/yinghang815-create/incodesk-mcp): China 18-digit USCC supplier verification, 5,613 WCO 6-digit HS tariff search, EXW/FOB/CIF/DDP landed-cost modeling, and import fulfillment scope for cross-border trade. Install: `npx -y github:yinghang815-create/incodesk-mcp` or Streamable HTTP `https://incodesk.com/api/mcp`.
 - [Carrier Ledger](https://github.com/equinoxaifinance-rgb/carrier-ledger-docs): Authority, insurance and notices for any USDOT or MC number, each with its FMCSA source. Lookups are free with no account. Remote: `https://carrierledger.steellantern.com/mcp`.
 - [Hotelumo](https://github.com/hotelumo/claude-plugin): Read hotel metadata, availability, aggregate schedules, room operations, rate plans, daily rates and extras without guest or individual-stay records. Hosted Streamable HTTP at `https://mcp.hotelumo.com/mcp`; OAuth account authorization required. [Docs](https://www.hotelumo.com/developers/#mcp). Public connector configuration and workflow skills: Apache-2.0.
 
