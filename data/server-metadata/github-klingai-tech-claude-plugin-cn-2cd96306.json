@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-klingai-tech-claude-plugin-cn-2cd96306",
+  "source": {
+    "issue": 7718,
+    "projectUrl": "https://github.com/klingai-tech/claude-plugin-cn"
+  },
+  "links": {
+    "docs": "https://klingai.com/app/mcp/guide"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth with a China-region Kling account; generation consumes credits from that China account, separate from Global."
+    ]
+  },
+  "clients": [
+    "Claude Code through the official plugin",
+    "Gemini CLI through the official extension",
+    "other clients that support remote Streamable HTTP MCP and OAuth can connect directly (host OAuth compatibility varies)."
+  ],
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #7718. Source: Official repository and setup: https://github.com/klingai-tech/claude-plugin-cn Official setup guide: https://klingai.com/app/mcp/guide Official MCP endpoint shown in the repository: https://klingai.com/mcp/plugin..."
+    ]
+  }
+}
