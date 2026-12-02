@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-marginsystems-mergestorm-mcp-878459b8",
+  "source": {
+    "issue": 7735,
+    "projectUrl": "https://github.com/marginsystems/mergestorm-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @marginsystems in #7735 under the community profile-claim process.",
+      "Requested profile metadata in #7735: - Description: Software factory for AI agents: GitHub issue and PR reviews (Vortex), automated finding fixes (Cyclone), stacked PRs, bounded stack recovery, and a verified merge queue. - Homepage:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@marginsystems"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
