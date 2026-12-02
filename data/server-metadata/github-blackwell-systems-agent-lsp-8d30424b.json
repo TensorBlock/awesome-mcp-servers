@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-blackwell-systems-agent-lsp-8d30424b",
+  "source": {
+    "projectUrl": "https://github.com/blackwell-systems/agent-lsp"
+  },
+  "links": {
+    "docs": "https://github.com/blackwell-systems/agent-lsp/blob/main/docs/getting-started/mcp-clients.md"
+  },
+  "install": {
+    "commands": ["npx -y @blackwell-systems/agent-lsp"],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": ["stdio"],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}
