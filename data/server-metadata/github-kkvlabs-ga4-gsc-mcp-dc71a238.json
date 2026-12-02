@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kkvlabs-ga4-gsc-mcp-dc71a238",
+  "source": {
+    "issue": 7730,
+    "projectUrl": "https://github.com/kkvlabs/ga4-gsc-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y ga4-gsc-mcp auth --client-secret <file>"
+    ],
+    "env": [
+      "BING_WEBMASTER_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}
