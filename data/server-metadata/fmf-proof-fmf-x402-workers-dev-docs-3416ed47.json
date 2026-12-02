@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "fmf-proof-fmf-x402-workers-dev-docs-3416ed47",
+  "source": {
+    "issue": 7574,
+    "projectUrl": "https://fmf-proof.fmf-x402.workers.dev/docs"
+  },
+  "links": {
+    "endpoint": "https://fmf-proof.fmf-x402.workers.dev/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP config:"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "other MCP clients that support Streamable HTTP"
+  ],
+  "license": "unknown"
+}
