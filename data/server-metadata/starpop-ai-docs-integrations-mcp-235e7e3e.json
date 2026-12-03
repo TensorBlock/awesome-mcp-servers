@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "starpop-ai-docs-integrations-mcp-235e7e3e",
+  "source": {
+    "issue": 7759,
+    "projectUrl": "https://starpop.ai/docs/integrations/mcp"
+  },
+  "links": {
+    "endpoint": "https://starpop.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude (claude.ai and Claude Desktop)",
+    "Claude Code",
+    "Gemini",
+    "Grok",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Hermes",
+    "OpenCode"
+  ],
+  "license": "unknown"
+}
