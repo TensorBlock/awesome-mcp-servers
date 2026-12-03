@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "foxapis-com-mcp-server-7dc98e86",
+  "source": {
+    "issue": 7765,
+    "projectUrl": "https://foxapis.com/mcp-server/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "unknown"
+  ],
+  "license": "MIT (setup repository)"
+}
