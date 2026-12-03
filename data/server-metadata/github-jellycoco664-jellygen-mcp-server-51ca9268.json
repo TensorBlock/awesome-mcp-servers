@@ -8,13 +8,6 @@
   "links": {
     "endpoint": "https://jellygen.ai/mcp"
   },
-  "install": {
-    "commands": [],
-    "env": [
-      "YOUR_API_KEY"
-    ],
-    "confidence": "low"
-  },
   "transport": [
     "streamable-http"
   ],
