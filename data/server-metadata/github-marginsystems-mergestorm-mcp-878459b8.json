@@ -18,5 +18,29 @@
     ],
     "verifiedBy": [],
     "claimed": true
-  }
+  },
+  "description": "Software factory for AI agents: issue and PR reviews, automated finding fixes, stacked PRs, bounded stack recovery and a verified merge queue.",
+  "links": {
+    "homepage": "https://mergestorm.ai",
+    "docs": "https://mergestorm.ai/docs#mcp",
+    "endpoint": "https://api.mergestorm.ai/api/v1/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y mergestorm-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Hosted endpoint uses OAuth 2.1; local stdio uses the local session."
+    ]
+  },
+  "license": "MIT"
 }

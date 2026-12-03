@@ -62,6 +62,7 @@ Servers connecting to monitoring systems, logging platforms, or providing system
 - [opensensor/bn_cline_mcp](https://github.com/opensensor/bn_cline_mcp): Facilitates binary analysis with Cline using Binary Ninja through an MCP server.
 - [weekitmo/mcp-sentry](https://github.com/weekitmo/mcp-sentry): Node.js and TypeScript-based server integrating with Sentry for error tracking and monitoring via MCP and SSE protocols.
 - [mottibec/otelcol-mcp](https://github.com/mottibec/otelcol-mcp): Facilitates dynamic configuration of OpenTelemetry Collectors through MCP tools, enabling efficient management of receivers, processors, and exporters.
+- [Domain Health Audit | HTF Agentic](https://apify.com/apifmcpfactory/domain-health-audit): Review DNS, WHOIS, TLS, HTTP and email-authentication problems, with exportable reports. Connect its Apify Streamable HTTP endpoint using OAuth. See the [HTF product guide](https://howthtechnologyfactory.pro/products/domain-health-audit.html). Actor execution may be charged.
 - [zereight/sentry-mcp](https://github.com/zereight/sentry-mcp): Facilitates interaction with the Sentry API to retrieve issue and event details using the Model Context Protocol.
 - [kitakou0313/grafana-tempo-mcp](https://github.com/kitakou0313/grafana-tempo-mcp): A TypeScript-based MCP server implementing a simple notes system with tools for note creation and summarization.
 - [prashantjha/mcp-datadog](https://github.com/prashantjha/mcp-datadog): Integrates Datadog with MCP for enhanced monitoring and observability.
