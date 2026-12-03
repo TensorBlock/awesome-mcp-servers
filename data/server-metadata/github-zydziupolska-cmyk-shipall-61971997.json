@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zydziupolska-cmyk-shipall-61971997",
+  "source": {
+    "issue": 7827,
+    "projectUrl": "https://github.com/zydziupolska-cmyk/shipall"
+  },
+  "install": {
+    "commands": [
+      "npx shipall init"
+    ],
+    "env": [
+      "STEAM_WEBAPI_KEY",
+      "BUTLER_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
