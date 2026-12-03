@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zillodata-zillow-api-mcp-799ae0e2",
+  "source": {
+    "issue": 7851,
+    "projectUrl": "https://github.com/zillodata/zillow-api-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.zillodata.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:zillodata/zillow-api-mcp  (env ZILLODATA_API_KEY)"
+    ],
+    "env": [
+      "ZILLODATA_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
