@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-klingai-tech-claude-plugin-cn-2cd96306",
+  "source": {
+    "issue": 7718,
+    "projectUrl": "https://github.com/klingai-tech/claude-plugin-cn"
+  },
+  "links": {
+    "docs": "https://klingai.com/app/mcp/guide",
+    "endpoint": "https://klingai.com/mcp/plugin"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth with a China-region Kling account; generation consumes credits from that China account, separate from Global."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Gemini CLI",
+    "Qwen Code",
+    "GitHub Copilot CLI",
+    "VS Code",
+    "Kiro",
+    "Antigravity CLI",
+    "Skills CLI",
+    "MCP clients supporting Streamable HTTP and OAuth"
+  ],
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #7718. Source: Official repository and setup: https://github.com/klingai-tech/claude-plugin-cn Official setup guide: https://klingai.com/app/mcp/guide Official MCP endpoint shown in the repository: https://klingai.com/mcp/plugin..."
+    ]
+  },
+  "install": {
+    "commands": [
+      "claude plugin marketplace add klingai-tech/claude-plugin-cn",
+      "claude plugin install kling-ai-cn@klingai-cn",
+      "gemini extensions install https://github.com/klingai-tech/claude-plugin-cn",
+      "qwen extensions install klingai-tech/claude-plugin-cn:kling-ai-cn",
+      "copilot plugin marketplace add klingai-tech/claude-plugin-cn",
+      "copilot plugin install kling-ai-cn@klingai-cn",
+      "npm i -g @klingai/cli-cn --registry=https://registry.npmjs.org",
+      "npx skills add https://github.com/klingai-tech/claude-plugin-cn --skill kling-ai"
+    ],
+    "env": [],
+    "confidence": "medium"
+  }
+}
