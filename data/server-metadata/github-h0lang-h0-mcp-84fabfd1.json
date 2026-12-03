@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-h0lang-h0-mcp-84fabfd1",
+  "source": {
+    "issue": 7902,
+    "projectUrl": "https://github.com/h0lang/h0-mcp"
+  },
+  "links": {
+    "docs": "https://github.com/h0lang/h0-mcp#readme"
+  },
+  "install": {
+    "commands": [
+      "h0-mcp-linux-x64",
+      "h0-mcp-windows-x64.exe"
+    ],
+    "env": [
+      "none required by the released native server."
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "sse",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "h0_sha256",
+      "h0_base64",
+      "h0_merkle_root",
+      "h0_cabi_layout."
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0.",
+  "verification": {
+    "status": "verified",
+    "notes": [
+      "project-owned native interoperability checks exist for the released binaries and named client SDKs. These are not third-party certification, proof of all desktop-client compatibility, or outside adoption. Keep the profile's ownership...",
+      "Metadata updated from issue #7902. Source: - Release and checksum assets: https://github.com/h0lang/h0-mcp/releases/tag/v0.1.1 - Native installation, platform-specific path examples and explicit desktop-client limitation:..."
+    ]
+  }
+}
