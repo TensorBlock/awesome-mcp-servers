@@ -60,6 +60,21 @@ const createEntry = (overrides: Partial<CatalogEntry> = {}): CatalogEntry => ({
 });
 
 describe("generateClientConfig", () => {
+  it("generates the documented HOL Guard launch from the actual catalog entry", () => {
+    const path = "docs/security.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-hashgraph-online-hol-guard-49e364e4")!;
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({
+        command: "uvx", args: ["--from", "hol-guard", "hol-guard", "mcp", "serve", "--stdio"],
+      });
+      expect(generated.confidence).toBe("high");
+    }
+    expect(entry.auth.type).toBe("none");
+  });
+
   it("generates the CodeShave MCP subcommand from the actual catalog entry", () => {
     const path = "docs/code-analysis--quality.md";
     const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
