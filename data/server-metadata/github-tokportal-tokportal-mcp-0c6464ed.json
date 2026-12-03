@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tokportal-tokportal-mcp-0c6464ed",
+  "source": {
+    "issue": 7848,
+    "projectUrl": "https://github.com/tokportal/tokportal-mcp"
+  },
+  "links": {
+    "endpoint": "https://app.tokportal.com/api/ext/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "TOKPORTAL_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth (hosted), api-key (stdio)"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "VS Code and other MCP clients."
+  ],
+  "license": "MIT"
+}
