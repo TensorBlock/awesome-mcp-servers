@@ -8,11 +8,15 @@
     "docs": "https://github.com/blackwell-systems/agent-lsp/blob/main/docs/getting-started/mcp-clients.md"
   },
   "install": {
-    "commands": ["npx -y @blackwell-systems/agent-lsp"],
+    "commands": [
+      "npx -y @blackwell-systems/agent-lsp"
+    ],
     "env": [],
     "confidence": "high"
   },
-  "transport": ["stdio"],
+  "transport": [
+    "stdio"
+  ],
   "auth": {
     "type": "none",
     "notes": []
