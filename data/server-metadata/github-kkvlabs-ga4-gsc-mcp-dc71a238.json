@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npx -y ga4-gsc-mcp auth --client-secret <file>"
+      "npx -y ga4-gsc-mcp"
     ],
     "env": [
       "BING_WEBMASTER_API_KEY"
@@ -30,5 +30,8 @@
     "VS Code",
     "any stdio MCP client"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "links": {
+    "docs": "https://github.com/kkvlabs/ga4-gsc-mcp#readme"
+  }
 }
