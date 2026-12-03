@@ -8,15 +8,6 @@
   "links": {
     "endpoint": "https://api.zillodata.com/mcp"
   },
-  "install": {
-    "commands": [
-      "npx -y github:zillodata/zillow-api-mcp  (env ZILLODATA_API_KEY)"
-    ],
-    "env": [
-      "ZILLODATA_API_KEY"
-    ],
-    "confidence": "medium"
-  },
   "transport": [
     "stdio",
     "streamable-http"
@@ -24,7 +15,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Hosted OAuth; the local wrapper requires ZILLODATA_API_KEY."
     ]
   },
   "clients": [
