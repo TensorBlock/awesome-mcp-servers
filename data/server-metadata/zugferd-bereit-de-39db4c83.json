@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "zugferd-bereit-de-39db4c83",
+  "source": {
+    "issue": 7871,
+    "projectUrl": "https://zugferd-bereit.de"
+  },
+  "links": {
+    "endpoint": "https://zugferd-bereit.de/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client with Streamable HTTP (Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf)"
+  ],
+  "license": "Proprietary (hosted service); MIT for docs/manifests companion repository"
+}
