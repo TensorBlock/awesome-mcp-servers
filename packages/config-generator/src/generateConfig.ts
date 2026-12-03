@@ -165,6 +165,10 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
     return firstArg === "mcp" && parts[2] !== "install";
   }
 
+  if (binaryName === "uv") {
+    return firstArg === "run" && parts.length > 2;
+  }
+
   if (normalizedBinary === "npx" || normalizedBinary === "uvx") {
     return true;
   }
