@@ -5,19 +5,19 @@
     "issue": 7738,
     "projectUrl": "https://github.com/jitbit/jitbit-helpdesk-mcp"
   },
-  "links": {
-    "endpoint": "https://yourcompany.jitbit.com/api/mcp"
-  },
   "install": {
-    "commands": [],
+    "commands": [
+      "npx -y jitbit-helpdesk-mcp"
+    ],
     "env": [
       "JITBIT_URL",
       "JITBIT_TOKEN"
     ],
-    "confidence": "low"
+    "confidence": "medium"
   },
   "transport": [
-    "stdio"
+    "stdio",
+    "streamable-http"
   ],
   "auth": {
     "type": "api-key",
