@@ -10,11 +10,15 @@
     "docs": "https://github.com/sapuyou45-bit/oraclebone#readme"
   },
   "install": {
-    "commands": ["uvx --from oraclebone oraclebone-mcp"],
+    "commands": [
+      "uvx --from oraclebone oraclebone-mcp"
+    ],
     "env": [],
     "confidence": "high"
   },
-  "transport": ["stdio"],
+  "transport": [
+    "stdio"
+  ],
   "auth": {
     "type": "none",
     "notes": []
