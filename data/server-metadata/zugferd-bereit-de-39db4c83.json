@@ -16,11 +16,11 @@
     "notes": []
   },
   "clients": [
-    "Any MCP client with Streamable HTTP (Claude",
+    "Claude",
     "Claude Code",
     "Cursor",
     "VS Code",
-    "Windsurf)"
+    "Windsurf"
   ],
   "license": "Proprietary (hosted service); MIT for docs/manifests companion repository"
 }
