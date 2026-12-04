@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-salmon-chaparral-mobile-app-store-intel",
+  "source": {
+    "projectUrl": "https://apify.com/salmon_chaparral/mobile-app-store-intel"
+  },
+  "description": "Search Apple App Store and Google Play, fetch app profiles, extract filtered user reviews, and pull top country charts.",
+  "category": "Data Analysis & Business Intelligence",
+  "links": {
+    "repo": "https://github.com/CraftCamp1/apify-mcp-servers",
+    "docs": "https://craftcamp1.github.io/apify-mcp-servers/#mobile-app-store-intel",
+    "homepage": "https://apify.com/salmon_chaparral/mobile-app-store-intel",
+    "endpoint": "https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http mobile-app-store-intel \"https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel\"",
+      "npx -y github:CraftCamp1/apify-mcp-servers mobile-app-store-intel"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Connect via Apify OAuth at https://mcp.apify.com/?tools=salmon_chaparral/mobile-app-store-intel or pass Authorization: Bearer <APIFY_TOKEN>."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "n8n"
+  ],
+  "tools": {
+    "count": 4,
+    "names": [
+      "search_mobile_apps",
+      "get_app_profile",
+      "get_app_reviews",
+      "get_app_store_charts"
+    ],
+    "source": "verified"
+  },
+  "license": "MIT (client/docs); hosted Pay-Per-Event on Apify",
+  "verification": {
+    "status": "verified",
+    "notes": [
+      "Live public Apify Standby MCP Actor verified on Official MCP Registry (io.github.CraftCamp1/mobile-app-store-intel@1.0.1) and Glama Connectors."
+    ]
+  }
+}

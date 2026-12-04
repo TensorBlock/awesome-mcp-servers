@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-salmon-chaparral-domain-contact-tech-enricher",
+  "source": {
+    "projectUrl": "https://apify.com/salmon_chaparral/domain-contact-tech-enricher"
+  },
+  "description": "Extract emails, phones, socials, DNS/MX/SPF/DMARC deliverability hygiene, and 70+ website tech-stack signatures via pure HTTP.",
+  "category": "Marketing, Sales & CRM",
+  "links": {
+    "repo": "https://github.com/CraftCamp1/apify-mcp-servers",
+    "docs": "https://craftcamp1.github.io/apify-mcp-servers/#domain-contact-tech-enricher",
+    "homepage": "https://apify.com/salmon_chaparral/domain-contact-tech-enricher",
+    "endpoint": "https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http domain-contact-tech-enricher \"https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher\"",
+      "npx -y github:CraftCamp1/apify-mcp-servers domain-contact-tech-enricher"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Connect via Apify OAuth at https://mcp.apify.com/?tools=salmon_chaparral/domain-contact-tech-enricher or pass Authorization: Bearer <APIFY_TOKEN>."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "n8n"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "enrich_domain",
+      "verify_email_hygiene",
+      "detect_tech_stack"
+    ],
+    "source": "verified"
+  },
+  "license": "MIT (client/docs); hosted Pay-Per-Event on Apify",
+  "verification": {
+    "status": "verified",
+    "notes": [
+      "Live public Apify Standby MCP Actor verified on Official MCP Registry (io.github.CraftCamp1/domain-contact-tech-enricher@1.0.1) and Glama Connectors."
+    ]
+  }
+}

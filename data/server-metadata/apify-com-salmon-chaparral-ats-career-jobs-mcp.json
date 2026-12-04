@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-salmon-chaparral-ats-career-jobs-mcp",
+  "source": {
+    "projectUrl": "https://apify.com/salmon_chaparral/ats-career-jobs-mcp"
+  },
+  "description": "Auto-detect ATS platforms and extract live open jobs across Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee, and Teamtailor.",
+  "category": "Data Analysis & Business Intelligence",
+  "links": {
+    "repo": "https://github.com/CraftCamp1/apify-mcp-servers",
+    "docs": "https://craftcamp1.github.io/apify-mcp-servers/#ats-career-jobs-mcp",
+    "homepage": "https://apify.com/salmon_chaparral/ats-career-jobs-mcp",
+    "endpoint": "https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http ats-career-jobs-mcp \"https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp\"",
+      "npx -y github:CraftCamp1/apify-mcp-servers ats-career-jobs-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Connect via Apify OAuth at https://mcp.apify.com/?tools=salmon_chaparral/ats-career-jobs-mcp or pass Authorization: Bearer <APIFY_TOKEN>."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "n8n"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "extract_company_jobs",
+      "detect_company_ats",
+      "search_jobs_across_companies"
+    ],
+    "source": "verified"
+  },
+  "license": "MIT (client/docs); hosted Pay-Per-Event on Apify",
+  "verification": {
+    "status": "verified",
+    "notes": [
+      "Live public Apify Standby MCP Actor verified on Official MCP Registry (io.github.CraftCamp1/ats-career-jobs-mcp@1.0.1) and Glama Connectors."
+    ]
+  }
+}

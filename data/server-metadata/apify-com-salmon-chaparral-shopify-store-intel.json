@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-salmon-chaparral-shopify-store-intel",
+  "source": {
+    "projectUrl": "https://apify.com/salmon_chaparral/shopify-store-intel"
+  },
+  "description": "Verify Shopify storefronts, detect 120+ installed apps & pixels, analyze catalog pricing and inventory, and export normalized products.",
+  "category": "Browser Automation & Web Scraping",
+  "links": {
+    "repo": "https://github.com/CraftCamp1/apify-mcp-servers",
+    "docs": "https://craftcamp1.github.io/apify-mcp-servers/#shopify-store-intel",
+    "homepage": "https://apify.com/salmon_chaparral/shopify-store-intel",
+    "endpoint": "https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http shopify-store-intel \"https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel\"",
+      "npx -y github:CraftCamp1/apify-mcp-servers shopify-store-intel"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Connect via Apify OAuth at https://mcp.apify.com/?tools=salmon_chaparral/shopify-store-intel or pass Authorization: Bearer <APIFY_TOKEN>."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "n8n"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "profile_shopify_store",
+      "detect_shopify_apps",
+      "extract_shopify_products"
+    ],
+    "source": "verified"
+  },
+  "license": "MIT (client/docs); hosted Pay-Per-Event on Apify",
+  "verification": {
+    "status": "verified",
+    "notes": [
+      "Live public Apify Standby MCP Actor verified on Official MCP Registry (io.github.CraftCamp1/shopify-store-intel@1.0.1) and Glama Connectors."
+    ]
+  }
+}

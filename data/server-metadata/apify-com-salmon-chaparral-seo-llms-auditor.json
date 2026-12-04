@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-salmon-chaparral-seo-llms-auditor",
+  "source": {
+    "projectUrl": "https://apify.com/salmon_chaparral/seo-llms-auditor"
+  },
+  "description": "Audit page technical SEO, XML/gzip sitemaps, robots.txt AI crawler rules, and llms.txt / llms-full.txt readiness via pure HTTP.",
+  "category": "Marketing, Sales & CRM",
+  "links": {
+    "repo": "https://github.com/CraftCamp1/apify-mcp-servers",
+    "docs": "https://craftcamp1.github.io/apify-mcp-servers/#seo-llms-auditor",
+    "homepage": "https://apify.com/salmon_chaparral/seo-llms-auditor",
+    "endpoint": "https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http seo-llms-auditor \"https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor\"",
+      "npx -y github:CraftCamp1/apify-mcp-servers seo-llms-auditor"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Connect via Apify OAuth at https://mcp.apify.com/?tools=salmon_chaparral/seo-llms-auditor or pass Authorization: Bearer <APIFY_TOKEN>."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "n8n"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "audit_page_seo",
+      "audit_ai_readiness",
+      "extract_sitemap_urls"
+    ],
+    "source": "verified"
+  },
+  "license": "MIT (client/docs); hosted Pay-Per-Event on Apify",
+  "verification": {
+    "status": "verified",
+    "notes": [
+      "Live public Apify Standby MCP Actor verified on Official MCP Registry (io.github.CraftCamp1/seo-llms-auditor@1.0.1) and Glama Connectors."
+    ]
+  }
+}
