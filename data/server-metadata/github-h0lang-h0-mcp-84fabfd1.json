@@ -9,19 +9,12 @@
     "docs": "https://github.com/h0lang/h0-mcp#readme"
   },
   "install": {
-    "commands": [
-      "h0-mcp-linux-x64",
-      "h0-mcp-windows-x64.exe"
-    ],
-    "env": [
-      "none required by the released native server."
-    ],
-    "confidence": "medium"
+    "commands": [],
+    "env": [],
+    "confidence": "low"
   },
   "transport": [
-    "stdio",
-    "sse",
-    "streamable-http"
+    "stdio"
   ],
   "auth": {
     "type": "none",
@@ -33,16 +26,16 @@
       "h0_sha256",
       "h0_base64",
       "h0_merkle_root",
-      "h0_cabi_layout."
+      "h0_cabi_layout"
     ],
     "source": "self_reported"
   },
-  "license": "Apache-2.0.",
+  "license": "Apache-2.0",
   "verification": {
-    "status": "verified",
+    "status": "self_reported",
     "notes": [
-      "project-owned native interoperability checks exist for the released binaries and named client SDKs. These are not third-party certification, proof of all desktop-client compatibility, or outside adoption. Keep the profile's ownership...",
-      "Metadata updated from issue #7902. Source: - Release and checksum assets: https://github.com/h0lang/h0-mcp/releases/tag/v0.1.1 - Native installation, platform-specific path examples and explicit desktop-client limitation:..."
+      "Project-owned interoperability checks; no independent certification or ownership claim."
     ]
-  }
+  },
+  "description": "Local native stdio server with four tools. Before connecting, download the v0.1.1 binary for your host, verify its release SHA-256, and configure the actual absolute executable path (h0-mcp-linux-x64 on Linux x64 or h0-mcp-windows-x64.exe on Windows x64). No universal installer or hosted endpoint. The MCPB bundle is experimental; unsupported installers must use the manual native binary path."
 }
