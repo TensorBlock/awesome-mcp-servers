@@ -18,7 +18,7 @@
   "auth": {
     "type": "unknown",
     "notes": [
-      "Run `npx -y pagerip-mcp` through a local stdio MCP client with Node.js 22.21.1 or later, then pair in the PageRip Agents panel. Pairing is free in PageRip 2.2 and later, a free download today at https://webpagerip.com/install (remove..."
+      "Pair with PageRip 2.2 or later in the PageRip Agents panel. Setup: https://webpagerip.com/help#agents."
     ]
   },
   "clients": [
