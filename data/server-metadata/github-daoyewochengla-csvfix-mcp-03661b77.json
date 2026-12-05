@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-daoyewochengla-csvfix-mcp-03661b77",
+  "source": {
+    "issue": 8101,
+    "projectUrl": "https://github.com/DaoYewochengla/csvfix-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/DaoYewochengla/csvfix-mcp csvfix-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "``` uvx --from git+https://github.com/DaoYewochengla/csvfix-mcp csvfix-mcp ``` stdio transport, no API keys or environment variables. Client config: ```json {\"mcpServers\": {\"csvfix\": {\"command\": \"uvx\", \"args\": [\"--from\",..."
+    ]
+  }
+}
