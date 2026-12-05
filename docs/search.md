@@ -2,6 +2,8 @@
 
 Servers providing web search capabilities or interfacing with specialized search APIs/platforms.
 
+- [Shortlist SaaS](https://shortlistsaas.com/mcp-server): Agents can rank SaaS listings by fit to a stated need, search listings, retrieve a listing, and list categories. Remote Streamable HTTP, no authentication. https://shortlistsaas.com/mcp
+
 - [Job Opportunities API (JOA)](https://github.com/lucagiftzek/joa-mcp): Remote Streamable HTTP MCP server (`https://api.jobopportunitiesapi.org/mcp`) for searching live job postings collected from employers' own career sites, with company hiring trends and a change feed. Free plan; the coverage tool needs no key.
 
 
