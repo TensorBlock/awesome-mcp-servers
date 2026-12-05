@@ -9,8 +9,19 @@
     "stdio"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "api-key",
+    "notes": [
+      "Apify-backed tools require APIFY_TOKEN."
+    ]
   },
-  "license": "MIT / Auth: Apify API token (APIFY_TOKEN)"
+  "license": "MIT",
+  "install": {
+    "commands": [
+      "npx -y opstoolkit-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  }
 }
