@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-syin31437-collab-china-data-for-agents-bfbca1df",
+  "source": {
+    "issue": 8124,
+    "projectUrl": "https://github.com/syin31437-collab/china-data-for-agents"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com?tools=alexsyin/weibo-scraper"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
