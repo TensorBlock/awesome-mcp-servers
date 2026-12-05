@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-h0lang-h0-mcp-84fabfd1",
+  "source": {
+    "issue": 7902,
+    "projectUrl": "https://github.com/h0lang/h0-mcp"
+  },
+  "links": {
+    "docs": "https://github.com/h0lang/h0-mcp#readme"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "h0_sha256",
+      "h0_base64",
+      "h0_merkle_root",
+      "h0_cabi_layout"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Project-owned interoperability checks; no independent certification or ownership claim."
+    ]
+  },
+  "description": "Local native stdio server with four tools. Before connecting, download the v0.1.1 binary for your host, verify its release SHA-256, and configure the actual absolute executable path (h0-mcp-linux-x64 on Linux x64 or h0-mcp-windows-x64.exe on Windows x64). No universal installer or hosted endpoint. The MCPB bundle is experimental; unsupported installers must use the manual native binary path."
+}
