@@ -16,9 +16,7 @@
     "stdio"
   ],
   "auth": {
-    "type": "api-key",
-    "notes": [
-      "``` uvx --from git+https://github.com/DaoYewochengla/csvfix-mcp csvfix-mcp ``` stdio transport, no API keys or environment variables. Client config: ```json {\"mcpServers\": {\"csvfix\": {\"command\": \"uvx\", \"args\": [\"--from\",..."
-    ]
+    "type": "none",
+    "notes": []
   }
 }
