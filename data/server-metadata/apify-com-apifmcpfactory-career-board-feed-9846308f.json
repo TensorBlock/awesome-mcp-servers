@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-career-board-feed-9846308f",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/career-board-feed"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/career-board-feed",
+    "docs": "https://howthtechnologyfactory.pro/products/career-board-feed.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/career-board-feed"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Add the URL as a remote MCP server and sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "apifmcpfactory--career-board-feed"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Authenticated initialize and tools/list succeeded. Actor execution was outside this check."
+    ]
+  }
+}
