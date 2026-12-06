@@ -25,5 +25,9 @@
     "MCP Python SDK 2.3.0 (real stdio tests)",
     "no application UI certification claimed."
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "links": {
+    "homepage": "https://socialmediascraper.org/",
+    "docs": "https://socialmediascraper.org/docs/"
+  }
 }
