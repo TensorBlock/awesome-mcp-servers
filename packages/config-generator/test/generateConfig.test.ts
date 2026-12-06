@@ -60,6 +60,20 @@ const createEntry = (overrides: Partial<CatalogEntry> = {}): CatalogEntry => ({
 });
 
 describe("generateClientConfig", () => {
+  it("launches rawmem's stdio server from its pinned wheel with explicit ledger scopes", () => {
+    const path = "docs/knowledge-management--memory.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-liyuan1992-rawmem-956141f4")!;
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      expect(generateClientConfig(entry, client).config.mcpServers[entry.id]).toEqual({
+        command: "uvx",
+        args: ["--from", "rawmem[mcp] @ https://github.com/Liyuan1992/rawmem/releases/download/v0.7.1/rawmem-0.7.1-py3-none-any.whl",
+          "rawmem-mcp", "--ledger", "/path/to/events.jsonl", "--scopes", "read:summary"],
+      });
+    }
+  });
+
   it("generates the DocPull MCP extra and core toolset from the actual catalog entry", () => {
     const path = "docs/browser-automation--web-scraping.md";
     const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());

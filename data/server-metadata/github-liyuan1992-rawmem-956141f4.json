@@ -9,7 +9,7 @@
   },
   "install": {
     "commands": [
-      "python -m pip install \"rawmem[mcp] @ https://github.com/Liyuan1992/rawmem/releases/download/v0.7.1/rawmem-0.7.1-py3-none-any.whl\""
+      "uvx --from \"rawmem[mcp] @ https://github.com/Liyuan1992/rawmem/releases/download/v0.7.1/rawmem-0.7.1-py3-none-any.whl\" rawmem-mcp --ledger /path/to/events.jsonl --scopes read:summary"
     ],
     "env": [],
     "confidence": "high"
