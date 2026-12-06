@@ -4,18 +4,21 @@ import { buildCatalogFromMarkdown } from "../../catalog-builder/src/buildCatalog
 import { readMetadataSidecars } from "../../catalog-builder/src/metadata.js";
 import { generateClientConfig } from "../src/generateConfig.js";
 
-describe("Memroot install configuration", () => {
-  it("connects to the hosted endpoint instead of running plugin setup", () => {
+describe("Remote endpoint install configuration", () => {
+  it.each([
+    ["memroot-dev-a3daa544", "https://api.memroot.dev/mcp", "oauth"],
+    ["lorebo-com-get-started-5427b09c", "http://127.0.0.1:8758/mcp", "none"],
+  ])("connects %s to its endpoint without rerunning setup", (id, endpoint, auth) => {
     const path = "docs/knowledge-management--memory.md";
     const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
-    const entry = catalog.entries.find(item => item.id === "memroot-dev-a3daa544")!;
+    const entry = catalog.entries.find(item => item.id === id)!;
 
     for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
       const generated = generateClientConfig(entry, client);
-      expect(generated.config.mcpServers[entry.id]).toEqual({ url: "https://api.memroot.dev/mcp" });
+      expect(generated.config.mcpServers[entry.id]).toEqual({ url: endpoint });
     }
     expect(entry.transport).toEqual(["streamable-http"]);
-    expect(entry.auth.type).toBe("oauth");
+    expect(entry.auth.type).toBe(auth);
     expect(entry.install.env).toEqual([]);
   });
 });
