@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-google-trends-history-review-aa3d82d0",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/google-trends-history-review"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/google-trends-history-review",
+    "docs": "https://howthtechnologyfactory.pro/products/google-trends-history-review.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/google-trends-history-review"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Add the URL as a remote MCP server and sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "apifmcpfactory--google-trends-history-review"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Authenticated initialize and tools/list succeeded. Actor execution was outside this check."
+    ]
+  }
+}
