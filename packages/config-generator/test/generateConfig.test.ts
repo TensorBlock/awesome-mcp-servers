@@ -60,6 +60,23 @@ const createEntry = (overrides: Partial<CatalogEntry> = {}): CatalogEntry => ({
 });
 
 describe("generateClientConfig", () => {
+  it("launches the ContextStream server without running editor setup", () => {
+    const path = "docs/knowledge-management--memory.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-contextstream-mcp-server-cb85489e")!;
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({
+        command: "npx",
+        args: ["--prefer-online", "-y", "@contextstream/mcp-server@latest"],
+        env: { CONTEXTSTREAM_API_KEY: "<CONTEXTSTREAM_API_KEY>" },
+      });
+    }
+    expect(entry.transport).toContain("stdio");
+    expect(entry.auth.type).toBe("api-key");
+  });
+
   it("generates the DocPull MCP extra and core toolset from the actual catalog entry", () => {
     const path = "docs/browser-automation--web-scraping.md";
     const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
