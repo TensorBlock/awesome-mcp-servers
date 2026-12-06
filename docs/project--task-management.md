@@ -94,7 +94,7 @@ Servers integrating with project management and task tracking tools.
 - [mrSingh007/jira-mcp-example](https://github.com/mrSingh007/jira-mcp-example): Facilitates interaction with Jira tickets through an MCP server setup using the Atlassian API.
 - [stanislavlysenko0912/todoist-mcp-server](https://github.com/stanislavlysenko0912/todoist-mcp-server): Integrates AI assistants with Todoist for natural language task management using the full Todoist REST and Sync APIs.
 - [yodakeisuke/mcp-micromanage-your-agent](https://github.com/yodakeisuke/mcp-micromanage-your-agent): Facilitates detailed task management for coding agents with commit-level tracking and interactive visualization.
-- [bun913/mcp-testrail](https://github.com/bun913/mcp-testrail): Facilitates seamless interaction with TestRail for managing test cases and projects directly from AI conversations.
+- [bun913/mcp-testrail](https://github.com/bun913/mcp-testrail): Facilitates seamless interaction with TestRail for managing test cases and projects directly from AI conversations. Archived on GitHub; no longer maintained.
 - [siliconuy/mcp-trello-client](https://github.com/siliconuy/mcp-trello-client): Facilitates interaction with Trello through Atlassian's API, enabling board, list, and card management.
 - [andrewyun0403/jira-9.12.14-mcp-server](https://github.com/andrewyun0403/jira-9.12.14-mcp-server): Facilitates secure interactions between AI models and Jira through a Model Context Protocol server, enabling JQL queries and issue retrieval.
 - [anoncam/linear-mcp](https://github.com/anoncam/linear-mcp): A Linear MCP server enabling AI assistants to interact with Linear's project management resources and tools.
