@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vohux-dev-fleetrunner-plugin-b119a655",
+  "source": {
+    "issue": 8285,
+    "projectUrl": "https://github.com/vohux-dev/fleetrunner-plugin"
+  },
+  "links": {
+    "docs": "https://docs.vohux.com/fleetrunner/getting-started/introduction"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:vohux-dev/fleetrunner-plugin"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Codex"
+  ],
+  "tools": {
+    "count": 15,
+    "names": [
+      "health",
+      "list_jobs",
+      "job_status",
+      "tail_logs",
+      "notices",
+      "list_pending_approvals",
+      "kickstart_job",
+      "run_now",
+      "stop_job",
+      "enable_job",
+      "disable_job",
+      "propose_job",
+      "import_plist",
+      "edit_schedule",
+      "request_owner_approval"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0 (plugin wrapper) / Commercial (FleetRunner.app binary)",
+  "verification": {
+    "status": "verified",
+    "notes": [
+      "Metadata updated from issue #8285. Source: - Official MCP Registry (`com.vohux/fleetrunner`): https://registry.modelcontextprotocol.io/?q=com.vohux/fleetrunner - Public plugin repo: https://github.com/vohux-dev/fleetrunner-plugin - Product page:..."
+    ]
+  }
+}
