@@ -37,5 +37,5 @@
       "Project-owned interoperability checks; no independent certification or ownership claim."
     ]
   },
-  "description": "Local native stdio server with four tools. Before connecting, download the v0.1.1 binary for your host, verify its release SHA-256, and configure the actual absolute executable path (h0-mcp-linux-x64 on Linux x64 or h0-mcp-windows-x64.exe on Windows x64). No universal installer or hosted endpoint. The MCPB bundle is experimental; unsupported installers must use the manual native binary path."
+  "description": "Local native stdio server with four tools. Before connecting, download the native binary for your host from the project releases, verify its published release SHA-256, and configure the actual absolute executable path. Native/MCPB provisioning is a prerequisite; no universal installer or hosted endpoint is implied. Project-owned interoperability checks are self-reported, not independent certification."
 }
