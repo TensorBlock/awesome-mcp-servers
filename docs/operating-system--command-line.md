@@ -86,7 +86,6 @@ Servers providing access to the host operating system's command line/shell, exec
 - [andybrandt/mcp-simple-textedit](https://github.com/andybrandt/mcp-simple-textedit): Enhances AI-driven text editing with pattern-based identification and content verification for secure and context-aware modifications.
 - [SimonB97/win-cli-mcp-server](https://github.com/SimonB97/win-cli-mcp-server): Facilitates secure command-line interactions on Windows systems with multi-shell and SSH support, offering robust security controls and configuration options.
 - [wonderwhy-er/DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP): Empower Claude with terminal control and file system management for seamless code editing and process handling.
-- [Cheffromspace/MCPControl](https://github.com/Cheffromspace/MCPControl): Facilitates programmatic control over Windows OS operations, including mouse, keyboard, and window management, through the Model Context Protocol.
 - [kentaro/mcp-local-command-server](https://github.com/kentaro/mcp-local-command-server): A TypeScript-based server that executes commands and returns structured outputs, designed for integration with Claude Desktop.
 - [andybrandt/mcp-simple-timeserver](https://github.com/andybrandt/mcp-simple-timeserver): Enables Claude to access current local and UTC time through a simple MCP server.
 - [blazickjp/shell-mcp-server](https://github.com/blazickjp/shell-mcp-server): Facilitates secure shell command execution for AI applications, ensuring controlled access within specified directories.
