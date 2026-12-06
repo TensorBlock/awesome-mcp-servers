@@ -123,7 +123,6 @@ Servers integrating with project management and task tracking tools.
 - [CaptainCrouton89/planner](https://github.com/CaptainCrouton89/planner): Facilitates AI assistants in managing and tracking hierarchical tasks by breaking them into manageable steps.
 - [yu7400ki/tauri-todo-mcp](https://github.com/yu7400ki/tauri-todo-mcp): A Tauri-based application demonstrating MCP server integration for task management.
 - [falgom4/calendar-mcp](https://github.com/falgom4/calendar-mcp): Facilitates AI-driven management of Google Calendar with seamless authentication and natural language processing.
-- [event-catalog/mcp-server](https://github.com/event-catalog/mcp-server): Enhance your EventCatalog experience by integrating with MCP clients to query and visualize event-driven architectures effortlessly.
 - [adiletD/feature-request-collection-mcp](https://github.com/adiletD/feature-request-collection-mcp): Facilitates querying the feature_suggestions table in Supabase through an MCP server, enabling integration with AI tools like Cursor and Claude Desktop.
 - [MankowskiNick/jira-mcp](https://github.com/MankowskiNick/jira-mcp): Facilitates seamless creation and management of JIRA tickets through Claude desktop integration.
 - [nsxdavid/clickup-mcp-server](https://github.com/nsxdavid/clickup-mcp-server): Facilitates AI-driven interactions with ClickUp by providing a standardized MCP interface for managing tasks, workspaces, and other project elements.
