@@ -132,7 +132,7 @@ Servers integrating with project management and task tracking tools.
 - [sososha/task_yaml](https://github.com/sososha/task_yaml): Facilitates task management using YAML format through an MCP server, enabling intuitive task structuring and progress tracking.
 - [ivelin-web/tempo-mcp-server](https://github.com/ivelin-web/tempo-mcp-server): Facilitates time tracking and worklog management in Jira using Tempo's API, accessible through MCP-compatible clients.
 - [dragonkhoi/okay-dashboard](https://github.com/dragonkhoi/okay-dashboard): A simple Electron dashboard application that connects to multiple MCP servers for AI interaction.
-- [Fibery-inc/fibery-mcp-server](https://github.com/Fibery-inc/fibery-mcp-server): Facilitates natural language interaction with Fibery workspaces through integration with LLM providers supporting the MCP protocol.
+- [Fibery-inc/fibery-mcp-server](https://github.com/Fibery-inc/fibery-mcp-server): Archived and deprecated local Fibery MCP implementation. Project maintainers direct users to the official remote Fibery MCP server at `https://mcp.fibery.io/mcp`.
 - [sososha/yaml4task_mcp](https://github.com/sososha/yaml4task_mcp): Facilitates task management using YAML and MCP protocol, enabling AI-driven task proposals, status updates, and Gantt chart generation.
 - [techwithanirudh/meeting-mcp](https://github.com/techwithanirudh/meeting-mcp): Facilitates AI-driven management of meeting data, offering tools for recording, transcribing, and searching meeting content, alongside calendar integration.
 - [dceluis/tasker-mcp](https://github.com/dceluis/tasker-mcp): Facilitates automation on Android devices by integrating with Tasker through a customizable MCP server.
