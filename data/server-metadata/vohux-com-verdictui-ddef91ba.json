@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "vohux-com-verdictui-ddef91ba",
+  "source": {
+    "issue": 8284,
+    "projectUrl": "https://vohux.com/verdictui"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @medlars in #8284 under the community profile-claim process.",
+      "Requested profile metadata in #8284: Maintainer: Vohux Inc. (@medlars / @vohux-dev) Repository: https://github.com/vohux-dev/verdictui-plugin Docs: https://docs.vohux.com/verdictui/getting-started/mcp-and-cli Support: https://support.vohux.com..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@medlars"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
