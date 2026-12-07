@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-opsbrainio-opsbrain-mcp-09838a2f",
+  "source": {
+    "issue": 8146,
+    "projectUrl": "https://github.com/OpsBrainIO/opsbrain-mcp"
+  },
+  "links": {
+    "endpoint": "https://app.opsbrain.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "agents built with an MCP SDK"
+  ],
+  "license": "MIT (configs and examples in the repo). The hosted service is covered by OpsBrain's terms: https://opsbrain.io/terms"
+}

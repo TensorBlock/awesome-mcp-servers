@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-node4-io-node4-mcp-a5cda652",
+  "source": {
+    "issue": 7947,
+    "projectUrl": "https://github.com/Node4-io/node4-mcp"
+  },
+  "links": {
+    "endpoint": "https://node4.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (claude.ai)",
+    "Claude Code",
+    "ChatGPT (Business",
+    "Enterprise/Edu)",
+    "Cursor",
+    "VS Code (GitHub Copilot)",
+    "and any client with remote MCP and OAuth sign-in"
+  ],
+  "license": "MIT (configuration repository); the hosted service is under https://node4.io/terms"
+}
