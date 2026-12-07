@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-manalens-mcp-77d52a68",
+  "source": {
+    "issue": 8041,
+    "projectUrl": "https://github.com/manalens/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.manalens.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT (setup guide repo)"
+}
