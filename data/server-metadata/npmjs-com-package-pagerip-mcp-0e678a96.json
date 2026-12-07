@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "npmjs-com-package-pagerip-mcp-0e678a96",
+  "source": {
+    "issue": 7885,
+    "projectUrl": "https://www.npmjs.com/package/pagerip-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y pagerip-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Pair with PageRip 2.2 or later in the PageRip Agents panel. Setup: https://webpagerip.com/help#agents."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}
