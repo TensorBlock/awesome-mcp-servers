@@ -5,13 +5,50 @@
     "issue": 7237,
     "projectUrl": "https://github.com/madebyzan/knovum"
   },
+  "description": "Local-first desktop knowledge workspace for macOS and Windows. The MCP server runs inside the app on loopback, so a paired agent can search a user's own notes, documents and recordings with no API key.",
+  "category": "Knowledge Management & Memory",
+  "links": {
+    "repo": "https://github.com/madebyzan/knovum",
+    "homepage": "https://madebyzan.github.io/knovum/",
+    "endpoint": "http://127.0.0.1:47821/mcp"
+  },
+  "install": {
+    "commands": [
+      "brew tap madebyzan/knovum && brew install --cask knovum",
+      "https://github.com/madebyzan/knovum/releases/download/v0.5.0/Knovum_0.5.0_x64-setup.exe"
+    ],
+    "confidence": "high"
+  },
   "transport": [
     "streamable-http"
   ],
   "auth": {
-    "type": "unknown",
+    "type": "bearer",
     "notes": [
-      "Embedded loopback-only server; available while a Space is open in the Knovum desktop app. No standalone npm or pip package."
+      "Tokens are minted in Settings under Local gateway, prefixed knv_gw_, shown once and stored only as a SHA-256 digest.",
+      "Client pairing uses an eight-character code that expires in 180 seconds and locks after five failed attempts.",
+      "The listener binds 127.0.0.1, rejects foreign Origin and Host headers, rate limits per client and keeps a rolling audit log of the last 500 operations.",
+      "Access level decides the tool surface: 8 tools at read-only, capture_content from Capture, invoke_space_action at read-write."
     ]
-  }
+  },
+  "clients": [
+    "Any MCP client that speaks Streamable HTTP and can send an Authorization header"
+  ],
+  "tools": {
+    "count": 10,
+    "names": [
+      "list_spaces",
+      "list_space_resources",
+      "search_knowledge",
+      "read_node",
+      "read_node_chunks",
+      "match_knowledge",
+      "list_space_actions",
+      "query_space_action",
+      "capture_content",
+      "invoke_space_action"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
 }
