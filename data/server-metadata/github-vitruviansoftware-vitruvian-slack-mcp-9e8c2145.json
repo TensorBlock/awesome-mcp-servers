@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vitruviansoftware-vitruvian-slack-mcp-9e8c2145",
+  "source": {
+    "issue": 8372,
+    "projectUrl": "https://github.com/VitruvianSoftware/vitruvian-slack-mcp"
+  },
+  "transport": [
+    "stdio"
+  ]
+}
