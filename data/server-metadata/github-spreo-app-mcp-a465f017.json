@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-spreo-app-mcp-a465f017",
+  "source": {
+    "issue": 8419,
+    "projectUrl": "https://github.com/spreo-app/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.spreo.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "any remote MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}
