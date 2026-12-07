@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-clira-dev-ezstat-mcp-server-4f53fd43",
+  "source": {
+    "issue": 7996,
+    "projectUrl": "https://github.com/clira-dev/ezstat-mcp-server"
+  },
+  "links": {
+    "endpoint": "https://mcp.ezstat.dev"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "EZSTAT_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Cline"
+  ],
+  "license": "MIT"
+}
