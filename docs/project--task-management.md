@@ -107,7 +107,6 @@ Servers integrating with project management and task tracking tools.
 - [mingolladaniele/taskMaster-todoist-mcp](https://github.com/mingolladaniele/taskMaster-todoist-mcp): Facilitates natural language interaction with Todoist tasks directly from your IDE, enhancing productivity through seamless integration with Cursor AI.
 - [aashari/mcp-server-atlassian-jira](https://github.com/aashari/mcp-server-atlassian-jira): Node.js/TypeScript server enabling AI systems to interact with Atlassian Jira for project management and issue tracking.
 - [mumunha/cal_dot_com_mcpserver](https://github.com/mumunha/cal_dot_com_mcpserver): Integrates with Cal.com Calendar API to manage appointment scheduling, including adding, updating, deleting, and listing appointments.
-- [InfinitIQ-Tech/mcp-jira](https://github.com/InfinitIQ-Tech/mcp-jira): Facilitates natural language interaction with Jira's REST API for managing issues and projects.
 - [Dsazz/mcp-jira](https://github.com/Dsazz/mcp-jira): Integrate JIRA functionalities directly into any MCP-compatible editor or application, enabling seamless access to JIRA issues and tasks.
 - [tejpalvirk/project](https://github.com/tejpalvirk/project): Facilitates comprehensive project management through structured knowledge graphs, enabling efficient tracking of tasks, milestones, resources, and risks.
 - [Solar2004/google-calendar-mcp](https://github.com/Solar2004/google-calendar-mcp): Integrate Google Calendar with LLMs to manage events seamlessly through a standardized interface.
