@@ -21,7 +21,8 @@
     "claimed": true
   },
   "links": {
-    "docs": "https://www.followop.com.br/en/for-agents"
+    "docs": "https://www.followop.com.br/en/for-agents",
+    "endpoint": "https://pay.followop.com.br/followop/mcp"
   },
   "transport": [
     "streamable-http"
@@ -156,5 +157,5 @@
     ],
     "source": "self_reported"
   },
-  "license": "Proprietary hosted service. The docs and examples repository is MIT."
+  "license": "Proprietary hosted service; docs and examples repository is MIT"
 }
