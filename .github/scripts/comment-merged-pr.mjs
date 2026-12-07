@@ -74,7 +74,7 @@ export function buildMergedPrComment({ pullRequest, entries }) {
     "",
     ...visibleEntries.map((entry) => `- [${entry.name}](${webProfileUrl(entry.id)})`),
     ...(omittedCount > 0 ? [`- _${omittedCount} additional profile${omittedCount === 1 ? "" : "s"} omitted_`, ""] : []),
-    "Each profile includes install configs, a shareable badge, and options to claim or improve metadata.",
+    "Maintainers: open your profile and select **Continue with GitHub** to connect your free TensorBlock account. Profile claims and metadata updates are still handled on GitHub.",
     "",
     `If the MCP Index is useful, consider starring the repo: ${REPO_URL}`,
   ].join("\n");

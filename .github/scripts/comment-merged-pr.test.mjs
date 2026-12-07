@@ -81,7 +81,7 @@ test("builds a concise merged PR follow-up with profile and repository links", (
 
   assert.match(comment, /tensorblock-mcp-merge-follow-up:v1/);
   assert.match(comment, /https:\/\/tensorblock\.co\/mcp\/servers\/github-cursortouch-windows-mcp-83a6332f/);
-  assert.match(comment, /Each profile includes install configs, a shareable badge, and options to claim or improve metadata\./);
+  assert.match(comment, /select \*\*Continue with GitHub\*\* to connect your free TensorBlock account/);
   assert.match(comment, /consider starring the repo/);
   assert.doesNotMatch(comment, /mcp-index\.tensorblock\.co/);
   assert.doesNotMatch(comment, /badge\.svg/);
