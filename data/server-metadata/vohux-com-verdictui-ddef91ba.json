@@ -5,6 +5,19 @@
     "issue": 8283,
     "projectUrl": "https://vohux.com/verdictui"
   },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #8283. Source: - Official MCP Registry (`com.vohux/verdictui`): https://registry.modelcontextprotocol.io/?q=com.vohux/verdictui - Public plugin repo & `server.json` (30 tools): https://github.com/vohux-dev/verdictui-plugin -..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@medlars"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
   "description": "Deterministic UI verification engine and 30-tool native stdio MCP server (`verdictui mcp` / `npx -y github:vohux-dev/verdictui-plugin`) for SwiftUI, AppKit, live macOS Accessibility + Apple Vision OCR, and isolated Chrome web sessions. Evaluates 12 geometric & WCAG 2.1 rules in 0.12 ms without stealing focus, returning PASS (0), FAIL (1), or UNAVAILABLE (2). 15-day free trial; Developer US$12/mo or US$99/yr (3 Macs + unlimited 24h CI leases).",
   "links": {
     "docs": "https://docs.vohux.com/verdictui/getting-started/mcp-and-cli"
@@ -71,11 +84,5 @@
     ],
     "source": "self_reported"
   },
-  "license": "Commercial (Vohux Inc.)",
-  "verification": {
-    "status": "verified",
-    "notes": [
-      "Metadata updated from issue #8283. Source: - Official MCP Registry (`com.vohux/verdictui`): https://registry.modelcontextprotocol.io/?q=com.vohux/verdictui - Public plugin repo & `server.json` (30 tools): https://github.com/vohux-dev/verdictui-plugin -..."
-    ]
-  }
+  "license": "Commercial (Vohux Inc.)"
 }
