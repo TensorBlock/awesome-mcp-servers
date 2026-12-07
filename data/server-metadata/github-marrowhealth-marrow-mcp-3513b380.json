@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-marrowhealth-marrow-mcp-3513b380",
+  "source": {
+    "issue": 8065,
+    "projectUrl": "https://github.com/MarrowHealth/marrow-mcp"
+  },
+  "install": {
+    "commands": [
+      "pip install \"marrow-mcp[qr]\""
+    ],
+    "env": [],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "any client that takes an mcp.json URL"
+  ],
+  "license": "MIT",
+  "links": {
+    "docs": "https://github.com/MarrowHealth/marrow-mcp#readme"
+  }
+}
