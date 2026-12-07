@@ -1,5 +1,6 @@
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { readFileSync } from "node:fs";
+import { isIP } from "node:net";
 import { resolve } from "node:path";
 import type { CatalogEntry, AuthType, Transport } from "../../catalog-builder/src/types.js";
 import {
@@ -34,6 +35,13 @@ interface RegistryApiState {
   catalog: CatalogEntry[];
   loadedAt: string;
   build: BuildInfo;
+  bulkReadBackoff?: BulkReadBackoff;
+}
+
+interface BulkReadBackoff {
+  ips: Set<string>;
+  userAgent: string;
+  until: number;
 }
 
 export interface BuildInfo {
@@ -151,7 +159,24 @@ const handleRequest = async (
       return;
     }
 
-    if (segments[1] === "servers" && segments.length === 3) {
+    const isProfile = segments[1] === "servers" && segments.length === 3;
+    const isInstallConfig = segments[1] === "servers" && segments[3] === "install-config" && segments.length === 4;
+    const backoff = state.bulkReadBackoff;
+
+    if ((isProfile || isInstallConfig) && backoff
+      && request.headers["x-forwarded-host"] === "mcp-index.tensorblock.co"
+      && request.headers["user-agent"] === backoff.userAgent) {
+      // Railway's public edge supplies the client IP in X-Real-IP.
+      const ip = request.headers["x-real-ip"];
+      const retryAfter = Math.ceil((backoff.until - Date.now()) / 1000);
+      if (typeof ip === "string" && backoff.ips.has(ip) && retryAfter > 0) {
+        response.setHeader("Retry-After", retryAfter);
+        sendError(response, 429, "Bulk registry reads are temporarily limited");
+        return;
+      }
+    }
+
+    if (isProfile) {
       const entry = findServer(state.catalog, segments[2]);
 
       if (!entry) {
@@ -168,7 +193,7 @@ const handleRequest = async (
       return;
     }
 
-    if (segments[1] === "servers" && segments[3] === "install-config" && segments.length === 4) {
+    if (isInstallConfig) {
       handleInstallConfig(url, response, state.catalog, segments[2]);
       return;
     }
@@ -391,19 +416,45 @@ const sendSvg = (response: ServerResponse, statusCode: number, value: string): v
   response.end(value);
 };
 
+export const parseBulkReadBackoff = (value: string | undefined): BulkReadBackoff | undefined => {
+  if (!value) return undefined;
+
+  try {
+    const config = JSON.parse(value) as { ips?: unknown; userAgent?: unknown; until?: unknown } | null;
+    if (config && Array.isArray(config.ips) && config.ips.length > 0
+      && config.ips.every((ip) => typeof ip === "string" && isIP(ip) !== 0)
+      && typeof config.userAgent === "string" && config.userAgent.trim()
+      && typeof config.until === "string") {
+      const until = Date.parse(config.until);
+      if (Number.isFinite(until)) {
+        return { ips: new Set(config.ips), userAgent: config.userAgent, until };
+      }
+    }
+  } catch {
+    // Do not print the source fingerprints in the logs.
+  }
+  console.warn("Ignoring invalid REGISTRY_BULK_READ_BACKOFF");
+  return undefined;
+};
+
 export const main = (): void => {
   const catalog = loadCatalog();
   const port = Number(process.env.PORT ?? 3000);
   const host = process.env.HOST ?? "0.0.0.0";
+  const bulkReadBackoff = parseBulkReadBackoff(process.env.REGISTRY_BULK_READ_BACKOFF);
   const server = createRegistryApiServer({
     catalog,
     loadedAt: new Date().toISOString(),
     build: loadBuildInfo(),
+    bulkReadBackoff,
   });
 
   server.listen(port, host, () => {
     console.log(`TensorBlock MCP Index API listening on ${host}:${port}`);
     console.log(`Loaded ${catalog.length} catalog entries`);
+    if (bulkReadBackoff && bulkReadBackoff.until > Date.now()) {
+      console.log(`Bulk registry read backoff active until ${new Date(bulkReadBackoff.until).toISOString()}`);
+    }
   });
 };
 
