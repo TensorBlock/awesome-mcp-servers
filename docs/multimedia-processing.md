@@ -172,6 +172,7 @@ Servers focused on generating or manipulating images, processing video, audio tr
 - [hugohow/mcp-music-analysis](https://github.com/hugohow/mcp-music-analysis): Leverage librosa and Whisper to analyze music audio through an MCP server, integrating seamlessly with LLMs for enhanced audio insights.
 - [xue160709/yt-mcp-server](https://github.com/xue160709/yt-mcp-server): A Model Context Protocol server utilizing the mcp-framework for tool development and integration with Claude Desktop.
 - [MCERQUA/freepik-mcp](https://github.com/MCERQUA/freepik-mcp): Facilitates interaction with Freepik's API for accessing stock photos and generating images using Mystic AI.
+- [Video Frame Evidence | HTF Agentic](https://apify.com/apifmcpfactory/video-frame-evidence): Check frames at edit cues in a WebM clip and export a printable sheet with measured timestamps. Connect its Apify Streamable HTTP endpoint using OAuth. See the [HTF product guide](https://howthtechnologyfactory.pro/products/video-frame-evidence.html). Actor execution may be charged.
 - [zaptrem/music-mcp](https://github.com/zaptrem/music-mcp): Facilitates music generation through text prompts using Sonauto's API, integrated with Claude Desktop.
 - [SIAM-TheLegend/sound-mcp](https://github.com/SIAM-TheLegend/sound-mcp): A lightweight MCP server that remotely triggers customizable notification sounds via AI agents using npx.
 - [androidStern/ableton-vibe](https://github.com/androidStern/ableton-vibe): Facilitates MIDI track creation in Ableton Live through MCP server integration.
