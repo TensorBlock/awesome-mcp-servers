@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-liusheng22-agy-codex-4e1c23f4",
+  "source": {
+    "issue": 8456,
+    "projectUrl": "https://github.com/liusheng22/agy-codex"
+  },
+  "install": {
+    "commands": [
+      "uvx agy-codex-mcp",
+      "MCP config: {\"mcpServers\": {\"agy-codex\": {\"command\": \"agy-codex-mcp\"}}}"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "pip install agy-codex uvx agy-codex-mcp MCP config: {\"mcpServers\": {\"agy-codex\": {\"command\": \"agy-codex-mcp\"}}} Native plugin: agy plugin install https://github.com/liusheng22/agy-codex"
+    ]
+  }
+}
