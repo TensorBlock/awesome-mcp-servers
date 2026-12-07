@@ -53,7 +53,7 @@
   },
   "license": "Apache-2.0 (plugin wrapper) / Commercial (FleetRunner.app binary)",
   "verification": {
-    "status": "verified",
+    "status": "self_reported",
     "notes": [
       "Metadata updated from issue #8285. Source: - Official MCP Registry (`com.vohux/fleetrunner`): https://registry.modelcontextprotocol.io/?q=com.vohux/fleetrunner - Public plugin repo: https://github.com/vohux-dev/fleetrunner-plugin - Product page:..."
     ]
