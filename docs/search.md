@@ -2,6 +2,8 @@
 
 Servers providing web search capabilities or interfacing with specialized search APIs/platforms.
 
+- [getmcpindex-mcp](https://github.com/tekvisions/getmcpindex-mcp): Read-only MCP server that searches getmcpindex.com's catalog of 36,000+ active servers from the official MCP registry, shows transport, auth and package details, and returns ready-to-paste install commands for Claude Code, Cursor, Codex, ChatGPT, Claude Desktop and Gemini CLI. Transport: stdio (Streamable HTTP build available). Auth: none. License: MIT. Install: `npx -y getmcpindex-mcp`.
+
 - [Green Jobs HQ](https://github.com/freeman14/green-jobs-hq-mcp): Search 11,000+ live climate, renewable-energy, and sustainability jobs worldwide collected daily from 640+ employer career sites, filtered by sector, job function, country, remote status, seniority, and salary. Hosted Streamable HTTP at `https://mcp.greenjobshq.com`; read-only, no auth. Local stdio: `npx -y github:freeman14/green-jobs-hq-mcp`. Tools: `search_green_jobs`, `get_green_job`, `get_green_company`, `green_jobs_overview`. Docs & live explorer: https://greenjobshq.com/mcp. MIT. Official MCP Registry id `com.greenjobshq/green-jobs-hq`.
 
 - [Shortlist SaaS](https://shortlistsaas.com/mcp-server): Agents can rank SaaS listings by fit to a stated need, search listings, retrieve a listing, and list categories. Remote Streamable HTTP, no authentication. https://shortlistsaas.com/mcp
