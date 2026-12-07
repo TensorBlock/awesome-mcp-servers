@@ -6,10 +6,12 @@
     "projectUrl": "https://github.com/tallmastlabs/rentley-mcp"
   },
   "links": {
-    "endpoint": "https://mcp.apify.com?tools=rentley/pdf-tables"
+    "endpoint": "https://mcp.apify.com?tools=rentley/pdf-tables,rentley/image-ocr,rentley/jobs-feed,rentley/site-health,rentley/screenshot,rentley/company-enricher"
   },
   "install": {
-    "commands": [],
+    "commands": [
+      "npx -y github:tallmastlabs/rentley-mcp"
+    ],
     "env": [
       "APIFY_TOKEN"
     ],
