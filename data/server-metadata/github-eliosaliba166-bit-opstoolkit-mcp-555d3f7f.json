@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-eliosaliba166-bit-opstoolkit-mcp-555d3f7f",
+  "source": {
+    "issue": 8015,
+    "projectUrl": "https://github.com/eliosaliba166-bit/opstoolkit-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Apify-backed tools require APIFY_TOKEN."
+    ]
+  },
+  "license": "MIT",
+  "install": {
+    "commands": [
+      "npx -y opstoolkit-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  }
+}
