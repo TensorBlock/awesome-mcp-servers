@@ -6,7 +6,8 @@
     "projectUrl": "https://apptierlist.com/agents/"
   },
   "links": {
-    "endpoint": "https://github.com/apptierlist/mcp"
+    "docs": "https://apptierlist.com/agents/",
+    "endpoint": "https://apptierlist.com/mcp"
   },
   "transport": [
     "streamable-http"
@@ -16,9 +17,7 @@
     "notes": []
   },
   "clients": [
-    "Claude (web",
-    "desktop",
-    "mobile)",
+    "Claude",
     "Claude Code",
     "ChatGPT",
     "Cursor",
