@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npx lake-gate init"
+      "npx -y lake-gate mcp"
     ],
     "env": [],
     "confidence": "medium"
