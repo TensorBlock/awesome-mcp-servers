@@ -7,8 +7,7 @@
   },
   "install": {
     "commands": [
-      "uvx agy-codex-mcp",
-      "MCP config: {\"mcpServers\": {\"agy-codex\": {\"command\": \"agy-codex-mcp\"}}}"
+      "uvx agy-codex-mcp"
     ],
     "env": [],
     "confidence": "medium"
@@ -17,9 +16,12 @@
     "stdio"
   ],
   "auth": {
-    "type": "unknown",
-    "notes": [
-      "pip install agy-codex uvx agy-codex-mcp MCP config: {\"mcpServers\": {\"agy-codex\": {\"command\": \"agy-codex-mcp\"}}} Native plugin: agy plugin install https://github.com/liusheng22/agy-codex"
-    ]
-  }
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "See LICENSE in the repo"
 }
