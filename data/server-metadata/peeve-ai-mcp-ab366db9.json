@@ -2,26 +2,33 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "peeve-ai-mcp-ab366db9",
   "source": {
-    "issue": 5993,
+    "issue": 8352,
     "projectUrl": "https://peeve.ai/mcp/"
   },
   "links": {
-    "endpoint": "https://mcp.peeve.ai/{workspace}"
+    "endpoint": "https://mcp.peeve.ai/mcp",
+    "docs": "https://docs.peeve.ai/mcp/overview"
   },
   "transport": [
     "streamable-http"
   ],
   "auth": {
-    "type": "bearer",
+    "type": "oauth",
     "notes": [
-      "bearer"
+      "OAuth 2.1 with PKCE and dynamic client registration. Sign in with a Peeve account; tools are limited by the user\u2019s role, plan and write consent."
     ]
   },
   "clients": [
     "Claude",
-    "Cursor",
     "ChatGPT",
+    "Cursor",
+    "Claude Code",
+    "VS Code",
     "any MCP client"
   ],
-  "license": "Proprietary (hosted service)"
+  "license": "Proprietary (hosted service)",
+  "tools": {
+    "count": 116,
+    "source": "self_reported"
+  }
 }
