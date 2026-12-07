@@ -5,8 +5,7 @@
     "issue": 8372,
     "projectUrl": "https://github.com/VitruvianSoftware/vitruvian-slack-mcp"
   },
-  "auth": {
-    "type": "none",
-    "notes": []
-  }
+  "transport": [
+    "stdio"
+  ]
 }
