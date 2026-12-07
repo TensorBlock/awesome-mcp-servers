@@ -9,9 +9,7 @@
     "endpoint": "https://api.memroot.dev/mcp"
   },
   "install": {
-    "commands": [
-      "npx memroot setup"
-    ],
+    "commands": [],
     "env": [],
     "confidence": "medium"
   },
@@ -21,7 +19,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Browser OAuth 2.1 with Dynamic Client Registration; no API keys or environment variables are required."
     ]
   },
   "clients": [

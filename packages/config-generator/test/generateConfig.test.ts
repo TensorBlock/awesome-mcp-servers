@@ -60,6 +60,23 @@ const createEntry = (overrides: Partial<CatalogEntry> = {}): CatalogEntry => ({
 });
 
 describe("generateClientConfig", () => {
+  it("launches the ContextStream server without running editor setup", () => {
+    const path = "docs/knowledge-management--memory.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-contextstream-mcp-server-cb85489e")!;
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({
+        command: "npx",
+        args: ["--prefer-online", "-y", "@contextstream/mcp-server@latest"],
+        env: { CONTEXTSTREAM_API_KEY: "<CONTEXTSTREAM_API_KEY>" },
+      });
+    }
+    expect(entry.transport).toContain("stdio");
+    expect(entry.auth.type).toBe("api-key");
+  });
+
   it("launches rawmem's stdio server from its pinned wheel with explicit ledger scopes", () => {
     const path = "docs/knowledge-management--memory.md";
     const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
@@ -284,6 +301,22 @@ describe("generateClientConfig", () => {
   });
 });
 
+
+describe("memdsl stdio configuration", () => {
+  it("launches memdsl with the configured workspace and read-only scopes", () => {
+    const path = "docs/knowledge-management--memory.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-liyuan1992-memdsl-f130b99c")!;
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      expect(generateClientConfig(entry, client).config.mcpServers[entry.id]).toEqual({
+        command: "uvx",
+        args: ["--from", "memdsl[mcp]==0.9.2", "memdsl-mcp", "--workspace", "/path/to/workspace",
+          "--scopes", "read:summary,read:search"],
+      });
+    }
+  });
+});
 
 describe("Codex native configuration", () => {
   it("adds a copyable MCP TOML section without replacing the legacy JSON object", () => {
