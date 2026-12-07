@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-brdev1990-wattyenergie-mcp-6a9d9362",
+  "source": {
+    "issue": 8029,
+    "projectUrl": "https://github.com/BRDEV1990/wattyenergie-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.wattyenergie.nl/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Official MCP SDK clients and the included Python protocol example have been exercised. Native assistant UI installation is not claimed as tested or directory-approved."
+  ],
+  "license": "MIT for integration metadata/examples only. Hosted application implementation remains private, subject to..."
+}

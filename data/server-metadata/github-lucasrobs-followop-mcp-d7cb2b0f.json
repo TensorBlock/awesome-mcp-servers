@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lucasrobs-followop-mcp-d7cb2b0f",
+  "source": {
+    "issue": 8274,
+    "projectUrl": "https://github.com/LucasRobs/followop-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @LucasRobs in #8274 under the community profile-claim process.",
+      "Requested profile metadata in #8274: Maintainer: @LucasRobs (Followop) Homepage: https://www.followop.com.br Docs: https://www.followop.com.br/en/for-agents Install: remote Streamable HTTP, nothing to install. Endpoint..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@LucasRobs"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
