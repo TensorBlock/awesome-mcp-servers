@@ -94,7 +94,7 @@ Servers integrating with project management and task tracking tools.
 - [mrSingh007/jira-mcp-example](https://github.com/mrSingh007/jira-mcp-example): Facilitates interaction with Jira tickets through an MCP server setup using the Atlassian API.
 - [stanislavlysenko0912/todoist-mcp-server](https://github.com/stanislavlysenko0912/todoist-mcp-server): Integrates AI assistants with Todoist for natural language task management using the full Todoist REST and Sync APIs.
 - [yodakeisuke/mcp-micromanage-your-agent](https://github.com/yodakeisuke/mcp-micromanage-your-agent): Facilitates detailed task management for coding agents with commit-level tracking and interactive visualization.
-- [bun913/mcp-testrail](https://github.com/bun913/mcp-testrail): Facilitates seamless interaction with TestRail for managing test cases and projects directly from AI conversations.
+- [bun913/mcp-testrail](https://github.com/bun913/mcp-testrail): Facilitates seamless interaction with TestRail for managing test cases and projects directly from AI conversations. Archived on GitHub; no longer maintained.
 - [siliconuy/mcp-trello-client](https://github.com/siliconuy/mcp-trello-client): Facilitates interaction with Trello through Atlassian's API, enabling board, list, and card management.
 - [andrewyun0403/jira-9.12.14-mcp-server](https://github.com/andrewyun0403/jira-9.12.14-mcp-server): Facilitates secure interactions between AI models and Jira through a Model Context Protocol server, enabling JQL queries and issue retrieval.
 - [anoncam/linear-mcp](https://github.com/anoncam/linear-mcp): A Linear MCP server enabling AI assistants to interact with Linear's project management resources and tools.
@@ -107,7 +107,6 @@ Servers integrating with project management and task tracking tools.
 - [mingolladaniele/taskMaster-todoist-mcp](https://github.com/mingolladaniele/taskMaster-todoist-mcp): Facilitates natural language interaction with Todoist tasks directly from your IDE, enhancing productivity through seamless integration with Cursor AI.
 - [aashari/mcp-server-atlassian-jira](https://github.com/aashari/mcp-server-atlassian-jira): Node.js/TypeScript server enabling AI systems to interact with Atlassian Jira for project management and issue tracking.
 - [mumunha/cal_dot_com_mcpserver](https://github.com/mumunha/cal_dot_com_mcpserver): Integrates with Cal.com Calendar API to manage appointment scheduling, including adding, updating, deleting, and listing appointments.
-- [InfinitIQ-Tech/mcp-jira](https://github.com/InfinitIQ-Tech/mcp-jira): Facilitates natural language interaction with Jira's REST API for managing issues and projects.
 - [Dsazz/mcp-jira](https://github.com/Dsazz/mcp-jira): Integrate JIRA functionalities directly into any MCP-compatible editor or application, enabling seamless access to JIRA issues and tasks.
 - [tejpalvirk/project](https://github.com/tejpalvirk/project): Facilitates comprehensive project management through structured knowledge graphs, enabling efficient tracking of tasks, milestones, resources, and risks.
 - [Solar2004/google-calendar-mcp](https://github.com/Solar2004/google-calendar-mcp): Integrate Google Calendar with LLMs to manage events seamlessly through a standardized interface.
@@ -132,7 +131,6 @@ Servers integrating with project management and task tracking tools.
 - [sososha/task_yaml](https://github.com/sososha/task_yaml): Facilitates task management using YAML format through an MCP server, enabling intuitive task structuring and progress tracking.
 - [ivelin-web/tempo-mcp-server](https://github.com/ivelin-web/tempo-mcp-server): Facilitates time tracking and worklog management in Jira using Tempo's API, accessible through MCP-compatible clients.
 - [dragonkhoi/okay-dashboard](https://github.com/dragonkhoi/okay-dashboard): A simple Electron dashboard application that connects to multiple MCP servers for AI interaction.
-- [Fibery-inc/fibery-mcp-server](https://github.com/Fibery-inc/fibery-mcp-server): Archived and deprecated local Fibery MCP implementation. Project maintainers direct users to the official remote Fibery MCP server at `https://mcp.fibery.io/mcp`.
 - [sososha/yaml4task_mcp](https://github.com/sososha/yaml4task_mcp): Facilitates task management using YAML and MCP protocol, enabling AI-driven task proposals, status updates, and Gantt chart generation.
 - [techwithanirudh/meeting-mcp](https://github.com/techwithanirudh/meeting-mcp): Facilitates AI-driven management of meeting data, offering tools for recording, transcribing, and searching meeting content, alongside calendar integration.
 - [dceluis/tasker-mcp](https://github.com/dceluis/tasker-mcp): Facilitates automation on Android devices by integrating with Tasker through a customizable MCP server.
