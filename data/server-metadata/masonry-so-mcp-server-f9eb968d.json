@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "masonry-so-mcp-server-f9eb968d",
+  "source": {
+    "issue": 7987,
+    "projectUrl": "https://masonry.so/mcp-server"
+  },
+  "links": {
+    "endpoint": "https://masonry.so/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "Grok",
+    "Perplexity",
+    "Mistral Le Chat"
+  ],
+  "license": "Proprietary (hosted service, no public source)"
+}

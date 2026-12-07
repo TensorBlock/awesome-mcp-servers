@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apptierlist-com-agents-7f6d7b03",
+  "source": {
+    "issue": 8445,
+    "projectUrl": "https://apptierlist.com/agents/"
+  },
+  "links": {
+    "docs": "https://apptierlist.com/agents/",
+    "endpoint": "https://apptierlist.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
