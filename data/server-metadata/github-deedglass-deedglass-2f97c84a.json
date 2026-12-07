@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-deedglass-deedglass-2f97c84a",
+  "source": {
+    "projectUrl": "https://github.com/deedglass/deedglass"
+  },
+  "links": {
+    "docs": "https://github.com/deedglass/deedglass/blob/main/server.json"
+  },
+  "install": {
+    "commands": [
+      "npx -y deedglass mcp serve"
+    ],
+    "env": [
+      "DEEDGLASS_API_KEY"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Use the agent key created by deedglass init for the configured Deedglass instance."
+    ]
+  }
+}
