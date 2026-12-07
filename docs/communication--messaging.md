@@ -2,6 +2,8 @@
 
 Servers for interacting with email, chat platforms, SMS, or notification services.
 
+- [tempmo](https://tempmo.com/): Free disposable temporary email service with a no-key REST API and remote MCP server (`https://tempmo.com/mcp`) for AI agents and automated testing to create temporary inboxes, wait for incoming mail, and read extracted verification codes and links. [Docs](https://tempmo.com/developers/).
+
 - [Blue-Reacher/bluereacher-mcp](https://github.com/Blue-Reacher/bluereacher-mcp): Official Blue Reacher MCP server. Send iMessages from a dedicated business line, check delivery status, read conversations and check whether a number can receive iMessage. On npm as `bluereacher-mcp`.
 - [SelfPing](https://www.selfping.com): Text your own phone from an agent and read the replies. Remote server at https://www.selfping.com/api/mcp with a Bearer API key.
 - [Pear](https://pearmcp.com/?utm_source=tensorblock&utm_medium=directory&utm_campaign=setup_2026_10): Connect Apple iCloud and Microsoft 365 calendars, mail and contacts, Microsoft To Do, and Gmail to compatible AI clients. Hosted Streamable HTTP at `https://pearmcp.com/api/mcp` with per-user OAuth or a private Bearer API key. [Setup guides](https://pearmcp.com/docs).
