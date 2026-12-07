@@ -6,12 +6,11 @@
     "projectUrl": "https://lorebo.com/get-started#desktop-setup"
   },
   "links": {
-    "endpoint": "http://127.0.0.1:8758/mcp"
+    "endpoint": "http://127.0.0.1:8758/mcp",
+    "docs": "https://lorebo.com/product/headless#quick-start"
   },
   "install": {
-    "commands": [
-      "docker run --detach --name lorebo --publish 127.0.0.1:8758:8758 --volume lorebo-data:/data ghcr.io/lexrag/lorebo-headless:stable"
-    ],
+    "commands": [],
     "env": [],
     "confidence": "medium"
   },
