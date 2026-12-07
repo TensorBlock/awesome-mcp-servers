@@ -845,4 +845,6 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 
 - [SharpWake](https://sharpwake.com/api): Polymarket whale bets, brand-new wallets and the delay-adjusted track record of each signal type (bought at the real ask 0/1/3/10 minutes after the signal, fees included, losses counted). Free read-only tools with delayed data. Hosted Streamable HTTP endpoint: `https://api.sharpwake.com/mcp`, no auth. Official MCP Registry id `com.sharpwake/polymarket`. Hosted service; docs: https://sharpwake.com/api.
 
+- [BaseGuard402](https://github.com/mirkoleesch-ai/baseguard402-mcp): Remote Streamable HTTP MCP server (`https://x402.baseguard402.xyz/mcp`) exposing 14 pay-per-call Base Mainnet x402 v2 USDC tools ($0.01-$0.08, no API keys) plus a free live trial (`free_trial_preview`): live EU-VAT/KYB check, domain/TLS phishing intel, PDF/Web-to-Markdown, Base ERC-20 honeypot audit, wallet reputation score, Base NFT alpha/valuation, and Limitless prediction edges.
+
 - [ekkopinkman/btc-quantum-watch](https://github.com/ekkopinkman/btc-quantum-watch) - Real-time Bitcoin quantum-vulnerability (P2PK / reused pubkeys) audit & whale radar MCP server (local stdio + live Remote MCP + x402 v2 Solana USDC endpoints).
