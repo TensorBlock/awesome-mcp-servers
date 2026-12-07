@@ -9,5 +9,15 @@
     "type": "none",
     "notes": []
   },
-  "license": "MIT"
+  "license": "MIT",
+  "install": {
+    "commands": [
+      "go install github.com/VitruvianSoftware/vitruvian-tesla-mcp/cmd/teslactl@latest"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ]
 }
