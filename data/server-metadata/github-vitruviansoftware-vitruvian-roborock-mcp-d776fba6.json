@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vitruviansoftware-vitruvian-roborock-mcp-d776fba6",
+  "source": {
+    "issue": 8374,
+    "projectUrl": "https://github.com/VitruvianSoftware/vitruvian-roborock-mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
