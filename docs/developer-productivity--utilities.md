@@ -719,4 +719,6 @@ Servers enhancing developer workflows, integrating with IDEs, accessing document
 - [PageRip MCP](https://www.npmjs.com/package/pagerip-mcp): PageRip MCP lets your local coding agent ask you to pick an element in Chrome and read the HTML and CSS captures you choose to share.
 - [lake-gate](https://github.com/getlake/lake-gate): Request a human review of its coding plan (saved as a versioned markdown file in .lake/plans/), wait for a version-bound approval that lives on the GitHub PR, read review comments, and submit a revised plan. Each plan step carries a recommended model and a cost estimate.
 
+- [liusheng22/agy-codex](https://github.com/liusheng22/agy-codex): Hand implementation and read-only review from Antigravity to the local Codex CLI over MCP. Jobs have IDs, can be waited on, cancelled, and recovered after a restart; audit mode cannot edit files; build mode can use a managed Git worktree.
+
 - [Spreo](https://github.com/spreo-app/mcp): This MCP server lets agents work with Spreo, the collaborative whiteboard and meeting platform for agile teams. Agents can create, clone or edit boards (sticky notes, diagrams, retrospectives, sprint planning, brainstorming), list workspaces and folders, find and read boards, search team members. Hosted remote server, nothing to install:...
