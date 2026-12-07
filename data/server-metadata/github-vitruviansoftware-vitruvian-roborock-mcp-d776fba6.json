@@ -5,8 +5,7 @@
     "issue": 8374,
     "projectUrl": "https://github.com/VitruvianSoftware/vitruvian-roborock-mcp"
   },
-  "auth": {
-    "type": "none",
-    "notes": []
-  }
+  "transport": [
+    "stdio"
+  ]
 }
