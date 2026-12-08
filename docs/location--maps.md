@@ -12,7 +12,6 @@ Servers using mapping APIs, providing geolocation services, address lookups, or 
 - [danilat/mcp-dndzgz](https://github.com/danilat/mcp-dndzgz): Provides real-time information on Zaragoza's public transport systems, including trams, buses, and Bizi bike services.
 - [93minki/weather-forecast-mcp-server](https://github.com/93minki/weather-forecast-mcp-server): A TypeScript-based MCP server that manages and summarizes text notes using URIs and metadata.
 - [b9348/mcp-geo](https://github.com/b9348/mcp-geo): Facilitates geolocation data retrieval for AI models using EdgeOne Pages Functions and MCP integration.
-- [richardschrammcom/mcp-geocoder-rosetta](https://github.com/richardschrammcom/mcp-geocoder-rosetta): Showcases geocoding tool implementations using Google Maps API in Python and TypeScript, serving as a guide for developers to create MCP tools.
 - [tlaukkanen/nysse-mcp-server](https://github.com/tlaukkanen/nysse-mcp-server): Facilitates AI agents in accessing real-time bus traffic information for Tampere's public transport system.
 - [ankushdeore/citystack-agent-kumbh-nashik](https://github.com/ankushdeore/citystack-agent-kumbh-nashik): CityStack Agent provides real-time civic service location data for large events, starting with the Kumbh Mela 2027 in Nashik, using the Model Context Protocol.
 - [leonhardholz/mcp-openweathermap](https://github.com/leonhardholz/mcp-openweathermap): Provides real-time weather data using OpenWeatherMap API through a simple MCP server.
