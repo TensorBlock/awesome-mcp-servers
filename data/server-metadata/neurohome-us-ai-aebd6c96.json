@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "neurohome-us-ai-aebd6c96",
+  "source": {
+    "issue": 8534,
+    "projectUrl": "https://neurohome.us/ai/"
+  },
+  "links": {
+    "endpoint": "https://mcp.neurohome.us/neuro-home/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "other clients that support remote MCP with OAuth"
+  ],
+  "license": "Proprietary (hosted service)"
+}
