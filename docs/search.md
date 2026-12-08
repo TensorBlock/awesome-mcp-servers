@@ -2,6 +2,7 @@
 
 Servers providing web search capabilities or interfacing with specialized search APIs/platforms.
 
+- [Global Gov Tender & Procurement Radar](https://github.com/allengoldon/global-tender-radar-mcp): Searches official UK Find a Tender Service (OCDS) and World Bank Procurement Notices with deterministic deadline urgency scoring. Transport: stdio (`python -m src.mcp_server`) or hosted Apify MCP at `https://mcp.apify.com/?actors=devpulse_labs/global-tender-radar-mcp`. [Apify Store](https://apify.com/devpulse_labs/global-tender-radar-mcp).
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/): Read German public tenders and available evidence for your SovSales Radar profile. Endpoint: `https://api.sovereignsalesswarm.de/mcp`. Transport: streamable-http. Auth: OAuth 2.1 (PKCE + DCR). Official MCP Registry: `de.sovereignsalesswarm/sovsales-radar`. 30-day free trial without credit card. [Docs](https://sovereignsalesswarm.de/connector-hilfe).
 
 - [getmcpindex-mcp](https://github.com/tekvisions/getmcpindex-mcp): Read-only MCP server that searches getmcpindex.com's catalog of 36,000+ active servers from the official MCP registry, shows transport, auth and package details, and returns ready-to-paste install commands for Claude Code, Cursor, Codex, ChatGPT, Claude Desktop and Gemini CLI. Transport: stdio (Streamable HTTP build available). Auth: none. License: MIT. Install: `npx -y getmcpindex-mcp`.
