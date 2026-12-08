@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cap-go-capgo-app-d0084c33",
+  "source": {
+    "issue": 8655,
+    "projectUrl": "https://github.com/Cap-go/capgo.app"
+  },
+  "links": {
+    "endpoint": "https://api.capgo.app/mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT (published as a ChatGPT plugin)",
+    "plus any MCP client that supports remote OAuth servers or stdio",
+    "see https://capgo.app/docs/ai/mcp/"
+  ],
+  "license": "AGPL-3.0"
+}
