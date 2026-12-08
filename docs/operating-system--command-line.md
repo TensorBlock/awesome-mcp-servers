@@ -2,6 +2,7 @@
 
 Servers providing access to the host operating system's command line/shell, executing OS commands, or managing system information.
 
+- [localhost-server/brocode-linux](https://github.com/localhost-server/brocode-linux/tree/main/agent-plugin): Pure-Python stdio MCP server (13 tools) connecting AI coding agents (Antigravity `agy`, Claude Code) on PC directly to Android devices running Ubuntu 24.04.5 LTS — with USB/Wireless ADB auto-discovery, persistent disconnect-safe PTY tabs (`BTab`/`Tab` reconnect), `bro-boost` build offload & `linux/amd64` cross-compilation, file push/pull, and Vulkan 1.3 GPU / sensor / Camera2 control.
 - [us-all/android-mcp-server](https://github.com/us-all/android-mcp-server) - Android MCP server with 76 ADB-based tools across device management, apps, UI automation, logcat, emulator, files, system, and debug. 7 workflow Prompts (crash investigation, ANR, battery drain).
 - [anurag-dhamala/os-info-mcp-server](https://github.com/anurag-dhamala/os-info-mcp-server): Provides real-time operating system information through an MCP server interface.
 - [magicuidesign/cli](https://github.com/magicuidesign/cli): Facilitates the installation and configuration of Magic UI components through a command-line interface.
