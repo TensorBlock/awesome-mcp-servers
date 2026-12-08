@@ -3,9 +3,9 @@ import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import type { AddressInfo } from "node:net";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
-import { createRegistryApiServer, loadBuildInfo, type BuildInfo } from "../src/server.js";
+import { createRegistryApiServer, loadBuildInfo, parseBulkReadBackoff, type BuildInfo } from "../src/server.js";
 
 const catalog: CatalogEntry[] = [
   {
@@ -97,6 +97,67 @@ afterEach(async () => {
 });
 
 describe("registry API server", () => {
+  const bulkHeaders = {
+    "x-forwarded-host": "mcp-index.tensorblock.co",
+    "user-agent": "ExampleCollector/1.0",
+    "x-real-ip": "192.0.2.9",
+  };
+  const bulkConfig = (until: string) => JSON.stringify({
+    ips: [bulkHeaders["x-real-ip"]],
+    userAgent: bulkHeaders["user-agent"],
+    until,
+  });
+  const detail = "/v1/servers/postgres-mcp";
+
+  it("only backs off profile and install reads matching the confirmed source", async () => {
+    const until = new Date(Date.now() + 60_000).toISOString();
+    const baseUrl = await startServer(catalog, undefined, bulkConfig(until));
+
+    for (const path of [detail, `${detail}/install-config?client=codex&format=toml`]) {
+      const response = await fetch(`${baseUrl}${path}`, { headers: bulkHeaders });
+      expect(response.status).toBe(429);
+      expect(Number(response.headers.get("retry-after"))).toBeGreaterThan(0);
+      expect(response.headers.get("cache-control")).toBe("no-store");
+    }
+
+    for (const difference of [
+      { "x-real-ip": "192.0.2.10" },
+      { "user-agent": "Browser" },
+      { "x-forwarded-host": "other.example.com" },
+    ]) {
+      const response = await fetch(`${baseUrl}${detail}`, { headers: { ...bulkHeaders, ...difference } });
+      expect(response.status).toBe(200);
+    }
+
+    for (const path of [
+      "/health", "/v1/categories", "/v1/servers?query=postgres", "/v1/servers/recent",
+      "/v1/servers/updated", "/servers/postgres-mcp",
+      "/servers/postgres-mcp/badge.svg", `${detail}/badge.svg`,
+    ]) {
+      const response = await fetch(`${baseUrl}${path}`, { headers: bulkHeaders });
+      expect(response.status, path).toBe(200);
+    }
+  });
+
+  it("serves the same source normally once the backoff expires", async () => {
+    const baseUrl = await startServer(catalog, undefined, bulkConfig("2026-01-01T00:00:00Z"));
+    const response = await fetch(`${baseUrl}${detail}`, { headers: bulkHeaders });
+    expect(response.status).toBe(200);
+    expect(response.headers.get("retry-after")).toBeNull();
+  });
+
+  it("ignores absent or malformed backoff configuration", () => {
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+    try {
+      expect(parseBulkReadBackoff(undefined)).toBeUndefined();
+      expect(parseBulkReadBackoff("{")).toBeUndefined();
+      expect(parseBulkReadBackoff(bulkConfig("not a date"))).toBeUndefined();
+      expect(warn).toHaveBeenCalledTimes(2);
+    } finally {
+      warn.mockRestore();
+    }
+  });
+
   it("serves Codex TOML for a direct-copy request while default JSON stays available", async () => {
     const baseUrl = await startServer();
     const url = `${baseUrl}/v1/servers/postgres-mcp/install-config?client=codex`;
@@ -365,12 +426,14 @@ const startServer = async (
   build: BuildInfo = {
     commitSha: null,
     builtAt: null,
-  }
+  },
+  bulkReadBackoff?: string
 ): Promise<string> => {
   const server = createRegistryApiServer({
     catalog: entries,
     loadedAt: "2026-06-06T00:00:00.000Z",
     build,
+    bulkReadBackoff: parseBulkReadBackoff(bulkReadBackoff),
   });
   servers.push(server);
   server.listen(0, "127.0.0.1");
