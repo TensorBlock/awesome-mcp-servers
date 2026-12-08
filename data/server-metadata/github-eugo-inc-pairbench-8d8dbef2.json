@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-eugo-inc-pairbench-8d8dbef2",
+  "source": {
+    "issue": 8612,
+    "projectUrl": "https://github.com/eugo-inc/pairbench"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client that starts a stdio MCP server from a settings file (Claude Code",
+    "Claude Desktop",
+    "Cursor)"
+  ],
+  "license": "Apache-2.0"
+}
