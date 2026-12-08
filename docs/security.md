@@ -2,6 +2,7 @@
 
 Servers interacting with security tools and platforms, vulnerability databases, security scanning, network security tools, or identity management.
 
+- [Merovea Cyber](https://github.com/warsang/merovea-agent): Read-only MCP server for Merovea Cyber assessments, findings, SARIF and reports. Install: `npx -y @merovea/agent-mcp`.
 - [secuveri](https://app.secuveri.com/docs/mcp): Remote MCP server for identity and age verification from secuveri GmbH, Zug, Switzerland. An agent can create verification links, read verification outcomes, build and publish verification workflows, manage block and allow lists, run sanctions/PEP (AML) screenings and search the docs. Endpoint: `https://mcp.secuveri.com/mcp`. Transport: streamable-http. Auth: OAuth (Connect with secuveri, no API keys to paste); sandbox is free. Clients: Claude, ChatGPT, Claude Code, Cursor. Official MCP Registry: `com.secuveri/mcp`. Claude Code plugin: https://github.com/secuveri/claude-plugin.
 - [BotVow](https://github.com/Santiago1971/botvow): Local stdio MCP server (`uvx botvow`) with `create_vow` and `verify_vow` for Ed25519 co-signed, hash-chained receipts between agents. No blockchain, no account, no central server. Install: `uvx botvow`. Transport: stdio. License: MIT (code). Auth: none.
 - [Profundis](https://docs.profundis.io/mcp/overview/): Find subdomains and explore connections between websites using DNS records, IP addresses, certificates and tracking IDs. Hosted MCP server with OAuth or API key authentication. Requires a paid plan or purchased credits.
