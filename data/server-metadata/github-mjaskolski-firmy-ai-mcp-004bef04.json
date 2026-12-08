@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mjaskolski-firmy-ai-mcp-004bef04",
+  "source": {
+    "issue": 8609,
+    "projectUrl": "https://github.com/mjaskolski/firmy-ai-mcp"
+  },
+  "links": {
+    "endpoint": "https://firmy.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Remote Streamable HTTP endpoint. No install, no account, no API key. URL: `https://firmy.ai/mcp` Claude Code: `claude mcp add --transport http firmy https://firmy.ai/mcp` ```json {\"mcpServers\": {\"firmy\": {\"type\": \"http\", \"url\":..."
+    ]
+  }
+}
