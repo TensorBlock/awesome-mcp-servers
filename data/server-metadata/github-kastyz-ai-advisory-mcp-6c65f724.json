@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kastyz-ai-advisory-mcp-6c65f724",
+  "source": {
+    "issue": 8508,
+    "projectUrl": "https://github.com/KastyZ/ai-advisory-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Cline",
+    "VS Code",
+    "other stdio MCP clients"
+  ],
+  "license": "MIT"
+}
