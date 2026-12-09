@@ -2,6 +2,8 @@
 
 Servers providing data or services related to flights, trains, transportation APIs, or travel planning.
 
+- [eSIMCompare](https://esimcompare.co/api-docs): Live travel eSIM price comparison across 220+ countries and 50+ providers with `compare_travel_esims(country, days, gb)`, carrier roaming savings, and official plan links. Hosted Streamable HTTP at `https://esimcompare.co/api/mcp`; free public access, no authentication. [Server Card](https://esimcompare.co/.well-known/mcp/server-card.json). Official MCP Registry id `co.esimcompare/travel-esim-prices`.
+
 - [Drive.Ski](https://drive.ski): When to leave for 10 Colorado ski resorts and when to head home, with hourly drive-time curves and self-graded CDOT radar accuracy receipts. Hosted Streamable HTTP at `https://drive.ski/mcp`; free public access, no authentication. [Docs](https://drive.ski/agents.html). Official MCP Registry id `ski.drive/drive-ski`.
 - [Strong Tower Consulting Freight Intelligence](https://github.com/stjmelliott/strong-tower-freight-mcp): Zero-auth MCP server for ANSI X12 204/990/214/210/997/322 freight EDI validation, U.S. EIA regional diesel FSC math, 50-state USDOT FMCSA carrier census aggregates, LTL NMFC Docket 2025-1 density classification, carrier lane economics, and Freight AI governance scoring. Remote Streamable HTTP: `https://mcp.strongtoweronline.com/mcp`. Official MCP Registry: `com.strongtoweronline/freight-intelligence`.
 - [Carrier Ledger](https://github.com/equinoxaifinance-rgb/carrier-ledger-docs): Authority, insurance and notices for any USDOT or MC number, each with its FMCSA source. Lookups are free with no account. Remote: `https://carrierledger.steellantern.com/mcp`.
