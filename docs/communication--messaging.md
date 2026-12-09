@@ -2,6 +2,8 @@
 
 Servers for interacting with email, chat platforms, SMS, or notification services.
 
+- [ConnectChats](https://github.com/ConnectChats/ConnectChats): Open-source, self-hostable MCP server that connects WhatsApp, Telegram, Signal, Slack, Discord, Instagram, Messenger, X, Bluesky, Google Messages, LinkedIn, and LINE to Claude, ChatGPT, Gemini, and Cursor, with end-to-end encryption (`X25519` + `AES-256-GCM`) and human-approved reply drafts. Hosted Streamable HTTP at `https://api.connectchats.com/mcp` with OAuth 2.1, or self-host in one click with Docker / Render / Heroku / DigitalOcean. Official MCP Registry id `com.connectchats/connectchats`. [Website](https://connectchats.com). MIT (core) / AGPL-3.0 (selfhost).
+
 - [tempmo](https://tempmo.com/): Free disposable temporary email service with a no-key REST API and remote MCP server (`https://tempmo.com/mcp`) for AI agents and automated testing to create temporary inboxes, wait for incoming mail, and read extracted verification codes and links. [Docs](https://tempmo.com/developers/).
 
 - [Blue-Reacher/bluereacher-mcp](https://github.com/Blue-Reacher/bluereacher-mcp): Official Blue Reacher MCP server. Send iMessages from a dedicated business line, check delivery status, read conversations and check whether a number can receive iMessage. On npm as `bluereacher-mcp`.
