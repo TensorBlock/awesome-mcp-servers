@@ -2,6 +2,8 @@
 
 Servers providing web search capabilities or interfacing with specialized search APIs/platforms.
 
+- [SpaceJobs.Now](https://spacejobs.now/api/mcp): Search live aerospace, spaceflight, and defense job openings across 800+ space employers (SpaceX, Blue Origin, Rocket Lab, NASA, Lockheed Martin, Northrop Grumman), estimate compensation by role and US security clearance level, check employer visa sponsorship records, and query live market statistics. Hosted Streamable HTTP at `https://spacejobs.now/api/mcp`; read-only, no auth. Tools: `search_space_jobs`, `estimate_aerospace_salary`, `check_employer_visa_record`, `get_space_job_market_stats`. Docs: https://spacejobs.now/llms-full.txt. Official MCP Registry id `now.spacejobs/spacejobs-now`.
+
 - [SovSales Radar](https://sovereignsalesswarm.de/verbinden/): Read German public tenders and available evidence for your SovSales Radar profile. Endpoint: `https://api.sovereignsalesswarm.de/mcp`. Transport: streamable-http. Auth: OAuth 2.1 (PKCE + DCR). Official MCP Registry: `de.sovereignsalesswarm/sovsales-radar`. 30-day free trial without credit card. [Docs](https://sovereignsalesswarm.de/connector-hilfe).
 
 - [getmcpindex-mcp](https://github.com/tekvisions/getmcpindex-mcp): Read-only MCP server that searches getmcpindex.com's catalog of 36,000+ active servers from the official MCP registry, shows transport, auth and package details, and returns ready-to-paste install commands for Claude Code, Cursor, Codex, ChatGPT, Claude Desktop and Gemini CLI. Transport: stdio (Streamable HTTP build available). Auth: none. License: MIT. Install: `npx -y getmcpindex-mcp`.
