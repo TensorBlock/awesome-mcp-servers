@@ -12,9 +12,7 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "api-key",
-    "notes": [
-      "Remote Streamable HTTP endpoint. No install, no account, no API key. URL: `https://firmy.ai/mcp` Claude Code: `claude mcp add --transport http firmy https://firmy.ai/mcp` ```json {\"mcpServers\": {\"firmy\": {\"type\": \"http\", \"url\":..."
-    ]
+    "type": "none",
+    "notes": []
   }
 }
