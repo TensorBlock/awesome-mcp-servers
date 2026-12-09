@@ -2,6 +2,7 @@
 
 Servers providing access to the host operating system's command line/shell, executing OS commands, or managing system information.
 
+- [localhost-server/brocode-linux](https://github.com/localhost-server/brocode-linux/tree/main/agent-plugin): Pure-Python stdio MCP server (13 tools) connecting AI coding agents (Antigravity `agy`, Claude Code) on PC directly to Android devices running Ubuntu 24.04.5 LTS — with USB/Wireless ADB auto-discovery, persistent disconnect-safe PTY tabs (`BTab`/`Tab` reconnect), `bro-boost` build offload & `linux/amd64` cross-compilation, file push/pull, and Vulkan 1.3 GPU / sensor / Camera2 control.
 - [us-all/android-mcp-server](https://github.com/us-all/android-mcp-server) - Android MCP server with 76 ADB-based tools across device management, apps, UI automation, logcat, emulator, files, system, and debug. 7 workflow Prompts (crash investigation, ANR, battery drain).
 - [anurag-dhamala/os-info-mcp-server](https://github.com/anurag-dhamala/os-info-mcp-server): Provides real-time operating system information through an MCP server interface.
 - [magicuidesign/cli](https://github.com/magicuidesign/cli): Facilitates the installation and configuration of Magic UI components through a command-line interface.
@@ -22,6 +23,7 @@ Servers providing access to the host operating system's command line/shell, exec
 - [AB498/computer-control-mcp](https://github.com/AB498/computer-control-mcp): Enables comprehensive computer control through mouse, keyboard, and OCR functionalities using PyAutoGUI and RapidOCR, with zero external dependencies.
 - [Ntarasiuk/glass](https://github.com/Ntarasiuk/glass): Remote desktop with an MCP server (`glass mcp`) that gives agents the screens, pointer, keyboard and (on macOS) Accessibility tree of your Mac, Linux and Windows machines over Tailscale, with live human watching, pause and approvals.
 - [mediar-ai/mcp-server-macos-use](https://github.com/mediar-ai/mcp-server-macos-use): Swift-based server enabling macOS application control via accessibility APIs, compatible with MCP clients like Claude Desktop.
+- [vortex-303/capturist-mcp](https://github.com/vortex-303/capturist-mcp): macOS screenshot, snippet and clipboard library for AI agents: search screenshots by the text inside them (on-device OCR), read a capture's text or image, and recent clipboard, from the local Capturist app. Read-only stdio server, Swift, MIT.
 - [gamunu/mcp-unix-shell](https://github.com/gamunu/mcp-unix-shell): A Go-based server for executing shell commands via MCP, featuring command execution history and configurable security settings.
 - [shkna1368/mcp-cline](https://github.com/shkna1368/mcp-cline): Facilitates the setup and configuration of an MCP server using SQLite for database management and integration with Visual Studio Code.
 - [Machine-To-Machine/m2m-mcp-server-ssh-server](https://github.com/Machine-To-Machine/m2m-mcp-server-ssh-server): A secure SSH server enabling remote access and interaction with multiple MCP tools through a unified interface.
