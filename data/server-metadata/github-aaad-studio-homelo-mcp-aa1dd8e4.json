@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aaad-studio-homelo-mcp-aa1dd8e4",
+  "source": {
+    "projectUrl": "https://github.com/aaad-studio/homelo-mcp"
+  },
+  "links": {
+    "repo": "https://github.com/aaad-studio/homelo-mcp",
+    "docs": "https://homelo.app/en/ai-agents",
+    "homepage": "https://homelo.app/en/ai-agents",
+    "endpoint": "https://homelo.app/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1; unauthenticated requests get 401 plus protected-resource metadata; free sign-up"
+    ]
+  },
+  "license": "MIT"
+}
