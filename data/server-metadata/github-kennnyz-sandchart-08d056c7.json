@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "sandchart-mcp-<target>"
+      "sandchart-mcp"
     ],
     "env": [],
     "confidence": "medium"
