@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pushkarsingh32-scrapingrabbit-mcp-1bf4e64b",
+  "source": {
+    "issue": 7244,
+    "projectUrl": "https://github.com/pushkarsingh32/scrapingrabbit-mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SCRAPINGRABBIT_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "any MCP client that runs a stdio command"
+  ],
+  "license": "MIT"
+}

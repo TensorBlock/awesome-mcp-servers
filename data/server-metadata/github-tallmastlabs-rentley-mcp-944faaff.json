@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tallmastlabs-rentley-mcp-944faaff",
+  "source": {
+    "issue": 8478,
+    "projectUrl": "https://github.com/tallmastlabs/rentley-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com?tools=rentley/pdf-tables,rentley/image-ocr,rentley/jobs-feed,rentley/site-health,rentley/screenshot,rentley/company-enricher"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:tallmastlabs/rentley-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
