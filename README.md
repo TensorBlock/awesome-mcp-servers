@@ -208,6 +208,7 @@ npm run build
 
 ## Browse by Category
 
+- **[OLEG x402 Verification & Security Audit MCP Server](https://x402.fored.id)** — Remote MCP (`https://x402.fored.id/mcp`) & HTTP 402 pay-per-call Base USDC server offering 226 deterministic DevOps, security, DeFi, and compliance auditors (447 MCP tools including free preview samples, zero API keys required).
 The README is now a lightweight entry point. Browse the full directory in the category pages below, or use `data/catalog.json` and the registry MCP server for agent-native search.
 
 | Category | Listed entries | Full list |
