@@ -2,6 +2,7 @@
 
 Servers providing data or services related to flights, trains, transportation APIs, or travel planning.
 
+- [FarOut](https://farout.now/mcp-server): Source-cited catalogue of 655+ intense experiences and multi-day expeditions (Everest Base Camp, Kilimanjaro, Inca Trail, Patagonia, Antarctica, Svalbard, Mont Blanc) with 7 read-only MCP tools to search departures, compare verified operators, estimate itemized 2027 budgets, and check 2027 permit windows. Remote keyless Streamable HTTP at `https://farout.now/api/mcp`. [Website](https://farout.now) · [Docs](https://farout.now/mcp-server) · [Official Registry](https://registry.modelcontextprotocol.io/v0/servers?search=farout)
 - [eSIMCompare](https://esimcompare.co/api-docs): Live travel eSIM price comparison across 220+ countries and 50+ providers with `compare_travel_esims(country, days, gb)`, carrier roaming savings, and official plan links. Hosted Streamable HTTP at `https://esimcompare.co/api/mcp`; free public access, no authentication. [Server Card](https://esimcompare.co/.well-known/mcp/server-card.json). Official MCP Registry id `co.esimcompare/travel-esim-prices`.
 
 - [Drive.Ski](https://drive.ski): When to leave for 10 Colorado ski resorts and when to head home, with hourly drive-time curves and self-graded CDOT radar accuracy receipts. Hosted Streamable HTTP at `https://drive.ski/mcp`; free public access, no authentication. [Docs](https://drive.ski/agents.html). Official MCP Registry id `ski.drive/drive-ski`.
