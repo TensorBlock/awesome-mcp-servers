@@ -5,9 +5,6 @@
     "issue": 8702,
     "projectUrl": "https://github.com/verilineapi/veriline-mcp"
   },
-  "links": {
-    "endpoint": "https://www.npmjs.com/package/@verilineapi/mcp"
-  },
   "install": {
     "commands": [
       "npx -y @verilineapi/mcp"
