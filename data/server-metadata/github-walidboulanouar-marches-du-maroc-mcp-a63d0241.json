@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-walidboulanouar-marches-du-maroc-mcp-a63d0241",
+  "source": {
+    "issue": 8590,
+    "projectUrl": "https://github.com/walidboulanouar/marches-du-maroc-mcp"
+  },
+  "links": {
+    "endpoint": "https://marchesdumaroc.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Codex CLI",
+    "Gemini CLI",
+    "Windsurf",
+    "Cline",
+    "Zed",
+    "Continue",
+    "Goose",
+    "LM Studio"
+  ],
+  "license": "MIT (packaging repository); the server is a hosted service"
+}
