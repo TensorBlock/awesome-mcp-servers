@@ -2,6 +2,7 @@
 
 Servers controlling hardware devices, interacting with embedded systems, serial communication, 3D printers, or smart home systems.
 
+- [BuyMacbook.co](https://buymacbook.co): Live MacBook Air (M5/M4/M3/M2/M1) and MacBook Pro (14/16-inch M6/M5/M4/M3) price lookup, 30-second buyer matcher, and holiday delivery cutoffs across 13+ countries in local currency. Remote Streamable HTTP endpoint: `https://buymacbook.co/api/mcp`. No auth. Official MCP Registry: `co.buymacbook/price-lookup`. Full live reference: `https://buymacbook.co/llms-full.txt`.
 - [MatterCatalog](https://github.com/mattercatalog/mcp): Checks whether a smart home device is Matter certified (MatterCatalog's read of the CSA Distributed Compliance Ledger), lists Matter devices by category, platform and network, names the stores a product page links, compares two products and gives dated certification figures. Five read-only tools; answers carry no prices. Remote Streamable HTTP endpoint: `https://mattercatalog.com/api/mcp?src=mcp-tensorblock`. No auth. Official MCP Registry: `com.mattercatalog/catalog`. Hosted, closed source; docs repo CC BY 4.0.
 - [emirmrkaljevic/iotaudit](https://github.com/emirmrkaljevic/iotaudit): Local, consent-first audit of your own smart home devices from a passive capture, with per-device reports, diffs between runs, and an MCP server. No telemetry.
 - [veonua/smartthings-mcp](https://github.com/veonua/smartthings-mcp): Lightweight Samsung SmartThings MCP server for room mapping, device listing, status checks, and device command execution.
