@@ -9,7 +9,8 @@
     "endpoint": "https://api.capgo.app/mcp"
   },
   "transport": [
-    "stdio"
+    "stdio",
+    "streamable-http"
   ],
   "auth": {
     "type": "oauth",
