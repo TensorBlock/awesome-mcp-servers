@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bwl1289-founder-deal-skills-e5236ebf",
+  "source": {
+    "issue": 8611,
+    "projectUrl": "https://github.com/BwL1289/founder-deal-skills"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
