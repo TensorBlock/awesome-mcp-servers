@@ -140,3 +140,28 @@ jobs:
         run: |
           echo "RAILWAY_TOKEN secret is required to deploy the registry API."
           exit 1
+
+  provision-pilot-accounts:
+    name: Provision indexed contributors (limited pilot)
+    needs: deploy
+    if: github.ref == 'refs/heads/main' && vars.MCP_ACCOUNT_PILOT_PRS != '' && vars.MCP_ACCOUNT_PROVISIONING_URL != ''
+    runs-on: ubuntu-latest
+    environment: mcp-account-pilot
+    permissions:
+      contents: read
+      pull-requests: read
+      issues: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Test provisioning checks
+        run: node --test .github/scripts/provision-indexed-contributor.test.mjs
+      - name: Provision pilot accounts after deployment
+        run: node .github/scripts/provision-indexed-contributor.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MCP_ACCOUNT_PILOT_PRS: ${{ vars.MCP_ACCOUNT_PILOT_PRS }}
+          MCP_ACCOUNT_PROVISIONING_URL: ${{ vars.MCP_ACCOUNT_PROVISIONING_URL }}
+          MCP_ACCOUNT_PROVISIONING_SECRET: ${{ secrets.MCP_ACCOUNT_PROVISIONING_SECRET }}
