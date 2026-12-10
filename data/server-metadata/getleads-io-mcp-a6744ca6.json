@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "getleads-io-mcp-a6744ca6",
+  "source": {
+    "issue": 8904,
+    "projectUrl": "https://www.getleads.io/mcp/"
+  },
+  "links": {
+    "endpoint": "https://app.getleads.io/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "and other MCP clients"
+  ],
+  "license": "Proprietary"
+}
