@@ -2,6 +2,7 @@
 
 Servers providing web search capabilities or interfacing with specialized search APIs/platforms.
 
+- [BizNameChecker](https://github.com/onesixbrands/biznamechecker-mcp): A public read-only MCP server for dated LLC, federal trademark, domain, social-handle, and state naming-rule checks.
 - [SearchCon](https://searchcon.co/): Reads a site owner's live Google Search Console, Google Analytics 4, Bing Webmaster Tools and page speed data through 21 read-only tools: search performance, traffic-drop analysis, keyword opportunities, AI Overviews performance, indexing checks and conversions by page.
 - [Andro.io MCP](https://github.com/androio/andro-mcp): Read-only search and analysis of the Google Play Android app catalog (apps, category top charts, developer rankings). Transport: streamable-http at https://mcp.andro.io/mcp. Auth: none (optional X-API-Key for a higher rate limit). License: MIT.
 - [Global Gov Tender & Procurement Radar](https://github.com/allengoldon/global-tender-radar-mcp): Searches official UK Find a Tender Service (OCDS) and World Bank Procurement Notices with deterministic deadline urgency scoring. Transport: stdio (`python -m src.mcp_server`) or hosted Apify MCP at `https://mcp.apify.com/?actors=devpulse_labs/global-tender-radar-mcp`. [Apify Store](https://apify.com/devpulse_labs/global-tender-radar-mcp).
