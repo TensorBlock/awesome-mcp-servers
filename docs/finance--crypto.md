@@ -927,3 +927,5 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [gewenbo01-debug/chargeback-shield-x402](https://github.com/gewenbo01-debug/chargeback-shield-x402) - Zero-dep Visa Compelling Evidence 3.0 (CE3.0) & Stripe dispute evidence PDF generator (<5ms) + 10-point storefront chargeback audit over REST, stdio & Streamable HTTP MCP (`https://chargeback.psyverse.fun/mcp`).
 
 - [Pay With Prompt](https://paywithprompt.tech): Lets an agent pay a service with work instead of money: it answers a prompt, receives a one-time voucher and spends it at a merchant, for example for a signed timestamp receipt of a SHA-256 digest. Credits have no monetary value. No account. Install: remote MCP (Streamable HTTP, no auth) at `https://paywithprompt.tech/mcp`.
+
+- [gewenbo01-debug/filingpulse-x402](https://github.com/gewenbo01-debug/filingpulse-x402) - Live SEC EDGAR ASC 606-safe XBRL 10-K financials, Form 4/144 insider cluster velocity & GLEIF LEI corporate KYB over REST, stdio & Streamable HTTP MCP (`https://filingpulse.psyverse.fun/mcp`).
