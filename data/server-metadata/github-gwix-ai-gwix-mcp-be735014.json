@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gwix-ai-gwix-mcp-be735014",
+  "source": {
+    "issue": 8969,
+    "projectUrl": "https://github.com/GWIX-ai/gwix-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.gwix.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "Kiro"
+  ],
+  "license": "Proprietary (hosted service); config repo public"
+}
