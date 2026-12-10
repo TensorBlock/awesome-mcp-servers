@@ -109,6 +109,8 @@ https://mcp-index.tensorblock.co
 
 Useful endpoints:
 
+For programmatic search, profiles and install configs, [create a free Registry API Key](https://www.tensorblock.co/mcp/api-keys) with GitHub sign-in and send `Authorization: Bearer <your-key>`. These data endpoints require a key once mandatory authentication is enabled. Website browsing, badges and GitHub contributions remain public and free. See the [API guide](docs/index-api.md) for examples.
+
 - `GET /` - discover available endpoints and current catalog size.
 - `GET /v1/categories` - list categories with entry counts and source docs.
 - `GET /v1/servers?query=postgres&limit=5` - search servers by name, description, category, or URL.
