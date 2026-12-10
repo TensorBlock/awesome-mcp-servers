@@ -548,3 +548,5 @@ Servers providing web search capabilities or interfacing with specialized search
 - [GetLeads](https://www.getleads.io/mcp/): Search and export B2B contacts and companies, count matches, find decision makers, enrich records, and return CSV or JSON.
 
 - [G Maps Crawl MCP](https://gmapscrawl.com/google-maps-scraper-mcp): Search public Google Maps business listings by keyword and location for local market research. The hosted service can return up to 20 businesses per search request.
+
+- [Shapers MCP (si.shapers/shapers)](https://github.com/Luca-Blight/shapers-mcp): Find engineers and scientists through attributable public work across GitHub, Hugging Face models, patents, research papers, NASA NTRS/TechPort, IETF Datatracker, NIST, NRC, SEC mining filings, and SBIR. 3 read-only tools: `find_candidates`, `find_similar_projects`, `get_profile`. Hosted Streamable HTTP at `https://mcp.shapers.si/mcp`; auth: OAuth 2.1 (PKCE + DCR), `X-API-Key` / Bearer key, or permissionless pay-per-call via x402 USDC on Base. Official MCP Registry: `si.shapers/shapers`. [Homepage](https://shapers.si) · [MCP Docs](https://shapers.si/docs/mcp).
