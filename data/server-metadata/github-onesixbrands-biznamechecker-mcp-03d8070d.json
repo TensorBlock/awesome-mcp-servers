@@ -19,5 +19,18 @@
     "Codex",
     "Grok Bot"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @onesixbrands in #9000 under the community profile-claim process."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@onesixbrands"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
