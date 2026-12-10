@@ -1,28 +1,17 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
+  <img src="assets/readme/masthead-light.svg" alt="TensorBlock MCP Index" width="850">
+</picture>
+
 # Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
-[![Website](https://img.shields.io/badge/Website-tensorblock.co-blue?logo=google-chrome&logoColor=white)](https://tensorblock.co)
-[![Twitter](https://img.shields.io/twitter/follow/tensorblock_aoi?style=social)](https://twitter.com/tensorblock_aoi)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Us-5865F2?logo=discord&logoColor=white)](https://discord.gg/yefvtqDd2w)
-[![🤗 Hugging Face](https://img.shields.io/badge/HuggingFace-TensorBlock-yellow?logo=huggingface&logoColor=white)](https://huggingface.co/tensorblock)
-[![Telegram](https://img.shields.io/badge/Telegram-Group-blue?logo=telegram)](https://t.me/TensorBlock)
+TensorBlock MCP Index is a community-curated directory of Model Context Protocol (MCP) servers with project profiles, install-config previews, and a public API.
 
-<div style="text-align: left; margin: 20px 0;">
-    <a href="https://discord.com/invite/Ej5NmeHFf2" style="display: inline-block; padding: 10px 20px; background-color: #5865F2; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
-        Join the TensorBlock Discord
-    </a>
-</div>
-<div style="text-align: left; margin: 20px 0;">
-    <a href="https://github.com/TensorBlock/forge" style="display: inline-block; padding: 10px 20px; background-color: #24292e; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
-        Explore Forge, our open-source middleware for AI model provider management
-    </a>
-</div>
-TensorBlock MCP Index turns this community-curated MCP server directory into a hosted, searchable registry for agents and applications. Contributors add servers in markdown; TensorBlock normalizes the entries, generates structured profiles and install-config previews, and serves the index through a free public API.
+**[Browse MCP servers](https://www.tensorblock.co/mcp)** · **[Add your server](#add-or-improve-an-entry)** · **[API](#hosted-mcp-index-api)** · [Browse by category](#browse-by-category)
 
-**MCP Index website:** [https://www.tensorblock.co/mcp](https://www.tensorblock.co/mcp)
+[![LagrangeCloud: Run your MCP-powered agent](assets/readme/lagrange.svg)](https://lgr.tensorblock.co/)
 
-**Hosted API:** [https://mcp-index.tensorblock.co](https://mcp-index.tensorblock.co)
-
-**Community cleanup queue:** [Help verify and improve indexed MCP servers](docs/community-cleanup-queue.md)
+Built by TensorBlock; runs our review and badge agents. [Try with $5 credit (MCP50)](https://lgr.tensorblock.co/console/?coupon=MCP50) · [Setup guide](https://github.com/TensorBlock/lagrange-plugins)
 
 ## MCP Maintainer Quick Start
 
@@ -31,8 +20,10 @@ If you maintain an MCP server, the index can give your project a public profile,
 1. Add your server in the best `docs/*.md` category, or use the [Add MCP server issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=add-mcp-server.yml).
 2. Include install, transport, auth, supported clients, docs, license, endpoint, and tool details when you have them.
 3. After merge, the follow-up comment gives you the public profile URL, API profile URL, install-config links, and badge markdown.
-4. Add the TensorBlock MCP Index badge to your project README so users can jump back to the indexed profile.
+4. For newly accepted GitHub projects, our agent proposes a README badge PR in the project's source repository. You decide whether to merge it. You can also add the badge manually; it links users to your indexed profile. No signup or profile claim is required.
 5. Claim your profile or send metadata fixes through the [claim profile](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=claim-profile.yml) and [metadata improvement](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=improve-metadata.yml) forms. Valid profile claims and structured metadata updates generate draft metadata PRs; once reviewed, merged, and deployed, the public profile shows maintainer claim status plus install, auth, docs, license, tool, and verification metadata when available. Claim status is separate from TensorBlock verification.
+
+**Community:** [Discord](https://discord.gg/yefvtqDd2w) · [X / Twitter](https://twitter.com/tensorblock_aoi) · [Hugging Face](https://huggingface.co/tensorblock) · [Telegram](https://t.me/TensorBlock)
 
 ## Coverage
 

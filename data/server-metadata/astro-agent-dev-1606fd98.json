@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "astro-agent-dev-1606fd98",
+  "source": {
+    "issue": 3039,
+    "projectUrl": "https://astro-agent.dev"
+  },
+  "category": "Science & Research",
+  "links": {
+    "docs": "https://astro-agent.dev/docs",
+    "endpoint": "https://astro-agent.dev/mcp",
+    "homepage": "https://astro-agent.dev"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Send the key in the X-Credits-Token header. initialize, tools/list and a first trial call work without a key; a free key is available at https://astro-agent.dev/pricing."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "tools": {
+    "count": 20,
+    "source": "self_reported"
+  },
+  "license": "Hosted proprietary service; the docs repository is public."
+}
