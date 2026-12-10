@@ -2,11 +2,12 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-onesixbrands-biznamechecker-mcp-03d8070d",
   "source": {
-    "issue": 8961,
+    "issue": 9001,
     "projectUrl": "https://github.com/onesixbrands/biznamechecker-mcp"
   },
   "links": {
-    "endpoint": "https://biznamechecker.com/mcp"
+    "endpoint": "https://biznamechecker.com/mcp",
+    "docs": "https://biznamechecker.com/mcp-server"
   },
   "transport": [
     "streamable-http"
@@ -19,5 +20,30 @@
     "Codex",
     "Grok Bot"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "install": {
+    "commands": [
+      "npx -y mcp-remote https://biznamechecker.com/mcp --transport http-only"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "tools": {
+    "names": [
+      "check_business_name",
+      "check_llc_name",
+      "check_trademark_conflicts",
+      "check_domain_availability",
+      "check_social_handles",
+      "get_state_naming_rules",
+      "get_trademark"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #9001. Source: Public connection guide: https://github.com/onesixbrands/biznamechecker-mcp#readme Documentation: https://biznamechecker.com/mcp-server Live MCP tools/list returned the seven tools above. A get_state_naming_rules..."
+    ]
+  }
 }
