@@ -12,6 +12,7 @@ jobs:
     name: Create contributor account
     if: github.repository == 'TensorBlock/awesome-mcp-servers' && vars.MCP_ACCOUNTS_ENABLED == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     environment: mcp-accounts
     steps:
       - name: Check out trusted base code
@@ -23,7 +24,7 @@ jobs:
         with:
           node-version: "20"
       - name: Test contributor account handling
-        run: node --test .github/scripts/provision-contributor.test.mjs
+        run: node --test .github/scripts/provision-contributor.test.mjs .github/scripts/stop-failed-contributor-account.test.mjs
       - name: Create or reuse the contributor account
         run: node .github/scripts/provision-contributor.mjs
         env:
