@@ -1,0 +1,33 @@
+name: MCP Contributor Account
+
+on:
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  contents: read
+
+jobs:
+  account:
+    name: Create contributor account
+    if: github.repository == 'TensorBlock/awesome-mcp-servers' && vars.MCP_ACCOUNTS_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: mcp-accounts
+    steps:
+      - name: Check out trusted base code
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Test contributor account handling
+        run: node --test .github/scripts/provision-contributor.test.mjs .github/scripts/stop-failed-contributor-account.test.mjs
+      - name: Create or reuse the contributor account
+        run: node .github/scripts/provision-contributor.mjs
+        env:
+          MCP_ACCOUNTS_ENABLED: ${{ vars.MCP_ACCOUNTS_ENABLED }}
+          MCP_ACCOUNT_PROVISIONING_URL: ${{ vars.MCP_ACCOUNT_PROVISIONING_URL }}
+          MCP_ACCOUNT_PROVISIONING_SECRET: ${{ secrets.MCP_ACCOUNT_PROVISIONING_SECRET }}
