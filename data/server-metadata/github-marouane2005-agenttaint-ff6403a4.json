@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-marouane2005-agenttaint-ff6403a4",
+  "source": {
+    "issue": 8892,
+    "projectUrl": "https://github.com/Marouane2005/AgentTaint"
+  },
+  "install": {
+    "commands": [
+      "uvx agenttaint demo          # try it, no client or API key needed",
+      "uvx agenttaint init ~/agenttaint --preset balanced \\"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Claude Code"
+  ],
+  "license": "Apache-2.0"
+}
