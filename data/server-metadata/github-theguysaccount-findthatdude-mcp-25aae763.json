@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-theguysaccount-findthatdude-mcp-25aae763",
+  "source": {
+    "issue": 8855,
+    "projectUrl": "https://github.com/theguysaccount/findthatdude-mcp"
+  },
+  "links": {
+    "endpoint": "https://findthatdude.org/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:theguysaccount/findthatdude-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "ChatGPT"
+  ],
+  "license": "MIT"
+}
