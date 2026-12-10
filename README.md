@@ -1,45 +1,20 @@
 # Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
-[![Website](https://img.shields.io/badge/Website-tensorblock.co-blue?logo=google-chrome&logoColor=white)](https://tensorblock.co)
+TensorBlock MCP Index is a community-curated directory of Model Context Protocol (MCP) servers with project profiles, install-config previews, and a public API.
+
+**[Browse MCP servers](https://www.tensorblock.co/mcp)** · **[Add your server](#add-or-improve-an-entry)** · **[API](#hosted-mcp-index-api)** · [Browse by category](#browse-by-category)
+
+[![Website](https://img.shields.io/badge/Website-MCP_Index-blue?logo=google-chrome&logoColor=white)](https://www.tensorblock.co/mcp)
 [![Twitter](https://img.shields.io/twitter/follow/tensorblock_aoi?style=social)](https://twitter.com/tensorblock_aoi)
 [![Discord](https://img.shields.io/badge/Discord-Join%20Us-5865F2?logo=discord&logoColor=white)](https://discord.gg/yefvtqDd2w)
 [![🤗 Hugging Face](https://img.shields.io/badge/HuggingFace-TensorBlock-yellow?logo=huggingface&logoColor=white)](https://huggingface.co/tensorblock)
 [![Telegram](https://img.shields.io/badge/Telegram-Group-blue?logo=telegram)](https://t.me/TensorBlock)
 
-## ☁️ LagrangeCloud — Run your MCP-powered agent in the cloud
-
-[![LagrangeCloud: Deploy your agent](https://img.shields.io/badge/LagrangeCloud-Deploy_your_agent-FF6B35?style=for-the-badge)](https://lgr.tensorblock.co/)
-[![MCP50: $5 signup credit](https://img.shields.io/badge/MCP50-%245_signup_credit-2EA043?style=for-the-badge)](https://lgr.tensorblock.co/console/?coupon=MCP50)
-
-**[LagrangeCloud](https://lgr.tensorblock.co/) · Built by TensorBlock**
-
-Found the MCP tools for your agent? Deploy the agent you built
-in Codex or Claude Code and make it available beyond your terminal.
-
-- Bring your agent instructions, skills, scripts, and supported MCP connections.
-- Call your agent through an API, embed it on your site, or run it on a schedule.
-- Inspect execution traces to see what happened in each run.
-
-> [!TIP]
-> **$5 in credit for this community.** Sign up with code **MCP50** to try LagrangeCloud.
-
-**[Sign up & get $5 credit →](https://lgr.tensorblock.co/console/?coupon=MCP50)**
-· [Plugin & setup guide](https://github.com/TensorBlock/lagrange-plugins)
-
----
-
-<div style="text-align: left; margin: 20px 0;">
-    <a href="https://discord.com/invite/Ej5NmeHFf2" style="display: inline-block; padding: 10px 20px; background-color: #5865F2; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
-        Join the TensorBlock Discord
-    </a>
-</div>
-TensorBlock MCP Index turns this community-curated MCP server directory into a hosted, searchable registry for agents and applications. Contributors add servers in markdown; TensorBlock normalizes the entries, generates structured profiles and install-config previews, and serves the index through a free public API.
-
-**MCP Index website:** [https://www.tensorblock.co/mcp](https://www.tensorblock.co/mcp)
-
-**Hosted API:** [https://mcp-index.tensorblock.co](https://mcp-index.tensorblock.co)
-
-**Community cleanup queue:** [Help verify and improve indexed MCP servers](docs/community-cleanup-queue.md)
+> **Run your MCP-powered agent on [LagrangeCloud](https://lgr.tensorblock.co/), built by TensorBlock.**
+>
+> Our PR review and badge agents run on Lagrange. Deploy your own agent and run it through an API or on a schedule.
+>
+> [Deploy an agent](https://lgr.tensorblock.co/) · [Get $5 credit with MCP50](https://lgr.tensorblock.co/console/?coupon=MCP50) · [Plugin & setup guide](https://github.com/TensorBlock/lagrange-plugins)
 
 ## MCP Maintainer Quick Start
 
@@ -48,7 +23,7 @@ If you maintain an MCP server, the index can give your project a public profile,
 1. Add your server in the best `docs/*.md` category, or use the [Add MCP server issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=add-mcp-server.yml).
 2. Include install, transport, auth, supported clients, docs, license, endpoint, and tool details when you have them.
 3. After merge, the follow-up comment gives you the public profile URL, API profile URL, install-config links, and badge markdown.
-4. Add the TensorBlock MCP Index badge to your project README so users can jump back to the indexed profile.
+4. For newly accepted GitHub projects, our agent proposes a README badge PR in the project's source repository. You decide whether to merge it. You can also add the badge manually; it links users to your indexed profile. No signup or profile claim is required.
 5. Claim your profile or send metadata fixes through the [claim profile](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=claim-profile.yml) and [metadata improvement](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=improve-metadata.yml) forms. Valid profile claims and structured metadata updates generate draft metadata PRs; once reviewed, merged, and deployed, the public profile shows maintainer claim status plus install, auth, docs, license, tool, and verification metadata when available. Claim status is separate from TensorBlock verification.
 
 ## Coverage
