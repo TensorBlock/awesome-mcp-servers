@@ -2,6 +2,8 @@
 
 Servers for interacting with email, chat platforms, SMS, or notification services.
 
+- [postscanmail-mcp](https://github.com/thoughtpunch/postscanmail-mcp): Unofficial CLI (`psm`), local OCR archive (pdftotext -> Apple Vision on macOS -> Tesseract on Linux), SQLite FTS5 search index (whole-item + page-level RAG), 5-backend storage sync (`local`, sentinel-verified `mnt://` NAS, `ftp`/`ftps`, `webdav`/`webdavs`, `s3`), Draft 2020-12 JSContact 2.0 / USPS Pub 28 BYOM address extraction, and 27-tool stdio MCP server for [PostScan Mail](https://www.postscanmail.com) — a virtual postal mailbox service that receives physical paper letters at a real street address and scans them to PDF on demand — with page-image vision fallback (`view_mail_page`/`view_mail_cover`) and destructive shred/discard guardrails. Official MCP Registry id `io.github.thoughtpunch/postscanmail-mcp`. Install via `uvx postscanmail-mcp`, Homebrew (`brew install thoughtpunch/tap/postscanmail`), or multi-arch Docker (`ghcr.io/thoughtpunch/postscanmail-mcp`). MIT.
+
 - [tempmo](https://tempmo.com/): Free disposable temporary email service with a no-key REST API and remote MCP server (`https://tempmo.com/mcp`) for AI agents and automated testing to create temporary inboxes, wait for incoming mail, and read extracted verification codes and links. [Docs](https://tempmo.com/developers/).
 
 - [Blue-Reacher/bluereacher-mcp](https://github.com/Blue-Reacher/bluereacher-mcp): Official Blue Reacher MCP server. Send iMessages from a dedicated business line, check delivery status, read conversations and check whether a number can receive iMessage. On npm as `bluereacher-mcp`.
