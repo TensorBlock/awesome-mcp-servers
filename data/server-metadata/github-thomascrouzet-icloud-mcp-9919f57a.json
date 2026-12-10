@@ -1,0 +1,131 @@
+{
+  "$schema": "https://tensorblock.co/schemas/mcp-server-metadata.json",
+  "id": "github-thomascrouzet-icloud-mcp-9919f57a",
+  "source": {
+    "projectUrl": "https://github.com/ThomasCrouzet/icloud-mcp"
+  },
+  "links": {
+    "repo": "https://github.com/ThomasCrouzet/icloud-mcp",
+    "docs": "https://thomascrouzet.github.io/icloud-mcp/setup/",
+    "homepage": "https://thomascrouzet.github.io/icloud-mcp/"
+  },
+  "install": {
+    "commands": [
+      "brew install --cask thomascrouzet/tap/icloud-mcp",
+      "icloud-mcp"
+    ],
+    "env": [
+      "ICLOUD_EMAIL",
+      "ICLOUD_PASSWORD"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Apple app-specific password for an Apple Account with two-factor authentication, never the main account password.",
+      "ICLOUD_PASSWORD takes a file:// path to a 0600 file. Alternatively, replace it with ICLOUD_MCP_CREDENTIAL_SOURCE=keychain (macOS) or secret-service (Linux); the two settings never combine.",
+      "Run `icloud-mcp setup` once to store the password and write the client config. Linux and macOS release archives are signed; Homebrew is macOS only."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Zed",
+    "Hermes Agent"
+  ],
+  "tools": {
+    "count": 67,
+    "names": [
+      "icloud_capabilities",
+      "list_calendars",
+      "search_events",
+      "get_event",
+      "get_calendar_changes",
+      "find_free_slots",
+      "validate_event",
+      "calendar_capabilities",
+      "create_event",
+      "update_event",
+      "delete_event",
+      "create_calendar",
+      "update_calendar",
+      "delete_calendar",
+      "list_address_books",
+      "search_contacts",
+      "get_contact",
+      "get_contact_changes",
+      "list_contact_groups",
+      "get_contact_group",
+      "create_contact",
+      "update_contact",
+      "create_contact_group",
+      "update_contact_group",
+      "delete_contact",
+      "delete_contact_group",
+      "list_mailboxes",
+      "search_messages",
+      "get_message",
+      "get_thread",
+      "get_mail_quota",
+      "set_message_flags",
+      "move_message",
+      "trash_message",
+      "send_message",
+      "reply_message",
+      "get_attachment",
+      "stage_attachment",
+      "create_draft",
+      "create_mailbox",
+      "rename_mailbox",
+      "delete_mailbox",
+      "list_reminder_lists",
+      "search_reminders",
+      "get_reminder",
+      "create_reminder",
+      "update_reminder",
+      "delete_reminder",
+      "create_reminder_list",
+      "update_reminder_list",
+      "delete_reminder_list",
+      "list_drive_items",
+      "get_drive_item",
+      "read_drive_file",
+      "download_drive_item",
+      "create_drive_folder",
+      "write_drive_file",
+      "move_drive_item",
+      "evict_drive_item",
+      "delete_drive_item",
+      "list_photo_albums",
+      "search_photos",
+      "get_photo_metadata",
+      "export_photo_jpeg",
+      "update_photo",
+      "create_photo_album",
+      "add_photos_to_album"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer-provided metadata. Profile claimed by the repository owner, ThomasCrouzet.",
+      "Tool count is the maximum on macOS 14 or later with every permission enabled (67). Linux and older macOS expose up to 42. The default read-only profile registers 8.",
+      "ICLOUD_MCP_PERMISSIONS selects the enabled tools; the server is read-only by default."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "ThomasCrouzet"
+    ],
+    "claimed": true
+  }
+}
