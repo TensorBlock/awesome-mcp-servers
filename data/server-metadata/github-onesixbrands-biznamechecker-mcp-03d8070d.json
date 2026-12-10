@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-onesixbrands-biznamechecker-mcp-03d8070d",
+  "source": {
+    "issue": 8961,
+    "projectUrl": "https://github.com/onesixbrands/biznamechecker-mcp"
+  },
+  "links": {
+    "endpoint": "https://biznamechecker.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex",
+    "Grok Bot"
+  ],
+  "license": "MIT"
+}
