@@ -2,11 +2,12 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-crow-hq-llm-wiki-v2-e7aa3950",
   "source": {
-    "issue": 6229,
+    "issue": 8756,
     "projectUrl": "https://github.com/crow-hq/llm-wiki-v2"
   },
   "transport": [
-    "stdio"
+    "stdio",
+    "streamable-http"
   ],
   "auth": {
     "type": "none",
@@ -17,5 +18,37 @@
     "Codex",
     "any MCP client"
   ],
-  "license": "AGPL-3.0-or-later"
+  "license": "AGPL-3.0-or-later",
+  "description": "Recall answers from a long-term Markdown wiki with the notes it cites (recall), file facts (remember), documents and folders from disk (remember_file, sync_folder: PDF, Office, spreadsheets), search notes without a model call (search, read_note) and reorganize folders and notes. A typed classifier, not the LLM, decides where each item goes. Since 2.0, remember is confirmed in milliseconds from a journal on disk and filed in the background, and when a document amends or replaces another, answers follow the...",
+  "tools": {
+    "count": 19,
+    "names": [
+      "recall",
+      "remember",
+      "remember_file",
+      "sync_folder",
+      "search",
+      "read_note",
+      "rebuild",
+      "reply",
+      "status",
+      "folders",
+      "move_note",
+      "describe_folder",
+      "create_area",
+      "propose_area",
+      "proposals",
+      "confirm_area",
+      "rename_area",
+      "merge_areas",
+      "delete_note"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #8756. Source: README: https://github.com/crow-hq/llm-wiki-v2#agentic-memory · Release notes 2.0.0: https://github.com/crow-hq/llm-wiki-v2/releases/tag/v2.0.0 · PyPI: https://pypi.org/project/llmwiki2/ · I am one of its authors."
+    ]
+  }
 }
