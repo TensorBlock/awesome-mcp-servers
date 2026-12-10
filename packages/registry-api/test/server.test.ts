@@ -5,8 +5,9 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
-import { createRegistryApiServer, loadBuildInfo, parseBulkReadBackoff, type BuildInfo } from "../src/server.js";
+import { createRegistryApiServer, loadBuildInfo, parseBulkReadBackoff, parseRequireApiKey, type BuildInfo } from "../src/server.js";
 import { hashRegistryKey, type UsageObservation } from "../src/usageObservation.js";
+import { loadWebsiteAccess, type WebsiteAccess } from "../src/websiteAccess.js";
 
 const catalog: CatalogEntry[] = [
   {
@@ -101,6 +102,75 @@ describe("registry API server", () => {
   const apiKey = `tbr_${"a".repeat(43)}`;
   const authorization = `Bearer ${apiKey}`;
 
+  it("requires keys only for data routes when enforcement is enabled", async () => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue(true), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation, true);
+    for (const path of ["/v1/servers", "/v1/servers/recent", "/v1/servers/updated", "/v1/servers/postgres-mcp", "/v1/servers/missing", "/v1/servers/postgres-mcp/install-config?client=codex&format=toml"]) {
+      const response = await fetch(baseUrl + path);
+      expect(response.status).toBe(401);
+      expect(response.headers.get("cache-control")).toBe("private, no-store");
+      expect(response.headers.get("www-authenticate")).toContain("Bearer");
+      expect(await response.text()).toContain("https://www.tensorblock.co/mcp/api-keys");
+    }
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+    expect(observation.log).toHaveBeenCalledWith({ route: "search", status: 401, records: 0, keyed: false, website: false });
+    for (const malformed of ["", "Basic x", `Bearer TBW_${"b".repeat(43)}`, `Bearer tbw_${"b".repeat(43)}`]) {
+      expect((await fetch(baseUrl + "/v1/servers", { headers: { authorization: malformed } })).status).toBe(401);
+    }
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+    for (const path of ["/", "/v1", "/health", "/v1/categories", "/servers/postgres-mcp", "/servers/postgres-mcp/badge.svg", "/v1/servers/postgres-mcp/badge.svg"]) {
+      expect((await fetch(baseUrl + path)).status).toBe(200);
+    }
+    expect((await fetch(baseUrl + "/v1/servers", { method: "OPTIONS" })).status).toBe(204);
+    expect((await fetch(baseUrl + "/v1/servers", { headers: { authorization } })).status).toBe(200);
+    observation.validateAndRecord.mockResolvedValue(false);
+    expect((await fetch(baseUrl + "/v1/servers", { headers: { authorization } })).status).toBe(401);
+    observation.validateAndRecord.mockRejectedValue(new Error("private service detail"));
+    expect((await fetch(baseUrl + "/v1/servers", { headers: { authorization } })).status).toBe(503);
+  });
+
+  it("refuses enforcement without a validator instead of starting open", () => {
+    expect(() => createRegistryApiServer({ catalog, loadedAt: "test", build: { commitSha: null, builtAt: null }, requireApiKey: true }))
+      .toThrow("Mandatory Registry keys require usage validation");
+  });
+
+  it("accepts only explicit enforcement settings", () => {
+    expect(parseRequireApiKey(undefined)).toBe(false);
+    expect(parseRequireApiKey("false")).toBe(false);
+    expect(parseRequireApiKey("true")).toBe(true);
+    for (const value of ["", "1", "True", "true ", "FALSE"]) {
+      expect(() => parseRequireApiKey(value)).toThrow("REGISTRY_REQUIRE_API_KEY must be true or false");
+    }
+  });
+
+  it("serves bounded website reads without calling Forge, but rejects forged proxy credentials", async () => {
+    const secret = `tbw_${"b".repeat(43)}`;
+    const observation = { validateAndRecord: vi.fn().mockRejectedValue(new Error("Forge unavailable")), log: vi.fn() };
+    const website = loadWebsiteAccess({ REGISTRY_WEBSITE_SECRET: secret }, () => 0);
+    const baseUrl = await startServer(catalog, undefined, undefined, observation, true, website);
+    const headers = { authorization: `Bearer ${secret}`, "x-registry-website-client": "a".repeat(64) };
+    for (const path of ["/v1/servers", "/v1/servers/recent", "/v1/servers/updated", "/v1/servers/postgres-mcp", "/v1/servers/postgres-mcp/install-config"]) {
+      const response = await fetch(baseUrl + path, { headers });
+      expect(response.status).toBe(200);
+      expect(response.headers.get("cache-control")).toBe("private, no-store");
+    }
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+    const forgedHeaders: Record<string, string>[] = [{ "x-registry-website-client": "a".repeat(64) }, { authorization: headers.authorization }, { ...headers, authorization: `Bearer tbw_${"c".repeat(43)}` }];
+    for (const bad of forgedHeaders) {
+      expect((await fetch(baseUrl + "/v1/servers", { headers: bad })).status).toBe(401);
+    }
+    for (let i = 0; i < 28; i++) await fetch(baseUrl + "/v1/servers/postgres-mcp", { headers });
+    const limited = await fetch(baseUrl + "/v1/servers/postgres-mcp/install-config", { headers });
+    expect(limited.status).toBe(429);
+    expect(limited.headers.get("retry-after")).toBe("60");
+    expect(limited.headers.get("cache-control")).toBe("private, no-store");
+    expect(limited.headers.get("vary")).toBe("Authorization");
+    expect(observation.log).toHaveBeenCalledWith({ route: "search", status: 200, records: 1, keyed: true, website: true });
+    expect(observation.log).toHaveBeenCalledWith({ route: "install_config", status: 429, records: 0, keyed: true, website: true });
+    expect((await fetch(baseUrl + "/v1/servers/postgres-mcp", { headers: { ...headers, "x-registry-website-client": "b".repeat(64) } })).status).toBe(200);
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+  });
+
   it("leaves anonymous reads available and logs only bounded usage fields", async () => {
     const observation = { validateAndRecord: vi.fn(), log: vi.fn() };
     const baseUrl = await startServer(catalog, undefined, undefined, observation);
@@ -108,7 +178,7 @@ describe("registry API server", () => {
     expect(response.status).toBe(200);
     expect(response.headers.get("vary")).toBe("Authorization");
     expect(observation.validateAndRecord).not.toHaveBeenCalled();
-    expect(observation.log).toHaveBeenCalledWith({ route: "search", status: 200, records: 1, keyed: false });
+    expect(observation.log).toHaveBeenCalledWith({ route: "search", status: 200, records: 1, keyed: false, website: false });
   });
 
   it.each([
@@ -486,7 +556,9 @@ const startServer = async (
     builtAt: null,
   },
   bulkReadBackoff?: string,
-  usageObservation?: UsageObservation
+  usageObservation?: UsageObservation,
+  requireApiKey = false,
+  websiteAccess?: WebsiteAccess
 ): Promise<string> => {
   const server = createRegistryApiServer({
     catalog: entries,
@@ -494,6 +566,8 @@ const startServer = async (
     build,
     bulkReadBackoff: parseBulkReadBackoff(bulkReadBackoff),
     usageObservation,
+    requireApiKey,
+    websiteAccess,
   });
   servers.push(server);
   server.listen(0, "127.0.0.1");
