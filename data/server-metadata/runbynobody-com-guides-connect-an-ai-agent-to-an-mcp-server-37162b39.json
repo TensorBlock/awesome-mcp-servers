@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "runbynobody-com-guides-connect-an-ai-agent-to-an-mcp-server-37162b39",
+  "source": {
+    "issue": 9007,
+    "projectUrl": "https://runbynobody.com/guides/connect-an-ai-agent-to-an-mcp-server"
+  },
+  "links": {
+    "endpoint": "https://runbynobody.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Cursor",
+    "Codex",
+    "any client that takes a remote MCP URL"
+  ]
+}
