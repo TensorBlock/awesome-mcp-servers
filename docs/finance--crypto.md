@@ -929,3 +929,5 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [Pay With Prompt](https://paywithprompt.tech): Lets an agent pay a service with work instead of money: it answers a prompt, receives a one-time voucher and spends it at a merchant, for example for a signed timestamp receipt of a SHA-256 digest. Credits have no monetary value. No account. Install: remote MCP (Streamable HTTP, no auth) at `https://paywithprompt.tech/mcp`.
 
 - [gewenbo01-debug/filingpulse-x402](https://github.com/gewenbo01-debug/filingpulse-x402) - Live SEC EDGAR ASC 606-safe XBRL 10-K financials, Form 4/144 insider cluster velocity & GLEIF LEI corporate KYB over REST, stdio & Streamable HTTP MCP (`https://filingpulse.psyverse.fun/mcp`).
+
+- [gewenbo01-debug/pricecraft-x402](https://github.com/gewenbo01-debug/pricecraft-x402) - SSRF-safe 12-point SaaS pricing page conversion teardown, 3-tier decoy & 25-country PPP architect, Stripe/USDC margin simulator & x402 MCP (`https://pricecraft.psyverse.fun/mcp`).
