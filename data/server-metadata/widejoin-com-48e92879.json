@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "widejoin-com-48e92879",
+  "source": {
+    "issue": 7282,
+    "projectUrl": "https://widejoin.com/"
+  },
+  "links": {
+    "endpoint": "https://widejoin.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "WIDEJOIN_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code (tested in the app)",
+    "Cursor",
+    "Codex CLI",
+    "VS Code",
+    "Windsurf and others via their documented config format"
+  ],
+  "license": "GPL-2.0-or-later (plugin); the hosted endpoint is freemium"
+}

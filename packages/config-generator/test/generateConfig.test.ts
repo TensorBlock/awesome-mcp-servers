@@ -60,6 +60,125 @@ const createEntry = (overrides: Partial<CatalogEntry> = {}): CatalogEntry => ({
 });
 
 describe("generateClientConfig", () => {
+  it("launches the ContextStream server without running editor setup", () => {
+    const path = "docs/knowledge-management--memory.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-contextstream-mcp-server-cb85489e")!;
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({
+        command: "npx",
+        args: ["--prefer-online", "-y", "@contextstream/mcp-server@latest"],
+        env: { CONTEXTSTREAM_API_KEY: "<CONTEXTSTREAM_API_KEY>" },
+      });
+    }
+    expect(entry.transport).toContain("stdio");
+    expect(entry.auth.type).toBe("api-key");
+  });
+
+  it("generates the DocPull MCP extra and core toolset from the actual catalog entry", () => {
+    const path = "docs/browser-automation--web-scraping.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-raintree-technology-docpull-c2b4d54a")!;
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({
+        command: "uvx", args: ["--from", "docpull[mcp]", "docpull", "mcp", "--toolset", "core"],
+      });
+      expect(generated.confidence).toBe("high");
+    }
+    expect(entry.auth.type).toBe("none");
+  });
+
+  it("generates the documented HOL Guard launch from the actual catalog entry", () => {
+    const path = "docs/security.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-hashgraph-online-hol-guard-49e364e4")!;
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({
+        command: "uvx", args: ["--from", "hol-guard", "hol-guard", "mcp", "serve", "--stdio"],
+      });
+      expect(generated.confidence).toBe("high");
+    }
+    expect(entry.auth.type).toBe("none");
+  });
+
+  it("generates the CodeShave MCP subcommand from the actual catalog entry", () => {
+    const path = "docs/code-analysis--quality.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-jaideepkrishna2008-ui-codeshave-9aaf7b05")!;
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({
+        command: "uvx", args: ["codeshave", "mcp"],
+      });
+      expect(generated.confidence).toBe("high");
+    }
+    expect(entry.auth.type).toBe("none");
+  });
+
+  it("generates a project-environment launch command for the Guard-Core catalog entry", () => {
+    const path = "docs/security.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-guard-core-guard-core-mcp-b19feee1")!;
+    expect(entry.links.docs).toBe("https://github.com/Guard-Core/guard-core-mcp#install");
+    expect(entry.transport).toEqual(["stdio"]);
+    expect(entry.auth.type).toBe("none");
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({
+        command: "uv",
+        args: ["run", "--directory", "/absolute/path/to/project", "guard-core-mcp"],
+      });
+      expect(generated.confidence).toBe("medium");
+    }
+  });
+
+  it.each(["uv", "/usr/local/bin/uv"])("selects %s run after project setup commands", (command) => {
+    const entry = createEntry({
+      install: {
+        commands: [`${command} add --dev guard-core-mcp`, `${command} sync`, `${command} run guard-core-mcp`],
+        env: [],
+        confidence: "medium",
+      },
+    });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+      command, args: ["run", "guard-core-mcp"],
+    });
+  });
+
+  it.each(["uv add --dev guard-core-mcp", "uv sync", "uv tool install guard-core-mcp", "uv run"])("keeps %s out of the launch config", (command) => {
+    const entry = createEntry({ install: { commands: [command], env: [], confidence: "low" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+      command: "<command>", args: ["<args>"],
+    });
+  });
+
+  it("generates a stdio launch command for the P-999K catalog entry", () => {
+    const path = "docs/communication--messaging.md";
+    const docs = new Map([[path, readFileSync(path, "utf8")]]);
+    const catalog = buildCatalogFromMarkdown("", docs, readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-lazy9sascha-p-999k-0a1b9ee2")!;
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+      command: "/absolute/path/to/999k",
+      args: ["stdio-mcp", "--home", "/absolute/path/to/hub-home", "--mailbox", "instinct",
+        "--bearer-file", "/absolute/path/to/private-bearer-file"],
+    });
+  });
+
+  it("keeps 999k setup commands out of the MCP launch config", () => {
+    const entry = createEntry({ install: { commands: ["999k init"], env: [], confidence: "low" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+      command: "<command>", args: ["<args>"],
+    });
+  });
+
   it.each(["localcloud", "lc", "/opt/homebrew/bin/localcloud", "/home/linuxbrew/.linuxbrew/bin/localcloud"])("recognizes %s mcp as a stdio launch command", (command) => {
     const entry = createEntry({ install: { commands: [`${command} mcp`], env: [], confidence: "high" } });
     expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({command, args: ["mcp"]});
@@ -168,6 +287,22 @@ describe("generateClientConfig", () => {
   });
 });
 
+
+describe("memdsl stdio configuration", () => {
+  it("launches memdsl with the configured workspace and read-only scopes", () => {
+    const path = "docs/knowledge-management--memory.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-liyuan1992-memdsl-f130b99c")!;
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      expect(generateClientConfig(entry, client).config.mcpServers[entry.id]).toEqual({
+        command: "uvx",
+        args: ["--from", "memdsl[mcp]==0.9.2", "memdsl-mcp", "--workspace", "/path/to/workspace",
+          "--scopes", "read:summary,read:search"],
+      });
+    }
+  });
+});
 
 describe("Codex native configuration", () => {
   it("adds a copyable MCP TOML section without replacing the legacy JSON object", () => {

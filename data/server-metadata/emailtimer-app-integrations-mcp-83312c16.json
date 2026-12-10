@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "emailtimer-app-integrations-mcp-83312c16",
+  "source": {
+    "issue": 7866,
+    "projectUrl": "https://emailtimer.app/integrations/mcp/"
+  },
+  "links": {
+    "endpoint": "https://api.emailtimer.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT and other MCP clients with remote server and OAuth support"
+  ],
+  "license": "Proprietary (hosted service, free plan available)"
+}
