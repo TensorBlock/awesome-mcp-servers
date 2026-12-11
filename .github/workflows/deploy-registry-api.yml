@@ -51,16 +51,6 @@ jobs:
       - name: Generate catalog
         run: npm run catalog:build
 
-      - name: Upload catalog snapshot
-        if: github.ref == 'refs/heads/main'
-        uses: actions/upload-artifact@v4
-        with:
-          name: catalog-snapshot
-          path: data/catalog.json
-          retention-days: 1
-          if-no-files-found: error
-          overwrite: true
-
       - name: Generate profiles
         run: npm run profiles:build
 
@@ -150,34 +140,3 @@ jobs:
         run: |
           echo "RAILWAY_TOKEN secret is required to deploy the registry API."
           exit 1
-
-  publish-catalog-snapshot:
-    name: Publish catalog snapshot
-    needs: deploy
-    if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-
-    steps:
-      - name: Download catalog snapshot
-        uses: actions/download-artifact@v5
-        with:
-          name: catalog-snapshot
-
-      - name: Publish catalog Release asset
-        env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
-        run: |
-          set -euo pipefail
-
-          if gh release view catalog-latest >/dev/null 2>&1; then
-            gh release upload catalog-latest catalog.json --clobber
-          else
-            gh release create catalog-latest catalog.json \
-              --target "$GITHUB_SHA" \
-              --title "Latest MCP catalog snapshot" \
-              --notes "Machine-readable MCP server catalog for the TensorBlock website." \
-              --latest=false
-          fi
