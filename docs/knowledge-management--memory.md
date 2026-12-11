@@ -800,3 +800,5 @@ Servers connecting to personal knowledge bases, flashcard apps, building/queryin
 - [walkover-mcp/ekamula](https://github.com/walkover-mcp/ekamula): Ekamula provides personal and organization long-term memory for AI assistants. It stores preferences and team decisions with per-note access controls, updates replaced decisions, and supports deletion on request; passwords and credentials are never stored. Hosted Streamable HTTP with OAuth.
 
 - [Quarry](https://thestoryshack.com/writer-mcp/): Read saved manuscripts, check story continuity, and maintain linked characters, locations, lore, and notes in your Quarry worlds. Hosted Streamable HTTP at `https://mcp.quarry.thestoryshack.com/mcp` with Story Shack OAuth. Reading is available with a Free account. Saving changes requires Premium. 12 tools. Official MCP Registry ID: `com.thestoryshack/quarry`.
+
+- [KYB](https://github.com/alex09x/kyb): Git-backed shared knowledge base for systems: search entries by keyword or meaning, retrieve rules, deadlines, open incidents, and active work, file and close tasks or incidents, and query historical state. Every write becomes a versioned commit.
