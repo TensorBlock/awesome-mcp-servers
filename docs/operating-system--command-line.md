@@ -141,3 +141,6 @@ Servers providing access to the host operating system's command line/shell, exec
 - [iphone-control](https://github.com/Derrors/iphone-control): Control real iPhones and iPads over USB or Wi-Fi from Linux or macOS using a Rust binary. MCP tools provide screenshots, accessibility inspection, device interaction, and app control. See the project documentation for device and OS prerequisites.
 
 - [rhost](https://github.com/starfield17/rhost): Operate SSH-reachable Linux hosts over standard OpenSSH with recoverable background runs, SHA-256 compare-and-swap file edits with rollback, bounded reads, and persistent tmux sessions (zero remote daemon or Python). Install: `curl -fsSL https://raw.githubusercontent.com/starfield17/rhost/main/scripts/install.sh | bash`.
+
+
+- [TanNguyen234/antigravity-computer-use](https://github.com/TanNguyen234/antigravity-computer-use): Windows desktop GUI automation MCP wrapper and Antigravity plugin over `cua-driver` that filters 63 raw tools to 36 desktop UIA tools, batches workflows via `run_steps` / QuickJS `run_script`, enforces a 3-tier `PreToolUse` gate (blocking sensitive apps and `Win+R`/`Alt+F4` even inside QuickJS strings), and auto-compiles a Z-order Win32 glass border from pure C# source (zero `.exe` binaries in Git). Transport: `stdio`. Auth: none locally. License: MIT.
