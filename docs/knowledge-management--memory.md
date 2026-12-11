@@ -796,3 +796,11 @@ Servers connecting to personal knowledge bases, flashcard apps, building/queryin
 
 - [komakeule57-maker/frugal-memory](https://github.com/komakeule57-maker/frugal-memory): Persistent memory for AI assistants in one local SQLite file: ranked full-text search (FTS5) over short entries, no vector store, no embeddings, no API key. Entries are filed by project and by kind of knowledge (pitfall, decision, measurement, …); when saving, the server reports which existing entries overlap, and outdated entries are superseded instead...
 - [cocoindex-io/cocomem](https://github.com/cocoindex-io/cocomem): Lets an agent search and read the session history of Claude Code, Codex, Gemini CLI, opencode and Cursor on this machine. Indexes the logs those agents already write to disk into one local SQLite database: FTS5 full-text search plus read-only SQL over sessions, events, turns, file touches, commands and links. No model, no embeddings, no cloud.
+
+- [walkover-mcp/ekamula](https://github.com/walkover-mcp/ekamula): Ekamula provides personal and organization long-term memory for AI assistants. It stores preferences and team decisions with per-note access controls, updates replaced decisions, and supports deletion on request; passwords and credentials are never stored. Hosted Streamable HTTP with OAuth.
+
+- [Quarry](https://thestoryshack.com/writer-mcp/): Read saved manuscripts, check story continuity, and maintain linked characters, locations, lore, and notes in your Quarry worlds. Hosted Streamable HTTP at `https://mcp.quarry.thestoryshack.com/mcp` with Story Shack OAuth. Reading is available with a Free account. Saving changes requires Premium. 12 tools. Official MCP Registry ID: `com.thestoryshack/quarry`.
+
+- [KYB](https://github.com/alex09x/kyb): Git-backed shared knowledge base for systems: search entries by keyword or meaning, retrieve rules, deadlines, open incidents, and active work, file and close tasks or incidents, and query historical state. Every write becomes a versioned commit.
+
+- [mirabase/mirabase](https://github.com/mirabase/mirabase): Apache-2.0 MCP server giving agents versioned files (write, diff, revert), semantic and full-text search, source-cited long-term memory, and token-budgeted context assembly; self-hosted with Docker Compose (`/mcp`) or managed (`https://api.mirabase.io/mcp`). Install: `npx @mirabase/mcp install`.
