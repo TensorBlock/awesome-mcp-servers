@@ -109,6 +109,8 @@ https://mcp-index.tensorblock.co
 
 Useful endpoints:
 
+For programmatic search, profiles and install configs, [create a free Registry API Key](https://www.tensorblock.co/mcp/api-keys) with GitHub sign-in and send `Authorization: Bearer <your-key>`. These data endpoints require a key once mandatory authentication is enabled. Website browsing, badges and GitHub contributions remain public and free. See the [API guide](docs/index-api.md) for examples.
+
 - `GET /` - discover available endpoints and current catalog size.
 - `GET /v1/categories` - list categories with entry counts and source docs.
 - `GET /v1/servers?query=postgres&limit=5` - search servers by name, description, category, or URL.
@@ -221,3 +223,13 @@ The README is now a lightweight entry point. Browse the full directory in the ca
 | Travel & Transportation | 51 | [Browse](docs/travel--transportation.md) |
 | Utilities & Helpers | 357 | [Browse](docs/utilities--helpers.md) |
 | Version Control | 78 | [Browse](docs/version-control.md) |
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=tensorblock%2Fawesome-mcp-servers&amp;type=date&amp;legend=bottom-right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;theme=dark&amp;legend=bottom-right" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;legend=bottom-right" />
+    <img alt="TensorBlock Awesome MCP Servers star history" src="https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;legend=bottom-right" />
+  </picture>
+</a>
