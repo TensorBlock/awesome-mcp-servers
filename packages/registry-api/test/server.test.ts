@@ -165,6 +165,28 @@ describe("registry API server", () => {
     }
   });
 
+  it("only serves the SEO projection to authenticated website builds", async () => {
+    const path = "/internal/website-seo";
+    const secret = `tbw_${"b".repeat(43)}`;
+    const headers = { authorization: `Bearer ${secret}` };
+    expect((await fetch(await startServer(catalog) + path, { headers })).status).toBe(404);
+    const website = loadWebsiteAccess({ REGISTRY_WEBSITE_SECRET: secret });
+    const entry = catalogEntry({ source: { lastUpdatedAt: "2026-12-11" } });
+    const base = await startServer([entry], undefined, undefined, undefined, false, website);
+    for (const bad of [undefined, { authorization }, { authorization: `Bearer tbw_${"x".repeat(43)}` }]) {
+      expect((await fetch(base + path, { headers: bad })).status).toBe(401);
+    }
+    const response = await fetch(base + path, { headers });
+    expect(response.status).toBe(200);
+    expect(response.headers.get("cache-control")).toBe("private, no-store");
+    expect(await response.json()).toEqual([{
+      id: entry.id, name: entry.name, category: entry.category, description: entry.description,
+      transport: entry.transport, lastUpdatedAt: "2026-12-11", auth: { type: "api-key" },
+      install: { confidence: "high" },
+      links: { primary: entry.links.primary, repo: entry.links.repo, homepage: null, docs: null },
+    }]);
+  });
+
   it("serves bounded website reads without calling Forge, but rejects forged proxy credentials", async () => {
     const secret = `tbw_${"b".repeat(43)}`;
     const observation = { validateAndRecord: vi.fn().mockRejectedValue(new Error("Forge unavailable")), log: vi.fn() };
