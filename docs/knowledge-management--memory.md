@@ -802,3 +802,5 @@ Servers connecting to personal knowledge bases, flashcard apps, building/queryin
 - [Quarry](https://thestoryshack.com/writer-mcp/): Read saved manuscripts, check story continuity, and maintain linked characters, locations, lore, and notes in your Quarry worlds. Hosted Streamable HTTP at `https://mcp.quarry.thestoryshack.com/mcp` with Story Shack OAuth. Reading is available with a Free account. Saving changes requires Premium. 12 tools. Official MCP Registry ID: `com.thestoryshack/quarry`.
 
 - [KYB](https://github.com/alex09x/kyb): Git-backed shared knowledge base for systems: search entries by keyword or meaning, retrieve rules, deadlines, open incidents, and active work, file and close tasks or incidents, and query historical state. Every write becomes a versioned commit.
+
+- [mirabase/mirabase](https://github.com/mirabase/mirabase): Apache-2.0 MCP server giving agents versioned files (write, diff, revert), semantic and full-text search, source-cited long-term memory, and token-budgeted context assembly; self-hosted with Docker Compose (`/mcp`) or managed (`https://api.mirabase.io/mcp`). Install: `npx @mirabase/mcp install`.
