@@ -1,4 +1,5 @@
 import { once } from "node:events";
+import { request as httpRequest } from "node:http";
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import type { AddressInfo } from "node:net";
 import { tmpdir } from "node:os";
@@ -101,6 +102,27 @@ afterEach(async () => {
 describe("registry API server", () => {
   const apiKey = `tbr_${"a".repeat(43)}`;
   const authorization = `Bearer ${apiKey}`;
+
+  it.each([false, true])("rejects malformed request URLs without stopping the server (enforcement=%s)", async (requireApiKey) => {
+    const observation = { validateAndRecord: vi.fn(), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation, requireApiKey);
+    const result = await new Promise<{ status: number | undefined; body: string }>((resolve, reject) => {
+      const req = httpRequest(baseUrl, { path: "//invalid.example%2f.." }, (res) => {
+        let body = "";
+        res.setEncoding("utf8");
+        res.on("data", (chunk) => { body += chunk; });
+        res.on("end", () => resolve({ status: res.statusCode, body }));
+        res.on("error", reject);
+      });
+      req.setTimeout(1000, () => req.destroy(new Error("Malformed request timed out")));
+      req.on("error", reject);
+      req.end();
+    });
+    expect(result.status).toBe(400);
+    expect(JSON.parse(result.body).error.message).toBe("Invalid request URL");
+    expect((await fetch(baseUrl + "/health")).status).toBe(200);
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+  });
 
   it("requires keys only for data routes when enforcement is enabled", async () => {
     const observation = { validateAndRecord: vi.fn().mockResolvedValue(true), log: vi.fn() };
