@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "scraperfinder-com-mcp-server-04740183",
+  "source": {
+    "issue": 9127,
+    "projectUrl": "https://scraperfinder.com/mcp-server/"
+  },
+  "links": {
+    "endpoint": "https://scraperfinder.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Codex CLI",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}
