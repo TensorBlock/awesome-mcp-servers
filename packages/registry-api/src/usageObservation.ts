@@ -9,7 +9,7 @@ export interface UsageEvent {
 }
 export interface UsageObservation {
   validateAndRecord: (event: UsageEvent) => Promise<boolean>;
-  log: (event: { route: UsageRoute; status: number; records: number; keyed: boolean }) => void;
+  log: (event: { route: UsageRoute; status: number; records: number; keyed: boolean; website: boolean }) => void;
 }
 
 export const hashRegistryKey = (authorization: string): string | undefined => {
