@@ -967,3 +967,5 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [jamesdamonstone/dark-money-mcp](https://github.com/jamesdamonstone/dark-money-mcp): MCP server for the Dark Money cashback portal: list and search cashback programs, inspect program details and categories, generate cashback links, and track stores. Local stdio, no auth.
 
 - [vuto-ai/boxline-ibkr](https://github.com/vuto-ai/boxline-ibkr): Read-only hosted MCP for Interactive Brokers box spread financing research: price SPX and Euro Stoxx 50 short box spreads from live SOFR/ESTR and Treasury curves, compare financing costs, and estimate after-tax costs under IRC Section 1256.
+
+- [Stock Expert AI Research](https://www.stockexpertai.com/mcp/research): Read-only remote MCP server for US stock research: 0-100 scores, comparisons, ranked screens and earnings for 20,000+ US-listed stocks, each figure with its data date. Transport: streamable HTTP, no API key.
