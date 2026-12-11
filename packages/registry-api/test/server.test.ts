@@ -1,11 +1,14 @@
 import { once } from "node:events";
+import { request as httpRequest } from "node:http";
 import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import type { AddressInfo } from "node:net";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { afterEach, describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
-import { createRegistryApiServer, loadBuildInfo, type BuildInfo } from "../src/server.js";
+import { createRegistryApiServer, loadBuildInfo, parseBulkReadBackoff, parseRequireApiKey, type BuildInfo } from "../src/server.js";
+import { hashRegistryKey, type UsageObservation } from "../src/usageObservation.js";
+import { loadWebsiteAccess, type WebsiteAccess } from "../src/websiteAccess.js";
 
 const catalog: CatalogEntry[] = [
   {
@@ -97,6 +100,214 @@ afterEach(async () => {
 });
 
 describe("registry API server", () => {
+  const apiKey = `tbr_${"a".repeat(43)}`;
+  const authorization = `Bearer ${apiKey}`;
+
+  it.each([false, true])("rejects malformed request URLs without stopping the server (enforcement=%s)", async (requireApiKey) => {
+    const observation = { validateAndRecord: vi.fn(), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation, requireApiKey);
+    const result = await new Promise<{ status: number | undefined; body: string }>((resolve, reject) => {
+      const req = httpRequest(baseUrl, { path: "//invalid.example%2f.." }, (res) => {
+        let body = "";
+        res.setEncoding("utf8");
+        res.on("data", (chunk) => { body += chunk; });
+        res.on("end", () => resolve({ status: res.statusCode, body }));
+        res.on("error", reject);
+      });
+      req.setTimeout(1000, () => req.destroy(new Error("Malformed request timed out")));
+      req.on("error", reject);
+      req.end();
+    });
+    expect(result.status).toBe(400);
+    expect(JSON.parse(result.body).error.message).toBe("Invalid request URL");
+    expect((await fetch(baseUrl + "/health")).status).toBe(200);
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+  });
+
+  it("requires keys only for data routes when enforcement is enabled", async () => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue(true), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation, true);
+    for (const path of ["/v1/servers", "/v1/servers/recent", "/v1/servers/updated", "/v1/servers/postgres-mcp", "/v1/servers/missing", "/v1/servers/postgres-mcp/install-config?client=codex&format=toml"]) {
+      const response = await fetch(baseUrl + path);
+      expect(response.status).toBe(401);
+      expect(response.headers.get("cache-control")).toBe("private, no-store");
+      expect(response.headers.get("www-authenticate")).toContain("Bearer");
+      expect(await response.text()).toContain("https://www.tensorblock.co/mcp/api-keys");
+    }
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+    expect(observation.log).toHaveBeenCalledWith({ route: "search", status: 401, records: 0, keyed: false, website: false });
+    for (const malformed of ["", "Basic x", `Bearer TBW_${"b".repeat(43)}`, `Bearer tbw_${"b".repeat(43)}`]) {
+      expect((await fetch(baseUrl + "/v1/servers", { headers: { authorization: malformed } })).status).toBe(401);
+    }
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+    for (const path of ["/", "/v1", "/health", "/v1/categories", "/servers/postgres-mcp", "/servers/postgres-mcp/badge.svg", "/v1/servers/postgres-mcp/badge.svg"]) {
+      expect((await fetch(baseUrl + path)).status).toBe(200);
+    }
+    expect((await fetch(baseUrl + "/v1/servers", { method: "OPTIONS" })).status).toBe(204);
+    expect((await fetch(baseUrl + "/v1/servers", { headers: { authorization } })).status).toBe(200);
+    observation.validateAndRecord.mockResolvedValue(false);
+    expect((await fetch(baseUrl + "/v1/servers", { headers: { authorization } })).status).toBe(401);
+    observation.validateAndRecord.mockRejectedValue(new Error("private service detail"));
+    expect((await fetch(baseUrl + "/v1/servers", { headers: { authorization } })).status).toBe(503);
+  });
+
+  it("refuses enforcement without a validator instead of starting open", () => {
+    expect(() => createRegistryApiServer({ catalog, loadedAt: "test", build: { commitSha: null, builtAt: null }, requireApiKey: true }))
+      .toThrow("Mandatory Registry keys require usage validation");
+  });
+
+  it("accepts only explicit enforcement settings", () => {
+    expect(parseRequireApiKey(undefined)).toBe(false);
+    expect(parseRequireApiKey("false")).toBe(false);
+    expect(parseRequireApiKey("true")).toBe(true);
+    for (const value of ["", "1", "True", "true ", "FALSE"]) {
+      expect(() => parseRequireApiKey(value)).toThrow("REGISTRY_REQUIRE_API_KEY must be true or false");
+    }
+  });
+
+  it("serves bounded website reads without calling Forge, but rejects forged proxy credentials", async () => {
+    const secret = `tbw_${"b".repeat(43)}`;
+    const observation = { validateAndRecord: vi.fn().mockRejectedValue(new Error("Forge unavailable")), log: vi.fn() };
+    const website = loadWebsiteAccess({ REGISTRY_WEBSITE_SECRET: secret }, () => 0);
+    const baseUrl = await startServer(catalog, undefined, undefined, observation, true, website);
+    const headers = { authorization: `Bearer ${secret}`, "x-registry-website-client": "a".repeat(64) };
+    for (const path of ["/v1/servers", "/v1/servers/recent", "/v1/servers/updated", "/v1/servers/postgres-mcp", "/v1/servers/postgres-mcp/install-config"]) {
+      const response = await fetch(baseUrl + path, { headers });
+      expect(response.status).toBe(200);
+      expect(response.headers.get("cache-control")).toBe("private, no-store");
+    }
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+    const forgedHeaders: Record<string, string>[] = [{ "x-registry-website-client": "a".repeat(64) }, { authorization: headers.authorization }, { ...headers, authorization: `Bearer tbw_${"c".repeat(43)}` }];
+    for (const bad of forgedHeaders) {
+      expect((await fetch(baseUrl + "/v1/servers", { headers: bad })).status).toBe(401);
+    }
+    for (let i = 0; i < 28; i++) await fetch(baseUrl + "/v1/servers/postgres-mcp", { headers });
+    const limited = await fetch(baseUrl + "/v1/servers/postgres-mcp/install-config", { headers });
+    expect(limited.status).toBe(429);
+    expect(limited.headers.get("retry-after")).toBe("60");
+    expect(limited.headers.get("cache-control")).toBe("private, no-store");
+    expect(limited.headers.get("vary")).toBe("Authorization");
+    expect(observation.log).toHaveBeenCalledWith({ route: "search", status: 200, records: 1, keyed: true, website: true });
+    expect(observation.log).toHaveBeenCalledWith({ route: "install_config", status: 429, records: 0, keyed: true, website: true });
+    expect((await fetch(baseUrl + "/v1/servers/postgres-mcp", { headers: { ...headers, "x-registry-website-client": "b".repeat(64) } })).status).toBe(200);
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+  });
+
+  it("leaves anonymous reads available and logs only bounded usage fields", async () => {
+    const observation = { validateAndRecord: vi.fn(), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation);
+    const response = await fetch(`${baseUrl}/v1/servers?query=postgres`);
+    expect(response.status).toBe(200);
+    expect(response.headers.get("vary")).toBe("Authorization");
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+    expect(observation.log).toHaveBeenCalledWith({ route: "search", status: 200, records: 1, keyed: false, website: false });
+  });
+
+  it.each([
+    ["/v1/servers", "search", 1],
+    ["/v1/servers?query=no-such-result", "search", 0],
+    ["/v1/servers/recent", "recent", 1],
+    ["/v1/servers/updated", "updated", 1],
+    ["/v1/servers/postgres-mcp", "profile", 1],
+    ["/v1/servers/postgres-mcp/install-config", "install_config", 1],
+    ["/v1/servers/postgres-mcp/install-config?client=codex&format=toml", "install_config", 1],
+  ])("records keyed results for %s without caching credentials", async (path, route, records) => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue(true), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation);
+    const response = await fetch(`${baseUrl}${path}`, { headers: { authorization } });
+    expect(response.status).toBe(200);
+    expect(response.headers.get("cache-control")).toBe("private, no-store");
+    expect(observation.validateAndRecord).toHaveBeenCalledTimes(1);
+    expect(observation.validateAndRecord).toHaveBeenCalledWith({ key_hash: hashRegistryKey(authorization), route, status: 200, records });
+    expect(JSON.stringify(observation.log.mock.calls)).not.toContain(apiKey);
+  });
+
+  it("rejects malformed, revoked and unavailable credentials without anonymous fallback", async () => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue(false), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation);
+    expect((await fetch(`${baseUrl}/v1/servers`, { headers: { authorization: "Bearer wrong" } })).status).toBe(401);
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+    expect((await fetch(`${baseUrl}/v1/servers`, { headers: { authorization } })).status).toBe(401);
+    observation.validateAndRecord.mockRejectedValue(new Error("secret internal detail"));
+    const failed = await fetch(`${baseUrl}/v1/servers`, { headers: { authorization } });
+    expect(failed.status).toBe(503);
+    expect(await failed.text()).not.toContain("secret internal detail");
+    expect((await fetch(`${baseUrl}/v1/servers`)).status).toBe(200);
+  });
+
+  it("does not involve the key service for public surfaces or disabled observation", async () => {
+    const observation = { validateAndRecord: vi.fn(), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation);
+    for (const path of ["/health", "/v1", "/v1/categories", "/servers/postgres-mcp", "/v1/servers/postgres-mcp/badge.svg"]) {
+      expect((await fetch(`${baseUrl}${path}`, { headers: { authorization: "Bearer wrong" } })).status).toBe(200);
+    }
+    expect(observation.validateAndRecord).not.toHaveBeenCalled();
+    expect(observation.log).not.toHaveBeenCalled();
+    const disabledUrl = await startServer();
+    expect((await fetch(`${disabledUrl}/v1/servers`, { headers: { authorization: "Bearer wrong" } })).status).toBe(200);
+  });
+
+  const bulkHeaders = {
+    "x-forwarded-host": "mcp-index.tensorblock.co",
+    "user-agent": "ExampleCollector/1.0",
+    "x-real-ip": "192.0.2.9",
+  };
+  const bulkConfig = (until: string) => JSON.stringify({
+    ips: [bulkHeaders["x-real-ip"]],
+    userAgent: bulkHeaders["user-agent"],
+    until,
+  });
+  const detail = "/v1/servers/postgres-mcp";
+
+  it("only backs off profile and install reads matching the confirmed source", async () => {
+    const until = new Date(Date.now() + 60_000).toISOString();
+    const baseUrl = await startServer(catalog, undefined, bulkConfig(until));
+
+    for (const path of [detail, `${detail}/install-config?client=codex&format=toml`]) {
+      const response = await fetch(`${baseUrl}${path}`, { headers: bulkHeaders });
+      expect(response.status).toBe(429);
+      expect(Number(response.headers.get("retry-after"))).toBeGreaterThan(0);
+      expect(response.headers.get("cache-control")).toBe("no-store");
+    }
+
+    for (const difference of [
+      { "x-real-ip": "192.0.2.10" },
+      { "user-agent": "Browser" },
+      { "x-forwarded-host": "other.example.com" },
+    ]) {
+      const response = await fetch(`${baseUrl}${detail}`, { headers: { ...bulkHeaders, ...difference } });
+      expect(response.status).toBe(200);
+    }
+
+    for (const path of [
+      "/health", "/v1/categories", "/v1/servers?query=postgres", "/v1/servers/recent",
+      "/v1/servers/updated", "/servers/postgres-mcp",
+      "/servers/postgres-mcp/badge.svg", `${detail}/badge.svg`,
+    ]) {
+      const response = await fetch(`${baseUrl}${path}`, { headers: bulkHeaders });
+      expect(response.status, path).toBe(200);
+    }
+  });
+
+  it("serves the same source normally once the backoff expires", async () => {
+    const baseUrl = await startServer(catalog, undefined, bulkConfig("2026-01-01T00:00:00Z"));
+    const response = await fetch(`${baseUrl}${detail}`, { headers: bulkHeaders });
+    expect(response.status).toBe(200);
+    expect(response.headers.get("retry-after")).toBeNull();
+  });
+
+  it("ignores absent or malformed backoff configuration", () => {
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+    try {
+      expect(parseBulkReadBackoff(undefined)).toBeUndefined();
+      expect(parseBulkReadBackoff("{")).toBeUndefined();
+      expect(parseBulkReadBackoff(bulkConfig("not a date"))).toBeUndefined();
+      expect(warn).toHaveBeenCalledTimes(2);
+    } finally {
+      warn.mockRestore();
+    }
+  });
+
   it("serves Codex TOML for a direct-copy request while default JSON stays available", async () => {
     const baseUrl = await startServer();
     const url = `${baseUrl}/v1/servers/postgres-mcp/install-config?client=codex`;
@@ -365,12 +576,20 @@ const startServer = async (
   build: BuildInfo = {
     commitSha: null,
     builtAt: null,
-  }
+  },
+  bulkReadBackoff?: string,
+  usageObservation?: UsageObservation,
+  requireApiKey = false,
+  websiteAccess?: WebsiteAccess
 ): Promise<string> => {
   const server = createRegistryApiServer({
     catalog: entries,
     loadedAt: "2026-06-06T00:00:00.000Z",
     build,
+    bulkReadBackoff: parseBulkReadBackoff(bulkReadBackoff),
+    usageObservation,
+    requireApiKey,
+    websiteAccess,
   });
   servers.push(server);
   server.listen(0, "127.0.0.1");

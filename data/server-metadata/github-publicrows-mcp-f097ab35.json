@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-publicrows-mcp-f097ab35",
+  "source": {
+    "issue": 7925,
+    "projectUrl": "https://github.com/publicrows/mcp/tree/main/plugins/publicrows-seo"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=publicrows/keyword-search-volume,publicrows/keyword-expansion,publicrows/serp-rank-checker,publicrows/ai-overview-checker,publicrows/backlinks-summary,publicrows/domain-ranked-keywords,publicrows/website-traffic-estimates,publicrows/amazon-keyword-research"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with Apify OAuth or supply an Apify API token as a Bearer token. Actor usage is billed per row."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Claude.ai connectors",
+    "Cursor",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT (repo); tools are pay-per-row Apify actors"
+}
