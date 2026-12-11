@@ -50,7 +50,6 @@ $UNIFIED
 - [kdqed/zaturn](https://github.com/kdqed/zaturn): Zaturn is an AI-powered data analytics and business intelligence tool that connects to various data sources, executes SQL queries, and provides insightful visualizations, all integrated as an MCP server.
 - [weekitmo/mcp_godot_rag](https://github.com/weekitmo/mcp_godot_rag): Facilitates access to Godot documentation for the Godot RAG model through an MCP server.
 - [indroneelray/pokemon-mcp-server](https://github.com/indroneelray/pokemon-mcp-server): Fetch Pokémon data using a Model Context Protocol server integrated with the official PokéAPI.
-- [jessiqa1118/factorio-mcp](https://github.com/jessiqa1118/factorio-mcp): Facilitates querying the state of a Factorio game server using the Model Context Protocol, enabling retrieval of server status, player lists, and in-game time.
 - [willvelida/mcp-afl-server](https://github.com/willvelida/mcp-afl-server): Provides AFL data from the Squiggle API, enabling retrieval of game results, standings, and team information.
 - [Saunved/mcp-server-clash-of-clans](https://github.com/Saunved/mcp-server-clash-of-clans): Enhance your Clash of Clans gameplay with advanced analytics and insights through this MCP server.
 - [L3-N0X/Minecraft-Wiki-MCP](https://github.com/L3-N0X/Minecraft-Wiki-MCP): Facilitates browsing and searching the official Minecraft Wiki with multi-language support and detailed page navigation.
@@ -73,7 +72,6 @@ $UNIFIED
 - [VR-Jobs/UnityMCPbeta](https://github.com/VR-Jobs/UnityMCPbeta): Facilitates seamless communication between Unity and large language models using the Model Context Protocol, enabling automation and programmatic control of Unity workflows.
 - [dunward/unity-mcp-visualscripting](https://github.com/dunward/unity-mcp-visualscripting): Demonstrates interaction between a TypeScript-based MCP server and Unity for visual scripting.
 - [MushroomFleet/UNO-MCP](https://github.com/MushroomFleet/UNO-MCP): Enhances narrative content by analyzing and transforming text using advanced literary techniques, integrated as an MCP server for creative writing tools.
-- [dend/halo-infinite-mcp](https://github.com/dend/halo-infinite-mcp): Connects users to Halo Infinite data through a local MCP server, enabling access to player stats, match history, and customization options.
 - [2132660698/blender_mcp_new](https://github.com/2132660698/blender_mcp_new): Integrates Model Context Protocol with Blender, enabling AI models to directly perform 3D modeling and rendering tasks.
 - [rakeshgangwar/f1-mcp-server](https://github.com/rakeshgangwar/f1-mcp-server): Access comprehensive Formula One data and statistics through a Model Context Protocol server using the FastF1 library.
 - [dunward/unity-mcp-template](https://github.com/dunward/unity-mcp-template): Facilitates interaction between a TypeScript-based MCP server and Unity for tool development and expansion.
