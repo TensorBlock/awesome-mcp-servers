@@ -63,9 +63,7 @@ Toolkits, SDKs, starter templates, or code frameworks designed to help developer
 - [ubaumann/mkdocs-mcp](https://github.com/ubaumann/mkdocs-mcp): Integrates an MCP server into the MkDocs workflow, providing a custom script to manage the build process and server launch.
 - [MaxParisotto/iggy-mcp-server](https://github.com/MaxParisotto/iggy-mcp-server): A TypeScript-based MCP server implementing a simple notes system with tools for note creation and summarization.
 - [nlxai/mcp-nodejs-server](https://github.com/nlxai/mcp-nodejs-server): A Node.js server implementation for handling tool requests and API communication using the NLX framework.
-- [PhungXuanAnh/mcp-server](https://github.com/PhungXuanAnh/mcp-server): A comprehensive collection of reference implementations for the Model Context Protocol, showcasing secure and controlled access to tools and data sources for LLMs.
 - [coding-w/spring-mcp](https://github.com/coding-w/spring-mcp): A Spring Boot-based MCP server implementation that integrates with LLMs to enhance applications with external data access and tool invocation capabilities.
-- [shcallaway/agi-house-hackathon-mcp-server](https://github.com/shcallaway/agi-house-hackathon-mcp-server): A versatile MCP server scaffold designed for customization with additional tools and functionalities, compatible with Claude Desktop.
 - [Sirjoshodevelops/sequentialthinking](https://github.com/Sirjoshodevelops/sequentialthinking): Facilitates dynamic problem-solving through structured, step-by-step thinking processes.
 - [aaronccasanova/mcp-template](https://github.com/aaronccasanova/mcp-template): A minimal template for quickly setting up an MCP Server with various configuration options for different environments.
 - [gpsandhu23/jester](https://github.com/gpsandhu23/jester): Jester is a Python-based MCP server showcasing basic protocol functionality with example tools like greeting and version information.
@@ -77,7 +75,6 @@ Toolkits, SDKs, starter templates, or code frameworks designed to help developer
 - [iaalm/rongda-mcp-server](https://github.com/iaalm/rongda-mcp-server): Facilitates the setup and execution of the Rongda MCP server with customizable environment variables.
 - [Bloomingg/simple-mcp-server](https://github.com/Bloomingg/simple-mcp-server): A TypeScript-based MCP server featuring a simple echo tool for message repetition, designed for integration with MCP clients like Claude Desktop.
 - [nazonoa/go-mcp-calculator-demo](https://github.com/nazonoa/go-mcp-calculator-demo): A Go-based MCP server demo utilizing SSE mode for calculator operations.
-- [lefrog-dont-code/mcp-docs-server](https://github.com/lefrog-dont-code/mcp-docs-server): A TypeScript-based MCP server that provides access to the complete MCP documentation, compatible with Claude Desktop and other MCP clients.
 - [nguyendinhsinh361/fastapi-mcp](https://github.com/nguyendinhsinh361/fastapi-mcp): Effortlessly convert FastAPI endpoints into MCP tools with zero configuration, enabling seamless integration and deployment.
 - [rajaravindp/serpScoop](https://github.com/rajaravindp/serpScoop): SerpScoop offers a basic yet functional MCP server setup, allowing seamless integration with various clients.
 - [wrtnlabs/mcp-bundler](https://github.com/wrtnlabs/mcp-bundler): Facilitates bundling and managing multiple MCP servers, including Figma and Notion API integrations, with support for various modes like stdio, SSE, and InMemory.
