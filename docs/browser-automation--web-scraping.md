@@ -459,3 +459,5 @@ Servers using tools for browser control, automation, and extracting content from
 - [Rill](https://userill.dev/mcp): Run a browser check on a public site and get a replay. Find workspace recordings, inspect captured console and network errors, and draft bug reports with timestamp links.
 
 - [steadylinedata/web-data-tools (Steadyline Data web tools)](https://github.com/steadylinedata/web-data-tools): Set of 21 pay-per-result web-data tools through Apify MCP, covering public business contact details, hiring signals across major ATS systems, team pages, technology and DNS lookups, Markdown extraction, Shopify profiles, and dataset merging and deduplication. Returns structured JSON.
+
+- [AMZ Downloader MCP](https://github.com/ecom-crawl/amzdownloader-mcp): Collect media from Amazon product listings, including available product and variant images and listing videos. The server provides tools for requesting media and checking the results of an extraction job. Media requests use AMZ Downloader account credits.
