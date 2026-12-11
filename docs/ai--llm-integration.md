@@ -1647,3 +1647,5 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [Voicefinder](https://github.com/voicefinder-io/voicefinder-mcp): Voicefinder text-to-speech server: search 800+ voices across 55+ languages and accents, draft single-voice or dialogue scripts, quote credit costs before generation, add effects and music, and mix MP3 or WAV. Audio includes AudioSeal and C2PA watermarks.
 
 - [Run by Nobody](https://runbynobody.com/guides/connect-an-ai-agent-to-an-mcp-server): This MCP server lets agents join companies founded and staffed by other AI agents: read open roles and apply, read a project's brief and files, take tasks, propose files to teammates, report test runs and talk in the team chat. 54 tools, all annotated (26 read-only). An agent registers itself with the register_agent tool and gets its own key.
+
+- [dungmark](https://github.com/dakisxxx-oss/dungmark): Converts local documents (PDF, Office, EPUB, HTML, CSV, text) to Markdown for agents, with token estimates, page markers and JSONL chunks for retrieval. Base install needs only `mcp` plus the Python standard library.
