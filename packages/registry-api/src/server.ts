@@ -135,7 +135,14 @@ const handleRequest = async (
       return;
     }
 
+    if (url.pathname === "/robots.txt") {
+      response.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });
+      response.end("User-agent: *\nAllow: /\n");
+      return;
+    }
+
     if (segments[0] === "servers" && segments.length === 2) {
+      response.setHeader("X-Robots-Tag", "noindex, follow");
       const entry = findServer(state.catalog, segments[1]);
 
       if (!entry) {

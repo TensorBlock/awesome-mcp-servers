@@ -140,7 +140,7 @@ describe("registry API server", () => {
       expect((await fetch(baseUrl + "/v1/servers", { headers: { authorization: malformed } })).status).toBe(401);
     }
     expect(observation.validateAndRecord).not.toHaveBeenCalled();
-    for (const path of ["/", "/v1", "/health", "/v1/categories", "/servers/postgres-mcp", "/servers/postgres-mcp/badge.svg", "/v1/servers/postgres-mcp/badge.svg"]) {
+    for (const path of ["/", "/v1", "/health", "/robots.txt", "/v1/categories", "/servers/postgres-mcp", "/servers/postgres-mcp/badge.svg", "/v1/servers/postgres-mcp/badge.svg"]) {
       expect((await fetch(baseUrl + path)).status).toBe(200);
     }
     expect((await fetch(baseUrl + "/v1/servers", { method: "OPTIONS" })).status).toBe(204);
@@ -409,6 +409,15 @@ describe("registry API server", () => {
     });
   });
 
+  it("serves robots.txt allowing crawlers so noindex and canonical tags are read", async () => {
+    const baseUrl = await startServer();
+    const response = await fetch(`${baseUrl}/robots.txt`);
+
+    expect(response.status).toBe(200);
+    expect(response.headers.get("content-type")).toBe("text/plain; charset=utf-8");
+    expect(await response.text()).toBe("User-agent: *\nAllow: /\n");
+  });
+
   it("serves a shareable HTML profile page for a server", async () => {
     const baseUrl = await startServer();
     const response = await fetch(`${baseUrl}/servers/postgres-mcp`);
@@ -416,6 +425,9 @@ describe("registry API server", () => {
 
     expect(response.status).toBe(200);
     expect(response.headers.get("content-type")).toContain("text/html");
+    expect(response.headers.get("x-robots-tag")).toBe("noindex, follow");
+    expect(body).toContain('<meta name="robots" content="noindex, follow">');
+    expect(body).toContain('<link rel="canonical" href="https://www.tensorblock.co/mcp/servers/postgres-mcp">');
     expect(body).toContain("<h1>Postgres MCP</h1>");
     expect(body).toContain("Query PostgreSQL databases from agents.");
     expect(body).toContain("npx postgres-mcp");
