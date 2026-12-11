@@ -221,6 +221,16 @@ const handleRequest = async (
         if (hash) {
           try {
             const valid = await observation.validateAndRecord({ key_hash: hash, route: usageRoute, status: 200, records: count });
+            if (typeof valid === "object") {
+              const reason = {
+                minute_requests: "Free per-minute request limit reached.",
+                daily_requests: "Free daily request limit reached.",
+                daily_records: "This response exceeds your remaining daily records. Try a smaller result set.",
+              }[valid.limit];
+              response.setHeader("Retry-After", valid.retryAfter);
+              sendError(response, 429, reason + " Check usage or get free unlimited Partner access at https://www.tensorblock.co/mcp/api-keys");
+              return false;
+            }
             if (!valid) {
               sendError(response, 401, "Invalid or revoked Registry API key");
               return false;

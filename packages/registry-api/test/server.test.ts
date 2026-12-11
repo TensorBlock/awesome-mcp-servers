@@ -222,6 +222,18 @@ describe("registry API server", () => {
     expect(JSON.stringify(observation.log.mock.calls)).not.toContain(apiKey);
   });
 
+  it.each(["/v1/servers", "/v1/servers/postgres-mcp", "/v1/servers/postgres-mcp/install-config?client=codex&format=toml"])("withholds %s on account quota refusal", async path => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue({ limit: "daily_records", retryAfter: 42 }), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation);
+    const response = await fetch(baseUrl + path, { headers: { authorization } });
+    expect(response.status).toBe(429);
+    expect(response.headers.get("retry-after")).toBe("42");
+    const body = await response.text();
+    expect(body).toContain("https://www.tensorblock.co/mcp/api-keys");
+    expect(body).not.toContain("postgres");
+    expect(observation.log).toHaveBeenCalledWith(expect.objectContaining({ records: 0, status: 429 }));
+  });
+
   it("rejects malformed, revoked and unavailable credentials without anonymous fallback", async () => {
     const observation = { validateAndRecord: vi.fn().mockResolvedValue(false), log: vi.fn() };
     const baseUrl = await startServer(catalog, undefined, undefined, observation);

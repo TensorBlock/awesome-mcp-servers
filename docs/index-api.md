@@ -17,6 +17,14 @@ When `REGISTRY_REQUIRE_API_KEY=true`, missing keys return 401 with the keys-page
 link. Invalid/revoked keys return 401; a validation outage returns 503, never
 anonymous data. Keyed responses are `private, no-store`.
 
+When limits are enabled, Free includes 10 successful requests per UTC minute,
+50 per UTC day and 100 returned records per UTC day, shared across all keys and
+endpoints for the account. A response that would exceed any limit returns 429
+with `Retry-After` in seconds, no results and no charge against usage.
+Try a smaller page if only a few records remain. For unlimited Partner access,
+submit the free Google Form linked from [MCP API Keys](https://www.tensorblock.co/mcp/api-keys).
+Your existing keys keep working. Never enter a key in the form.
+
 Discovery, categories, health, HTML profiles and badges remain public. GitHub
 submissions, claims and metadata corrections are unchanged. No payment is needed.
 
