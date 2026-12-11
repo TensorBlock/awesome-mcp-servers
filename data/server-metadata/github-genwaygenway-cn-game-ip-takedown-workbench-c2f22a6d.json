@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-genwaygenway-cn-game-ip-takedown-workbench-c2f22a6d",
+  "source": {
+    "issue": 9124,
+    "projectUrl": "https://github.com/Genwaygenway/cn-game-ip-takedown-workbench"
+  },
+  "install": {
+    "commands": [
+      "npm install",
+      "npm run mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any Stdio MCP client"
+  ],
+  "license": "Apache-2.0"
+}
