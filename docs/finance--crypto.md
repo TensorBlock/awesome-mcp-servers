@@ -969,3 +969,5 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [vuto-ai/boxline-ibkr](https://github.com/vuto-ai/boxline-ibkr): Read-only hosted MCP for Interactive Brokers box spread financing research: price SPX and Euro Stoxx 50 short box spreads from live SOFR/ESTR and Treasury curves, compare financing costs, and estimate after-tax costs under IRC Section 1256.
 
 - [Stock Expert AI Research](https://www.stockexpertai.com/mcp/research): Read-only remote MCP server for US stock research: 0-100 scores, comparisons, ranked screens and earnings for 20,000+ US-listed stocks, each figure with its data date. Transport: streamable HTTP, no API key.
+
+- [Paycheck MCP](https://github.com/cainky/paycheck-mcp): Read-only x402 endpoint and payee checks, USDC payment verification on Base, Solana and Algorand, and a local spend ledger. Never signs or sends payments. Install: `npx -y paycheck-mcp`. Transport: stdio. Auth: none. License: AGPL-3.0-only.
