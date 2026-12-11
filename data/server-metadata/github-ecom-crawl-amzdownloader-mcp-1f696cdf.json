@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ecom-crawl-amzdownloader-mcp-1f696cdf",
+  "source": {
+    "issue": 9050,
+    "projectUrl": "https://github.com/ecom-crawl/amzdownloader-mcp"
+  },
+  "links": {
+    "endpoint": "https://amzdownloader.com/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "license": "MIT for the public stdio bridge and examples."
+}
