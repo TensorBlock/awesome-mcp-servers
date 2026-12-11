@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-coopwork-ai-coop-b7281211",
+  "source": {
+    "issue": 8819,
+    "projectUrl": "https://github.com/coopwork-ai/coop"
+  },
+  "links": {
+    "endpoint": "http://localhost:8080/mcp"
+  },
+  "install": {
+    "commands": [
+      "docker compose up (or: npm install && node main.mjs). Then add http://localhost:8080/mcp as a remote MCP server (streamable HTTP) in Claude, ChatGPT, Claude Code or Cursor, and paste your seat code. Docs: https://github.com/coopwork-ai/coop#readme"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "any streamable-HTTP MCP client"
+  ],
+  "license": "AGPL-3.0"
+}

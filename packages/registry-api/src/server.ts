@@ -18,6 +18,8 @@ import {
 import { renderServerProfilePage } from "./profilePage.js";
 import { webProfileTemplate } from "./webProfile.js";
 import { renderBadgeSvg, renderMissingServerBadgeSvg } from "./badge.js";
+import { hashRegistryKey, loadUsageObservation, type UsageObservation, type UsageRoute } from "./usageObservation.js";
+import { loadWebsiteAccess, type WebsiteAccess } from "./websiteAccess.js";
 
 const CLIENT_ALIASES: Record<string, ClientName> = {
   "claude": "claude",
@@ -36,6 +38,9 @@ interface RegistryApiState {
   loadedAt: string;
   build: BuildInfo;
   bulkReadBackoff?: BulkReadBackoff;
+  usageObservation?: UsageObservation;
+  requireApiKey?: boolean;
+  websiteAccess?: WebsiteAccess;
 }
 
 interface BulkReadBackoff {
@@ -71,10 +76,21 @@ export const loadBuildInfo = (buildInfoPath = process.env.BUILD_INFO_PATH ?? "da
   }
 };
 
-export const createRegistryApiServer = (state: RegistryApiState) =>
-  createServer((request, response) => {
+export const parseRequireApiKey = (value: string | undefined): boolean => {
+  if (value !== undefined && value !== "true" && value !== "false") {
+    throw new Error("REGISTRY_REQUIRE_API_KEY must be true or false");
+  }
+  return value === "true";
+};
+
+export const createRegistryApiServer = (state: RegistryApiState) => {
+  if (state.requireApiKey && !state.usageObservation) {
+    throw new Error("Mandatory Registry keys require usage validation");
+  }
+  return createServer((request, response) => {
     void handleRequest(request, response, state);
   });
+};
 
 const handleRequest = async (
   request: IncomingMessage,
@@ -93,7 +109,13 @@ const handleRequest = async (
     return;
   }
 
-  const url = new URL(request.url ?? "/", "http://localhost");
+  let url: URL;
+  try {
+    url = new URL(request.url ?? "/", "http://localhost");
+  } catch {
+    sendError(response, 400, "Invalid request URL");
+    return;
+  }
   const segments = url.pathname.split("/").filter(Boolean);
 
   try {
@@ -144,18 +166,80 @@ const handleRequest = async (
       return;
     }
 
+    const usageRoute: UsageRoute | undefined = segments[1] !== "servers" ? undefined
+      : segments.length === 2 ? "search"
+      : segments.length === 3 ? (segments[2] === "recent" || segments[2] === "updated" ? segments[2] : "profile")
+      : segments.length === 4 && segments[3] === "install-config" ? "install_config" : undefined;
+    let beforeSend: BeforeSend = async () => true;
+    let websiteRequest = false;
+    const observation = state.usageObservation;
+    const authorization = request.headers.authorization;
+    const keyed = authorization !== undefined;
+    let records = 0;
+    if (usageRoute && observation) {
+      response.on("finish", () => observation.log({ route: usageRoute, status: response.statusCode, records, keyed, website: websiteRequest }));
+    }
+    if (usageRoute && /^Bearer tbw_/i.test(request.headers.authorization ?? "")) {
+      response.setHeader("Vary", "Authorization");
+      response.setHeader("Cache-Control", "private, no-store");
+      if (!state.websiteAccess) {
+        sendError(response, 401, "Invalid website credentials");
+        return;
+      }
+      const refusal = state.websiteAccess.authorize(request.headers.authorization!, request.headers["x-registry-website-client"],
+        usageRoute === "profile" || usageRoute === "install_config");
+      websiteRequest = !refusal || refusal.status === 429;
+      if (refusal) {
+        if (refusal.retryAfter) response.setHeader("Retry-After", refusal.retryAfter);
+        sendError(response, refusal.status, refusal.message);
+        return;
+      }
+    }
+    if (usageRoute && state.requireApiKey && request.headers.authorization === undefined) {
+      response.setHeader("Vary", "Authorization");
+      response.setHeader("Cache-Control", "private, no-store");
+      response.setHeader("WWW-Authenticate", 'Bearer realm="MCP Registry"');
+      sendError(response, 401, "Registry API key required. Create one at https://www.tensorblock.co/mcp/api-keys");
+      return;
+    }
+    if (observation && usageRoute) {
+      response.setHeader("Vary", "Authorization");
+      if (keyed) response.setHeader("Cache-Control", "private, no-store");
+      const hash = keyed && !websiteRequest ? hashRegistryKey(authorization) : undefined;
+      if (keyed && !websiteRequest && !hash) {
+        sendError(response, 401, "Invalid Registry API key");
+        return;
+      }
+      beforeSend = async (count) => {
+        if (hash) {
+          try {
+            const valid = await observation.validateAndRecord({ key_hash: hash, route: usageRoute, status: 200, records: count });
+            if (!valid) {
+              sendError(response, 401, "Invalid or revoked Registry API key");
+              return false;
+            }
+          } catch {
+            sendError(response, 503, "Registry key service unavailable");
+            return false;
+          }
+        }
+        records = count;
+        return true;
+      };
+    }
+
     if (segments[1] === "servers" && segments.length === 2) {
-      handleSearch(url, response, state.catalog);
+      await handleSearch(url, response, state.catalog, beforeSend);
       return;
     }
 
     if (segments[1] === "servers" && segments[2] === "recent" && segments.length === 3) {
-      handleServerCollection(url, response, state.catalog, "recent");
+      await handleServerCollection(url, response, state.catalog, "recent", beforeSend);
       return;
     }
 
     if (segments[1] === "servers" && segments[2] === "updated" && segments.length === 3) {
-      handleServerCollection(url, response, state.catalog, "updated");
+      await handleServerCollection(url, response, state.catalog, "updated", beforeSend);
       return;
     }
 
@@ -184,7 +268,7 @@ const handleRequest = async (
         return;
       }
 
-      sendJson(response, 200, entry);
+      if (await beforeSend(1)) sendJson(response, 200, entry);
       return;
     }
 
@@ -194,7 +278,7 @@ const handleRequest = async (
     }
 
     if (isInstallConfig) {
-      handleInstallConfig(url, response, state.catalog, segments[2]);
+      await handleInstallConfig(url, response, state.catalog, segments[2], beforeSend);
       return;
     }
 
@@ -225,18 +309,22 @@ const discoveryPayload = (state: RegistryApiState) => ({
   docs: "https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/index-api.md",
 });
 
-const handleServerCollection = (
+type BeforeSend = (records: number) => Promise<boolean>;
+
+const handleServerCollection = async (
   url: URL,
   response: ServerResponse,
   catalog: CatalogEntry[],
-  collection: "recent" | "updated"
-): void => {
+  collection: "recent" | "updated",
+  beforeSend: BeforeSend
+): Promise<void> => {
   const rawLimit = url.searchParams.get("limit");
   const limit = normalizeLimit(rawLimit ? Number(rawLimit) : undefined);
   const servers = collection === "recent"
     ? listRecentServers(catalog, limit)
     : listUpdatedServers(catalog, limit);
 
+  if (!await beforeSend(servers.length)) return;
   sendJson(response, 200, {
     collection,
     count: servers.length,
@@ -245,11 +333,12 @@ const handleServerCollection = (
   });
 };
 
-const handleSearch = (
+const handleSearch = async (
   url: URL,
   response: ServerResponse,
-  catalog: CatalogEntry[]
-): void => {
+  catalog: CatalogEntry[],
+  beforeSend: BeforeSend
+): Promise<void> => {
   const transport = optionalTransport(url.searchParams.get("transport"));
   const auth = optionalAuthType(url.searchParams.get("auth"));
 
@@ -273,6 +362,7 @@ const handleSearch = (
     limit,
   });
 
+  if (!await beforeSend(servers.length)) return;
   sendJson(response, 200, {
     count: servers.length,
     limit,
@@ -286,12 +376,13 @@ const handleSearch = (
   });
 };
 
-const handleInstallConfig = (
+const handleInstallConfig = async (
   url: URL,
   response: ServerResponse,
   catalog: CatalogEntry[],
-  serverId: string
-): void => {
+  serverId: string,
+  beforeSend: BeforeSend
+): Promise<void> => {
   const entry = findServer(catalog, serverId);
 
   if (!entry) {
@@ -313,12 +404,13 @@ const handleInstallConfig = (
   }
 
   const generated = generateClientConfig(entry, client);
+  if (!await beforeSend(1)) return;
   if (format === "toml" && generated.nativeConfig) {
     response.writeHead(200, {
       "Access-Control-Allow-Origin": "*",
       "Access-Control-Allow-Methods": "GET, OPTIONS",
-      "Access-Control-Allow-Headers": "Content-Type",
-      "Cache-Control": "public, max-age=60",
+      "Access-Control-Allow-Headers": "Content-Type, Authorization",
+      "Cache-Control": response.getHeader("Cache-Control") ?? "public, max-age=60",
       "Content-Type": "text/plain; charset=utf-8",
     });
     response.end(generated.nativeConfig.content);
@@ -370,8 +462,8 @@ const sendJson = (response: ServerResponse, statusCode: number, value: unknown):
   response.writeHead(statusCode, {
     "Access-Control-Allow-Origin": "*",
     "Access-Control-Allow-Methods": "GET, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type",
-    "Cache-Control": statusCode === 200 ? "public, max-age=60" : "no-store",
+    "Access-Control-Allow-Headers": "Content-Type, Authorization",
+    "Cache-Control": response.getHeader("Cache-Control") ?? (statusCode === 200 ? "public, max-age=60" : "no-store"),
     "Content-Type": "application/json; charset=utf-8",
   });
 
@@ -447,6 +539,9 @@ export const main = (): void => {
     loadedAt: new Date().toISOString(),
     build: loadBuildInfo(),
     bulkReadBackoff,
+    usageObservation: loadUsageObservation(),
+    requireApiKey: parseRequireApiKey(process.env.REGISTRY_REQUIRE_API_KEY),
+    websiteAccess: loadWebsiteAccess(),
   });
 
   server.listen(port, host, () => {
