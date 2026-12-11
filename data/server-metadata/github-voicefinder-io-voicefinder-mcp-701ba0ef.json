@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-voicefinder-io-voicefinder-mcp-701ba0ef",
+  "source": {
+    "issue": 9010,
+    "projectUrl": "https://github.com/voicefinder-io/voicefinder-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.voicefinder.io/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (claude.ai",
+    "desktop)",
+    "Claude Code",
+    "ChatGPT (developer mode)",
+    "Cursor",
+    "Gemini CLI",
+    "Cline"
+  ],
+  "license": "MIT (repository: docs and configuration); hosted service under https://voicefinder.io/legal/terms"
+}
