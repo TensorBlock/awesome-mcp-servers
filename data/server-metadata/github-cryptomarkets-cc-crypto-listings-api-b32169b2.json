@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cryptomarkets-cc-crypto-listings-api-b32169b2",
+  "source": {
+    "issue": 9238,
+    "projectUrl": "https://github.com/cryptomarkets-cc/crypto-listings-api"
+  },
+  "links": {
+    "endpoint": "https://cryptomarkets.cc/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "ChatGPT (developer mode)",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Gemini CLI",
+    "Codex CLI"
+  ],
+  "license": "MIT (docs and examples); data free to use with a link"
+}
