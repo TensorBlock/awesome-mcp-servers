@@ -26,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Reject tracked plaintext probe data
-        run: test -z "$(git ls-files -- 'data/*probe*.json')"
+        run: test -z "$(git ls-files -- ':(glob)data/*probe*.json')"
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
