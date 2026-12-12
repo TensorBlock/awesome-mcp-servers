@@ -413,3 +413,6 @@ Servers interacting with security tools and platforms, vulnerability databases, 
 
 - [AADSec](https://github.com/aadieng100/aadsec-public): Local MCP tools for DevSecOps scans, finding reports, and isolated patch checks, with a Desktop-first workflow for coding assistants.
 - [233333hi/agentshield-mcp](https://github.com/233333hi/agentshield-mcp): Pure Python standard-library stdio MCP server (0 external dependencies, MIT) providing local OWASP LLM prompt-injection/exfiltration scanning, MCP tool-schema linting, and 6-class forensic operator attribution (separating authorized humans, authorized bots, prompt-injected sessions, hijacked sessions, rogue agents, and multi-agent chains at 0.54 ms p50...
+
+- [gewenbo01-debug/ippulse-x402](https://github.com/gewenbo01-debug/ippulse-x402) 📇 🏠 - Zero-API-key IP intelligence, ASN/hosting & fraud risk scorer backed by 14,269 local Tor Exit, Spamhaus DROP/EDROP, AWS, GCP, and Cloudflare CIDRs via Streamable HTTP/stdio MCP & x402 Base USDC.
+- [gewenbo01-debug/consentpulse-x402](https://github.com/gewenbo01-debug/consentpulse-x402) 📇 🏠 - Pre-launch GDPR, CCPA & Google Consent Mode v2 compliance auditor detecting unconsented trackers and dark patterns via Streamable HTTP/stdio MCP & x402 Base USDC.
