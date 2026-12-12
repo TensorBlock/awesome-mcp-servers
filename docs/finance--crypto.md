@@ -982,3 +982,5 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [SpreadLayer](https://github.com/ticklayer/spreadlayer) ☁️ - Zero-auth remote Streamable HTTP MCP server (`https://spreadlayer.com/mcp`) and dual-format HTML/Markdown DeFi microstructure terminal comparing live perpetual funding arbitrage, CEX/DEX spot spreads, DEX liquidity, bridge quotes, and yield carry. Official MCP Registry: `com.spreadlayer/spreadlayer`. [Website](https://spreadlayer.com).
 
 - [gewenbo01-debug/gaspulse-x402](https://github.com/gewenbo01-debug/gaspulse-x402) 📇 🏠 - Zero-API-key Base L2 & EVM EIP-1559 fee percentiles (p25/p50/p75/p90), 5-chain tx USD cost estimator, and 5-chain ERC-20 balance scanner via Streamable HTTP/stdio MCP & x402 Base USDC.
+
+- [Solana CoinGecko Alpha & Risk MCP Server (driftwork-dev/solana-coingecko-agent)](https://github.com/driftwork-dev/solana-coingecko-agent): Zero-dependency Node.js MCP Server (stdio) + interactive web console for Solana DEX analytics, token safety/RugCheck scoring, top-10 holder concentration, and LP APR screening via CoinGecko Pro & Solana RPC.
