@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jackuait-blok-0044361f",
+  "source": {
+    "issue": 9156,
+    "projectUrl": "https://github.com/JackUait/blok/tree/main/packages/mcp"
+  },
+  "install": {
+    "commands": [
+      "blok-mcp",
+      "Blok.Mcp"
+    ],
+    "env": [
+      "BLOK_SECRET",
+      "BLOK_MCP_HOST_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop"
+  ],
+  "license": "Apache-2.0"
+}
