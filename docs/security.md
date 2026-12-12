@@ -410,3 +410,5 @@ Servers interacting with security tools and platforms, vulnerability databases, 
 - [HailBytes Security MCP](https://github.com/HailBytes/security-mcp): 21 read-only security tools for agents: CVSS scoring, CVE lookup with CISA KEV and EPSS, SBOM scan/diff/quality, security headers and CSP, SPF/DKIM/DMARC, pentest scope checks and MCP config scanning. Endpoint: `https://hailbytes-security-mcp.hailbytes.workers.dev/mcp`. Transport: Streamable HTTP. Auth: RapidAPI key (`X-RapidAPI-Key`, free Basic plans). License: MIT.
 
 - [saahilgoel/rootscan-mcp](https://github.com/saahilgoel/rootscan-mcp): Free pentest MCP server: runs a passive, read-only website security scan on a public site you own or are asked to review and returns an A-F grade, prioritized findings and copy-paste fixes. Four tools: scan_website, get_scan_result, estimate_pentest, pentest_handoff. Disclosure: I work on Rootscan and am submitting for the Rootscan team.
+
+- [AADSec](https://github.com/aadieng100/aadsec-public): Local MCP tools for DevSecOps scans, finding reports, and isolated patch checks, with a Desktop-first workflow for coding assistants.
