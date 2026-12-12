@@ -580,3 +580,5 @@ Servers providing web search capabilities or interfacing with specialized search
 - [wearableevents/skills](https://github.com/wearableevents/skills): This MCP server lets agents plan an order of custom engraved NFC event wristbands. `plan_wristband_order` works out how many bands to order for a guest count, the price per band, the total, the cost per guest, the next price breaks and what a budget buys. `match_brand_colors_to_beads` matches up to three brand, team or school colors (hex codes or names)...
 
 - [SourcingHQ](https://sourcinghq.ai/tools/chatgpt-and-claude): Draft an RFQ (request for quotation) from a list of items or a customer's enquiry, and compare 2 to 6 supplier quotes line by line. Each result comes with a link that opens it on sourcinghq.ai for 7 days. It works only from what the chat passes to it, and doesn't send requests to suppliers, collect quotes or find suppliers.
+
+- [DocFlow](https://getdocflow.eu): Private e-signature for AI agents — pay only per successfully signed document. E2EE, documents never stored, signers free, 9 MCP tools, 10 free signed docs/month.
