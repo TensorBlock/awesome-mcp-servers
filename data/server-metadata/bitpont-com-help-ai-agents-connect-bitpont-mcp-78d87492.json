@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bitpont-com-help-ai-agents-connect-bitpont-mcp-78d87492",
+  "source": {
+    "issue": 9331,
+    "projectUrl": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/"
+  },
+  "links": {
+    "endpoint": "https://www.bitpont.com/api/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "See the official connection guide and https://www.bitpont.com/developers/ai-clients/ for client-specific setup."
+  ],
+  "license": "Proprietary hosted service; executable backend source is not published."
+}
