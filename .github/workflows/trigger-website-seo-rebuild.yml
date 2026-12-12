@@ -1,0 +1,41 @@
+name: Trigger Website SEO Rebuild
+
+on:
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  trigger-rebuild:
+    name: Trigger website deploy hook
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Request website rebuild
+        env:
+          DEPLOY_HOOK_URL: ${{ secrets.VERCEL_WEBSITE_DEPLOY_HOOK_URL }}
+        run: |
+          set -euo pipefail
+
+          if [ -z "$DEPLOY_HOOK_URL" ]; then
+            echo "VERCEL_WEBSITE_DEPLOY_HOOK_URL is not configured. Skipping website rebuild."
+            exit 0
+          fi
+
+          if ! status="$(curl --silent --output /dev/null --write-out '%{http_code}' \
+            --max-time 30 --request POST -- "$DEPLOY_HOOK_URL")"; then
+            echo "Website deploy hook request failed."
+            exit 1
+          fi
+
+          case "$status" in
+            2[0-9][0-9])
+              echo "Website deploy hook accepted the rebuild request (HTTP $status)."
+              ;;
+            *)
+              echo "Website deploy hook returned HTTP $status."
+              exit 1
+              ;;
+          esac
