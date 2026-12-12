@@ -1,6 +1,6 @@
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
 import { badgeMarkdown } from "./badge.js";
-import { webProfileUrl } from "./webProfile.js";
+import { canonicalWebProfileUrl, webProfileUrl } from "./webProfile.js";
 
 const CLIENTS = ["claude-desktop", "cursor", "codex", "vscode"] as const;
 const DISCORD_URL = "https://discord.com/invite/Ej5NmeHFf2";
@@ -34,6 +34,8 @@ export const renderServerProfilePage = (entry: CatalogEntry): string => {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeAttribute(entry.description)}">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="${escapeAttribute(canonicalWebProfileUrl(entry.id))}">
   <style>
     :root {
       color-scheme: light;
