@@ -140,7 +140,7 @@ describe("registry API server", () => {
       expect((await fetch(baseUrl + "/v1/servers", { headers: { authorization: malformed } })).status).toBe(401);
     }
     expect(observation.validateAndRecord).not.toHaveBeenCalled();
-    for (const path of ["/", "/v1", "/health", "/v1/categories", "/servers/postgres-mcp", "/servers/postgres-mcp/badge.svg", "/v1/servers/postgres-mcp/badge.svg"]) {
+    for (const path of ["/", "/v1", "/health", "/robots.txt", "/v1/categories", "/servers/postgres-mcp", "/servers/postgres-mcp/badge.svg", "/v1/servers/postgres-mcp/badge.svg"]) {
       expect((await fetch(baseUrl + path)).status).toBe(200);
     }
     expect((await fetch(baseUrl + "/v1/servers", { method: "OPTIONS" })).status).toBe(204);
@@ -163,6 +163,28 @@ describe("registry API server", () => {
     for (const value of ["", "1", "True", "true ", "FALSE"]) {
       expect(() => parseRequireApiKey(value)).toThrow("REGISTRY_REQUIRE_API_KEY must be true or false");
     }
+  });
+
+  it("only serves the SEO projection to authenticated website builds", async () => {
+    const path = "/internal/website-seo";
+    const secret = `tbw_${"b".repeat(43)}`;
+    const headers = { authorization: `Bearer ${secret}` };
+    expect((await fetch(await startServer(catalog) + path, { headers })).status).toBe(404);
+    const website = loadWebsiteAccess({ REGISTRY_WEBSITE_SECRET: secret });
+    const entry = catalogEntry({ source: { lastUpdatedAt: "2026-12-11" } });
+    const base = await startServer([entry], undefined, undefined, undefined, false, website);
+    for (const bad of [undefined, { authorization }, { authorization: `Bearer tbw_${"x".repeat(43)}` }]) {
+      expect((await fetch(base + path, { headers: bad })).status).toBe(401);
+    }
+    const response = await fetch(base + path, { headers });
+    expect(response.status).toBe(200);
+    expect(response.headers.get("cache-control")).toBe("private, no-store");
+    expect(await response.json()).toEqual([{
+      id: entry.id, name: entry.name, category: entry.category, description: entry.description,
+      transport: entry.transport, lastUpdatedAt: "2026-12-11", auth: { type: "api-key" },
+      install: { confidence: "high" },
+      links: { primary: entry.links.primary, repo: entry.links.repo, homepage: null, docs: null },
+    }]);
   });
 
   it("serves bounded website reads without calling Forge, but rejects forged proxy credentials", async () => {
@@ -220,6 +242,18 @@ describe("registry API server", () => {
     expect(observation.validateAndRecord).toHaveBeenCalledTimes(1);
     expect(observation.validateAndRecord).toHaveBeenCalledWith({ key_hash: hashRegistryKey(authorization), route, status: 200, records });
     expect(JSON.stringify(observation.log.mock.calls)).not.toContain(apiKey);
+  });
+
+  it.each(["/v1/servers", "/v1/servers/postgres-mcp", "/v1/servers/postgres-mcp/install-config?client=codex&format=toml"])("withholds %s on account quota refusal", async path => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue({ limit: "daily_records", retryAfter: 42 }), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation);
+    const response = await fetch(baseUrl + path, { headers: { authorization } });
+    expect(response.status).toBe(429);
+    expect(response.headers.get("retry-after")).toBe("42");
+    const body = await response.text();
+    expect(body).toContain("https://www.tensorblock.co/mcp/api-keys");
+    expect(body).not.toContain("postgres");
+    expect(observation.log).toHaveBeenCalledWith(expect.objectContaining({ records: 0, status: 429 }));
   });
 
   it("rejects malformed, revoked and unavailable credentials without anonymous fallback", async () => {
@@ -409,6 +443,15 @@ describe("registry API server", () => {
     });
   });
 
+  it("serves robots.txt allowing crawlers so noindex and canonical tags are read", async () => {
+    const baseUrl = await startServer();
+    const response = await fetch(`${baseUrl}/robots.txt`);
+
+    expect(response.status).toBe(200);
+    expect(response.headers.get("content-type")).toBe("text/plain; charset=utf-8");
+    expect(await response.text()).toBe("User-agent: *\nAllow: /\n");
+  });
+
   it("serves a shareable HTML profile page for a server", async () => {
     const baseUrl = await startServer();
     const response = await fetch(`${baseUrl}/servers/postgres-mcp`);
@@ -416,6 +459,9 @@ describe("registry API server", () => {
 
     expect(response.status).toBe(200);
     expect(response.headers.get("content-type")).toContain("text/html");
+    expect(response.headers.get("x-robots-tag")).toBe("noindex, follow");
+    expect(body).toContain('<meta name="robots" content="noindex, follow">');
+    expect(body).toContain('<link rel="canonical" href="https://www.tensorblock.co/mcp/servers/postgres-mcp">');
     expect(body).toContain("<h1>Postgres MCP</h1>");
     expect(body).toContain("Query PostgreSQL databases from agents.");
     expect(body).toContain("npx postgres-mcp");
