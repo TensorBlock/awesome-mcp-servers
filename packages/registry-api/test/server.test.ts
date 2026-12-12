@@ -165,6 +165,28 @@ describe("registry API server", () => {
     }
   });
 
+  it("only serves the SEO projection to authenticated website builds", async () => {
+    const path = "/internal/website-seo";
+    const secret = `tbw_${"b".repeat(43)}`;
+    const headers = { authorization: `Bearer ${secret}` };
+    expect((await fetch(await startServer(catalog) + path, { headers })).status).toBe(404);
+    const website = loadWebsiteAccess({ REGISTRY_WEBSITE_SECRET: secret });
+    const entry = catalogEntry({ source: { lastUpdatedAt: "2026-12-11" } });
+    const base = await startServer([entry], undefined, undefined, undefined, false, website);
+    for (const bad of [undefined, { authorization }, { authorization: `Bearer tbw_${"x".repeat(43)}` }]) {
+      expect((await fetch(base + path, { headers: bad })).status).toBe(401);
+    }
+    const response = await fetch(base + path, { headers });
+    expect(response.status).toBe(200);
+    expect(response.headers.get("cache-control")).toBe("private, no-store");
+    expect(await response.json()).toEqual([{
+      id: entry.id, name: entry.name, category: entry.category, description: entry.description,
+      transport: entry.transport, lastUpdatedAt: "2026-12-11", auth: { type: "api-key" },
+      install: { confidence: "high" },
+      links: { primary: entry.links.primary, repo: entry.links.repo, homepage: null, docs: null },
+    }]);
+  });
+
   it("serves bounded website reads without calling Forge, but rejects forged proxy credentials", async () => {
     const secret = `tbw_${"b".repeat(43)}`;
     const observation = { validateAndRecord: vi.fn().mockRejectedValue(new Error("Forge unavailable")), log: vi.fn() };
@@ -220,6 +242,18 @@ describe("registry API server", () => {
     expect(observation.validateAndRecord).toHaveBeenCalledTimes(1);
     expect(observation.validateAndRecord).toHaveBeenCalledWith({ key_hash: hashRegistryKey(authorization), route, status: 200, records });
     expect(JSON.stringify(observation.log.mock.calls)).not.toContain(apiKey);
+  });
+
+  it.each(["/v1/servers", "/v1/servers/postgres-mcp", "/v1/servers/postgres-mcp/install-config?client=codex&format=toml"])("withholds %s on account quota refusal", async path => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue({ limit: "daily_records", retryAfter: 42 }), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation);
+    const response = await fetch(baseUrl + path, { headers: { authorization } });
+    expect(response.status).toBe(429);
+    expect(response.headers.get("retry-after")).toBe("42");
+    const body = await response.text();
+    expect(body).toContain("https://www.tensorblock.co/mcp/api-keys");
+    expect(body).not.toContain("postgres");
+    expect(observation.log).toHaveBeenCalledWith(expect.objectContaining({ records: 0, status: 429 }));
   });
 
   it("rejects malformed, revoked and unavailable credentials without anonymous fallback", async () => {
