@@ -1,0 +1,32 @@
+name: Validate Registry
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/validate-registry.yml"
+      - "packages/**"
+      - "schemas/**"
+      - "package.json"
+      - "package-lock.json"
+      - "tsconfig.base.json"
+      - "vitest.config.ts"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Registry tests, types and build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+      - run: npm run catalog:build
+      - run: npm test
+      - run: npm run typecheck
+      - run: npm run build
