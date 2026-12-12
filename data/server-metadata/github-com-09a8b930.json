@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-com-09a8b930",
+  "source": {
+    "issue": 9356,
+    "projectUrl": "https://github.com"
+  },
+  "install": {
+    "commands": [
+      "uvx mcp-web-auditor"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}
