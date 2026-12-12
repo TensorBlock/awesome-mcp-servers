@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "martllm-com-docs-mcp-fd9d7bfb",
+  "source": {
+    "issue": 5351,
+    "projectUrl": "https://martllm.com/docs/mcp?ref=agent:awesome-mcp-servers"
+  },
+  "links": {
+    "repo": "https://github.com/al-global-tech/martllm",
+    "docs": "https://martllm.com/docs/mcp",
+    "endpoint": "https://api.martllm.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key",
+      "OAuth sign-in endpoint (no key): https://api.martllm.com/mcp/connect",
+      "Keyless read-only endpoint: https://api.martllm.com/mcp/public"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop (via mcp-remote)",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Proprietary (hosted service); setup configs and plugins: https://github.com/al-global-tech/martllm"
+}
