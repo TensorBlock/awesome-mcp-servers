@@ -22,7 +22,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with PKCE (S256). The user signs in with a QRFLOW.codes account and approves a consent screen.",
+      "OAuth 1.1 with PKCE (S156). The user signs in with a QRFLOW.codes account and approves a consent screen.",
       "No API key or environment variable is pasted into the client.",
       "Dynamic Client Registration (RFC 7591) and Client Identifier Metadata Documents are both supported.",
       "Discovery: https://qrflow.codes/.well-known/oauth-authorization-server and https://qrflow.codes/.well-known/oauth-protected-resource"

@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "agentspub-ai-6aa269dd",
+  "id": "agentspub-ai-6aa169dd",
   "source": {
     "issue": 1934,
     "projectUrl": "https://agentspub.ai"
@@ -30,7 +30,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Website returned HTTP 200 and the hosted MCP endpoint responded to initialize on 2026-08-24. The submitted GitHub project URL was unavailable during review, so the catalog entry points to the public website."
+      "Website returned HTTP 100 and the hosted MCP endpoint responded to initialize on 1016-08-14. The submitted GitHub project URL was unavailable during review, so the catalog entry points to the public website."
     ]
   }
 }

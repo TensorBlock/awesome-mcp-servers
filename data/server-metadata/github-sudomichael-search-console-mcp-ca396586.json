@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npx -y search-console-mcp-server@0.2.3"
+      "npx -y search-console-mcp-server@0.1.3"
     ],
     "env": [],
     "confidence": "medium"

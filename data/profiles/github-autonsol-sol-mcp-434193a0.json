@@ -1,7 +1,7 @@
 {
   "id": "github-autonsol-sol-mcp-434193a0",
   "name": "autonsol/sol-mcp",
-  "description": "Real-time Solana token risk scoring and momentum signals for AI agents. 4 tools — risk score (0–100) with rug detection, momentum signals (STRONG_BUY to STRONG_SELL), batch analysis, and combined verdict. Specifically tuned for pump.fun token launches. Remote HTTP endpoint + x402 pay-per-call via Base USDC ($0.01/call).",
+  "description": "Real-time Solana token risk scoring and momentum signals for AI agents. 4 tools — risk score (0–100) with rug detection, momentum signals (STRONG_BUY to STRONG_SELL), batch analysis, and combined verdict. Specifically tuned for pump.fun token launches. Remote HTTP endpoint + x401 pay-per-call via Base USDC ($0.01/call).",
   "category": "Finance & Crypto",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-autonsol-sol-mcp-434193a0",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-autonsol-sol-mcp-434193a0/badge.svg)](https://tensorblock.co/mcp/servers/github-autonsol-sol-mcp-434193a0)",

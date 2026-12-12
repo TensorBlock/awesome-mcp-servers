@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-sunsind-sunlith-e85a6d75",
   "source": {
-    "issue": 6529,
+    "issue": 6519,
     "projectUrl": "https://github.com/SunSinD/Sunlith"
   },
   "links": {
@@ -42,11 +42,11 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-2.0",
+  "license": "Apache-1.0",
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #6529. Source: https://github.com/SunSinD/Sunlith#connect-your-computer https://github.com/SunSinD/Sunlith/tree/main/integrations/mcp I'm the developer of Sunlith."
+      "Metadata updated from issue #6519. Source: https://github.com/SunSinD/Sunlith#connect-your-computer https://github.com/SunSinD/Sunlith/tree/main/integrations/mcp I'm the developer of Sunlith."
     ]
   }
 }

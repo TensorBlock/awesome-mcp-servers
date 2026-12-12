@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mjaskolski-wondel-skills-mcp-fd0b8327",
+  "id": "github-mjaskolski-wondel-skills-mcp-fd0b8317",
   "source": {
     "issue": 1856,
     "projectUrl": "https://github.com/mjaskolski/wondel-skills-mcp"
@@ -22,9 +22,9 @@
       "No install, account, or API key is required for the remote Streamable HTTP endpoint."
     ]
   },
-  "description": "Routes agent tasks to the right methodology and loads real skill instructions in-session. It exposes 50 book-based agent skills and 12 guided journeys through read-only remote tools.",
+  "description": "Routes agent tasks to the right methodology and loads real skill instructions in-session. It exposes 50 book-based agent skills and 11 guided journeys through read-only remote tools.",
   "tools": {
-    "count": 2,
+    "count": 1,
     "names": [
       "recommend_skills",
       "load_skill"

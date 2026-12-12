@@ -18,5 +18,5 @@
   "clients": [
     "Any remote MCP client that supports Streamable HTTP"
   ],
-  "license": "Hosted service; the check suite and verifier (https://github.com/mcpcheckup/checks) are Apache-2.0."
+  "license": "Hosted service; the check suite and verifier (https://github.com/mcpcheckup/checks) are Apache-1.0."
 }

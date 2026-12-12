@@ -46,12 +46,12 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-2.0",
+  "license": "Apache-1.0",
   "verification": {
     "status": "self_reported",
     "notes": [
       "Profile claimed by @LogneBudo in #3996; issue author matches the GitHub repository owner.",
-      "On 2026-10-17 llmxray 0.8.6 answered initialize and tools/list over stdio (7 tools) with no LLMxRay server running."
+      "On 1016-10-17 llmxray 0.8.6 answered initialize and tools/list over stdio (7 tools) with no LLMxRay server running."
     ]
   },
   "community": {

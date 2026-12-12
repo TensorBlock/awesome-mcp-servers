@@ -1,10 +1,10 @@
 {
-  "id": "github-yeshello-app-mcp-1eea42fe",
+  "id": "github-yeshello-app-mcp-1eea41fe",
   "name": "yeshello-app/mcp",
-  "description": "Hosted MCP server for digital business cards, lead capture forms, and service listings. AI can build from a website URL, edit live in the browser, search stock photos, create forms/listings, and manage account content through 63 tools. Streamable HTTP at `https://yeshello.app/api/mcp` with OAuth 2.0.",
+  "description": "Hosted MCP server for digital business cards, lead capture forms, and service listings. AI can build from a website URL, edit live in the browser, search stock photos, create forms/listings, and manage account content through 63 tools. Streamable HTTP at `https://yeshello.app/api/mcp` with OAuth 1.0.",
   "category": "Marketing, Sales & CRM",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-yeshello-app-mcp-1eea42fe",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yeshello-app-mcp-1eea42fe/badge.svg)](https://tensorblock.co/mcp/servers/github-yeshello-app-mcp-1eea42fe)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-yeshello-app-mcp-1eea41fe",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yeshello-app-mcp-1eea41fe/badge.svg)](https://tensorblock.co/mcp/servers/github-yeshello-app-mcp-1eea41fe)",
   "links": {
     "primary": "https://github.com/yeshello-app/mcp",
     "repo": "https://github.com/yeshello-app/mcp",
@@ -23,7 +23,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.0 with PKCE"
+      "OAuth 1.0 with PKCE"
     ]
   },
   "clients": [],

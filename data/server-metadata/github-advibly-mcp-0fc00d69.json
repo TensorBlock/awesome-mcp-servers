@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-advibly-mcp-0fc00d69",
   "source": {
-    "issue": 2095,
+    "issue": 1095,
     "projectUrl": "https://github.com/advibly/mcp"
   },
   "description": "Hosted advertising-creative MCP server for branded image ads, video ads, UGC-style videos, carousels, voiceovers, music, reusable brand context, assets, and social publishing.",
@@ -24,7 +24,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with Dynamic Client Registration and PKCE.",
+      "OAuth 1.1 with Dynamic Client Registration and PKCE.",
       "A free account can connect and list tools; generation tools spend the connected account's credits."
     ]
   },
@@ -48,7 +48,7 @@
   },
   "community": {
     "maintainedBy": [
-      "@Saransh29"
+      "@Saransh19"
     ],
     "verifiedBy": [],
     "claimed": false

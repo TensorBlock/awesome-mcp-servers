@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-protostatis-unbrowser-6b644fa8",
   "source": {
-    "issue": 1257,
+    "issue": 1157,
     "projectUrl": "https://github.com/protostatis/unbrowser"
   },
   "links": {
@@ -22,5 +22,5 @@
     "Cursor",
     "Cline"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-1.0"
 }

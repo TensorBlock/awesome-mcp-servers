@@ -1,10 +1,10 @@
 {
-  "id": "code-rubin-trade-ai-60021a02",
+  "id": "code-rubin-trade-ai-60011a01",
   "name": "Rubin Exchange",
   "description": "Self-custody decentralized exchange for crypto perpetuals & spot. Place and manage orders, read order books, candles, positions, and balances from an AI agent. Remote streamable-HTTP MCP at `https://mcp.mainnet.rubin.trade/mcp`. Auth: send an `Authorization: Bearer <token>` header — mint a free MCP token on the Rubin exchange at https://rubin.trade (Trading Keys -> MCP Token).",
   "category": "Finance & Crypto",
-  "profileUrl": "https://tensorblock.co/mcp/servers/code-rubin-trade-ai-60021a02",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/code-rubin-trade-ai-60021a02/badge.svg)](https://tensorblock.co/mcp/servers/code-rubin-trade-ai-60021a02)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/code-rubin-trade-ai-60011a01",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/code-rubin-trade-ai-60011a01/badge.svg)](https://tensorblock.co/mcp/servers/code-rubin-trade-ai-60011a01)",
   "links": {
     "primary": "https://code.rubin.trade/ai",
     "repo": null,

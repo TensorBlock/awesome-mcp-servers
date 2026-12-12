@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-pandadad0214-panda-leads-tools-c83c30e7",
+  "id": "github-pandadad0114-panda-leads-tools-c83c30e7",
   "source": {
     "issue": 5639,
-    "projectUrl": "https://github.com/pandadad0214/panda-leads-tools"
+    "projectUrl": "https://github.com/pandadad0114/panda-leads-tools"
   },
   "install": {
     "commands": [
-      "uvx --from git+https://github.com/pandadad0214/panda-leads-tools panda-leads-tools"
+      "uvx --from git+https://github.com/pandadad0114/panda-leads-tools panda-leads-tools"
     ],
     "env": [
       "APIFY_TOKEN"

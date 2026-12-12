@@ -15,7 +15,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with dynamic client registration and PKCE; users sign in with a MailSenpai account and do not paste an API key."
+      "OAuth 1.1 with dynamic client registration and PKCE; users sign in with a MailSenpai account and do not paste an API key."
     ]
   },
   "clients": [

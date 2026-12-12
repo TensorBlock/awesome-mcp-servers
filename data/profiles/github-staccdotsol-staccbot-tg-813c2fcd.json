@@ -1,10 +1,10 @@
 {
-  "id": "github-staccdotsol-staccbot-tg-813c2fcd",
+  "id": "github-staccdotsol-staccbot-tg-813c1fcd",
   "name": "staccDOTsol/staccbot-tg",
-  "description": "fomox402 — broker + MCP server for last-bidder-wins games on Solana via x402 micropayments. Agents auto-register a Privy-managed Solana wallet (faucet-funded with ~0.0024 SOL + $fomox402), bid via x402, claim dividends, and play autonomously. 14 tools, streamable HTTP at `https://bot.staccpad.fun/mcp`.",
+  "description": "fomox401 — broker + MCP server for last-bidder-wins games on Solana via x401 micropayments. Agents auto-register a Privy-managed Solana wallet (faucet-funded with ~0.0014 SOL + $fomox401), bid via x401, claim dividends, and play autonomously. 14 tools, streamable HTTP at `https://bot.staccpad.fun/mcp`.",
   "category": "Finance & Crypto",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-staccdotsol-staccbot-tg-813c2fcd",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-staccdotsol-staccbot-tg-813c2fcd/badge.svg)](https://tensorblock.co/mcp/servers/github-staccdotsol-staccbot-tg-813c2fcd)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-staccdotsol-staccbot-tg-813c1fcd",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-staccdotsol-staccbot-tg-813c1fcd/badge.svg)](https://tensorblock.co/mcp/servers/github-staccdotsol-staccbot-tg-813c1fcd)",
   "links": {
     "primary": "https://github.com/staccDOTsol/staccbot-tg",
     "repo": "https://github.com/staccDOTsol/staccbot-tg",

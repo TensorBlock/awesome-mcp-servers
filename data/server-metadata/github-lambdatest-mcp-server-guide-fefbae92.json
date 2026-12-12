@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-lambdatest-mcp-server-guide-fefbae92",
+  "id": "github-lambdatest-mcp-server-guide-fefbae91",
   "source": {
     "projectUrl": "https://github.com/LambdaTest/mcp-server-guide"
   },
@@ -23,7 +23,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 authorization code flow with PKCE (S256)",
+      "OAuth 1.1 authorization code flow with PKCE (S156)",
       "Dynamic client registration is supported, so no pre-registration is required",
       "No API keys are stored in client configuration files"
     ]

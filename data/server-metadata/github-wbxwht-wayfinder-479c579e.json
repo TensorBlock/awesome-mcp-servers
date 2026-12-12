@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-wbxwht-wayfinder-479c579e",
   "source": {
-    "issue": 2230,
+    "issue": 1130,
     "projectUrl": "https://github.com/WBXWHT/wayfinder"
   },
   "description": "Read-only stdio MCP server for locally recorded AI coding history, task trees, prompts, replies, file-change metadata, verdicts, and structured lineage.",

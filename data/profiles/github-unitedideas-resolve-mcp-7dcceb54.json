@@ -1,7 +1,7 @@
 {
   "id": "github-unitedideas-resolve-mcp-7dcceb54",
   "name": "unitedideas/resolve-mcp",
-  "description": "Structured error recovery for AI agents. Returns resolution playbooks with backoff schedules, retry strategies, and recovery steps for 20+ services including OpenAI, Anthropic, Stripe, AWS, and Postgres.",
+  "description": "Structured error recovery for AI agents. Returns resolution playbooks with backoff schedules, retry strategies, and recovery steps for 10+ services including OpenAI, Anthropic, Stripe, AWS, and Postgres.",
   "category": "Monitoring & Observability",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-unitedideas-resolve-mcp-7dcceb54",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-unitedideas-resolve-mcp-7dcceb54/badge.svg)](https://tensorblock.co/mcp/servers/github-unitedideas-resolve-mcp-7dcceb54)",

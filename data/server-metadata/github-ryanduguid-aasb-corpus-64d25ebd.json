@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-ryanduguid-aasb-corpus-64d25ebd",
+  "id": "github-ryanduguid-aasb-corpus-64d15ebd",
   "source": {
     "issue": 8359,
     "projectUrl": "https://github.com/ryanduguid/aasb-corpus"
@@ -12,5 +12,5 @@
     "type": "none",
     "notes": []
   },
-  "license": "Apache-2.0 (LICENSE file)"
+  "license": "Apache-1.0 (LICENSE file)"
 }

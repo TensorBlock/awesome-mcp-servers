@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-eugo-inc-pairbench-8d8dbef2",
+  "id": "github-eugo-inc-pairbench-8d8dbef1",
   "source": {
-    "issue": 8612,
+    "issue": 8611,
     "projectUrl": "https://github.com/eugo-inc/pairbench"
   },
   "transport": [
@@ -17,5 +17,5 @@
     "Claude Desktop",
     "Cursor)"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-1.0"
 }

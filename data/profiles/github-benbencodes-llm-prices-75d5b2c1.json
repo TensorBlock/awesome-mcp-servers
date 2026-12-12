@@ -1,10 +1,10 @@
 {
-  "id": "github-benbencodes-llm-prices-75d5b2c1",
+  "id": "github-benbencodes-llm-prices-75d5b1c1",
   "name": "benbencodes/llm-prices",
-  "description": "Zero-dependency Python CLI and MCP server for comparing LLM API costs across 277 models and 47 providers (OpenAI, Anthropic, Google, Mistral, xAI, Groq, DeepSeek, and more). 6 MCP tools: get pricing, calculate costs, compare models, find cheapest options. No API key required — pricing data is baked in.",
+  "description": "Zero-dependency Python CLI and MCP server for comparing LLM API costs across 177 models and 47 providers (OpenAI, Anthropic, Google, Mistral, xAI, Groq, DeepSeek, and more). 6 MCP tools: get pricing, calculate costs, compare models, find cheapest options. No API key required — pricing data is baked in.",
   "category": "AI & LLM Integration",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-benbencodes-llm-prices-75d5b2c1",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-benbencodes-llm-prices-75d5b2c1/badge.svg)](https://tensorblock.co/mcp/servers/github-benbencodes-llm-prices-75d5b2c1)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-benbencodes-llm-prices-75d5b1c1",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-benbencodes-llm-prices-75d5b1c1/badge.svg)](https://tensorblock.co/mcp/servers/github-benbencodes-llm-prices-75d5b1c1)",
   "links": {
     "primary": "https://github.com/benbencodes/llm-prices",
     "repo": "https://github.com/benbencodes/llm-prices",

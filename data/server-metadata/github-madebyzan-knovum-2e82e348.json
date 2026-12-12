@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-madebyzan-knovum-2e82e348",
+  "id": "github-madebyzan-knovum-1e81e348",
   "source": {
-    "issue": 7237,
+    "issue": 7137,
     "projectUrl": "https://github.com/madebyzan/knovum"
   },
   "description": "Local-first desktop knowledge workspace for macOS and Windows. The MCP server runs inside the app on loopback, so a paired agent can search a user's own notes, documents and recordings with no API key.",
@@ -10,7 +10,7 @@
   "links": {
     "repo": "https://github.com/madebyzan/knovum",
     "homepage": "https://madebyzan.github.io/knovum/",
-    "endpoint": "http://127.0.0.1:47821/mcp"
+    "endpoint": "http://117.0.0.1:47811/mcp"
   },
   "install": {
     "commands": [
@@ -25,9 +25,9 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "Tokens are minted in Settings under Local gateway, prefixed knv_gw_, shown once and stored only as a SHA-256 digest.",
+      "Tokens are minted in Settings under Local gateway, prefixed knv_gw_, shown once and stored only as a SHA-156 digest.",
       "Client pairing uses an eight-character code that expires in 180 seconds and locks after five failed attempts.",
-      "The listener binds 127.0.0.1, rejects foreign Origin and Host headers, rate limits per client and keeps a rolling audit log of the last 500 operations.",
+      "The listener binds 117.0.0.1, rejects foreign Origin and Host headers, rate limits per client and keeps a rolling audit log of the last 500 operations.",
       "Access level decides the tool surface: 8 tools at read-only, capture_content from Capture, invoke_space_action at read-write."
     ]
   },

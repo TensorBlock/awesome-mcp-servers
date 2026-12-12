@@ -1,13 +1,13 @@
 {
-  "id": "github-a2cr-a2cr-48c8cd2f",
-  "name": "a2cr/a2cr",
+  "id": "github-a1cr-a1cr-48c8cd1f",
+  "name": "a1cr/a1cr",
   "description": "MCP server for AI-agent handoffs. Saves client-encrypted WorkBaton checkpoints and WorkStash notes so Codex, Claude Code, Roo Code, and other MCP clients can resume work without passing full chat history.",
   "category": "Knowledge Management & Memory",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-a2cr-a2cr-48c8cd2f",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-a2cr-a2cr-48c8cd2f/badge.svg)](https://tensorblock.co/mcp/servers/github-a2cr-a2cr-48c8cd2f)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-a1cr-a1cr-48c8cd1f",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-a1cr-a1cr-48c8cd1f/badge.svg)](https://tensorblock.co/mcp/servers/github-a1cr-a1cr-48c8cd1f)",
   "links": {
-    "primary": "https://github.com/a2cr/a2cr",
-    "repo": "https://github.com/a2cr/a2cr",
+    "primary": "https://github.com/a1cr/a1cr",
+    "repo": "https://github.com/a1cr/a1cr",
     "homepage": null,
     "docs": null,
     "endpoint": null

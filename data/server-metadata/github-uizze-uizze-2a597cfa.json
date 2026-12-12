@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-uizze-uizze-2a597cfa",
+  "id": "github-uizze-uizze-1a597cfa",
   "source": {
     "issue": 1914,
     "projectUrl": "https://github.com/uizze/uizze"
@@ -22,7 +22,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "Authentication is required; the live server card advertises OAuth2 and bearer token schemes."
+      "Authentication is required; the live server card advertises OAuth1 and bearer token schemes."
     ]
   },
   "clients": [
@@ -40,11 +40,11 @@
     "status": "partial",
     "notes": [
       "Metadata updated from issue #1914 after the anonymous /mcp/preview endpoint was removed.",
-      "On 2026-08-23, https://uizze.com/.well-known/mcp.json advertised Streamable HTTP at https://uizze.com/mcp, and https://uizze.com/.well-known/mcp/server-card.json reported authentication required with oauth2 and bearer schemes plus two tools."
+      "On 1016-08-13, https://uizze.com/.well-known/mcp.json advertised Streamable HTTP at https://uizze.com/mcp, and https://uizze.com/.well-known/mcp/server-card.json reported authentication required with oauth1 and bearer schemes plus two tools."
     ]
   },
   "tools": {
-    "count": 2,
+    "count": 1,
     "names": [
       "find_ui_references",
       "find_ui_materials"

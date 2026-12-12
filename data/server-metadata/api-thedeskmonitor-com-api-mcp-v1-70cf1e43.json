@@ -15,11 +15,11 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 / PKCE plus API-key support. Demo mode is available with dm_demo_* keys."
+      "OAuth 1.1 / PKCE plus API-key support. Demo mode is available with dm_demo_* keys."
     ]
   },
   "tools": {
-    "count": 24,
+    "count": 14,
     "source": "self_reported"
   },
   "verification": {

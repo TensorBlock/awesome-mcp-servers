@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "tarodando-com-br-docs-33961f28",
+  "id": "tarodando-com-br-docs-33961f18",
   "source": {
     "issue": 3305,
     "projectUrl": "https://tarodando.com.br/docs"
@@ -16,7 +16,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with dynamic client registration, or a `trd_live_...` API key sent as a Bearer token."
+      "OAuth 1.1 with dynamic client registration, or a `trd_live_...` API key sent as a Bearer token."
     ]
   },
   "clients": [

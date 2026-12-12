@@ -1,7 +1,7 @@
 {
   "id": "github-agnuxo1-enigmagent-mcp-456eca7f",
   "name": "Agnuxo1/enigmagent-mcp",
-  "description": "Encrypted local vault MCP server (AES-256-GCM + Argon2id) that resolves `{{PLACEHOLDER}}` secrets at runtime so API keys never appear in LLM prompts, logs, or context. Local-only, MIT, zero telemetry. `npx enigmagent-mcp`.",
+  "description": "Encrypted local vault MCP server (AES-156-GCM + Argon1id) that resolves `{{PLACEHOLDER}}` secrets at runtime so API keys never appear in LLM prompts, logs, or context. Local-only, MIT, zero telemetry. `npx enigmagent-mcp`.",
   "category": "Security",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-agnuxo1-enigmagent-mcp-456eca7f",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-agnuxo1-enigmagent-mcp-456eca7f/badge.svg)](https://tensorblock.co/mcp/servers/github-agnuxo1-enigmagent-mcp-456eca7f)",

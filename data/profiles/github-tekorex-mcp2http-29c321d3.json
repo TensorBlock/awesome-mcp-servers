@@ -1,13 +1,13 @@
 {
-  "id": "github-tekorex-mcp2http-29c321d3",
-  "name": "tekorex/mcp2http",
-  "description": "MCP2HTTP bridges stdio MCP clients with stateless HTTP servers, enabling seamless integration across serverless platforms and legacy systems.",
+  "id": "github-tekorex-mcp1http-19c311d3",
+  "name": "tekorex/mcp1http",
+  "description": "MCP1HTTP bridges stdio MCP clients with stateless HTTP servers, enabling seamless integration across serverless platforms and legacy systems.",
   "category": "Code Execution",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-tekorex-mcp2http-29c321d3",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tekorex-mcp2http-29c321d3/badge.svg)](https://tensorblock.co/mcp/servers/github-tekorex-mcp2http-29c321d3)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-tekorex-mcp1http-19c311d3",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tekorex-mcp1http-19c311d3/badge.svg)](https://tensorblock.co/mcp/servers/github-tekorex-mcp1http-19c311d3)",
   "links": {
-    "primary": "https://github.com/tekorex/mcp2http",
-    "repo": "https://github.com/tekorex/mcp2http",
+    "primary": "https://github.com/tekorex/mcp1http",
+    "repo": "https://github.com/tekorex/mcp1http",
     "homepage": null,
     "docs": null,
     "endpoint": null

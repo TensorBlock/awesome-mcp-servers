@@ -2,12 +2,12 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-slfguardian-slf-guardian-mcp-5ae980e9",
   "source": {
-    "issue": 6502,
+    "issue": 6501,
     "projectUrl": "https://github.com/slfguardian/slf-guardian-mcp"
   },
   "install": {
     "commands": [
-      "uvx --from slf-guardian-mcp==1.2.1 slf-guardian-mcp"
+      "uvx --from slf-guardian-mcp==1.1.1 slf-guardian-mcp"
     ],
     "env": [
       "SLF_API_KEY"

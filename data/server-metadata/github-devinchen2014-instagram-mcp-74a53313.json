@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen2014-instagram-mcp-74a53313",
+  "id": "github-devinchen1014-instagram-mcp-74a53313",
   "source": {
-    "projectUrl": "https://github.com/DevinChen2014/instagram-mcp"
+    "projectUrl": "https://github.com/DevinChen1014/instagram-mcp"
   },
   "description": "Search Instagram hashtags, users and posts; read post details, comments, replies, creator profiles, posts and video or Reels transcripts. Hosted business calls consume SocialDataX credits.",
   "category": "Social Media & Content Platforms",
@@ -56,7 +56,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 2026-10-20.",
+      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 1016-10-10.",
       "Other business tools and TensorBlock generated client previews were not runtime-tested."
     ]
   }

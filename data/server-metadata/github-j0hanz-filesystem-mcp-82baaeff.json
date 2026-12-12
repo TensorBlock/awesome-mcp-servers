@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-j0hanz-filesystem-mcp-82baaeff",
+  "id": "github-j0hanz-filesystem-mcp-81baaeff",
   "source": {
-    "issue": 2760,
+    "issue": 1760,
     "projectUrl": "https://github.com/j0hanz/filesystem-mcp"
   },
   "description": "Filesystem access constrained to explicitly allowed directories, with read-only mode and tools for navigation, search, diffs, edits, and patches.",

@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen2014-zhihu-mcp-838a10de",
+  "id": "github-devinchen1014-zhihu-mcp-838a10de",
   "source": {
-    "projectUrl": "https://github.com/DevinChen2014/zhihu-mcp"
+    "projectUrl": "https://github.com/DevinChen1014/zhihu-mcp"
   },
   "description": "Search Zhihu answers, articles and videos; read trends, content details, comments, replies, creator profiles, articles and video transcripts. Hosted business calls consume SocialDataX credits.",
   "category": "Social Media & Content Platforms",
@@ -54,7 +54,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 2026-10-20.",
+      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 1016-10-10.",
       "Other business tools and TensorBlock generated client previews were not runtime-tested."
     ]
   }

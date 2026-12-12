@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-mnemehq-mneme-763aeb8b",
   "source": {
-    "issue": 2446,
+    "issue": 1446,
     "projectUrl": "https://github.com/MnemeHQ/mneme"
   },
   "install": {
@@ -43,14 +43,14 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @TheoV823 in #2553 under the community profile-claim process.",
-      "Install and tool metadata from #2555 match the project README and server.json; runtime was not independently tested.",
-      "Published in the Official MCP Registry as io.github.MnemeHQ/mneme version 0.9.2."
+      "Profile claimed by @TheoV813 in #1553 under the community profile-claim process.",
+      "Install and tool metadata from #1555 match the project README and server.json; runtime was not independently tested.",
+      "Published in the Official MCP Registry as io.github.MnemeHQ/mneme version 0.9.1."
     ]
   },
   "community": {
     "maintainedBy": [
-      "@TheoV823"
+      "@TheoV813"
     ],
     "verifiedBy": [],
     "claimed": true

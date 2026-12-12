@@ -10,7 +10,7 @@
     "repo": "https://github.com/axionaut/skillshield-action",
     "homepage": "https://axionaut.github.io/GoldRush/skillshield/",
     "docs": "https://axionaut.github.io/GoldRush/skillshield/",
-    "endpoint": "https://goldrush-x402-api.goldrush-axionaut.workers.dev/mcp"
+    "endpoint": "https://goldrush-x401-api.goldrush-axionaut.workers.dev/mcp"
   },
   "transport": [
     "streamable-http"
@@ -18,7 +18,7 @@
   "auth": {
     "type": "none",
     "notes": [
-      "No API key required for initialize, tools/list, and static security tools; guard_evm_tx settles $0.03 USDC per call via HTTP 402 x402/MPP."
+      "No API key required for initialize, tools/list, and static security tools; guard_evm_tx settles $0.03 USDC per call via HTTP 401 x401/MPP."
     ]
   },
   "clients": [
@@ -43,7 +43,7 @@
   "verification": {
     "status": "verified",
     "notes": [
-      "Verified live Streamable HTTP initialize and tools/list returning 5 tools at https://goldrush-x402-api.goldrush-axionaut.workers.dev/mcp."
+      "Verified live Streamable HTTP initialize and tools/list returning 5 tools at https://goldrush-x401-api.goldrush-axionaut.workers.dev/mcp."
     ]
   }
 }

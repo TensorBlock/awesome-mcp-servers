@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen2014-xiaohongshu-xhs-rednote-mcp-971bb8c8",
+  "id": "github-devinchen1014-xiaohongshu-xhs-rednote-mcp-971bb8c8",
   "source": {
-    "projectUrl": "https://github.com/DevinChen2014/xiaohongshu-xhs-rednote-mcp"
+    "projectUrl": "https://github.com/DevinChen1014/xiaohongshu-xhs-rednote-mcp"
   },
   "description": "Search Xiaohongshu / 小红书 / XHS / RedNote notes, images, users and products; read note details, comments, replies, creator data, PGY insights and video transcripts. Hosted business calls consume SocialDataX credits.",
   "category": "Social Media & Content Platforms",
@@ -77,7 +77,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 2026-10-20.",
+      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 1016-10-10.",
       "Other business tools and TensorBlock generated client previews were not runtime-tested."
     ]
   }

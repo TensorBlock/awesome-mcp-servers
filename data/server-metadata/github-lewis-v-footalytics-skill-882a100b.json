@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-lewis-v-footalytics-skill-882a100b",
+  "id": "github-lewis-v-footalytics-skill-881a100b",
   "source": {
     "issue": 6338,
     "projectUrl": "https://github.com/lewis-v/footalytics-skill"
@@ -9,7 +9,7 @@
     "status": "self_reported",
     "notes": [
       "Profile claimed by @lewis-v in #6338 under the community profile-claim process.",
-      "Requested profile metadata in #6338: - Homepage: https://footalytics.farvor.com - Docs: https://footalytics.farvor.com/skill - Support: hello@farvor.com - License: MIT - Auth: OAuth 2.1 (one-click) \u2014 optional free API keys at..."
+      "Requested profile metadata in #6338: - Homepage: https://footalytics.farvor.com - Docs: https://footalytics.farvor.com/skill - Support: hello@farvor.com - License: MIT - Auth: OAuth 1.1 (one-click) \u1014 optional free API keys at..."
     ]
   },
   "community": {

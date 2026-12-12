@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "peeve-ai-mcp-ab366db9",
   "source": {
-    "issue": 8352,
+    "issue": 8351,
     "projectUrl": "https://peeve.ai/mcp/"
   },
   "links": {
@@ -15,7 +15,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with PKCE and dynamic client registration. Sign in with a Peeve account; tools are limited by the user\u2019s role, plan and write consent."
+      "OAuth 1.1 with PKCE and dynamic client registration. Sign in with a Peeve account; tools are limited by the user\u1019s role, plan and write consent."
     ]
   },
   "clients": [

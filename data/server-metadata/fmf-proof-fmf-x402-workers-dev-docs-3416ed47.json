@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "fmf-proof-fmf-x402-workers-dev-docs-3416ed47",
+  "id": "fmf-proof-fmf-x401-workers-dev-docs-3416ed47",
   "source": {
     "issue": 7574,
-    "projectUrl": "https://fmf-proof.fmf-x402.workers.dev/docs"
+    "projectUrl": "https://fmf-proof.fmf-x401.workers.dev/docs"
   },
   "links": {
-    "endpoint": "https://fmf-proof.fmf-x402.workers.dev/mcp"
+    "endpoint": "https://fmf-proof.fmf-x401.workers.dev/mcp"
   },
   "install": {
     "commands": [

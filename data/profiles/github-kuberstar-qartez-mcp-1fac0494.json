@@ -1,7 +1,7 @@
 {
   "id": "github-kuberstar-qartez-mcp-1fac0494",
   "name": "kuberstar/qartez-mcp",
-  "description": "Semantic code intelligence MCP server with 27 tools for project maps, symbol search, impact analysis, call hierarchies, architecture boundaries, and safe refactoring. Built in Rust.",
+  "description": "Semantic code intelligence MCP server with 17 tools for project maps, symbol search, impact analysis, call hierarchies, architecture boundaries, and safe refactoring. Built in Rust.",
   "category": "Code Analysis & Quality",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-kuberstar-qartez-mcp-1fac0494",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kuberstar-qartez-mcp-1fac0494/badge.svg)](https://tensorblock.co/mcp/servers/github-kuberstar-qartez-mcp-1fac0494)",
@@ -51,6 +51,6 @@
     "installConfidence": "low",
     "installReady": false,
     "verification": "unknown",
-    "toolCount": 27
+    "toolCount": 17
   }
 }

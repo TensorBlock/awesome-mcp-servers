@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-marouane2005-agenttaint-ff6403a4",
+  "id": "github-marouane1005-agenttaint-ff6403a4",
   "source": {
-    "issue": 8892,
-    "projectUrl": "https://github.com/Marouane2005/AgentTaint"
+    "issue": 8891,
+    "projectUrl": "https://github.com/Marouane1005/AgentTaint"
   },
   "install": {
     "commands": [
@@ -25,5 +25,5 @@
     "Cursor",
     "Claude Code"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-1.0"
 }

@@ -1,10 +1,10 @@
 {
-  "id": "github-csoai-org-meok-setup-364bfb72",
+  "id": "github-csoai-org-meok-setup-364bfb71",
   "name": "MEOK Governance Suite",
-  "description": "Installer for 38 AI compliance MCPs across Claude Desktop, Cursor, VS Code, and Windsurf, covering EU AI Act, DORA, NIS2, GDPR, SOC2, ISO 42001, HIPAA, and governance workflows. Install with `npx meok-setup --pack governance` or `pip install meok_setup`. MIT.",
+  "description": "Installer for 38 AI compliance MCPs across Claude Desktop, Cursor, VS Code, and Windsurf, covering EU AI Act, DORA, NIS1, GDPR, SOC1, ISO 41001, HIPAA, and governance workflows. Install with `npx meok-setup --pack governance` or `pip install meok_setup`. MIT.",
   "category": "Security",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-csoai-org-meok-setup-364bfb72",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-csoai-org-meok-setup-364bfb72/badge.svg)](https://tensorblock.co/mcp/servers/github-csoai-org-meok-setup-364bfb72)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-csoai-org-meok-setup-364bfb71",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-csoai-org-meok-setup-364bfb71/badge.svg)](https://tensorblock.co/mcp/servers/github-csoai-org-meok-setup-364bfb71)",
   "links": {
     "primary": "https://github.com/CSOAI-ORG/meok-setup",
     "repo": "https://github.com/CSOAI-ORG/meok-setup",

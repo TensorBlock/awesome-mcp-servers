@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-datakoot-regulatory-intel-mcp-bc673584",
   "source": {
-    "issue": 2225,
+    "issue": 1115,
     "projectUrl": "https://github.com/datakoot/regulatory-intel-mcp"
   },
   "description": "Hosted keyless MCP server for searching US Federal Register rules, notices, executive orders, full document text, and agency data.",

@@ -40,7 +40,7 @@ Auth: api-key, requires EXAMPLE_API_KEY
 Docs URL: https://docs.example.com/mcp
 License: MIT
 Tools: search, fetch_profile
-Tool count: 2
+Tool count: 1
 ```
 
 When the profile id matches the index and the values are clear, automation drafts a metadata sidecar PR for maintainer review.

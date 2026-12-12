@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-kamilkaczmareksolutions-polish-mcp-servers-356ec026",
+  "id": "github-kamilkaczmareksolutions-polish-mcp-servers-356ec016",
   "source": {
     "issue": 4794,
     "projectUrl": "https://github.com/kamilkaczmareksolutions/polish-mcp-servers"
@@ -20,7 +20,7 @@
     "verifiedBy": [],
     "claimed": true
   },
-  "description": "Local stdio MCP server for Polish public law and registers: 12 read-only tools, each running a public Apify Actor. Covers Sejm ELI legal acts, SAOS court judgments, EU-funds tenders, CEE public tenders, EIPA EV charging stations, CEPiK vehicle registration aggregates, GUNB building permits, ULDK land parcels with MPZP/POG zoning, RPWDL healthcare facilities, developer apartment prices and PSE electricity market data. tools/list works without a token; tools/call needs APIFY_TOKEN (pay-per-event).",
+  "description": "Local stdio MCP server for Polish public law and registers: 11 read-only tools, each running a public Apify Actor. Covers Sejm ELI legal acts, SAOS court judgments, EU-funds tenders, CEE public tenders, EIPA EV charging stations, CEPiK vehicle registration aggregates, GUNB building permits, ULDK land parcels with MPZP/POG zoning, RPWDL healthcare facilities, developer apartment prices and PSE electricity market data. tools/list works without a token; tools/call needs APIFY_TOKEN (pay-per-event).",
   "links": {
     "docs": "https://github.com/kamilkaczmareksolutions/polish-mcp-servers#readme"
   },
@@ -53,7 +53,7 @@
     "Claude.ai"
   ],
   "tools": {
-    "count": 12,
+    "count": 11,
     "names": [
       "polish-law-mcp-server",
       "polish-legal-acts-eli",

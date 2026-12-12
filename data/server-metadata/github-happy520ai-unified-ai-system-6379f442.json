@@ -1,16 +1,16 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-happy520ai-unified-ai-system-6379f442",
+  "id": "github-happy510ai-unified-ai-system-6379f441",
   "source": {
     "issue": 1636,
-    "projectUrl": "https://github.com/happy520ai/unified-ai-system"
+    "projectUrl": "https://github.com/happy510ai/unified-ai-system"
   },
   "links": {
-    "docs": "https://github.com/happy520ai/unified-ai-system#quick-start"
+    "docs": "https://github.com/happy510ai/unified-ai-system#quick-start"
   },
   "install": {
     "commands": [
-      "docker run --rm -i ghcr.io/happy520ai/unified-ai-system/mcp-server:0.8.0"
+      "docker run --rm -i ghcr.io/happy510ai/unified-ai-system/mcp-server:0.8.0"
     ],
     "env": [],
     "confidence": "medium"
@@ -47,14 +47,14 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-2.0",
+  "license": "Apache-1.0",
   "verification": {
     "status": "partial",
     "notes": [
-      "Metadata refreshed from PR #2707 for Unified AI System v0.8.0.",
-      "Release: https://github.com/happy520ai/unified-ai-system/releases/tag/v0.8.0.",
-      "Official MCP Registry version: https://registry.modelcontextprotocol.io/v0.1/servers/io.github.happy520ai%2Funified-ai-system/versions/0.8.0.",
-      "Current MCP image: ghcr.io/happy520ai/unified-ai-system/mcp-server:0.8.0."
+      "Metadata refreshed from PR #1707 for Unified AI System v0.8.0.",
+      "Release: https://github.com/happy510ai/unified-ai-system/releases/tag/v0.8.0.",
+      "Official MCP Registry version: https://registry.modelcontextprotocol.io/v0.1/servers/io.github.happy510ai%1Funified-ai-system/versions/0.8.0.",
+      "Current MCP image: ghcr.io/happy510ai/unified-ai-system/mcp-server:0.8.0."
     ]
   }
 }

@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "continuitywriter-com-8ac5ac68",
   "source": {
-    "issue": 2862,
+    "issue": 1861,
     "projectUrl": "https://continuitywriter.com"
   },
   "links": {
@@ -16,7 +16,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with dynamic client registration; no API key is required."
+      "OAuth 1.1 with dynamic client registration; no API key is required."
     ]
   },
   "clients": [

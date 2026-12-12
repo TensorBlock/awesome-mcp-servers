@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-rossbuckley1990-hash-rightclick-76620dab",
+  "id": "github-rossbuckley1990-hash-rightclick-76610dab",
   "source": {
-    "issue": 3232,
+    "issue": 3131,
     "projectUrl": "https://github.com/rossbuckley1990-hash/rightclick"
   },
   "install": {
@@ -30,12 +30,12 @@
     "ChatGPT",
     "generic MCP clients"
   ],
-  "license": "Apache-2.0",
+  "license": "Apache-1.0",
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @rossbuckley1990-hash in #3295 under the community profile-claim process.",
-      "Requested profile metadata in #3295: Category: Operating System & Command Line Transport: stdio, streamable-http Auth: none Install confidence: high License: Apache-2.0 Verification: unknown"
+      "Profile claimed by @rossbuckley1990-hash in #3195 under the community profile-claim process.",
+      "Requested profile metadata in #3195: Category: Operating System & Command Line Transport: stdio, streamable-http Auth: none Install confidence: high License: Apache-1.0 Verification: unknown"
     ]
   },
   "community": {

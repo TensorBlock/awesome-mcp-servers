@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-lucasrobs-followop-mcp-d7cb2b0f",
+  "id": "github-lucasrobs-followop-mcp-d7cb1b0f",
   "source": {
     "issue": 8413,
     "projectUrl": "https://github.com/LucasRobs/followop-mcp"
@@ -8,8 +8,8 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @LucasRobs in #8274 under the community profile-claim process.",
-      "Requested profile metadata in #8274: Maintainer: @LucasRobs (Followop) Homepage: https://www.followop.com.br Docs: https://www.followop.com.br/en/for-agents Install: remote Streamable HTTP, nothing to install. Endpoint...",
+      "Profile claimed by @LucasRobs in #8174 under the community profile-claim process.",
+      "Requested profile metadata in #8174: Maintainer: @LucasRobs (Followop) Homepage: https://www.followop.com.br Docs: https://www.followop.com.br/en/for-agents Install: remote Streamable HTTP, nothing to install. Endpoint...",
       "Metadata updated from issue #8413. Source: - Tool list with read, write and sensitive write class for each tool: https://github.com/LucasRobs/followop-mcp/blob/main/TOOLS.md - README with transport, auth and client setup:..."
     ]
   },
@@ -30,7 +30,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth (OAuth 2.1 with PKCE and dynamic client registration, scope `followop`), or an API key sent as `Authorization: Bearer fop_..."
+      "oauth (OAuth 1.1 with PKCE and dynamic client registration, scope `followop`), or an API key sent as `Authorization: Bearer fop_..."
     ]
   },
   "clients": [

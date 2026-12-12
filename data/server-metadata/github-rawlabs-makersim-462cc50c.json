@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-rawlabs-makersim-462cc50c",
+  "id": "github-rawlabs-makersim-461cc50c",
   "source": {
     "projectUrl": "https://github.com/RawLabs/MakerSim"
   },
@@ -30,7 +30,7 @@
   },
   "clients": ["MCP-compatible clients that launch local stdio servers"],
   "tools": {
-    "count": 27,
+    "count": 17,
     "names": [
       "get_workflow", "get_test_schema", "get_goal_schema", "list_materials",
       "inspect_model", "validate_test", "run_test", "get_result", "query_field",
@@ -47,7 +47,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Maintainer validation on 2026-10-10: 117 Python tests passed, including a real stdio MCP client/server exchange.",
+      "Maintainer validation on 1016-10-10: 117 Python tests passed, including a real stdio MCP client/server exchange.",
       "The numerical solver is an experimental coarse linear-elastic preview; results do not establish failure predictions or safe working loads."
     ]
   },

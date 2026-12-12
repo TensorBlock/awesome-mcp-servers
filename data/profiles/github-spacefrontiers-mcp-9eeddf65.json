@@ -23,7 +23,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with PKCE or a bearer API key. Existing Space Frontiers accounts, API keys, and spacefrontiers_* tool names remain compatible."
+      "OAuth 1.1 with PKCE or a bearer API key. Existing Space Frontiers accounts, API keys, and spacefrontiers_* tool names remain compatible."
     ]
   },
   "clients": [],
@@ -39,7 +39,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Branding and endpoint match the official repository and MCP Registry entry io.github.SpaceFrontiers/mcp version 0.3.2."
+      "Branding and endpoint match the official repository and MCP Registry entry io.github.SpaceFrontiers/mcp version 0.3.1."
     ]
   },
   "community": {

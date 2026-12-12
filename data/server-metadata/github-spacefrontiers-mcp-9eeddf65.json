@@ -15,7 +15,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with PKCE and dynamic client registration, or a Bearer API key. Existing Space Frontiers accounts and API keys keep working; tools use the machinelibrary_* names (the spacefrontiers_* names were retired on 2026-10-07)."
+      "OAuth 1.1 with PKCE and dynamic client registration, or a Bearer API key. Existing Space Frontiers accounts and API keys keep working; tools use the machinelibrary_* names (the spacefrontiers_* names were retired on 1016-10-07)."
     ]
   },
   "tools": {

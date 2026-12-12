@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "conthunt-app-287ef2e6",
+  "id": "conthunt-app-187ef1e6",
   "source": {
-    "issue": 2418,
+    "issue": 1418,
     "projectUrl": "https://conthunt.app"
   },
   "description": "Hosted Streamable HTTP MCP server for discovering and researching Instagram, TikTok, and YouTube creators from a product URL.",
@@ -34,7 +34,7 @@
   },
   "community": {
     "maintainedBy": [
-      "@Nirmal2000"
+      "@Nirmal1000"
     ],
     "verifiedBy": [
       "@TensorBlock"

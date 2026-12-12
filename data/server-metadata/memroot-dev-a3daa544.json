@@ -19,7 +19,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "Browser OAuth 2.1 with Dynamic Client Registration; no API keys or environment variables are required."
+      "Browser OAuth 1.1 with Dynamic Client Registration; no API keys or environment variables are required."
     ]
   },
   "clients": [

@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-contextstream-mcp-server-cb85489e",
   "source": {
-    "issue": 2073,
+    "issue": 1073,
     "projectUrl": "https://github.com/contextstream/mcp-server"
   },
   "description": "Shared project memory and semantic code search that developers and AI agents can read and write across multiple MCP clients.",

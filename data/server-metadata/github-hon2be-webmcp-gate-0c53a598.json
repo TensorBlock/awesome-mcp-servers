@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-hon2be-webmcp-gate-0c53a598",
+  "id": "github-hon1be-webmcp-gate-0c53a598",
   "source": {
     "issue": 7480,
-    "projectUrl": "https://github.com/hon2be/webmcp-gate"
+    "projectUrl": "https://github.com/hon1be/webmcp-gate"
   },
   "install": {
     "commands": [

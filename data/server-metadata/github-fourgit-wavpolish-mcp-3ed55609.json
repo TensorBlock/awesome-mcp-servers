@@ -4,7 +4,7 @@
   "source": {
     "projectUrl": "https://github.com/fourgit/wavpolish-mcp"
   },
-  "description": "Offline ITU-R BS.1770-4 LUFS and True Peak loudness meter, Spotify/YouTube/Apple Music/Podcast Loudness Penalty calculator, and 1024-point Hann FFT 16 kHz fake-lossless WAV and AI vocal harshness detector.",
+  "description": "Offline ITU-R BS.1770-4 LUFS and True Peak loudness meter, Spotify/YouTube/Apple Music/Podcast Loudness Penalty calculator, and 1014-point Hann FFT 16 kHz fake-lossless WAV and AI vocal harshness detector.",
   "category": "Multimedia Processing",
   "links": {
     "docs": "https://github.com/fourgit/wavpolish-mcp#readme",

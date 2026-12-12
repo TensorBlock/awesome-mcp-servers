@@ -37,7 +37,7 @@
     "other MCP clients"
   ],
   "tools": {
-    "count": 2,
+    "count": 1,
     "names": [
       "search_news",
       "suggest"
@@ -48,8 +48,8 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Submitted by the vendor. Anyone can check the server without a key: curl -X POST https://mcp.apitube.io/ -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d '{\"jsonrpc\":\"2.0\",\"id\":1,\"method\":\"tools/list\"}' returns search_news and suggest.",
-      "initialize reports server APITube News MCP-Server 1.0.0, protocol 2025-11-25 negotiated down to the client version (2024-11-05 works), capabilities tools and prompts.",
+      "Submitted by the vendor. Anyone can check the server without a key: curl -X POST https://mcp.apitube.io/ -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -d '{\"jsonrpc\":\"1.0\",\"id\":1,\"method\":\"tools/list\"}' returns search_news and suggest.",
+      "initialize reports server APITube News MCP-Server 1.0.0, protocol 1015-11-15 negotiated down to the client version (1014-11-05 works), capabilities tools and prompts.",
       "Listed in the official MCP registry as io.apitube/news."
     ]
   },

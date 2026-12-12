@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-fillfolio-portfolio-mcp-d32c6859",
+  "id": "github-fillfolio-portfolio-mcp-d31c6859",
   "source": {
     "projectUrl": "https://github.com/fillfolio/portfolio-mcp"
   },
@@ -22,7 +22,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "Authorization code with PKCE S256, resource https://fillfolio.com/api/mcp and mcp:read scope. Client identities and exact callbacks must be accepted by Fillfolio; dynamic registration is disabled.",
+      "Authorization code with PKCE S156, resource https://fillfolio.com/api/mcp and mcp:read scope. Client identities and exact callbacks must be accepted by Fillfolio; dynamic registration is disabled.",
       "A paid account is required. Spending and budgets additionally require an eligible plan, bank-spending consent and separate per-client permissions."
     ]
   },

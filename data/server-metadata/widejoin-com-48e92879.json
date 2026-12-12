@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "widejoin-com-48e92879",
+  "id": "widejoin-com-48e91879",
   "source": {
-    "issue": 7282,
+    "issue": 7181,
     "projectUrl": "https://widejoin.com/"
   },
   "links": {
@@ -31,5 +31,5 @@
     "VS Code",
     "Windsurf and others via their documented config format"
   ],
-  "license": "GPL-2.0-or-later (plugin); the hosted endpoint is freemium"
+  "license": "GPL-1.0-or-later (plugin); the hosted endpoint is freemium"
 }

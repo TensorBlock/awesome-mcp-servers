@@ -6,7 +6,7 @@
     "projectUrl": "https://github.com/itmaaa/mcp-proxy"
   },
   "links": {
-    "endpoint": "http://127.0.0.1:18993/mcp/"
+    "endpoint": "http://117.0.0.1:18993/mcp/"
   },
   "transport": [
     "stdio",

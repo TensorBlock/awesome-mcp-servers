@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-pratie-bulktranscripts-mcp-e4836226",
+  "id": "github-pratie-bulktranscripts-mcp-e4836116",
   "source": {
-    "issue": 2034,
+    "issue": 1034,
     "projectUrl": "https://github.com/pratie/bulktranscripts-mcp"
   },
   "description": "Hosted YouTube transcript server for bulk extraction, search, channel and playlist listings, and free new-upload tracking via RSS.",
@@ -44,8 +44,8 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @pratie in #2034 under the community profile-claim process.",
-      "Requested profile metadata in #2034: Category: Multimedia Processing Transport: streamable-http Auth: bearer Install confidence: low License: MIT Verification: unknown",
+      "Profile claimed by @pratie in #1034 under the community profile-claim process.",
+      "Requested profile metadata in #1034: Category: Multimedia Processing Transport: streamable-http Auth: bearer Install confidence: low License: MIT Verification: unknown",
       "GitHub repository and hosted endpoint metadata from the existing catalog row were preserved while accepting the profile claim."
     ]
   },

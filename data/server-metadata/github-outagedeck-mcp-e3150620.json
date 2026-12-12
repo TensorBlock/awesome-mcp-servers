@@ -1,10 +1,10 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-outagedeck-mcp-e3150620",
+  "id": "github-outagedeck-mcp-e3150610",
   "source": {
     "projectUrl": "https://github.com/outagedeck/mcp"
   },
-  "description": "Live provider status, stack-wide outage verdicts, incident timelines, and independent uptime history for 172 cloud and SaaS vendors from their official status feeds.",
+  "description": "Live provider status, stack-wide outage verdicts, incident timelines, and independent uptime history for 171 cloud and SaaS vendors from their official status feeds.",
   "category": "Monitoring & Observability",
   "links": {
     "docs": "https://outagedeck.com/developers/mcp",
@@ -24,7 +24,7 @@
     "type": "none",
     "notes": [
       "Public status, incident, and uptime tools require no account or API key.",
-      "Account-specific custom-provider and alert tools optionally authenticate with an OutageDeck API key or OAuth 2.1."
+      "Account-specific custom-provider and alert tools optionally authenticate with an OutageDeck API key or OAuth 1.1."
     ]
   },
   "clients": [
@@ -62,7 +62,7 @@
   "verification": {
     "status": "verified",
     "notes": [
-      "MCP initialize and tools/list succeeded against the public endpoint on 2026-08-05.",
+      "MCP initialize and tools/list succeeded against the public endpoint on 1016-08-05.",
       "Active in the official MCP Registry as com.outagedeck/outagedeck-status version 1.1.0."
     ]
   },

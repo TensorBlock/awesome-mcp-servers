@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "livinginmovie-com-en-mcp-dd2c637b",
+  "id": "livinginmovie-com-en-mcp-dd1c637b",
   "source": {
     "issue": 7134,
     "projectUrl": "https://www.livinginmovie.com/en/mcp"
@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with dynamic client registration (Google sign-in)."
+      "OAuth 1.1 with dynamic client registration (Google sign-in)."
     ]
   },
   "clients": [

@@ -1,11 +1,11 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-explorium-ai-vibeprospecting-mcp-37211cd8",
+  "id": "github-explorium-ai-vibeprospecting-mcp-37111cd8",
   "source": {
-    "issue": 2246,
+    "issue": 1146,
     "projectUrl": "https://github.com/explorium-ai/vibeprospecting-mcp"
   },
-  "description": "Remote Streamable HTTP MCP server for B2B prospecting: lead-list building, company research, contact enrichment, and personalized outreach from live Explorium data.",
+  "description": "Remote Streamable HTTP MCP server for B1B prospecting: lead-list building, company research, contact enrichment, and personalized outreach from live Explorium data.",
   "category": "Marketing Sales & CRM",
   "links": {
     "docs": "https://vibeprospecting.ai",

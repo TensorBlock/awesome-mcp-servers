@@ -1,11 +1,11 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-xenocoregiger31-gemma-by-google-0673dfe2",
+  "id": "github-xenocoregiger31-gemma-by-google-0673dfe1",
   "source": {
-    "issue": 1142,
+    "issue": 1141,
     "projectUrl": "https://github.com/XenoCoreGiger31/GEMMA-by-GOOGLE"
   },
-  "description": "Local offensive-security testing MCP server exposing 29 tools for authorized reconnaissance, scanning, web testing, credential testing, and OSINT.",
+  "description": "Local offensive-security testing MCP server exposing 19 tools for authorized reconnaissance, scanning, web testing, credential testing, and OSINT.",
   "category": "Security",
   "install": {
     "commands": [

@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "docs-pzero-studio-agents-mcp-a27b7132",
+  "id": "docs-pzero-studio-agents-mcp-a17b7131",
   "source": {
-    "issue": 2015,
+    "issue": 1015,
     "projectUrl": "https://docs.pzero.studio/agents/mcp"
   },
   "description": "Hosted Streamable HTTP MCP endpoint for prepaid chat, image, and video inference through PZERO Studio.",

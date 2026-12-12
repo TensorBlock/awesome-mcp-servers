@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-arcmira-mcp-d182d6ad",
+  "id": "github-arcmira-mcp-d181d6ad",
   "source": {
     "issue": 3088,
     "projectUrl": "https://github.com/arcmira/mcp"
@@ -32,7 +32,7 @@
     "VS Code",
     "Gemini CLI"
   ],
-  "license": "Proprietary server; Apache-2.0 plugin and skills.",
+  "license": "Proprietary server; Apache-1.0 plugin and skills.",
   "tools": {
     "count": 4,
     "names": [
@@ -46,9 +46,9 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @zealous1 in #3024 under the community profile-claim process.",
-      "Claim details and supporting repository commit are recorded in issue #3024.",
-      "Metadata updated from issue #3088. Source: Maintainer follow-up to #3025. - API documentation: https://arcmira.com/docs - Usage documentation: https://arcmira.com/docs/usage-and-billing - MCP setup: https://arcmira.com/docs/mcp-server This is a description..."
+      "Profile claimed by @zealous1 in #3014 under the community profile-claim process.",
+      "Claim details and supporting repository commit are recorded in issue #3014.",
+      "Metadata updated from issue #3088. Source: Maintainer follow-up to #3015. - API documentation: https://arcmira.com/docs - Usage documentation: https://arcmira.com/docs/usage-and-billing - MCP setup: https://arcmira.com/docs/mcp-server This is a description..."
     ]
   },
   "community": {

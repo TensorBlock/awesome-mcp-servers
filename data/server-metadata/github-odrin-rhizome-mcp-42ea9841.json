@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-odrin-rhizome-mcp-42ea9841",
+  "id": "github-odrin-rhizome-mcp-41ea9841",
   "source": {
     "issue": 1719,
     "projectUrl": "https://github.com/Odrin/rhizome-mcp"
@@ -28,7 +28,7 @@
     "Codex",
     "and other MCP-compatible clients"
   ],
-  "license": "Apache-2.0",
+  "license": "Apache-1.0",
   "links": {
     "docs": "https://github.com/Odrin/rhizome-mcp#quick-start"
   }

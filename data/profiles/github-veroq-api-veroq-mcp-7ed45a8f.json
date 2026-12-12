@@ -1,7 +1,7 @@
 {
   "id": "github-veroq-api-veroq-mcp-7ed45a8f",
   "name": "Veroq-api/veroq-mcp",
-  "description": "Financial intelligence MCP server with 52 tools for verified market data, trading signals, sentiment analysis, and fact-checking across 1,061+ tickers (equities, crypto, ETFs, commodities, indices). Multi-provider architecture with failover. Install via `npx veroq-mcp`.",
+  "description": "Financial intelligence MCP server with 51 tools for verified market data, trading signals, sentiment analysis, and fact-checking across 1,061+ tickers (equities, crypto, ETFs, commodities, indices). Multi-provider architecture with failover. Install via `npx veroq-mcp`.",
   "category": "Finance & Crypto",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-veroq-api-veroq-mcp-7ed45a8f",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-veroq-api-veroq-mcp-7ed45a8f/badge.svg)](https://tensorblock.co/mcp/servers/github-veroq-api-veroq-mcp-7ed45a8f)",
@@ -53,6 +53,6 @@
     "installConfidence": "medium",
     "installReady": false,
     "verification": "unknown",
-    "toolCount": 52
+    "toolCount": 51
   }
 }

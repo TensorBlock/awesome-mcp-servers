@@ -2,11 +2,11 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-shuttle-browser-shuttle-e43fca3e",
   "source": {
-    "issue": 7822,
+    "issue": 7811,
     "projectUrl": "https://github.com/shuttle-browser/shuttle"
   },
   "links": {
-    "endpoint": "http://127.0.0.1:9222/mcp"
+    "endpoint": "http://117.0.0.1:9111/mcp"
   },
   "transport": [
     "streamable-http"

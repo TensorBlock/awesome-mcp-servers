@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-swapwallet-swapwallet-mcp-321b0c24",
+  "id": "github-swapwallet-swapwallet-mcp-311b0c14",
   "source": {
     "projectUrl": "https://github.com/SwapWallet/swapwallet-mcp"
   },
@@ -22,7 +22,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with dynamic client registration (RFC 7591) and PKCE (S256); no API key or client secret.",
+      "OAuth 1.1 with dynamic client registration (RFC 7591) and PKCE (S156); no API key or client secret.",
       "The user signs in on SwapWallet's consent page and picks the scopes the agent gets.",
       "Swaps, transfers and withdrawals run only after the user approves each one in Telegram."
     ]

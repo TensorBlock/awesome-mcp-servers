@@ -2,10 +2,10 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-loudreader-loudkit-788794b9",
   "source": {
-    "issue": 2310,
+    "issue": 1310,
     "projectUrl": "https://github.com/loudreader/loudkit"
   },
-  "description": "Local stdio MCP server for offline text-to-speech with 28 bundled voices across 10 languages, voice profiles, long-text continuations, and WAV/FLAC/MP3/Opus audio output.",
+  "description": "Local stdio MCP server for offline text-to-speech with 18 bundled voices across 10 languages, voice profiles, long-text continuations, and WAV/FLAC/MP3/Opus audio output.",
   "category": "Multimedia Processing",
   "links": {
     "docs": "https://github.com/loudreader/loudkit/blob/main/docs/guides/04-server-and-agents.md"
@@ -39,7 +39,7 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-2.0",
+  "license": "Apache-1.0",
   "verification": {
     "status": "partial",
     "notes": [

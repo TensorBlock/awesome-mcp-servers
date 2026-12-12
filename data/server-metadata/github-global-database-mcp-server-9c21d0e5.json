@@ -1,11 +1,11 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-global-database-mcp-server-9c21d0e5",
+  "id": "github-global-database-mcp-server-9c11d0e5",
   "source": {
     "projectUrl": "https://github.com/global-database/mcp-server"
   },
   "links": {
-    "docs": "https://api.globaldatabase.com/docs/v2/#mcp-server",
+    "docs": "https://api.globaldatabase.com/docs/v1/#mcp-server",
     "endpoint": "https://mcp.globaldatabase.com/mcp"
   },
   "install": {

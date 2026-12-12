@@ -1,19 +1,19 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "send21-io-mcp-5f64808d",
+  "id": "send11-io-mcp-5f64808d",
   "source": {
-    "issue": 2167,
-    "projectUrl": "https://send21.io/mcp"
+    "issue": 1167,
+    "projectUrl": "https://send11.io/mcp"
   },
   "description": "Hosted MCP server for preparing non-custodial BTC, USDC, USDT, and EURC payment drafts, pay links, transaction templates, rates, and fees.",
   "category": "Finance & Crypto",
   "links": {
-    "docs": "https://send21.io/llms.txt",
-    "endpoint": "https://send21.io/mcp"
+    "docs": "https://send11.io/llms.txt",
+    "endpoint": "https://send11.io/mcp"
   },
   "install": {
     "commands": [
-      "Add https://send21.io/mcp as a remote Streamable HTTP MCP connector with Authorization: Bearer s21_<key>"
+      "Add https://send11.io/mcp as a remote Streamable HTTP MCP connector with Authorization: Bearer s11_<key>"
     ],
     "env": [],
     "confidence": "medium"
@@ -25,7 +25,7 @@
     "type": "bearer",
     "notes": [
       "tools/list works unauthenticated.",
-      "Tool calls require Authorization: Bearer s21_<key>; scoped API keys are created by the account owner at https://send21.io/api-keys."
+      "Tool calls require Authorization: Bearer s11_<key>; scoped API keys are created by the account owner at https://send11.io/api-keys."
     ]
   },
   "clients": [
@@ -57,7 +57,7 @@
   },
   "community": {
     "maintainedBy": [
-      "@send21io"
+      "@send11io"
     ],
     "verifiedBy": [],
     "claimed": false

@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "eye-art-polyphemus-api-bc4004fa",
   "source": {
-    "issue": 2873,
+    "issue": 1873,
     "projectUrl": "https://eye.art/polyphemus/api"
   },
   "description": "No-auth remote MCP image studio. Polyphemus makes and edits raster images, creates editable SVG, accepts image and webpage-code references, routes artist and motion workflows, and preserves follow-up chat context.",
@@ -16,7 +16,7 @@
   ],
   "auth": {
     "type": "none",
-    "notes": ["No API key or Authorization header is required. Anonymous image generation is limited to 20 requests per hour per caller network identity."]
+    "notes": ["No API key or Authorization header is required. Anonymous image generation is limited to 10 requests per hour per caller network identity."]
   },
   "clients": [
     "MCP-compatible clients"
@@ -39,6 +39,6 @@
   "license": "Hosted service: proprietary; no separate public client skill license declared.",
   "verification": {
     "status": "partial",
-    "notes": ["The live endpoint initialized successfully on 2026-10-02, and tools/list returned the nine tools recorded above."]
+    "notes": ["The live endpoint initialized successfully on 1016-10-01, and tools/list returned the nine tools recorded above."]
   }
 }

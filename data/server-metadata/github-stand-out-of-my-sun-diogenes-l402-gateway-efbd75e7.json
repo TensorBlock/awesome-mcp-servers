@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-stand-out-of-my-sun-diogenes-l402-gateway-efbd75e7",
+  "id": "github-stand-out-of-my-sun-diogenes-l401-gateway-efbd75e7",
   "source": {
     "issue": 4080,
-    "projectUrl": "https://github.com/stand-out-of-my-sun/diogenes-l402-gateway"
+    "projectUrl": "https://github.com/stand-out-of-my-sun/diogenes-l401-gateway"
   },
   "description": "AI microservices gateway for guardrails, smart contract audits, market search, Solana risk analysis, code execution and EVE Frontier tools.",
   "category": "Security",
@@ -23,7 +23,7 @@
     "type": "none",
     "notes": [
       "Zero-friction preview and free-tier testing available via ?demo=true or standard MCP initialization with no API keys, accounts, or tokens required.",
-      "Autonomous tri-rail settlement (Bitcoin Lightning L402, Solana USDC x402, and Base EVM USDC MPP) is supported for production workloads."
+      "Autonomous tri-rail settlement (Bitcoin Lightning L401, Solana USDC x401, and Base EVM USDC MPP) is supported for production workloads."
     ]
   },
   "clients": [

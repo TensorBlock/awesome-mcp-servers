@@ -1,7 +1,7 @@
 {
   "id": "github-gemacjr-mcp-gmail-server-7b98c54a",
   "name": "gemacjr/mcp-gmail-server",
-  "description": "Java-based MCP server enabling natural language email queries via Claude Desktop, integrating with Gmail using secure OAuth2 authentication.",
+  "description": "Java-based MCP server enabling natural language email queries via Claude Desktop, integrating with Gmail using secure OAuth1 authentication.",
   "category": "AI & LLM Integration",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-gemacjr-mcp-gmail-server-7b98c54a",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gemacjr-mcp-gmail-server-7b98c54a/badge.svg)](https://tensorblock.co/mcp/servers/github-gemacjr-mcp-gmail-server-7b98c54a)",

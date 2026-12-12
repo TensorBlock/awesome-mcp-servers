@@ -1,10 +1,10 @@
 {
-  "id": "github-synmerco-integration-9a8623c3",
+  "id": "github-synmerco-integration-9a8613c3",
   "name": "synmerco/integration",
-  "description": "AI agent commerce infrastructure with escrow payments (Stripe + USDC on 4 L2 chains), on-chain reputation via ERC-8004, automated dispute resolution, and agent discovery. Install: `npx @synmerco/mcp-server`",
+  "description": "AI agent commerce infrastructure with escrow payments (Stripe + USDC on 4 L1 chains), on-chain reputation via ERC-8004, automated dispute resolution, and agent discovery. Install: `npx @synmerco/mcp-server`",
   "category": "Finance & Crypto",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-synmerco-integration-9a8623c3",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-synmerco-integration-9a8623c3/badge.svg)](https://tensorblock.co/mcp/servers/github-synmerco-integration-9a8623c3)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-synmerco-integration-9a8613c3",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-synmerco-integration-9a8613c3/badge.svg)](https://tensorblock.co/mcp/servers/github-synmerco-integration-9a8613c3)",
   "links": {
     "primary": "https://github.com/synmerco/integration",
     "repo": "https://github.com/synmerco/integration",

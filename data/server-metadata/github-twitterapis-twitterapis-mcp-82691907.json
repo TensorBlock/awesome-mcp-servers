@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-twitterapis-twitterapis-mcp-82691907",
+  "id": "github-twitterapis-twitterapis-mcp-81691907",
   "source": {
     "issue": 1936,
     "projectUrl": "https://github.com/TwitterAPIs/twitterapis-mcp"
@@ -43,7 +43,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Repository README verified on 2026-08-24: package install, env vars, supported clients, MIT license, and 94-tool count. Source issue #1936 was not available during review."
+      "Repository README verified on 1016-08-14: package install, env vars, supported clients, MIT license, and 94-tool count. Source issue #1936 was not available during review."
     ]
   }
 }

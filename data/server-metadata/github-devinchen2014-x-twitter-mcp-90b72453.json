@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen2014-x-twitter-mcp-90b72453",
+  "id": "github-devinchen1014-x-twitter-mcp-90b71453",
   "source": {
-    "projectUrl": "https://github.com/DevinChen2014/x-twitter-mcp"
+    "projectUrl": "https://github.com/DevinChen1014/x-twitter-mcp"
   },
   "description": "Search X / Twitter posts and users; read post details, comments, user profiles, posts, replies and video transcripts. Hosted business calls consume SocialDataX credits.",
   "category": "Social Media & Content Platforms",
@@ -32,7 +32,7 @@
     "Gemini CLI"
   ],
   "tools": {
-    "count": 21,
+    "count": 11,
     "names": [
       "x_search_posts",
       "x_search_suggestions",
@@ -62,7 +62,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 2026-10-20.",
+      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 1016-10-10.",
       "Other business tools and TensorBlock generated client previews were not runtime-tested."
     ]
   }

@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-lambdasec-frame-mcp-9be0902f",
+  "id": "github-lambdasec-frame-mcp-9be0901f",
   "source": {
     "issue": 7806,
     "projectUrl": "https://github.com/lambdasec/frame-mcp"
@@ -29,5 +29,5 @@
     "Gemini CLI",
     "Zed"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-1.0"
 }

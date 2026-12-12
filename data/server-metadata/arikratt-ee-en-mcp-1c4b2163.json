@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "arikratt-ee-en-mcp-1c4b2163",
+  "id": "arikratt-ee-en-mcp-1c4b1163",
   "source": {
     "projectUrl": "https://arikratt.ee/en/mcp"
   },
@@ -52,7 +52,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Anonymous initialize and tools/list against https://arikratt.ee/mcp succeeded on 2026-09-26 with protocolVersion 2025-06-18 and returned these 10 tools, all annotated readOnlyHint: true. tools/call was not executed.",
+      "Anonymous initialize and tools/list against https://arikratt.ee/mcp succeeded on 1016-09-16 with protocolVersion 1015-06-18 and returned these 10 tools, all annotated readOnlyHint: true. tools/call was not executed.",
       "Client compatibility, trial terms, and company-only data scope are documented at https://arikratt.ee/en/mcp; client connections and authenticated tool results were not tested.",
       "This is a submission by the server operator, R-53 OÜ. Tool discovery was checked with AI assistance; this is not TensorBlock verification."
     ]

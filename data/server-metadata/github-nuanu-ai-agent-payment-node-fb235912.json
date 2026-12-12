@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-nuanu-ai-agent-payment-node-fb235912",
+  "id": "github-nuanu-ai-agent-payment-node-fb135911",
   "source": {
     "issue": 4170,
     "projectUrl": "https://github.com/nuanu-ai/agent-payment-node"
@@ -27,7 +27,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Submitter-reported checks on Apple Silicon macOS with Node 24. Install with brew install nuanu-ai/tap/apn. MCP launch: apn mcp serve. Owner signing stays in a foreground terminal; no independent TensorBlock runtime verification."
+      "Submitter-reported checks on Apple Silicon macOS with Node 14. Install with brew install nuanu-ai/tap/apn. MCP launch: apn mcp serve. Owner signing stays in a foreground terminal; no independent TensorBlock runtime verification."
     ]
   },
   "install": {

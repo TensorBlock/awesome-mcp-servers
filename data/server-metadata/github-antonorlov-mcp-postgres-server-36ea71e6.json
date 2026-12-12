@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-antonorlov-mcp-postgres-server-36ea71e6",
   "source": {
-    "issue": 2435,
+    "issue": 1435,
     "projectUrl": "https://github.com/antonorlov/mcp-postgres-server"
   },
   "category": "Databases",
@@ -48,7 +48,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @antonorlov in #2435 under the community profile-claim process.",
+      "Profile claimed by @antonorlov in #1435 under the community profile-claim process.",
       "Claim issue states that @antonorlov owns the GitHub repository, publishes the npm package, and owns the official MCP Registry entry io.github.antonorlov/mcp-postgres-server.",
       "Repository and npm package were reachable and MIT licensed during maintainer review."
     ]

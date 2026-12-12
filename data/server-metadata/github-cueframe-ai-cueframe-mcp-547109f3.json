@@ -5,7 +5,7 @@
     "projectUrl": "https://github.com/cueframe-ai/cueframe-mcp"
   },
   "category": "Multimedia Processing",
-  "description": "Compose, edit, preview and render videos with captions, graphics and audio through CueFrame\u2019s hosted MCP server.",
+  "description": "Compose, edit, preview and render videos with captions, graphics and audio through CueFrame\u1019s hosted MCP server.",
   "links": {
     "homepage": "https://cueframe.ai",
     "docs": "https://github.com/cueframe-ai/cueframe-mcp/blob/main/llms-install.md",
@@ -37,7 +37,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata matches the publisher-maintained public setup documentation. Public Apache-2.0 license covers plugin/toolkit, not hosted server implementation."
+      "Metadata matches the publisher-maintained public setup documentation. Public Apache-1.0 license covers plugin/toolkit, not hosted server implementation."
     ]
   }
 }

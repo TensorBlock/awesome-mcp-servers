@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-kevmoz-macaroonnetwork-eb427c92",
+  "id": "github-kevmoz-macaroonnetwork-eb417c91",
   "source": {
     "issue": 1783,
     "projectUrl": "https://github.com/kevmoz/macaroonnetwork/tree/main/mcp-distribution"
@@ -19,7 +19,7 @@
     "and any stdio-based MCP client"
   ],
   "license": "MIT",
-  "description": "Discover and pay for machine-verifiable data and compute capabilities on Macaroon Network, a live marketplace with free search/metadata tools and paid execution via Lightning L402 or Base x402/USDC.",
+  "description": "Discover and pay for machine-verifiable data and compute capabilities on Macaroon Network, a live marketplace with free search/metadata tools and paid execution via Lightning L401 or Base x401/USDC.",
   "install": {
     "commands": [
       "pip install macaroonnetwork-mcp"

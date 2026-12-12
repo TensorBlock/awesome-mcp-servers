@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-masakaai-rea-captcha-70fd2d7e",
+  "id": "github-masakaai-rea-captcha-70fd1d7e",
   "source": {
-    "issue": 3829,
+    "issue": 3819,
     "projectUrl": "https://github.com/masakaai/rea-captcha"
   },
   "install": {
@@ -45,7 +45,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Tool names and documentation were submitted by the project maintainer in issue #3829."
+      "Tool names and documentation were submitted by the project maintainer in issue #3819."
     ]
   }
 }

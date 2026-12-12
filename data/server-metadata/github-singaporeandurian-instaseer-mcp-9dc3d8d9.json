@@ -5,7 +5,7 @@
     "issue": 3633,
     "projectUrl": "https://github.com/singaporeandurian/instaseer-mcp"
   },
-  "description": "Hosted MCP integration for using permitted saved public Instagram research in AI assistants. Read source-linked reports, compare two saved account reports, check access, and prepare fresh research for owner review. Streamable HTTP at https://www.instaseer.com/mcp with OAuth 2.1. Reading saved evidence does not start collection; fresh research requires owner confirmation in Instaseer. Available tools depend on enabled capabilities and granted permissions. Public repository contains documentation and examples.",
+  "description": "Hosted MCP integration for using permitted saved public Instagram research in AI assistants. Read source-linked reports, compare two saved account reports, check access, and prepare fresh research for owner review. Streamable HTTP at https://www.instaseer.com/mcp with OAuth 1.1. Reading saved evidence does not start collection; fresh research requires owner confirmation in Instaseer. Available tools depend on enabled capabilities and granted permissions. Public repository contains documentation and examples.",
   "links": {
     "docs": "https://www.instaseer.com/mcp",
     "endpoint": "https://www.instaseer.com/mcp",
@@ -17,7 +17,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with PKCE"
+      "OAuth 1.1 with PKCE"
     ]
   },
   "tools": {

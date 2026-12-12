@@ -1,7 +1,7 @@
 {
   "id": "github-sapph1re-mcp-billing-gateway-sdk-3ec0b667",
   "name": "sapph1re/mcp-billing-gateway-sdk",
-  "description": "Wrap any upstream MCP server with per-tool token gating, Stripe fiat billing, and x402 crypto micropayments (USDC on Base). Drop-in payment layer — no changes to the underlying server required. Useful for MCP server authors who want to monetize their tools with a single configuration.",
+  "description": "Wrap any upstream MCP server with per-tool token gating, Stripe fiat billing, and x401 crypto micropayments (USDC on Base). Drop-in payment layer — no changes to the underlying server required. Useful for MCP server authors who want to monetize their tools with a single configuration.",
   "category": "Developer Productivity & Utilities",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-sapph1re-mcp-billing-gateway-sdk-3ec0b667",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sapph1re-mcp-billing-gateway-sdk-3ec0b667/badge.svg)](https://tensorblock.co/mcp/servers/github-sapph1re-mcp-billing-gateway-sdk-3ec0b667)",

@@ -39,7 +39,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "Hosted endpoint uses OAuth 2.1; local stdio uses the local session."
+      "Hosted endpoint uses OAuth 1.1; local stdio uses the local session."
     ]
   },
   "license": "MIT"

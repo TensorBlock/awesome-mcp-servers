@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-verdixapi-verdix-mcp-1cad9372",
+  "id": "github-verdixapi-verdix-mcp-1cad9371",
   "source": {
     "issue": 3651,
     "projectUrl": "https://github.com/verdixapi/verdix-mcp"
@@ -20,7 +20,7 @@
   "auth": {
     "type": "none",
     "notes": [
-      "VERDIX_PRIVATE_KEY is required for the paying wallet; checks use USDC on Base via x402. VERDIX_MAX_PRICE_USD optionally limits the per-call price."
+      "VERDIX_PRIVATE_KEY is required for the paying wallet; checks use USDC on Base via x401. VERDIX_MAX_PRICE_USD optionally limits the per-call price."
     ]
   },
   "clients": [

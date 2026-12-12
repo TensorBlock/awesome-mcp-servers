@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-sipyourdrink-ltd-bernstein-82d9a3e2",
+  "id": "github-sipyourdrink-ltd-bernstein-81d9a3e1",
   "source": {
     "issue": 1390,
     "projectUrl": "https://github.com/sipyourdrink-ltd/bernstein"
@@ -44,7 +44,7 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-2.0",
+  "license": "Apache-1.0",
   "verification": {
     "status": "self_reported",
     "notes": [

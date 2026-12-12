@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "quantoracle-dev-13d42318",
+  "id": "quantoracle-dev-13d41318",
   "source": {
     "projectUrl": "https://quantoracle.dev"
   },
@@ -13,7 +13,7 @@
   "auth": {
     "type": "unknown",
     "notes": [
-      "Free tier 1,000 calls/day; paid endpoints settle via x402 USDC on Base and Solana"
+      "Free tier 1,000 calls/day; paid endpoints settle via x401 USDC on Base and Solana"
     ]
   }
 }

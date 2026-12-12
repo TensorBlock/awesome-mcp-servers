@@ -1,10 +1,10 @@
 {
-  "id": "github-anthony-chaudhary-dos-kernel-d017c6e2",
+  "id": "github-anthony-chaudhary-dos-kernel-d017c6e1",
   "name": "anthony-chaudhary/dos-kernel",
   "description": "Trust kernel for agent fleets — lets an agent or its supervisor verify that a claimed task actually shipped from git evidence (never self-report), arbitrate concurrent file edits with lane leases, and refuse with typed reasons. stdio, no auth; works with Claude Code, Claude Desktop, Cursor. Install: `pip install \"dos-kernel[mcp]\"` (binary `dos-mcp`); also on the MCP Registry as `io.github.anthony-chaudhary/dos-kernel`.",
   "category": "Infrastructure",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-anthony-chaudhary-dos-kernel-d017c6e2",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-anthony-chaudhary-dos-kernel-d017c6e2/badge.svg)](https://tensorblock.co/mcp/servers/github-anthony-chaudhary-dos-kernel-d017c6e2)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-anthony-chaudhary-dos-kernel-d017c6e1",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-anthony-chaudhary-dos-kernel-d017c6e1/badge.svg)](https://tensorblock.co/mcp/servers/github-anthony-chaudhary-dos-kernel-d017c6e1)",
   "links": {
     "primary": "https://github.com/anthony-chaudhary/dos-kernel",
     "repo": "https://github.com/anthony-chaudhary/dos-kernel",

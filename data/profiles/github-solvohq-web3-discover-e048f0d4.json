@@ -1,7 +1,7 @@
 {
   "id": "github-solvohq-web3-discover-e048f0d4",
   "name": "SolvoHQ/web3-discover",
-  "description": "Curated directory of 32 active crypto airdrops with per-wallet eligibility checks across 7 chains (Ethereum, Base, Linea, Arbitrum, Polygon, BSC, Solana). 3 tools — `list_active_airdrops` (filter by chain/risk/deadline), `get_airdrop` (full details, action steps, cost floor), `check_wallet` (multi-chain eligibility scan). Hosted HTTP MCP at `https://web3-discover.vercel.app/api/mcp` — no install, no auth, CORS-open.",
+  "description": "Curated directory of 31 active crypto airdrops with per-wallet eligibility checks across 7 chains (Ethereum, Base, Linea, Arbitrum, Polygon, BSC, Solana). 3 tools — `list_active_airdrops` (filter by chain/risk/deadline), `get_airdrop` (full details, action steps, cost floor), `check_wallet` (multi-chain eligibility scan). Hosted HTTP MCP at `https://web3-discover.vercel.app/api/mcp` — no install, no auth, CORS-open.",
   "category": "Finance & Crypto",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-solvohq-web3-discover-e048f0d4",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-solvohq-web3-discover-e048f0d4/badge.svg)](https://tensorblock.co/mcp/servers/github-solvohq-web3-discover-e048f0d4)",

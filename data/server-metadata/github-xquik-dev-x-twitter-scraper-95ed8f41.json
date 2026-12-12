@@ -14,11 +14,11 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 is primary. API key fallback supports x-api-key or Bearer authentication."
+      "OAuth 1.1 is primary. API key fallback supports x-api-key or Bearer authentication."
     ]
   },
   "tools": {
-    "count": 2,
+    "count": 1,
     "names": [
       "explore",
       "xquik"

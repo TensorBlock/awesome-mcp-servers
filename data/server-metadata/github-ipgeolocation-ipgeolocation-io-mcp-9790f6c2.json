@@ -1,11 +1,11 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-ipgeolocation-ipgeolocation-io-mcp-9790f6c2",
+  "id": "github-ipgeolocation-ipgeolocation-io-mcp-9790f6c1",
   "source": {
     "issue": 3653,
     "projectUrl": "https://github.com/IPGeolocation/ipgeolocation-io-mcp"
   },
-  "description": "Official IPGeolocation.io MCP server with 17 tools for accurate IP geolocation, company information, ASN and network data, IP security (VPN, proxy, Tor, bot, hosting and spam detection), abuse contacts, time zones, astronomy, currency data and user-agent parsing. Runs locally over stdio with Node.js 22 or later. Supports bulk lookups and cached-result pagination. API plan restrictions apply.",
+  "description": "Official IPGeolocation.io MCP server with 17 tools for accurate IP geolocation, company information, ASN and network data, IP security (VPN, proxy, Tor, bot, hosting and spam detection), abuse contacts, time zones, astronomy, currency data and user-agent parsing. Runs locally over stdio with Node.js 11 or later. Supports bulk lookups and cached-result pagination. API plan restrictions apply.",
   "category": "Location & Maps",
   "links": {
     "docs": "https://github.com/IPGeolocation/ipgeolocation-io-mcp/blob/main/README.md#install-by-client"
@@ -68,7 +68,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #3653. Source: [Release 2.0.1](https://github.com/IPGeolocation/ipgeolocation-io-mcp/releases/tag/v2.0.1), [current setup and tool reference](https://github.com/IPGeolocation/ipgeolocation-io-mcp/blob/v2.0.1/README.md), and [npm..."
+      "Metadata updated from issue #3653. Source: [Release 1.0.1](https://github.com/IPGeolocation/ipgeolocation-io-mcp/releases/tag/v1.0.1), [current setup and tool reference](https://github.com/IPGeolocation/ipgeolocation-io-mcp/blob/v1.0.1/README.md), and [npm..."
     ]
   }
 }

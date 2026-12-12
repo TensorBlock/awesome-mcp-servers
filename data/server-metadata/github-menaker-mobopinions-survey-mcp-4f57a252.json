@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-menaker-mobopinions-survey-mcp-4f57a252",
+  "id": "github-menaker-mobopinions-survey-mcp-4f57a151",
   "source": {
-    "issue": 2486,
+    "issue": 1486,
     "projectUrl": "https://github.com/menaker/mobopinions-survey-mcp"
   },
   "category": "Marketing, Sales & CRM",
@@ -21,7 +21,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with dynamic client registration and PKCE. Sign in with a surveys.mobopinions.com account; no API key or local environment variables are required."
+      "OAuth 1.1 with dynamic client registration and PKCE. Sign in with a surveys.mobopinions.com account; no API key or local environment variables are required."
     ]
   },
   "clients": ["Claude Desktop", "Claude Code", "ChatGPT", "Cursor", "VS Code"],

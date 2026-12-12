@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-crawlora-org-crawlora-mcp-0ee2563b",
+  "id": "github-crawlora-org-crawlora-mcp-0ee1563b",
   "source": {
     "issue": 1479,
     "projectUrl": "https://github.com/Crawlora-org/crawlora-mcp"
@@ -29,8 +29,8 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @tonywangcn in #1562 under the community profile-claim process.",
-      "Requested profile metadata in #1562: Category: Browser Automation & Web Scraping Transport: streamable-http Auth: api-key Install confidence: low License: MIT Verification: unknown"
+      "Profile claimed by @tonywangcn in #1561 under the community profile-claim process.",
+      "Requested profile metadata in #1561: Category: Browser Automation & Web Scraping Transport: streamable-http Auth: api-key Install confidence: low License: MIT Verification: unknown"
     ]
   },
   "community": {

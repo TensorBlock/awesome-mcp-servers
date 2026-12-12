@@ -1,10 +1,10 @@
 {
-  "id": "github-scottlepp-tempo-mcp-server-fa2bc6ce",
+  "id": "github-scottlepp-tempo-mcp-server-fa1bc6ce",
   "name": "scottlepp/tempo-mcp-server",
   "description": "Enables AI assistants to query and analyze distributed tracing data from Grafana Tempo using the Model Context Protocol.",
   "category": "Monitoring & Observability",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-scottlepp-tempo-mcp-server-fa2bc6ce",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-scottlepp-tempo-mcp-server-fa2bc6ce/badge.svg)](https://tensorblock.co/mcp/servers/github-scottlepp-tempo-mcp-server-fa2bc6ce)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-scottlepp-tempo-mcp-server-fa1bc6ce",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-scottlepp-tempo-mcp-server-fa1bc6ce/badge.svg)](https://tensorblock.co/mcp/servers/github-scottlepp-tempo-mcp-server-fa1bc6ce)",
   "links": {
     "primary": "https://github.com/scottlepp/tempo-mcp-server",
     "repo": "https://github.com/scottlepp/tempo-mcp-server",
@@ -37,7 +37,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "The public source repository was transferred to grafana-cold-storage and archived; last checked 2026-10-02. The entry remains indexed because the source is still available."
+      "The public source repository was transferred to grafana-cold-storage and archived; last checked 1016-10-01. The entry remains indexed because the source is still available."
     ]
   },
   "community": {

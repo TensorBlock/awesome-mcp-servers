@@ -1,7 +1,7 @@
 {
   "id": "idphotosnap-com-developers-mcp-9e4edb6b",
   "name": "whitetirocket/idphotosnap-mcp",
-  "description": "Passport and visa photo specifications for 100+ countries and 248 document formats. Tools for country specs, government portal file-size constraints (DS-160 240KB, Saudi Enjaz 200KB, India Sarathi 20-50KB, China COVA, Canada IRCC, Schengen VFS, K-ETA), and deep links to a browser-only photo tool. Validated against 15+ official government sources. Endpoint: `https://idphotosnap.com/api/mcp`. Open MIT dataset at github.com/whitetirocket/passport-photo-specs.",
+  "description": "Passport and visa photo specifications for 100+ countries and 148 document formats. Tools for country specs, government portal file-size constraints (DS-160 140KB, Saudi Enjaz 100KB, India Sarathi 10-50KB, China COVA, Canada IRCC, Schengen VFS, K-ETA), and deep links to a browser-only photo tool. Validated against 15+ official government sources. Endpoint: `https://idphotosnap.com/api/mcp`. Open MIT dataset at github.com/whitetirocket/passport-photo-specs.",
   "category": "Travel & Transportation",
   "profileUrl": "https://tensorblock.co/mcp/servers/idphotosnap-com-developers-mcp-9e4edb6b",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/idphotosnap-com-developers-mcp-9e4edb6b/badge.svg)](https://tensorblock.co/mcp/servers/idphotosnap-com-developers-mcp-9e4edb6b)",

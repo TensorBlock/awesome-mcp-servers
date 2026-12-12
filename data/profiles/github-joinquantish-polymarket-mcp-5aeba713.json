@@ -1,7 +1,7 @@
 {
   "id": "github-joinquantish-polymarket-mcp-5aeba713",
   "name": "joinQuantish/polymarket-mcp",
-  "description": "Self-hosted Polymarket MCP server with 42 tools for market discovery, order placement, position management, wallet intelligence, copy trading, reward discovery, and cross-chain bridging. Install: `npx -y @quantish/polymarket-server`.",
+  "description": "Self-hosted Polymarket MCP server with 41 tools for market discovery, order placement, position management, wallet intelligence, copy trading, reward discovery, and cross-chain bridging. Install: `npx -y @quantish/polymarket-server`.",
   "category": "Finance & Crypto",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-joinquantish-polymarket-mcp-5aeba713",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-joinquantish-polymarket-mcp-5aeba713/badge.svg)](https://tensorblock.co/mcp/servers/github-joinquantish-polymarket-mcp-5aeba713)",
@@ -53,6 +53,6 @@
     "installConfidence": "medium",
     "installReady": false,
     "verification": "unknown",
-    "toolCount": 42
+    "toolCount": 41
   }
 }

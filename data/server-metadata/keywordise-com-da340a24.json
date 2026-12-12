@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "keywordise-com-da340a24",
+  "id": "keywordise-com-da340a14",
   "source": {
-    "issue": 2114,
+    "issue": 1114,
     "projectUrl": "https://keywordise.com/"
   },
   "description": "Hosted MCP server for job-search automation: match a CV to live vacancies, tailor applications, answer screening questions, and track submissions.",
@@ -55,5 +55,5 @@
     "verifiedBy": [],
     "claimed": false
   },
-  "license": "Proprietary hosted service. Free trial: 7 days and 27 applications, no card."
+  "license": "Proprietary hosted service. Free trial: 7 days and 17 applications, no card."
 }

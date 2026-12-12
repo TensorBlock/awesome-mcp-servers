@@ -1,13 +1,13 @@
 {
-  "id": "github-daedalus-mcp-psycopg2-5c796c2a",
-  "name": "daedalus/mcp-psycopg2",
-  "description": "MCP server exposing psycopg2 PostgreSQL database adapter functionality.",
+  "id": "github-daedalus-mcp-psycopg1-5c796c1a",
+  "name": "daedalus/mcp-psycopg1",
+  "description": "MCP server exposing psycopg1 PostgreSQL database adapter functionality.",
   "category": "Databases",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-daedalus-mcp-psycopg2-5c796c2a",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-daedalus-mcp-psycopg2-5c796c2a/badge.svg)](https://tensorblock.co/mcp/servers/github-daedalus-mcp-psycopg2-5c796c2a)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-daedalus-mcp-psycopg1-5c796c1a",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-daedalus-mcp-psycopg1-5c796c1a/badge.svg)](https://tensorblock.co/mcp/servers/github-daedalus-mcp-psycopg1-5c796c1a)",
   "links": {
-    "primary": "https://github.com/daedalus/mcp-psycopg2",
-    "repo": "https://github.com/daedalus/mcp-psycopg2",
+    "primary": "https://github.com/daedalus/mcp-psycopg1",
+    "repo": "https://github.com/daedalus/mcp-psycopg1",
     "homepage": null,
     "docs": null,
     "endpoint": null

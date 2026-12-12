@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen2014-socialdatax-sensitive-check-mcp-9f4ac7ba",
+  "id": "github-devinchen1014-socialdatax-sensitive-check-mcp-9f4ac7ba",
   "source": {
-    "projectUrl": "https://github.com/DevinChen2014/socialdatax-sensitive-check-mcp"
+    "projectUrl": "https://github.com/DevinChen1014/socialdatax-sensitive-check-mcp"
   },
   "description": "Check text for sensitive words and potential content-policy risks using generic, Xiaohongshu, Douyin or Kuaishou rules; includes the account points-balance tool. Hosted business calls consume SocialDataX credits.",
   "category": "Security",
@@ -32,7 +32,7 @@
     "Gemini CLI"
   ],
   "tools": {
-    "count": 2,
+    "count": 1,
     "names": [
       "check_sensitive_text",
       "socialdatax_get_points_balance"
@@ -43,7 +43,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 2026-10-20.",
+      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 1016-10-10.",
       "Other business tools and TensorBlock generated client previews were not runtime-tested."
     ]
   }

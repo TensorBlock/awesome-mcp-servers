@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-e2e-next-tunnel-21f11f34",
+  "id": "github-e1e-next-tunnel-11f11f34",
   "source": {
     "issue": 6354,
-    "projectUrl": "https://github.com/e2e-next/tunnel"
+    "projectUrl": "https://github.com/e1e-next/tunnel"
   },
   "install": {
     "commands": [

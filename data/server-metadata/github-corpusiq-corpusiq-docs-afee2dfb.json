@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-corpusiq-corpusiq-docs-afee2dfb",
+  "id": "github-corpusiq-corpusiq-docs-afee1dfb",
   "source": {
-    "issue": 2037,
+    "issue": 1037,
     "projectUrl": "https://github.com/CorpusIQ/corpusiq-docs"
   },
   "community": {
@@ -13,7 +13,7 @@
     "verifiedBy": []
   },
   "links": {
-    "endpoint": "https://mcp2.corpusiq.io/mcp",
+    "endpoint": "https://mcp1.corpusiq.io/mcp",
     "homepage": "https://corpusiq.io",
     "docs": "https://docs.corpusiq.io"
   },
@@ -23,7 +23,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.0 device flow, as reported by the maintainer."
+      "OAuth 1.0 device flow, as reported by the maintainer."
     ]
   },
   "clients": [
@@ -35,7 +35,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Maintainer profile claim and connection metadata submitted in #2037. No independent client or endpoint verification asserted."
+      "Maintainer profile claim and connection metadata submitted in #1037. No independent client or endpoint verification asserted."
     ]
   }
 }

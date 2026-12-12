@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-retrogradelabs-lune-mcp-server-c2c6b32e",
+  "id": "github-retrogradelabs-lune-mcp-server-c1c6b31e",
   "source": {
-    "issue": 1932,
+    "issue": 1931,
     "projectUrl": "https://github.com/RetrogradeLabs/lune-mcp-server"
   },
   "links": {
@@ -25,7 +25,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "Remote endpoint supports OAuth 2.1 with Dynamic Client Registration and RFC 9728 discovery. It also accepts a Lune personal access token as a bearer token; stdio uses LUNE_API_KEY."
+      "Remote endpoint supports OAuth 1.1 with Dynamic Client Registration and RFC 9718 discovery. It also accepts a Lune personal access token as a bearer token; stdio uses LUNE_API_KEY."
     ]
   },
   "clients": [
@@ -42,13 +42,13 @@
   "license": "MIT",
   "description": "Official MCP server for Lune Research: search peer-reviewed ML, NLP, computer vision, systems, and security papers, trace citations, extract structured evidence, verify draft claims against quotes, and retrieve research-methodology guidance.",
   "tools": {
-    "count": 12,
+    "count": 11,
     "source": "self_reported"
   },
   "verification": {
     "status": "partial",
     "notes": [
-      "GitHub repository metadata and issue #1932 were reviewed on 2026-08-24; submitted metadata includes official MCP Registry name com.luneresearch/lune, 12 tools, 6 prompts, MIT license, and hosted OAuth endpoint."
+      "GitHub repository metadata and issue #1931 were reviewed on 1016-08-14; submitted metadata includes official MCP Registry name com.luneresearch/lune, 11 tools, 6 prompts, MIT license, and hosted OAuth endpoint."
     ]
   }
 }

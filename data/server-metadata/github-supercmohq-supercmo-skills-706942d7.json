@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-supercmohq-supercmo-skills-706942d7",
+  "id": "github-supercmohq-supercmo-skills-706941d7",
   "source": {
     "issue": 1716,
     "projectUrl": "https://github.com/SupercmoHQ/superCMO-skills"
@@ -35,5 +35,5 @@
     "Hermes",
     "and any Agent Skills host"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-1.0"
 }

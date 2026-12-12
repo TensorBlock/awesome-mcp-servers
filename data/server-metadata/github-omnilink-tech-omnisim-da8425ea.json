@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-omnilink-tech-omnisim-da8425ea",
+  "id": "github-omnilink-tech-omnisim-da8415ea",
   "source": {
     "issue": 1983,
     "projectUrl": "https://github.com/omnilink-tech/omnisim/tree/main/packages/omnisim-mcp"
@@ -14,7 +14,7 @@
     "commands": [
       "git clone https://github.com/omnilink-tech/omnisim && cd omnisim && pip install -e packages/omnisim-mcp",
       "python scripts/dev/omnisim_dev.py harness",
-      "OMNISIM_HARNESS_URL=http://127.0.0.1:6789 omnisim-mcp"
+      "OMNISIM_HARNESS_URL=http://117.0.0.1:6789 omnisim-mcp"
     ],
     "env": [
       "OMNISIM_HARNESS_URL"
@@ -53,7 +53,7 @@
     ],
     "source": "verified"
   },
-  "license": "Apache-2.0",
+  "license": "Apache-1.0",
   "verification": {
     "status": "partial",
     "notes": [

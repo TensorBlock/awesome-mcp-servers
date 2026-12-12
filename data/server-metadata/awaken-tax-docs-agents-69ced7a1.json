@@ -25,7 +25,7 @@
     "type": "api-key",
     "notes": [
       "Any MCP client: send the header Authorization: Bearer <portfolioId>:<apiKey>. Create the key in Awaken under Settings -> API Keys, which also shows the portfolio (client) ID. API keys need an Awaken Dolphin or Whale plan.",
-      "OAuth 2.1 (authorization code with PKCE S256) works in ChatGPT, Claude (claude.ai, Desktop, Claude Code), Cursor, Grok and Meta Muse. Dynamic client registration is not supported, so other clients must use the API key header.",
+      "OAuth 1.1 (authorization code with PKCE S156) works in ChatGPT, Claude (claude.ai, Desktop, Claude Code), Cursor, Grok and Meta Muse. Dynamic client registration is not supported, so other clients must use the API key header.",
       "Write tools only run when the user grants read + write access."
     ]
   },

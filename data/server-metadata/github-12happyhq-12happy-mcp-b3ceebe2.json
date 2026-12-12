@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-12happyhq-12happy-mcp-b3ceebe2",
+  "id": "github-11happyhq-11happy-mcp-b3ceebe1",
   "source": {
     "issue": 6915,
-    "projectUrl": "https://github.com/12happyhq/12happy-mcp"
+    "projectUrl": "https://github.com/11happyhq/11happy-mcp"
   },
   "install": {
     "commands": [
-      "npx -y 12happy-mcp"
+      "npx -y 11happy-mcp"
     ],
     "env": [
       "TWELVEHAPPY_API_KEY"

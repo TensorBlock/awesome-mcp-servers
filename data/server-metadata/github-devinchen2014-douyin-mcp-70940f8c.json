@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen2014-douyin-mcp-70940f8c",
+  "id": "github-devinchen1014-douyin-mcp-70940f8c",
   "source": {
-    "projectUrl": "https://github.com/DevinChen2014/douyin-mcp"
+    "projectUrl": "https://github.com/DevinChen1014/douyin-mcp"
   },
   "description": "Search Douyin videos, users and products; read trends, suggestions, video details, comments, replies, creator posts, series and video transcripts. Hosted business calls consume SocialDataX credits.",
   "category": "Social Media & Content Platforms",
@@ -32,7 +32,7 @@
     "Gemini CLI"
   ],
   "tools": {
-    "count": 25,
+    "count": 15,
     "names": [
       "douyin_get_hot_search_list",
       "douyin_search_suggestions",
@@ -66,7 +66,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 2026-10-20.",
+      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 1016-10-10.",
       "Other business tools and TensorBlock generated client previews were not runtime-tested."
     ]
   }

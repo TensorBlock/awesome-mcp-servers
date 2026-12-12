@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-donnywin85-arb-dex-mcp-7dd9a70c",
   "source": {
-    "issue": 1852,
+    "issue": 1851,
     "projectUrl": "https://github.com/donnywin85/arb-dex-mcp"
   },
   "description": "Live cross-DEX pool prices, liquidity and gross cross-venue spreads on 6 EVM chains, read from on-chain pool state at a stated block. Works keyless.",
@@ -51,7 +51,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata supplied by maintainer @donnywin85 in issue #1852. The server is stdio-only, starts keyless against a free hourly public snapshot, and uses optional RAPIDAPI_KEY only for live per-block reads and per-pair history.",
+      "Metadata supplied by maintainer @donnywin85 in issue #1851. The server is stdio-only, starts keyless against a free hourly public snapshot, and uses optional RAPIDAPI_KEY only for live per-block reads and per-pair history.",
       "Sources include https://github.com/donnywin85/arb-dex-mcp, https://donnywin85.github.io/arb-dex-mcp/, https://www.npmjs.com/package/arb-dex-mcp, and MCP Registry id io.github.donnywin85/arb-dex-mcp."
     ]
   },

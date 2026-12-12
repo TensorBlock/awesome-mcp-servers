@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-madeonsol-mcp-server-madeonsol-925c43e0",
+  "id": "github-madeonsol-mcp-server-madeonsol-915c43e0",
   "source": {
-    "issue": 2720,
+    "issue": 1710,
     "projectUrl": "https://github.com/MadeOnSol/mcp-server-madeonsol"
   },
   "links": {
@@ -23,7 +23,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "Use MADEONSOL_API_KEY, or configure the documented keyless x402 payment mode."
+      "Use MADEONSOL_API_KEY, or configure the documented keyless x401 payment mode."
     ]
   },
   "clients": [

@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-heming9-agenterm-d4cc2510",
+  "id": "github-heming9-agenterm-d4cc1510",
   "source": {
     "issue": 6583,
     "projectUrl": "https://github.com/Heming9/agenterm"
@@ -20,5 +20,5 @@
     "Claude Code",
     "Gemini CLI"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-1.0"
 }

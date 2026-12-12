@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mooshee-untax-mcp-1167d442",
+  "id": "github-mooshee-untax-mcp-1167d441",
   "source": {
     "projectUrl": "https://github.com/mooshee/untax-mcp"
   },
@@ -21,7 +21,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "No account or API key required for public county property assessment research and VA facility/form lookups; OAuth 2.1 for private owner workspace reviews, VA verification connections, and test sandbox orders"
+      "No account or API key required for public county property assessment research and VA facility/form lookups; OAuth 1.1 for private owner workspace reviews, VA verification connections, and test sandbox orders"
     ]
   },
   "clients": [
@@ -32,7 +32,7 @@
     "VS Code"
   ],
   "tools": {
-    "count": 20,
+    "count": 10,
     "names": [
       "suggest_addresses",
       "get_property_assessment",

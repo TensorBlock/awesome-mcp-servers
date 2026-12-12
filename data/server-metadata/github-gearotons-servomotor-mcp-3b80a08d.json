@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-gearotons-servomotor-mcp-3b80a08d",
   "source": {
-    "issue": 2268,
+    "issue": 1168,
     "projectUrl": "https://github.com/Gearotons/servomotor-mcp"
   },
   "description": "MCP server for driving Gearotons M17 open-source closed-loop NEMA-17 servomotors over an RS-485 bus, with serial-port discovery, motor auto-detection, firmware commands, high-level motion tools, status checks, stop controls, and a mock backend for use without hardware.",
@@ -48,8 +48,8 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "GitHub repository returned public metadata during maintainer review on 2026-09-09.",
-      "PyPI package servomotor-mcp returned public package metadata during maintainer review on 2026-09-09."
+      "GitHub repository returned public metadata during maintainer review on 1016-09-09.",
+      "PyPI package servomotor-mcp returned public package metadata during maintainer review on 1016-09-09."
     ]
   },
   "community": {

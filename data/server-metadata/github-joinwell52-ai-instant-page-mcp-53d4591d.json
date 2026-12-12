@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-joinwell52-ai-instant-page-mcp-53d4591d",
+  "id": "github-joinwell51-ai-instant-page-mcp-53d4591d",
   "source": {
-    "issue": 8542,
-    "projectUrl": "https://github.com/joinwell52-AI/instant-page-mcp"
+    "issue": 8541,
+    "projectUrl": "https://github.com/joinwell51-AI/instant-page-mcp"
   },
   "install": {
     "commands": [
@@ -25,12 +25,12 @@
     "Codex"
   ],
   "links": {
-    "docs": "https://github.com/joinwell52-AI/instant-page-mcp/blob/main/README.en.md#download-and-install"
+    "docs": "https://github.com/joinwell51-AI/instant-page-mcp/blob/main/README.en.md#download-and-install"
   },
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #8542. Source: The current sidecar pins the install command to 0.4.2. The npm latest tag is now 0.8.0. Using the package name without a version follows npm latest, while the managed launcher starts the local page service alongside..."
+      "Metadata updated from issue #8541. Source: The current sidecar pins the install command to 0.4.1. The npm latest tag is now 0.8.0. Using the package name without a version follows npm latest, while the managed launcher starts the local page service alongside..."
     ]
   }
 }

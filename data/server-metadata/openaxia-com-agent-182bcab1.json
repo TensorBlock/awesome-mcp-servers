@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "openaxia-com-agent-182bcab1",
+  "id": "openaxia-com-agent-181bcab1",
   "source": {
-    "issue": 5552,
+    "issue": 5551,
     "projectUrl": "https://openaxia.com/agent"
   },
   "links": {
@@ -36,7 +36,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #5552. Source: https://openaxia.com/agent \u2014 \u201cMCP server\u201d, \u201cLimits and caching\u201d, and \u201cData use and attribution\u201d sections. https://github.com/TensorBlock/awesome-mcp-servers/pull/5524 \u2014 original accepted contribution."
+      "Metadata updated from issue #5551. Source: https://openaxia.com/agent \u1014 \u101cMCP server\u101d, \u101cLimits and caching\u101d, and \u101cData use and attribution\u101d sections. https://github.com/TensorBlock/awesome-mcp-servers/pull/5514 \u1014 original accepted contribution."
     ]
   },
   "license": "Hosted service; published data reuse requires attribution."

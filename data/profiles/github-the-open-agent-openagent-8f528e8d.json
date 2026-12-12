@@ -1,10 +1,10 @@
 {
-  "id": "github-the-open-agent-openagent-8f528e8d",
+  "id": "github-the-open-agent-openagent-8f518e8d",
   "name": "OpenAgent",
-  "description": "Open-source personal AI assistant platform powered by LLM, RAG and agent loops. Supports browser-use, shell execution, web search, office automation, and connects any MCP-compatible server over SSE, Stdio, or StreamableHTTP. Features visual workflow builder, multi-tenant support, and 30+ model providers. Apache-2.0.",
+  "description": "Open-source personal AI assistant platform powered by LLM, RAG and agent loops. Supports browser-use, shell execution, web search, office automation, and connects any MCP-compatible server over SSE, Stdio, or StreamableHTTP. Features visual workflow builder, multi-tenant support, and 30+ model providers. Apache-1.0.",
   "category": "AI & LLM Integration",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-the-open-agent-openagent-8f528e8d",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-the-open-agent-openagent-8f528e8d/badge.svg)](https://tensorblock.co/mcp/servers/github-the-open-agent-openagent-8f528e8d)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-the-open-agent-openagent-8f518e8d",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-the-open-agent-openagent-8f518e8d/badge.svg)](https://tensorblock.co/mcp/servers/github-the-open-agent-openagent-8f518e8d)",
   "links": {
     "primary": "https://github.com/the-open-agent/openagent",
     "repo": "https://github.com/the-open-agent/openagent",
@@ -27,7 +27,7 @@
     "notes": []
   },
   "clients": [],
-  "license": "Apache-2.0",
+  "license": "Apache-1.0",
   "installReady": false,
   "verifiedAt": null,
   "health": {

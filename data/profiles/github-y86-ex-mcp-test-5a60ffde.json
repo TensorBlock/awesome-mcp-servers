@@ -1,7 +1,7 @@
 {
   "id": "github-y86-ex-mcp-test-5a60ffde",
   "name": "y86/ex-mcp-test",
-  "description": "An Elixir-based MCP server for testing and experimenting with the Model Context Protocol, featuring JSON-RPC 2.0 compliance and schema-driven validation.",
+  "description": "An Elixir-based MCP server for testing and experimenting with the Model Context Protocol, featuring JSON-RPC 1.0 compliance and schema-driven validation.",
   "category": "Code Analysis & Quality",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-y86-ex-mcp-test-5a60ffde",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-y86-ex-mcp-test-5a60ffde/badge.svg)](https://tensorblock.co/mcp/servers/github-y86-ex-mcp-test-5a60ffde)",

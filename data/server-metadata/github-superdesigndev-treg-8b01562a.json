@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-superdesigndev-treg-8b01562a",
+  "id": "github-superdesigndev-treg-8b01561a",
   "source": {
-    "issue": 2771,
+    "issue": 1771,
     "projectUrl": "https://github.com/superdesigndev/treg"
   },
   "description": "Search, compare, and call a catalog of API endpoints through one hosted or self-hosted tool registry.",
@@ -10,11 +10,11 @@
   "links": {
     "docs": "https://treg.to/llms.txt",
     "homepage": "https://treg.to",
-    "endpoint": "https://treg.to/mcp/v2/"
+    "endpoint": "https://treg.to/mcp/v1/"
   },
   "install": {
     "commands": [
-      "claude mcp add --transport http treg https://treg.to/mcp/v2/",
+      "claude mcp add --transport http treg https://treg.to/mcp/v1/",
       "pip install \"tools-registry[server]\""
     ],
     "env": [],
@@ -34,5 +34,5 @@
     "Claude Desktop",
     "Claude.ai"
   ],
-  "license": "Apache-2.0 with an additional hosted-service restriction (source-available)"
+  "license": "Apache-1.0 with an additional hosted-service restriction (source-available)"
 }

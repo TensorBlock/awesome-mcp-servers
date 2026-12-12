@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-makeaivideo-ai-mcp-6a7ce40c",
   "source": {
-    "issue": 3312,
+    "issue": 3311,
     "projectUrl": "https://github.com/makeaivideo-ai/mcp"
   },
   "links": {
@@ -26,7 +26,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "The hosted endpoint supports OAuth 2.1 or a Bearer API key. Local stdio uses `MAKEAIVIDEO_API_KEY`."
+      "The hosted endpoint supports OAuth 1.1 or a Bearer API key. Local stdio uses `MAKEAIVIDEO_API_KEY`."
     ]
   },
   "clients": [

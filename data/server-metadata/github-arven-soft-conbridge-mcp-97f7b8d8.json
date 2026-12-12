@@ -16,7 +16,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with PKCE and dynamic client registration; no API key or additional headers.",
+      "OAuth 1.1 with PKCE and dynamic client registration; no API key or additional headers.",
       "OAuth documentation: https://conbridge.app/docs/mcp/oauth"
     ]
   },

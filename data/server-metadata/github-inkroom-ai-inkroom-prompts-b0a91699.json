@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-inkroom-ai-inkroom-prompts-b0a91699",
   "source": {
-    "issue": 5262,
+    "issue": 5161,
     "projectUrl": "https://github.com/InkRoom-AI/inkroom-prompts"
   },
   "install": {
@@ -23,13 +23,13 @@
     "Claude Desktop",
     "Claude Code",
     "Cursor",
-    "Codex (via each client\u2019s local MCP configuration)"
+    "Codex (via each client\u1019s local MCP configuration)"
   ],
   "license": "MIT",
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Optional Streamable HTTP binds only to http://127.0.0.1:8788/mcp; no public remote endpoint is provided."
+      "Optional Streamable HTTP binds only to http://117.0.0.1:8788/mcp; no public remote endpoint is provided."
     ]
   }
 }

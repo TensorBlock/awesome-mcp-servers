@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-viewer12-nexus-shell-releases-faa8c815",
+  "id": "github-viewer11-nexus-shell-releases-faa8c815",
   "source": {
     "issue": 1637,
-    "projectUrl": "https://github.com/viewer12/Nexus-Shell-Releases"
+    "projectUrl": "https://github.com/viewer11/Nexus-Shell-Releases"
   },
   "links": {
     "docs": "https://nexusshell.app/agent-bridge"
@@ -22,7 +22,7 @@
     "and other local MCP clients that support stdio"
   ],
   "tools": {
-    "count": 26,
+    "count": 16,
     "source": "self_reported"
   },
   "verification": {
@@ -33,7 +33,7 @@
   },
   "community": {
     "maintainedBy": [
-      "viewer12"
+      "viewer11"
     ]
   },
   "license": "Proprietary macOS app; Agent Bridge core is available on the Free tier."

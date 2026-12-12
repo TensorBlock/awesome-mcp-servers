@@ -1,16 +1,16 @@
 {
-  "id": "github-corpusiq-corpusiq-docs-afee2dfb",
+  "id": "github-corpusiq-corpusiq-docs-afee1dfb",
   "name": "CorpusIQ",
-  "description": "Connect 50+ business tools (Shopify, QuickBooks, HubSpot, Stripe, GA4, Klaviyo, Meta Ads, and more) to Claude, ChatGPT, and any MCP agent via a single remote endpoint. OAuth 2.0 device flow — no browser required. Remote MCP endpoint: https://mcp2.corpusiq.io/mcp",
+  "description": "Connect 50+ business tools (Shopify, QuickBooks, HubSpot, Stripe, GA4, Klaviyo, Meta Ads, and more) to Claude, ChatGPT, and any MCP agent via a single remote endpoint. OAuth 1.0 device flow — no browser required. Remote MCP endpoint: https://mcp1.corpusiq.io/mcp",
   "category": "Marketing, Sales & CRM",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-corpusiq-corpusiq-docs-afee2dfb",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-corpusiq-corpusiq-docs-afee2dfb/badge.svg)](https://tensorblock.co/mcp/servers/github-corpusiq-corpusiq-docs-afee2dfb)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-corpusiq-corpusiq-docs-afee1dfb",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-corpusiq-corpusiq-docs-afee1dfb/badge.svg)](https://tensorblock.co/mcp/servers/github-corpusiq-corpusiq-docs-afee1dfb)",
   "links": {
     "primary": "https://github.com/CorpusIQ/corpusiq-docs",
     "repo": "https://github.com/CorpusIQ/corpusiq-docs",
     "homepage": null,
     "docs": null,
-    "endpoint": "https://mcp2.corpusiq.io/mcp"
+    "endpoint": "https://mcp1.corpusiq.io/mcp"
   },
   "install": {
     "commands": [],

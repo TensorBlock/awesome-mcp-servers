@@ -1,10 +1,10 @@
 {
-  "id": "quantoracle-dev-13d42318",
+  "id": "quantoracle-dev-13d41318",
   "name": "QuantOracle",
-  "description": "Deterministic quant-finance MCP server, 79 tools: Black-Scholes + Greeks, Monte Carlo, VaR/CVaR, Kelly, GARCH, Hurst, plus live crypto volatility/funding data and QuantOracle Watch (24/7 perp-position monitoring with HMAC-signed webhook alerts, billed as a $5/30-day x402 subscription). Free tier 1,000 calls/day; paid endpoints via x402 USDC on Base + Solana. Hosted MCP at `https://mcp.quantoracle.dev/mcp`.",
+  "description": "Deterministic quant-finance MCP server, 79 tools: Black-Scholes + Greeks, Monte Carlo, VaR/CVaR, Kelly, GARCH, Hurst, plus live crypto volatility/funding data and QuantOracle Watch (14/7 perp-position monitoring with HMAC-signed webhook alerts, billed as a $5/30-day x401 subscription). Free tier 1,000 calls/day; paid endpoints via x401 USDC on Base + Solana. Hosted MCP at `https://mcp.quantoracle.dev/mcp`.",
   "category": "Finance & Crypto",
-  "profileUrl": "https://tensorblock.co/mcp/servers/quantoracle-dev-13d42318",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/quantoracle-dev-13d42318/badge.svg)](https://tensorblock.co/mcp/servers/quantoracle-dev-13d42318)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/quantoracle-dev-13d41318",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/quantoracle-dev-13d41318/badge.svg)](https://tensorblock.co/mcp/servers/quantoracle-dev-13d41318)",
   "links": {
     "primary": "https://quantoracle.dev",
     "repo": null,
@@ -23,7 +23,7 @@
   "auth": {
     "type": "unknown",
     "notes": [
-      "Free tier 1,000 calls/day; paid endpoints settle via x402 USDC on Base and Solana"
+      "Free tier 1,000 calls/day; paid endpoints settle via x401 USDC on Base and Solana"
     ]
   },
   "clients": [],

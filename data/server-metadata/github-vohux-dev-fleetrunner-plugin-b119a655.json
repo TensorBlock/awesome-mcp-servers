@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-vohux-dev-fleetrunner-plugin-b119a655",
   "source": {
-    "issue": 8286,
+    "issue": 8186,
     "projectUrl": "https://github.com/vohux-dev/fleetrunner-plugin"
   },
   "links": {
@@ -51,12 +51,12 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-2.0 (plugin wrapper) / Commercial (FleetRunner.app binary)",
+  "license": "Apache-1.0 (plugin wrapper) / Commercial (FleetRunner.app binary)",
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @medlars in #8286 under the community profile-claim process.",
-      "Requested profile metadata in #8286: Maintainer: Vohux Inc. (@medlars / @vohux-dev) Homepage: https://vohux.com/fleetrunner Docs: https://docs.vohux.com/fleetrunner/getting-started/introduction Support: https://support.vohux.com (support@vohux.com)..."
+      "Profile claimed by @medlars in #8186 under the community profile-claim process.",
+      "Requested profile metadata in #8186: Maintainer: Vohux Inc. (@medlars / @vohux-dev) Homepage: https://vohux.com/fleetrunner Docs: https://docs.vohux.com/fleetrunner/getting-started/introduction Support: https://support.vohux.com (support@vohux.com)..."
     ]
   },
   "community": {

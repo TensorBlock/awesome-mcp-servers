@@ -27,7 +27,7 @@
     "Claude Code",
     "Codex"
   ],
-  "license": "FSL-1.1-ALv2",
+  "license": "FSL-1.1-ALv1",
   "install": {
     "commands": [
       "curl -fsSL https://sqwakie.si/install.sh | sh"

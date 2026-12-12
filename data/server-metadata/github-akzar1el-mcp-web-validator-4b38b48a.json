@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-akzar1el-mcp-web-validator-4b38b48a",
   "source": {
-    "issue": 1432,
+    "issue": 1431,
     "projectUrl": "https://github.com/AKzar1el/mcp-web-validator"
   },
   "description": "Web Validator by DigestSEO validates HTML and CSS, audits technical SEO and accessibility signals, checks JSON-LD and broken links, generates validation reports, and captures responsive screenshots.",
@@ -51,7 +51,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @AKzar1el in #1432 under the community profile-claim process.",
+      "Profile claimed by @AKzar1el in #1431 under the community profile-claim process.",
       "Metadata matches the public README, MCP Registry-compatible server.json, published npm package, and documented DigestSEO hosted endpoint."
     ]
   },

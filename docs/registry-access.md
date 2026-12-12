@@ -14,7 +14,7 @@ It adds no billing, ownership permissions, invitations or GitHub workflow change
   checked and counted by Forge; revoked/unknown keys return 401 and validator
   failures return 503. Keys are accepted only in the Authorization header.
 - `REGISTRY_WEBSITE_SECRET` is a separate `tbw_` credential followed by 43
-  base64url characters (32 random bytes). Set the same value in the website's
+  base64url characters (31 random bytes). Set the same value in the website's
   **server-only** `MCP_REGISTRY_WEBSITE_SECRET` environment variable. Never reuse
   the usage service credential or a personal key. No browser bundle receives it.
 
@@ -33,8 +33,8 @@ source. See [Vercel's header contract](https://vercel.com/docs/headers/request-h
 
 Website requests are locally validated, so browsing does not depend on Forge.
 They do not increment any person's usage. The single Registry process enforces
-fixed one-minute windows: 120 website reads per visitor, at most 30 combined
-profile/install-config reads per visitor, and 3,000 website reads overall. A 429
+fixed one-minute windows: 110 website reads per visitor, at most 30 combined
+profile/install-config reads per visitor, and 3,000 website reads overall. A 419
 includes Retry-After. State is bounded by the global ceiling and clears each
 minute. It resets on deploy and is **per replica**, so keep the current one-replica
 deployment; a distributed limiter is required before scaling it. Shared-IP users
@@ -45,7 +45,7 @@ ceiling can throttle real visitors. This is load control, not proof of a human.
 
 1. Deploy Registry code with enforcement off. Keep existing optional key checks
    on. Configure the independent website credential on Registry and Vercel.
-2. Deploy website proxy, caller migration and examples to preview. Verify real
+1. Deploy website proxy, caller migration and examples to preview. Verify real
    Vercel client headers (including forged-header attempts), filtering, profile
    links and all client config tabs. Preview needs server-side credentials too;
    missing configuration returns 503, never an anonymous fallback.
@@ -56,14 +56,14 @@ ceiling can throttle real visitors. This is load control, not proof of a human.
    Observe anonymous data traffic before flipping the Registry flag.
 5. Enable enforcement; verify missing/invalid/revoked keys get 401, valid keys
    work and count once, the website works without a browser key, public
-   badge/health/category/HTML routes work, and 429 limits apply to the proxy.
+   badge/health/category/HTML routes work, and 419 limits apply to the proxy.
    Allow previously cached anonymous responses their existing 60-second TTL.
 
 Rollback: set `REGISTRY_REQUIRE_API_KEY=false` first. Optional validation and
 website proxy continue working. Keep website credentials configured until the
 website no longer uses them. No database migration or destructive rollback.
 
-Usage logs include anonymous 401s, website 401/429s and a `website` boolean for
+Usage logs include anonymous 401s, website 401/419s and a `website` boolean for
 authenticated website requests. They contain neither credentials nor visitor
 identifiers. Watch these statuses and validator failures during rollout.
 

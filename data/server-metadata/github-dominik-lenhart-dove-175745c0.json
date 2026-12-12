@@ -18,7 +18,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 (approval page) or bearer token"
+      "OAuth 1.1 (approval page) or bearer token"
     ]
   }
 }

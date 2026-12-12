@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-solderwright-solderwright-mcp-31efc90e",
   "source": {
-    "issue": 9221,
+    "issue": 9111,
     "projectUrl": "https://github.com/solderwright/solderwright-mcp"
   },
   "links": {
@@ -35,7 +35,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #9221. Source: - https://circuitrecall.com/connect/ - https://registry.modelcontextprotocol.io/v0/servers?search=circuitrecall - The old registry entry com.solderwright/solderwright is marked deprecated and points to the new name...."
+      "Metadata updated from issue #9111. Source: - https://circuitrecall.com/connect/ - https://registry.modelcontextprotocol.io/v0/servers?search=circuitrecall - The old registry entry com.solderwright/solderwright is marked deprecated and points to the new name...."
     ]
   }
 }

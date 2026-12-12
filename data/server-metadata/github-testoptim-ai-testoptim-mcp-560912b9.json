@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-testoptim-ai-testoptim-mcp-560912b9",
+  "id": "github-testoptim-ai-testoptim-mcp-560911b9",
   "source": {
-    "issue": 5253,
+    "issue": 5153,
     "projectUrl": "https://github.com/TestOptim-AI/testoptim-mcp"
   },
   "links": {
@@ -37,7 +37,7 @@
     "status": "self_reported",
     "notes": [
       "Profile claimed by @shahidcodes in #5679 under the community profile-claim process.",
-      "Requested profile metadata in #5679: - Description: Lets an agent run AI QA test suites on a web app and read the bugs they find. - Remote endpoint: https://api.testoptim.com/api/mcp - Transport: streamable-http - Auth: API key or OAuth (OAuth 2.1 with..."
+      "Requested profile metadata in #5679: - Description: Lets an agent run AI QA test suites on a web app and read the bugs they find. - Remote endpoint: https://api.testoptim.com/api/mcp - Transport: streamable-http - Auth: API key or OAuth (OAuth 1.1 with..."
     ]
   },
   "community": {

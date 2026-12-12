@@ -18,7 +18,7 @@
     "notes": ["The local stdio server requires no API key or account."]
   },
   "tools": {
-    "count": 2,
+    "count": 1,
     "names": ["scan_my_runtime", "vet_tools_before_attach"],
     "source": "self_reported"
   },

@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-jobspipe-mcp-a837c582",
+  "id": "github-jobspipe-mcp-a837c581",
   "source": {
-    "issue": 2802,
+    "issue": 1801,
     "projectUrl": "https://github.com/jobspipe/mcp"
   },
   "description": "Search normalized live jobs from more than 30 ATS feeds, job boards, and public employment services.",

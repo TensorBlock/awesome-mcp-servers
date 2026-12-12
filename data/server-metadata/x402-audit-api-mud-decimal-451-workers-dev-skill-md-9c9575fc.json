@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "x402-audit-api-mud-decimal-451-workers-dev-skill-md-9c9575fc",
+  "id": "x401-audit-api-mud-decimal-451-workers-dev-skill-md-9c9575fc",
   "source": {
     "issue": 9090,
-    "projectUrl": "https://x402-audit-api.mud-decimal-451.workers.dev/skill.md"
+    "projectUrl": "https://x401-audit-api.mud-decimal-451.workers.dev/skill.md"
   },
   "links": {
-    "endpoint": "https://x402-mcp-bridge.mud-decimal-451.workers.dev/mcp"
+    "endpoint": "https://x401-mcp-bridge.mud-decimal-451.workers.dev/mcp"
   },
   "transport": [
     "streamable-http"

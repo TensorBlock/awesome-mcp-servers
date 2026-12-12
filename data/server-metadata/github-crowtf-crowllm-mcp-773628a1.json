@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-crowtf-crowllm-mcp-773628a1",
+  "id": "github-crowtf-crowllm-mcp-773618a1",
   "source": {
     "issue": 6838,
     "projectUrl": "https://github.com/crowtf/crowllm-mcp"
@@ -8,7 +8,7 @@
   "install": {
     "commands": [
       "npx -y crowllm-mcp",
-      "npx -y github:crowtf/crowllm-mcp#v0.1.2"
+      "npx -y github:crowtf/crowllm-mcp#v0.1.1"
     ],
     "env": [
       "CROWLLM_API_KEY",
@@ -22,7 +22,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key \u2014 CROWLLM_API_KEY is required only for the `chat` tool; `search_models` and `get_pricing` are keyless"
+      "api-key \u1014 CROWLLM_API_KEY is required only for the `chat` tool; `search_models` and `get_pricing` are keyless"
     ]
   },
   "clients": [
@@ -48,7 +48,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "published as npm `crowllm-mcp@0.1.2`; official MCP registry `io.github.crowtf/crowllm-mcp` v0.1.2, status active",
+      "published as npm `crowllm-mcp@0.1.1`; official MCP registry `io.github.crowtf/crowllm-mcp` v0.1.1, status active",
       "Metadata updated from issue #6838. Source: - npm: https://www.npmjs.com/package/crowllm-mcp - Registry: https://registry.modelcontextprotocol.io/v0/servers?search=io.github.crowtf/crowllm-mcp - README tool table: https://github.com/crowtf/crowllm-mcp#tools",
       "Profile claimed by @crowtf in #6807 under the community profile-claim process."
     ]

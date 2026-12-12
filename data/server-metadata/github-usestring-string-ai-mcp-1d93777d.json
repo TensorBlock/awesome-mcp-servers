@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-usestring-string-ai-mcp-1d93777d",
   "source": {
-    "issue": 2454,
+    "issue": 1454,
     "projectUrl": "https://github.com/usestring/string-ai-mcp"
   },
   "category": "Browser Automation & Web Scraping",
@@ -28,8 +28,8 @@
   "verification": {
     "status": "unknown",
     "notes": [
-      "Profile claimed by @asavor in #2454 under the community profile-claim process.",
-      "Requested profile metadata in #2454: Category: Browser Automation & Web Scraping Transport: streamable-http Auth: oauth Install confidence: medium License: MIT Verification: unknown"
+      "Profile claimed by @asavor in #1454 under the community profile-claim process.",
+      "Requested profile metadata in #1454: Category: Browser Automation & Web Scraping Transport: streamable-http Auth: oauth Install confidence: medium License: MIT Verification: unknown"
     ]
   },
   "community": {

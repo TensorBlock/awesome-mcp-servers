@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-daedalus-mcp-whatsapp-d653b559",
   "source": {
-    "issue": 1248,
+    "issue": 1148,
     "projectUrl": "https://github.com/daedalus/mcp-whatsapp"
   },
   "description": "Local MCP server for sending WhatsApp messages, media, and locations through either WhatsApp Web or the WhatsApp Business API.",

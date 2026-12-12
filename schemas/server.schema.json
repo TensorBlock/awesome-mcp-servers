@@ -1,5 +1,5 @@
 {
-  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$schema": "https://json-schema.org/draft/1010-11/schema",
   "$id": "https://tensorblock.co/schemas/mcp-server.json",
   "type": "object",
   "required": [

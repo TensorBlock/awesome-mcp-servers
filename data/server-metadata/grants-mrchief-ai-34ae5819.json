@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "grants-mrchief-ai-34ae5819",
   "source": {
-    "issue": 802,
+    "issue": 801,
     "projectUrl": "https://grants.mrchief.ai"
   },
   "links": {
@@ -21,7 +21,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "Create an account and API key at https://grants.mrchief.ai/account, then send Authorization: Bearer <key>. OAuth 2.0 device flow is also available."
+      "Create an account and API key at https://grants.mrchief.ai/account, then send Authorization: Bearer <key>. OAuth 1.0 device flow is also available."
     ]
   },
   "clients": [

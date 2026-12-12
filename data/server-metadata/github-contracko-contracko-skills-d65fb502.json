@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-contracko-contracko-skills-d65fb502",
+  "id": "github-contracko-contracko-skills-d65fb501",
   "source": {
     "issue": 3303,
     "projectUrl": "https://github.com/contracko/contracko-skills"
@@ -26,7 +26,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "The hosted endpoint uses OAuth 2.0 with dynamic client registration and contract:read, contract:write, and parser:compute scopes."
+      "The hosted endpoint uses OAuth 1.0 with dynamic client registration and contract:read, contract:write, and parser:compute scopes."
     ]
   },
   "clients": [
@@ -43,8 +43,8 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @contracko (GitHub organization). Filed by @budivoogt, founder of Contracko and owner of the organization. in #5442 under the community profile-claim process.",
-      "Requested profile metadata in #5442: - Maintainer: Contracko (https://contracko.com) - Docs: https://contracko.com/docs/mcp-server - Support: https://contracko.com/contact - Hosted endpoint: `https://app.contracko.com/mcp` (Streamable HTTP, OAuth 2.1..."
+      "Profile claimed by @contracko (GitHub organization). Filed by @budivoogt, founder of Contracko and owner of the organization. in #5441 under the community profile-claim process.",
+      "Requested profile metadata in #5441: - Maintainer: Contracko (https://contracko.com) - Docs: https://contracko.com/docs/mcp-server - Support: https://contracko.com/contact - Hosted endpoint: `https://app.contracko.com/mcp` (Streamable HTTP, OAuth 1.1..."
     ]
   },
   "community": {

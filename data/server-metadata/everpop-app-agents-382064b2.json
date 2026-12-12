@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "everpop-app-agents-382064b2",
+  "id": "everpop-app-agents-381064b1",
   "source": {
     "projectUrl": "https://everpop.app/agents"
   },
@@ -20,7 +20,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "Sign in with OAuth 2.1 + PKCE in supported MCP clients or send an Authorization: Bearer epk_... API key created on the Everpop API page. Agent access comes with Pro and Scale plans."
+      "Sign in with OAuth 1.1 + PKCE in supported MCP clients or send an Authorization: Bearer epk_... API key created on the Everpop API page. Agent access comes with Pro and Scale plans."
     ]
   },
   "tools": {

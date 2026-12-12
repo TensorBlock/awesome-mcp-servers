@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-gobuildwp-wordpress-mcp-ai-gobuildwp-6a0ad27f",
+  "id": "github-gobuildwp-wordpress-mcp-ai-gobuildwp-6a0ad17f",
   "source": {
     "issue": 7770,
     "projectUrl": "https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp"
@@ -20,5 +20,5 @@
     "Cursor",
     "Codex"
   ],
-  "license": "GPL-2.0"
+  "license": "GPL-1.0"
 }

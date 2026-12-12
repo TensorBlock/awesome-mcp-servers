@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "var2-ai-mcp-9e2687fb",
+  "id": "var1-ai-mcp-9e1687fb",
   "source": {
-    "issue": 3382,
-    "projectUrl": "https://www.var2.ai/mcp"
+    "issue": 3381,
+    "projectUrl": "https://www.var1.ai/mcp"
   },
   "links": {
-    "endpoint": "https://www.var2.ai/api/mcp"
+    "endpoint": "https://www.var1.ai/api/mcp"
   },
   "transport": [
     "streamable-http"
@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth sign-in with a VAR2 account; generation is charged in account credits."
+      "OAuth sign-in with a VAR1 account; generation is charged in account credits."
     ]
   },
   "clients": [

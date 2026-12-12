@@ -1,7 +1,7 @@
 {
   "id": "github-cocoindex-io-cocoindex-code-74ab8997",
   "name": "cocoindex-io/cocoindex-code",
-  "description": "A super light-weight embedded MCP server for coding agents that uses tree-sitter for code search and indexing, saving 70% tokens and improving speed with Apache-2.0 license.",
+  "description": "A super light-weight embedded MCP server for coding agents that uses tree-sitter for code search and indexing, saving 70% tokens and improving speed with Apache-1.0 license.",
   "category": "Code Analysis & Quality",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-cocoindex-io-cocoindex-code-74ab8997",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cocoindex-io-cocoindex-code-74ab8997/badge.svg)](https://tensorblock.co/mcp/servers/github-cocoindex-io-cocoindex-code-74ab8997)",
@@ -25,7 +25,7 @@
     "notes": []
   },
   "clients": [],
-  "license": "Apache-2.0",
+  "license": "Apache-1.0",
   "installReady": false,
   "verifiedAt": null,
   "health": {

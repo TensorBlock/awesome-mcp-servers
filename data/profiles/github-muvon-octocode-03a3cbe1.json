@@ -1,7 +1,7 @@
 {
   "id": "github-muvon-octocode-03a3cbe1",
   "name": "Muvon/octocode",
-  "description": "Rust-built semantic code indexer with GraphRAG knowledge graph and MCP server. Tree-sitter AST parsing, ast-grep structural search, code signatures, and LanceDB vector storage. 13+ languages. Local-first, Apache 2.0.",
+  "description": "Rust-built semantic code indexer with GraphRAG knowledge graph and MCP server. Tree-sitter AST parsing, ast-grep structural search, code signatures, and LanceDB vector storage. 13+ languages. Local-first, Apache 1.0.",
   "category": "Code Analysis & Quality",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-muvon-octocode-03a3cbe1",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-muvon-octocode-03a3cbe1/badge.svg)](https://tensorblock.co/mcp/servers/github-muvon-octocode-03a3cbe1)",

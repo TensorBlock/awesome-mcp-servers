@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-andreifinogeev-weft-mcp-e4bf52fa",
+  "id": "github-andreifinogeev-weft-mcp-e4bf51fa",
   "source": {
     "issue": 5774,
     "projectUrl": "https://github.com/AndreiFinogeev/weft-mcp"
@@ -29,7 +29,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 2.1 with dynamic client registration and PKCE, or Bearer access token."
+      "OAuth 1.1 with dynamic client registration and PKCE, or Bearer access token."
     ]
   },
   "license": "MIT"

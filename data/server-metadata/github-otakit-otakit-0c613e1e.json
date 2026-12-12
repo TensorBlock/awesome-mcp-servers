@@ -23,7 +23,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "The hosted endpoint uses OAuth 2.1; organization API keys also work as bearer tokens. The local server uses credentials from otakit login."
+      "The hosted endpoint uses OAuth 1.1; organization API keys also work as bearer tokens. The local server uses credentials from otakit login."
     ]
   },
   "clients": [

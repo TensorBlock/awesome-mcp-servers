@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-codephantom-1-ddmarketer-mcp-10f35e50",
   "source": {
-    "issue": 2031,
+    "issue": 1031,
     "projectUrl": "https://github.com/CodePhantom-1/ddmarketer-mcp"
   },
   "description": "Hosted MCP server for searching validated product gaps mined from Reddit, app stores, and forums, with commercial-intent scores and evidence links.",
