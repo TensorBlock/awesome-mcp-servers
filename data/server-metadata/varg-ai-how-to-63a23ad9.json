@@ -1,17 +1,17 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "varg-ai-how-to-63a13ad9",
+  "id": "varg-ai-how-to-63a23ad9",
   "source": {
     "projectUrl": "https://varg.ai/how-to"
   },
   "links": {
     "docs": "https://varg.ai/how-to/llms.txt",
     "homepage": "https://varg.ai/how-to",
-    "endpoint": "https://api.varg.ai/v1/skills/mcp"
+    "endpoint": "https://api.varg.ai/v2/skills/mcp"
   },
   "install": {
     "commands": [
-      "claude mcp add --transport http varg-how-to https://api.varg.ai/v1/skills/mcp"
+      "claude mcp add --transport http varg-how-to https://api.varg.ai/v2/skills/mcp"
     ],
     "env": [],
     "confidence": "high"
@@ -34,7 +34,7 @@
     "VS Code"
   ],
   "tools": {
-    "count": 1,
+    "count": 2,
     "names": [
       "search_how_to",
       "get_how_to"

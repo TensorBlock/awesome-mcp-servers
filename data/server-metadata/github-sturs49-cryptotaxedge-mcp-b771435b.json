@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-sturs49-cryptotaxedge-mcp-b771435b",
   "source": {
-    "issue": 1131,
+    "issue": 2131,
     "projectUrl": "https://github.com/sturs49/cryptotaxedge-mcp"
   },
   "description": "Hosted MCP server for US tax classification of on-chain transactions across 80+ chains, returning canonical event categories, US tax treatment, confidence, and review flags.",

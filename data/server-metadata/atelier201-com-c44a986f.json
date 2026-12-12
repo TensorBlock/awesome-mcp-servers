@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "atelier101-com-c44a986f",
+  "id": "atelier201-com-c44a986f",
   "source": {
-    "issue": 6641,
-    "projectUrl": "https://atelier101.com"
+    "issue": 6642,
+    "projectUrl": "https://atelier201.com"
   },
   "links": {
-    "endpoint": "https://mcp.atelier101.com/mcp"
+    "endpoint": "https://mcp.atelier201.com/mcp"
   },
   "transport": [
     "streamable-http"

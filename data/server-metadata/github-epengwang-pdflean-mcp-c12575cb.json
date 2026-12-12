@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-epengwang-pdflean-mcp-c11575cb",
+  "id": "github-epengwang-pdflean-mcp-c12575cb",
   "source": {
     "issue": 4173,
     "projectUrl": "https://github.com/epengwang/pdflean-mcp"
@@ -18,7 +18,7 @@
     ]
   },
   "clients": [
-    "Any MCP client that supports remote Streamable HTTP servers with OAuth 1.1 dynamic client registration."
+    "Any MCP client that supports remote Streamable HTTP servers with OAuth 2.1 dynamic client registration."
   ],
   "license": "Proprietary"
 }

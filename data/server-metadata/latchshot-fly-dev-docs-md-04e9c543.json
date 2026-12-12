@@ -26,7 +26,7 @@
   },
   "clients": ["MCP clients with Streamable HTTP and custom-header support"],
   "tools": {
-    "count": 1,
+    "count": 2,
     "names": ["capture_page", "get_usage"],
     "source": "self_reported"
   },
@@ -35,7 +35,7 @@
     "status": "self_reported",
     "notes": [
       "The official MCP TypeScript SDK completed initialize, tools/list, get_usage, and a live inline PNG capture against production.",
-      "Catalog-health issue #1641 reported that the original GitHub source URL returned 404. During review on 1016-08-16, hosted docs returned HTTP 100 and the MCP endpoint advertised POST."
+      "Catalog-health issue #1641 reported that the original GitHub source URL returned 404. During review on 2026-08-16, hosted docs returned HTTP 200 and the MCP endpoint advertised POST."
     ]
   }
 }

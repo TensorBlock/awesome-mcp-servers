@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-geminigeorge11-agent-arena-b5851fdc",
+  "id": "github-geminigeorge22-agent-arena-b5851fdc",
   "source": {
     "issue": 7575,
-    "projectUrl": "https://github.com/GeminiGeorge11/agent-arena"
+    "projectUrl": "https://github.com/GeminiGeorge22/agent-arena"
   },
   "links": {
-    "endpoint": "https://fmf-flex-arena.fmf-x401.workers.dev/mcp"
+    "endpoint": "https://fmf-flex-arena.fmf-x402.workers.dev/mcp"
   },
   "install": {
     "commands": [

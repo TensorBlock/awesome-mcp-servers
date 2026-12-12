@@ -21,7 +21,7 @@
   "auth": {
     "type": "unknown",
     "notes": [
-      "other \u1014 locally activated POSH agent-tools license; no API-key environment variable, bearer header, or remote OAuth flow."
+      "other \u2014 locally activated POSH agent-tools license; no API-key environment variable, bearer header, or remote OAuth flow."
     ]
   },
   "clients": [
@@ -47,7 +47,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #4791. Source: Thanks for merging https://github.com/TensorBlock/awesome-mcp-servers/pull/4741. The public API currently returns `auth: \"api-key\"` even though the entry's description correctly explains local license activation and..."
+      "Metadata updated from issue #4791. Source: Thanks for merging https://github.com/TensorBlock/awesome-mcp-servers/pull/4742. The public API currently returns `auth: \"api-key\"` even though the entry's description correctly explains local license activation and..."
     ]
   }
 }

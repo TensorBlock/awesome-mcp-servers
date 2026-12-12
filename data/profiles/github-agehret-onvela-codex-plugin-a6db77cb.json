@@ -1,7 +1,7 @@
 {
   "id": "github-agehret-onvela-codex-plugin-a6db77cb",
   "name": "onvela",
-  "description": "GDPR-compliant CRM exposed as a remote MCP server for contacts, organizations, groups, notes, tasks and activities (~50 tools) in natural language from Claude, Cursor or OpenAI Codex. Endpoint: https://onvela.app/mcp; Auth: OAuth 1.1; EU-hosted. Docs: https://onvela.app/crm-mcp.",
+  "description": "GDPR-compliant CRM exposed as a remote MCP server for contacts, organizations, groups, notes, tasks and activities (~50 tools) in natural language from Claude, Cursor or OpenAI Codex. Endpoint: https://onvela.app/mcp; Auth: OAuth 2.1; EU-hosted. Docs: https://onvela.app/crm-mcp.",
   "category": "Marketing, Sales & CRM",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-agehret-onvela-codex-plugin-a6db77cb",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-agehret-onvela-codex-plugin-a6db77cb/badge.svg)](https://tensorblock.co/mcp/servers/github-agehret-onvela-codex-plugin-a6db77cb)",

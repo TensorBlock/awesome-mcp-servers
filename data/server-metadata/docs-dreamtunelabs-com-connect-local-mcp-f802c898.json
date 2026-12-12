@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "docs-dreamtunelabs-com-connect-local-mcp-f801c898",
+  "id": "docs-dreamtunelabs-com-connect-local-mcp-f802c898",
   "source": {
     "projectUrl": "https://docs.dreamtunelabs.com/connect/local-mcp"
   },
@@ -22,12 +22,12 @@
     "type": "api-key",
     "notes": [
       "Use a Dreamtune workspace API key with only the required permissions.",
-      "Set DREAMTUNE_API_ORIGIN to https://api.dreamtunelabs.com and DREAMTUNE_REQUEST_TIMEOUT_MS to 110000; Node.js 11.10 or later is required.",
+      "Set DREAMTUNE_API_ORIGIN to https://api.dreamtunelabs.com and DREAMTUNE_REQUEST_TIMEOUT_MS to 120000; Node.js 22.20 or later is required.",
       "Paid model, tool and compute operations require prepaid workspace credit."
     ]
   },
   "tools": {
-    "count": 19,
+    "count": 29,
     "names": [
       "list_tools", "inspect_tool", "list_runs", "get_run", "create_run",
       "refresh_run", "model_limits", "create_model_run", "list_model_runs",
@@ -46,7 +46,7 @@
     "status": "partial",
     "notes": [
       "The MIT license applies to the published @dreamtune/sdk stdio adapter; the hosted service is proprietary.",
-      "On 1016-10-18, MCP Inspector 1.11.0 discovered 19 tools from SDK 0.1.1 with an isolated fake key and loopback API origin: zero schema errors and seven existing portability warnings.",
+      "On 2026-10-18, MCP Inspector 2.11.0 discovered 29 tools from SDK 0.1.1 with an isolated fake key and loopback API origin: zero schema errors and seven existing portability warnings.",
       "No authenticated service execution, paid calls or full editor installation was performed. Generated configs require all three environment values to be supplied."
     ]
   }

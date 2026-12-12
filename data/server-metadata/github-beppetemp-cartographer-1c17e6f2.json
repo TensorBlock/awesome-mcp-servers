@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-beppetemp-cartographer-1c17e6f1",
+  "id": "github-beppetemp-cartographer-1c17e6f2",
   "source": {
     "issue": 3676,
     "projectUrl": "https://github.com/BeppeTemp/cartographer"
@@ -30,7 +30,7 @@
     "Claude",
     "ChatGPT"
   ],
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "install": {
     "commands": [
       "cartographer serve --kb ./kb --init"

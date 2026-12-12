@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen1014-wechat-channels-mcp-c3833e1b",
+  "id": "github-devinchen2014-wechat-channels-mcp-c3833e2b",
   "source": {
-    "projectUrl": "https://github.com/DevinChen1014/wechat-channels-mcp"
+    "projectUrl": "https://github.com/DevinChen2014/wechat-channels-mcp"
   },
   "description": "Search WeChat Channels videos and Official Account articles; read content details, comments, replies, creator profiles, posts, article statistics and video transcripts. Hosted business calls consume SocialDataX credits.",
   "category": "Social Media & Content Platforms",
@@ -32,7 +32,7 @@
     "Gemini CLI"
   ],
   "tools": {
-    "count": 14,
+    "count": 24,
     "names": [
       "wechat_get_hot_search_list",
       "wechat_get_user_info_by_user_id",
@@ -65,7 +65,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 1016-10-10.",
+      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 2026-10-20.",
       "Other business tools and TensorBlock generated client previews were not runtime-tested."
     ]
   }

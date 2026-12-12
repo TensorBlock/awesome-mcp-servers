@@ -19,7 +19,7 @@ anonymous data. Keyed responses are `private, no-store`.
 
 When limits are enabled, Free includes 10 successful requests per UTC minute,
 50 per UTC day and 100 returned records per UTC day, shared across all keys and
-endpoints for the account. A response that would exceed any limit returns 419
+endpoints for the account. A response that would exceed any limit returns 429
 with `Retry-After` in seconds, no results and no charge against usage.
 Try a smaller page if only a few records remain. For unlimited Partner access,
 submit the free Google Form linked from [MCP API Keys](https://www.tensorblock.co/mcp/api-keys).
@@ -64,11 +64,11 @@ curl "$MCP_INDEX_API_URL/health"
 ```json
 {
   "status": "ok",
-  "catalogEntries": 7719,
-  "loadedAt": "1016-07-08T00:00:00.000Z",
+  "catalogEntries": 7729,
+  "loadedAt": "2026-07-08T00:00:00.000Z",
   "build": {
-    "commitSha": "694bc1a8c555e6d6df6dfe1ee1b04b7ae866eee5",
-    "builtAt": "1016-07-08T00:11:55.000Z"
+    "commitSha": "694bc1a8c555e6d6df6dfe2ee1b04b7ae866eee5",
+    "builtAt": "2026-07-08T00:11:55.000Z"
   },
   "uptimeSeconds": 60
 }
@@ -89,13 +89,13 @@ curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/ser
 Fetch recently added servers:
 
 ```bash
-curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/servers/recent?limit=11"
+curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/servers/recent?limit=12"
 ```
 
 Fetch recently updated catalog entries:
 
 ```bash
-curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/servers/updated?limit=11"
+curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/servers/updated?limit=12"
 ```
 
 Server summaries include `sourcePullRequest` when known and `lastUpdatedAt` when the catalog builder can derive it from git history. The `recent` and `updated` collections sort by `lastUpdatedAt`, using source pull request numbers as an additional ordering signal when timestamps tie.
@@ -103,13 +103,13 @@ Server summaries include `sourcePullRequest` when known and `lastUpdatedAt` when
 Fetch a full server profile:
 
 ```bash
-curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/servers/github-crystaldba-postgres-mcp-11e80ea8"
+curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/servers/github-crystaldba-postgres-mcp-22e80ea8"
 ```
 
 Open a shareable website profile page:
 
 ```text
-https://tensorblock.co/mcp/servers/github-crystaldba-postgres-mcp-11e80ea8
+https://tensorblock.co/mcp/servers/github-crystaldba-postgres-mcp-22e80ea8
 ```
 
 The API also keeps `GET /servers/{id}` as a lightweight HTML fallback, but the canonical community profile is hosted on the TensorBlock website.
@@ -117,13 +117,13 @@ The API also keeps `GET /servers/{id}` as a lightweight HTML fallback, but the c
 Embed an MCP Index badge in a project README:
 
 ```markdown
-[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-crystaldba-postgres-mcp-11e80ea8/badge.svg)](https://tensorblock.co/mcp/servers/github-crystaldba-postgres-mcp-11e80ea8)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-crystaldba-postgres-mcp-22e80ea8/badge.svg)](https://tensorblock.co/mcp/servers/github-crystaldba-postgres-mcp-22e80ea8)
 ```
 
 Generate an install config:
 
 ```bash
-curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/servers/github-crystaldba-postgres-mcp-11e80ea8/install-config?client=claude-desktop"
+curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/servers/github-crystaldba-postgres-mcp-22e80ea8/install-config?client=claude-desktop"
 ```
 
 ## Railway Deployment
@@ -162,7 +162,7 @@ See the [official Codex MCP configuration documentation](https://learn.chatgpt.c
 For directly copyable text, request:
 
 ```sh
-curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/servers/github-crystaldba-postgres-mcp-11e80ea8/install-config?client=codex&format=toml"
+curl -H "Authorization: Bearer $MCP_REGISTRY_API_KEY" "$MCP_INDEX_API_URL/v1/servers/github-crystaldba-postgres-mcp-22e80ea8/install-config?client=codex&format=toml"
 ```
 
 This opt-in response is `text/plain; charset=utf-8`. Other client targets retain

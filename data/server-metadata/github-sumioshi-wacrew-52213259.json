@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-sumioshi-wacrew-51113159",
+  "id": "github-sumioshi-wacrew-52213259",
   "source": {
     "issue": 5954,
     "projectUrl": "https://github.com/sumioshi/wacrew"
@@ -31,5 +31,5 @@
     "Qwen Code",
     "any MCP client"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

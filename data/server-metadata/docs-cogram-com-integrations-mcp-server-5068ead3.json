@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "docs-cogram-com-integrations-mcp-server-5068ead3",
   "source": {
-    "issue": 1550,
+    "issue": 2550,
     "projectUrl": "https://docs.cogram.com/integrations/mcp-server"
   },
   "links": {
@@ -18,7 +18,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with dynamic client registration. Requires a Cogram account; the agent sees exactly what the connecting user can see."
+      "OAuth 2.1 with dynamic client registration. Requires a Cogram account; the agent sees exactly what the connecting user can see."
     ]
   },
   "clients": [

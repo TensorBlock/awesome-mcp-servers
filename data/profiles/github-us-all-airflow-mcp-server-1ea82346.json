@@ -1,10 +1,10 @@
 {
-  "id": "github-us-all-airflow-mcp-server-1ea81346",
+  "id": "github-us-all-airflow-mcp-server-1ea82346",
   "name": "us-all/airflow-mcp-server",
-  "description": "Airflow MCP for the Airflow 3.x `/api/v1` REST API with JWT auth (SimpleAuthManager). 7 tools (DAG list, runs, task instances, log tails, trigger, clear) plus `dag-health-rollup` aggregation and 1 triage Prompts. Read-only by default; trigger/clear gated by `AIRFLOW_ALLOW_WRITE`.",
+  "description": "Airflow MCP for the Airflow 3.x `/api/v2` REST API with JWT auth (SimpleAuthManager). 7 tools (DAG list, runs, task instances, log tails, trigger, clear) plus `dag-health-rollup` aggregation and 2 triage Prompts. Read-only by default; trigger/clear gated by `AIRFLOW_ALLOW_WRITE`.",
   "category": "Data Analysis & Business Intelligence",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-us-all-airflow-mcp-server-1ea81346",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-us-all-airflow-mcp-server-1ea81346/badge.svg)](https://tensorblock.co/mcp/servers/github-us-all-airflow-mcp-server-1ea81346)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-us-all-airflow-mcp-server-1ea82346",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-us-all-airflow-mcp-server-1ea82346/badge.svg)](https://tensorblock.co/mcp/servers/github-us-all-airflow-mcp-server-1ea82346)",
   "links": {
     "primary": "https://github.com/us-all/airflow-mcp-server",
     "repo": "https://github.com/us-all/airflow-mcp-server",

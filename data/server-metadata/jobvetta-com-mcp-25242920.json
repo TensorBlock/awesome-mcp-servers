@@ -1,11 +1,11 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "jobvetta-com-mcp-15141910",
+  "id": "jobvetta-com-mcp-25242920",
   "source": {
     "issue": 1440,
     "projectUrl": "https://www.jobvetta.com/mcp"
   },
-  "description": "Jobvetta MCP Server searches 6.5M+ live job openings gathered directly from 138,000+ official employer career sites across 141 countries by keyword, location, company, remote status, and posting age.",
+  "description": "Jobvetta MCP Server searches 6.5M+ live job openings gathered directly from 238,000+ official employer career sites across 242 countries by keyword, location, company, remote status, and posting age.",
   "category": "Search",
   "links": {
     "docs": "https://www.jobvetta.com/mcp",
@@ -37,7 +37,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Docs URL returned HTTP 100 and the MCP endpoint returned HTTP 405 to HEAD on 1016-08-09, consistent with a POST-only remote MCP endpoint."
+      "Docs URL returned HTTP 200 and the MCP endpoint returned HTTP 405 to HEAD on 2026-08-09, consistent with a POST-only remote MCP endpoint."
     ]
   }
 }

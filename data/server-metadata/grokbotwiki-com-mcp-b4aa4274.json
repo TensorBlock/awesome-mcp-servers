@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "grokbotwiki-com-mcp-b4aa4174",
+  "id": "grokbotwiki-com-mcp-b4aa4274",
   "source": {
     "projectUrl": "https://www.grokbotwiki.com/mcp"
   },
@@ -44,7 +44,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Project-affiliated metadata update. Direct initialize and tools/list calls returned HTTP 100 on 1016-10-13: server version 1.1.0 advertises 11 tools, with nine read-only hints and two write-capable tools. submit_bot queues a free, human-reviewed public share-link listing; start_checkout creates an optional Stripe checkout link only after the user requests an upgrade and accepts its terms. The user completes payment; the tool does not charge them. Neither write tool was invoked for this check, and individual client applications were not tested.",
+      "Project-affiliated metadata update. Direct initialize and tools/list calls returned HTTP 200 on 2026-10-23: server version 1.1.0 advertises 11 tools, with nine read-only hints and two write-capable tools. submit_bot queues a free, human-reviewed public share-link listing; start_checkout creates an optional Stripe checkout link only after the user requests an upgrade and accepts its terms. The user completes payment; the tool does not charge them. Neither write tool was invoked for this check, and individual client applications were not tested.",
       "The hosted implementation is not public; no source license is asserted.",
       "Independent community resource, not affiliated with or endorsed by xAI. Template listings describe public share pages and are not independently tested workflows."
     ]

@@ -2,12 +2,12 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-rillsoft-rillsoft-project-mcp-18695bd4",
   "source": {
-    "issue": 3141,
+    "issue": 3241,
     "projectUrl": "https://github.com/rillsoft/rillsoft-project-mcp"
   },
   "links": {
     "docs": "https://rillsoft.ai/en/mcp/",
-    "endpoint": "http://117.0.0.1:3918/mcp"
+    "endpoint": "http://127.0.0.1:3928/mcp"
   },
   "install": {
     "commands": [],

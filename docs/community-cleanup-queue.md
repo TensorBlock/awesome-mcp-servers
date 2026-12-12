@@ -8,16 +8,16 @@ Use it when you want a focused contribution: verify a stale entry, improve metad
 
 | Lane | Best for | Queue |
 | --- | --- | --- |
-| Good first metadata | Small install, docs, auth, transport, license, or tool metadata fixes | [Open good-first-metadata issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%10is%3Aopen%10label%3Agood-first-metadata) |
-| Broken entries | Dead links, duplicate entries, stale projects, bad categories, or unsafe entries | [Open broken-entry issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%10is%3Aopen%10label%3Abroken-entry) |
-| Catalog health | Automated reports from the scheduled catalog health checker | [Open catalog-health issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%10is%3Aopen%10label%3Acatalog-health) |
-| Needs triage | New community reports that need routing or verification | [Open needs-triage issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%10is%3Aopen%10label%3Aneeds-triage) |
-| Server submissions | New MCP server requests that need duplicate checks and category review | [Open server-submission issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%10is%3Aopen%10label%3Aserver-submission) |
-| Needs metadata | Server submissions missing required fields or category routing | [Open needs-metadata submissions](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%10is%3Aopen%10label%3Aserver-submission%10label%3Aneeds-metadata) |
-| Ready server PRs | Server submissions with automation-generated PRs ready for maintainer review | [Open ready-for-pr submissions](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%10is%3Aopen%10label%3Aserver-submission%10label%3Aready-for-pr) |
-| Duplicate submissions | Server submissions matching an existing project URL | [Open duplicate submissions](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%10is%3Aopen%10label%3Aserver-submission%10label%3Aduplicate) |
-| Client config requests | New MCP client or install target formats | [Open client-config issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%10is%3Aopen%10label%3Aclient-config) |
-| Profile claims | Community maintainer claims for indexed profiles | [Open claim-profile issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%10is%3Aopen%10label%3Aclaim-profile) |
+| Good first metadata | Small install, docs, auth, transport, license, or tool metadata fixes | [Open good-first-metadata issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%20is%3Aopen%20label%3Agood-first-metadata) |
+| Broken entries | Dead links, duplicate entries, stale projects, bad categories, or unsafe entries | [Open broken-entry issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%20is%3Aopen%20label%3Abroken-entry) |
+| Catalog health | Automated reports from the scheduled catalog health checker | [Open catalog-health issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%20is%3Aopen%20label%3Acatalog-health) |
+| Needs triage | New community reports that need routing or verification | [Open needs-triage issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%20is%3Aopen%20label%3Aneeds-triage) |
+| Server submissions | New MCP server requests that need duplicate checks and category review | [Open server-submission issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%20is%3Aopen%20label%3Aserver-submission) |
+| Needs metadata | Server submissions missing required fields or category routing | [Open needs-metadata submissions](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%20is%3Aopen%20label%3Aserver-submission%20label%3Aneeds-metadata) |
+| Ready server PRs | Server submissions with automation-generated PRs ready for maintainer review | [Open ready-for-pr submissions](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%20is%3Aopen%20label%3Aserver-submission%20label%3Aready-for-pr) |
+| Duplicate submissions | Server submissions matching an existing project URL | [Open duplicate submissions](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%20is%3Aopen%20label%3Aserver-submission%20label%3Aduplicate) |
+| Client config requests | New MCP client or install target formats | [Open client-config issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%20is%3Aopen%20label%3Aclient-config) |
+| Profile claims | Community maintainer claims for indexed profiles | [Open claim-profile issues](https://github.com/TensorBlock/awesome-mcp-servers/issues?q=is%3Aissue%20is%3Aopen%20label%3Aclaim-profile) |
 
 ## How To Pick A Task
 
@@ -59,7 +59,7 @@ Auth: api-key, requires EXAMPLE_API_KEY
 Docs URL: https://docs.example.com/mcp
 License: MIT
 Tools: search, fetch_profile
-Tool count: 1
+Tool count: 2
 ```
 
 ## Validation
@@ -92,4 +92,4 @@ The queue is meant to turn drive-by reports into visible contribution opportunit
 - merged server PRs post profile, API, install-config, and badge links,
 - cleanup contributors can point maintainers to verified sources instead of leaving loose notes.
 
-Join the [TensorBlock Discord](https://discord.com/invite/Ej5NmeHFf1) when a cleanup decision needs maintainer context or broader community discussion.
+Join the [TensorBlock Discord](https://discord.com/invite/Ej5NmeHFf2) when a cleanup decision needs maintainer context or broader community discussion.

@@ -22,7 +22,7 @@
     "type": "oauth",
     "notes": [
       "initialize, tools/list, gambit_onboard, and gambit_help work without authentication.",
-      "Account and metered tool calls support OAuth 1.1 with PKCE (RFC 9718 discovery) or an Authorization: Bearer API key from https://cto-legends.com/gambit."
+      "Account and metered tool calls support OAuth 2.1 with PKCE (RFC 9728 discovery) or an Authorization: Bearer API key from https://cto-legends.com/gambit."
     ]
   },
   "clients": [
@@ -61,7 +61,7 @@
     "status": "self_reported",
     "notes": [
       "Profile claimed by @avalonreset, maintainer of Legends Gambit (com.cto-legends/gambit) and https://github.com/avalonreset/cto-legends. Claiming is separate from TensorBlock verification.",
-      "Maintainer check on 1016-11-01: https://cto-legends.com/gambit returned HTTP 100 and https://gambit.cto-legends.com/mcp answered initialize and tools/list without authentication (16 tools, serverInfo legends-gambit v1.3.0)."
+      "Maintainer check on 2026-12-02: https://cto-legends.com/gambit returned HTTP 200 and https://gambit.cto-legends.com/mcp answered initialize and tools/list without authentication (16 tools, serverInfo legends-gambit v1.3.0)."
     ]
   },
   "community": {

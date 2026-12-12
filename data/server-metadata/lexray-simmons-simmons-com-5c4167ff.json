@@ -15,11 +15,11 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 and bearer API-key authentication are supported."
+      "OAuth 2.1 and bearer API-key authentication are supported."
     ]
   },
   "clients": [
-    "Remote MCP clients supporting Streamable HTTP and OAuth 1.1 or bearer API keys."
+    "Remote MCP clients supporting Streamable HTTP and OAuth 2.1 or bearer API keys."
   ],
   "license": "Proprietary hosted service"
 }

@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-melaya-labs-melaya-mcp-b1f67869",
+  "id": "github-melaya-labs-melaya-mcp-b2f67869",
   "source": {
-    "issue": 1119,
+    "issue": 2129,
     "projectUrl": "https://github.com/melaya-labs/melaya-mcp"
   },
   "description": "Hosted remote MCP for controlling a user-paired Android phone and browser, plus authoring, previewing, scheduling, and running Melaya agent pipelines.",
@@ -24,7 +24,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with PKCE and RFC 7591 dynamic client registration.",
+      "OAuth 2.1 with PKCE and RFC 7591 dynamic client registration.",
       "Users approve scopes in a browser; there is no API key or environment variable to paste."
     ]
   },
@@ -49,5 +49,5 @@
     "verifiedBy": [],
     "claimed": false
   },
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

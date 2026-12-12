@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-kleaphq-cli-781c94fc",
+  "id": "github-kleaphq-cli-782c94fc",
   "source": {
-    "issue": 1489,
+    "issue": 2489,
     "projectUrl": "https://github.com/kleaphq/cli"
   },
   "links": {
@@ -30,7 +30,7 @@
     "other MCP clients"
   ],
   "tools": {
-    "count": 16,
+    "count": 26,
     "source": "verified"
   },
   "license": "MIT"

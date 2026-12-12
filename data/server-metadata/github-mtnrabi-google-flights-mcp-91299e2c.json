@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mtnrabi-google-flights-mcp-91199e1c",
+  "id": "github-mtnrabi-google-flights-mcp-91299e2c",
   "source": {
     "projectUrl": "https://github.com/mtnrabi/google-flights-mcp"
   },
@@ -30,7 +30,7 @@
     "MCP clients with Streamable HTTP support"
   ],
   "tools": {
-    "count": 1,
+    "count": 2,
     "names": [
       "search_oneway_flights",
       "search_roundtrip_flights"

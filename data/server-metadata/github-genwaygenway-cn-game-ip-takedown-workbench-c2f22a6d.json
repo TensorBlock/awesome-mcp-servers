@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-genwaygenway-cn-game-ip-takedown-workbench-c1f11a6d",
+  "id": "github-genwaygenway-cn-game-ip-takedown-workbench-c2f22a6d",
   "source": {
-    "issue": 9114,
+    "issue": 9124,
     "projectUrl": "https://github.com/Genwaygenway/cn-game-ip-takedown-workbench"
   },
   "install": {
@@ -27,5 +27,5 @@
     "VS Code",
     "any Stdio MCP client"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

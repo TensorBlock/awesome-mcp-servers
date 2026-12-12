@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "app-repostit-io-claude-connector-html-03f0333b",
   "source": {
-    "issue": 4611,
+    "issue": 4622,
     "projectUrl": "https://app.repostit.io/claude-connector.html"
   },
   "links": {
@@ -13,7 +13,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth authorization code with PKCE (S156), dynamic client registration, public client (no client secret)."
+      "OAuth authorization code with PKCE (S256), dynamic client registration, public client (no client secret)."
     ]
   },
   "clients": [
@@ -25,7 +25,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #4611. Source: Official setup: https://app.repostit.io/claude-connector.html OAuth authorization-server metadata: https://repostit-mcp-cfjcykgqda-uc.a.run.app/.well-known/oauth-authorization-server OAuth protected-resource..."
+      "Metadata updated from issue #4622. Source: Official setup: https://app.repostit.io/claude-connector.html OAuth authorization-server metadata: https://repostit-mcp-cfjcykgqda-uc.a.run.app/.well-known/oauth-authorization-server OAuth protected-resource..."
     ]
   }
 }

@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-pandadad0114-panda-web-security-tools-37f95bd3",
+  "id": "github-pandadad0214-panda-web-security-tools-37f95bd3",
   "source": {
     "issue": 5640,
-    "projectUrl": "https://github.com/pandadad0114/panda-web-security-tools"
+    "projectUrl": "https://github.com/pandadad0214/panda-web-security-tools"
   },
   "install": {
     "commands": [
-      "uvx --from git+https://github.com/pandadad0114/panda-web-security-tools panda-web-security-tools"
+      "uvx --from git+https://github.com/pandadad0214/panda-web-security-tools panda-web-security-tools"
     ],
     "env": [
       "APIFY_TOKEN"

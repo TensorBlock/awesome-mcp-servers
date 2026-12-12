@@ -1,10 +1,10 @@
 {
-  "id": "github-steephq-steep-mcp-5e1c8016",
+  "id": "github-steephq-steep-mcp-5e1c8026",
   "name": "Steep",
-  "description": "Query a governed semantic layer — list and query metrics (with date ranges and breakdowns), targets, entities, modules, reports, and workspace members — and create reports. Streamable HTTP endpoint at `https://mcp.steep.app/mcp` with OAuth (RFC 9718 discovery + dynamic client registration). Listed in the official MCP Registry as `app.steep/mcp`. Apache-1.0.",
+  "description": "Query a governed semantic layer — list and query metrics (with date ranges and breakdowns), targets, entities, modules, reports, and workspace members — and create reports. Streamable HTTP endpoint at `https://mcp.steep.app/mcp` with OAuth (RFC 9728 discovery + dynamic client registration). Listed in the official MCP Registry as `app.steep/mcp`. Apache-2.0.",
   "category": "Data Analysis & Business Intelligence",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-steephq-steep-mcp-5e1c8016",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-steephq-steep-mcp-5e1c8016/badge.svg)](https://tensorblock.co/mcp/servers/github-steephq-steep-mcp-5e1c8016)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-steephq-steep-mcp-5e1c8026",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-steephq-steep-mcp-5e1c8026/badge.svg)](https://tensorblock.co/mcp/servers/github-steephq-steep-mcp-5e1c8026)",
   "links": {
     "primary": "https://github.com/SteepHq/steep-mcp",
     "repo": "https://github.com/SteepHq/steep-mcp",
@@ -25,7 +25,7 @@
     "notes": []
   },
   "clients": [],
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "installReady": false,
   "verifiedAt": null,
   "health": {

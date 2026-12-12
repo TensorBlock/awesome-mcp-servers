@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-video-gen-videogen-mcp-b9ef7185",
+  "id": "github-video-gen-videogen-mcp-b9ef7285",
   "source": {
     "issue": 3159,
     "projectUrl": "https://github.com/video-gen/videogen-mcp"
@@ -62,7 +62,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "The project repository, MIT license, installation instructions, and 50 machine-readable tool schemas were verified against public source on 1016-10-05.",
+      "The project repository, MIT license, installation instructions, and 50 machine-readable tool schemas were verified against public source on 2026-10-05.",
       "Hosted OAuth and authenticated tool execution were not tested.",
       "Profile claimed for @video-gen through community issue #3194."
     ]

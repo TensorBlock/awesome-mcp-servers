@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-maaakso-contexter-mcp-c505c0b0",
   "source": {
-    "issue": 1038,
+    "issue": 2038,
     "projectUrl": "https://github.com/maaakso/contexter-mcp"
   },
   "description": "Hosted shared-context server for reading, searching, saving, sharing, removing, and restoring explicit project context records across MCP clients.",
@@ -24,7 +24,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with dynamic client registration; discovery document is published at https://contexterai.com/.well-known/oauth-authorization-server.",
+      "OAuth 2.1 with dynamic client registration; discovery document is published at https://contexterai.com/.well-known/oauth-authorization-server.",
       "Sign-in happens through Telegram during the OAuth flow."
     ]
   },
@@ -36,7 +36,7 @@
     "any Streamable HTTP MCP client"
   ],
   "tools": {
-    "count": 16,
+    "count": 26,
     "source": "self_reported"
   },
   "verification": {

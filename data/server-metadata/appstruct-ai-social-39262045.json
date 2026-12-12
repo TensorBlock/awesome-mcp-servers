@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "appstruct-ai-social-39161045",
+  "id": "appstruct-ai-social-39262045",
   "source": {
     "projectUrl": "https://appstruct.ai/social"
   },
   "links": {
-    "homepage": "https://appstruct.ai/social?utm_source=tensorblock&utm_medium=referral&utm_campaign=social_mcp_launch_10161114",
-    "docs": "https://blog.appstruct.ai/blog/social-media-mcp-server?utm_source=tensorblock&utm_medium=referral&utm_campaign=social_mcp_launch_10161114",
+    "homepage": "https://appstruct.ai/social?utm_source=tensorblock&utm_medium=referral&utm_campaign=social_mcp_launch_20261114",
+    "docs": "https://blog.appstruct.ai/blog/social-media-mcp-server?utm_source=tensorblock&utm_medium=referral&utm_campaign=social_mcp_launch_20261114",
     "endpoint": "https://api.appstruct.ai/v1/social/mcp"
   },
   "install": {

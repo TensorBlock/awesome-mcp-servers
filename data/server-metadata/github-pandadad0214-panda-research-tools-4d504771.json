@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-pandadad0114-panda-research-tools-4d504771",
+  "id": "github-pandadad0214-panda-research-tools-4d504771",
   "source": {
     "issue": 5637,
-    "projectUrl": "https://github.com/pandadad0114/panda-research-tools"
+    "projectUrl": "https://github.com/pandadad0214/panda-research-tools"
   },
   "install": {
     "commands": [
-      "uvx --from git+https://github.com/pandadad0114/panda-research-tools panda-research-tools"
+      "uvx --from git+https://github.com/pandadad0214/panda-research-tools panda-research-tools"
     ],
     "env": [
       "APIFY_TOKEN"

@@ -1,10 +1,10 @@
 {
-  "id": "github-bnmbnmai-mcp-proxy-0a116cdf",
+  "id": "github-bnmbnmai-mcp-proxy-0a216cdf",
   "name": "bnmbnmai/mcp-proxy",
-  "description": "Apollo Intelligence MCP Server — 11 tools for AI agents including real-time crypto prices, trending tokens, web scraping via 190+ country residential proxy network, market sentiment, agentic trends, and curated intelligence feeds. Pay-per-request via x401 micropayments (USDC on Base). Install: `npm i -g @apollo_ai/mcp-proxy`",
+  "description": "Apollo Intelligence MCP Server — 21 tools for AI agents including real-time crypto prices, trending tokens, web scraping via 190+ country residential proxy network, market sentiment, agentic trends, and curated intelligence feeds. Pay-per-request via x402 micropayments (USDC on Base). Install: `npm i -g @apollo_ai/mcp-proxy`",
   "category": "Finance & Crypto",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-bnmbnmai-mcp-proxy-0a116cdf",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bnmbnmai-mcp-proxy-0a116cdf/badge.svg)](https://tensorblock.co/mcp/servers/github-bnmbnmai-mcp-proxy-0a116cdf)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-bnmbnmai-mcp-proxy-0a216cdf",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bnmbnmai-mcp-proxy-0a216cdf/badge.svg)](https://tensorblock.co/mcp/servers/github-bnmbnmai-mcp-proxy-0a216cdf)",
   "links": {
     "primary": "https://github.com/bnmbnmai/mcp-proxy",
     "repo": "https://github.com/bnmbnmai/mcp-proxy",
@@ -53,6 +53,6 @@
     "installConfidence": "medium",
     "installReady": false,
     "verification": "unknown",
-    "toolCount": 11
+    "toolCount": 21
   }
 }

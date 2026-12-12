@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-onlsol-relay-remotify-run-f1e535ed",
+  "id": "github-onlsol-relay-remotify-run-f2e535ed",
   "source": {
-    "issue": 3618,
+    "issue": 3628,
     "projectUrl": "https://github.com/onlsol/relay.remotify.run"
   },
   "install": {
@@ -30,5 +30,5 @@
     "Gemini CLI",
     "Windsurf"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

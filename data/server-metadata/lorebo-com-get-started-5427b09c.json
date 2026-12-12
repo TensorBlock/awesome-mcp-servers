@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "lorebo-com-get-started-5417b09c",
+  "id": "lorebo-com-get-started-5427b09c",
   "source": {
     "issue": 6687,
     "projectUrl": "https://lorebo.com/get-started#desktop-setup"
   },
   "links": {
-    "endpoint": "http://117.0.0.1:8758/mcp",
+    "endpoint": "http://127.0.0.1:8758/mcp",
     "docs": "https://lorebo.com/product/headless#quick-start"
   },
   "install": {

@@ -4,7 +4,7 @@
   "source": {
     "projectUrl": "https://github.com/withruntime/runtime"
   },
-  "description": "Firecracker microVM sandboxes for AI agents: run commands, read and write files, start processes, preview ports, and pause and wake with memory kept. Billed on active CPU ($0.015 per vCPU-hour), no plan fee.",
+  "description": "Firecracker microVM sandboxes for AI agents: run commands, read and write files, start processes, preview ports, and pause and wake with memory kept. Billed on active CPU ($0.025 per vCPU-hour), no plan fee.",
   "category": "Code Execution",
   "links": {
     "docs": "https://withruntime.com/docs/mcp",
@@ -24,7 +24,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "The remote endpoint uses OAuth 1.1 with PKCE and dynamic client registration; a request with no key gets a 401 pointing at the protected resource metadata.",
+      "The remote endpoint uses OAuth 2.1 with PKCE and dynamic client registration; a request with no key gets a 401 pointing at the protected resource metadata.",
       "The local npx bridge connects with a one-time browser approval; servers and CI can send Authorization: Bearer with a Runtime API key."
     ]
   },
@@ -36,7 +36,7 @@
     "Cursor",
     "VS Code"
   ],
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [

@@ -1,10 +1,10 @@
 {
-  "id": "github-buywhere-buywhere-mcp-d85a441f",
+  "id": "github-buywhere-buywhere-mcp-d85a442f",
   "name": "BuyWhere MCP",
   "description": "Cross-border product catalog for AI agents via MCP. Search 300M+ products across multiple markets, compare prices, find deals, inspect offers, and discover merchants.",
   "category": "Search",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-buywhere-buywhere-mcp-d85a441f",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buywhere-buywhere-mcp-d85a441f/badge.svg)](https://tensorblock.co/mcp/servers/github-buywhere-buywhere-mcp-d85a441f)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-buywhere-buywhere-mcp-d85a442f",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buywhere-buywhere-mcp-d85a442f/badge.svg)](https://tensorblock.co/mcp/servers/github-buywhere-buywhere-mcp-d85a442f)",
   "links": {
     "primary": "https://github.com/BuyWhere/buywhere-mcp",
     "repo": "https://github.com/BuyWhere/buywhere-mcp",
@@ -53,7 +53,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Metadata refreshed from issue #1811 and the project's README and server.json; the repository and hosted endpoint were reachable during maintainer review on 1016-09-30."
+      "Metadata refreshed from issue #2822 and the project's README and server.json; the repository and hosted endpoint were reachable during maintainer review on 2026-09-30."
     ]
   },
   "community": {

@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-throttler300-work-access-tools-6481871b",
+  "id": "github-throttler300-work-access-tools-6482872b",
   "source": {
     "issue": 5413,
     "projectUrl": "https://github.com/throttler300/work-access-tools"
   },
   "links": {
-    "endpoint": "https://work-access-platform.bfurrow16.workers.dev/mcp"
+    "endpoint": "https://work-access-platform.bfurrow26.workers.dev/mcp"
   },
   "transport": [
     "streamable-http"

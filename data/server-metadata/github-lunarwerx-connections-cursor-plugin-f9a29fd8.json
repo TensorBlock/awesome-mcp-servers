@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-lunarwerx-connections-cursor-plugin-f9a19fd8",
+  "id": "github-lunarwerx-connections-cursor-plugin-f9a29fd8",
   "source": {
-    "issue": 1330,
+    "issue": 2330,
     "projectUrl": "https://github.com/Lunarwerx/connections-cursor-plugin"
   },
   "description": "Hosted remote MCP for events, ticketing, contacts, Deal Flow marketplace work, notes, agent memory, and payments.",
@@ -17,13 +17,13 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with PKCE and dynamic client registration against accounts.connections.icu; completed in the browser on first connect."
+      "OAuth 2.1 with PKCE and dynamic client registration against accounts.connections.icu; completed in the browser on first connect."
     ]
   },
   "clients": [
     "Cursor",
     "Grok Bot",
-    "Any MCP client supporting Streamable HTTP and OAuth 1.1"
+    "Any MCP client supporting Streamable HTTP and OAuth 2.1"
   ],
   "tools": {
     "count": 41,

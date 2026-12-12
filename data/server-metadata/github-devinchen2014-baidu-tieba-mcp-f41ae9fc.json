@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen1014-baidu-tieba-mcp-f41ae9fc",
+  "id": "github-devinchen2014-baidu-tieba-mcp-f41ae9fc",
   "source": {
-    "projectUrl": "https://github.com/DevinChen1014/baidu-tieba-mcp"
+    "projectUrl": "https://github.com/DevinChen2014/baidu-tieba-mcp"
   },
   "description": "Search Baidu Tieba posts and users; read suggestions, post details, comments, nested replies, user profiles, posts, followed forums and forum details. Hosted business calls consume SocialDataX credits.",
   "category": "Social Media & Content Platforms",
@@ -60,7 +60,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 1016-10-10.",
+      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 2026-10-20.",
       "Other business tools and TensorBlock generated client previews were not runtime-tested."
     ]
   }

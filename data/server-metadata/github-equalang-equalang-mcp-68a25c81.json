@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-equalang-equalang-mcp-68a15c81",
+  "id": "github-equalang-equalang-mcp-68a25c81",
   "source": {
-    "issue": 1614,
+    "issue": 2624,
     "projectUrl": "https://github.com/equalang/equalang-mcp"
   },
   "install": {
     "commands": [
-      "npx -y @equalang/mcp@0.1.4"
+      "npx -y @equalang/mcp@0.2.4"
     ],
     "env": [
       "EQUALANG_API_KEY"
@@ -28,5 +28,5 @@
     "Cursor",
     "Claude Code"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

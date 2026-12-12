@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-costory-io-costory-finops-mcp-skills-b74cae01",
+  "id": "github-costory-io-costory-finops-mcp-skills-b74cae02",
   "source": {
     "issue": 3930,
     "projectUrl": "https://github.com/costory-io/finops-skills"
@@ -27,5 +27,5 @@
     "VS Code",
     "ChatGPT"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

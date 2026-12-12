@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen1014-toutiao-mcp-4a75daab",
+  "id": "github-devinchen2014-toutiao-mcp-4a75daab",
   "source": {
-    "projectUrl": "https://github.com/DevinChen1014/toutiao-mcp"
+    "projectUrl": "https://github.com/DevinChen2014/toutiao-mcp"
   },
   "description": "Search Toutiao content and users; read trends, suggestions, content details, comments, replies, creator profiles and posts with pagination. Hosted business calls consume SocialDataX credits.",
   "category": "Social Media & Content Platforms",
@@ -55,7 +55,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 1016-10-10.",
+      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 2026-10-20.",
       "Other business tools and TensorBlock generated client previews were not runtime-tested."
     ]
   }

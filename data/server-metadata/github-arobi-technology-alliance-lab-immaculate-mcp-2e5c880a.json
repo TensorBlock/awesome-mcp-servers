@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-arobi-technology-alliance-lab-immaculate-mcp-1e5c880a",
+  "id": "github-arobi-technology-alliance-lab-immaculate-mcp-2e5c880a",
   "source": {
     "issue": 6448,
     "projectUrl": "https://github.com/Arobi-Technology-Alliance-Lab/immaculate-mcp"
@@ -59,7 +59,7 @@
     "status": "self_reported",
     "notes": [
       "Profile claimed by @PossumXI, an admin of the Arobi-Technology-Alliance-Lab organization that owns the repository and the maintainer named in its glama.json. Claiming is separate from TensorBlock verification.",
-      "Maintainer check on 1016-11-17: the npx command (local engine, serverInfo 1.5.0) answers tools/list over stdio with the 13 tools listed; the hosted endpoint (serverInfo 1.4.0) answers initialize and tools/list without a key with 6: arobi_authorize, arobi_route_grant, arobi_revoke_grant, arobi_classify_and_route, arobi_verify_chain, arobi_list_records. Tool calls were not part of this check."
+      "Maintainer check on 2026-11-27: the npx command (local engine, serverInfo 1.5.0) answers tools/list over stdio with the 13 tools listed; the hosted endpoint (serverInfo 1.4.0) answers initialize and tools/list without a key with 6: arobi_authorize, arobi_route_grant, arobi_revoke_grant, arobi_classify_and_route, arobi_verify_chain, arobi_list_records. Tool calls were not part of this check."
     ]
   },
   "community": {

@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-ampres-ai-talamus-17904d57",
+  "id": "github-ampres-ai-talamus-27904d57",
   "source": {
     "issue": 1304,
     "projectUrl": "https://github.com/ampres-ai/talamus"
@@ -19,5 +19,5 @@
     "OpenCode",
     "and other stdio MCP clients"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

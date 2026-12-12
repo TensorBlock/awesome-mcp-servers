@@ -1,7 +1,7 @@
 {
   "id": "github-prereason-mcp-db65d77a",
   "name": "PreReason/mcp",
-  "description": "Pre-analyzed financial market briefings for AI agents. Returns trend signals, regime classification, and confidence scores instead of raw price feeds. 17 briefings covering BTC, macro, and cross-asset data. Markdown-first output, also available via REST API and x401 pay-per-call.",
+  "description": "Pre-analyzed financial market briefings for AI agents. Returns trend signals, regime classification, and confidence scores instead of raw price feeds. 17 briefings covering BTC, macro, and cross-asset data. Markdown-first output, also available via REST API and x402 pay-per-call.",
   "category": "Finance & Crypto",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-prereason-mcp-db65d77a",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-prereason-mcp-db65d77a/badge.svg)](https://tensorblock.co/mcp/servers/github-prereason-mcp-db65d77a)",

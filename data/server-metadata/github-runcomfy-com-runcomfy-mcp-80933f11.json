@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-runcomfy-com-runcomfy-mcp-80933f11",
   "source": {
-    "issue": 1106,
+    "issue": 1206,
     "projectUrl": "https://github.com/runcomfy-com/runcomfy-mcp"
   },
   "description": "Official remote MCP server for RunComfy. Its 31 tools cover ComfyUI Serverless GPU deployments and asynchronous image/video inference, hosted model inference, and LoRA training jobs.",
@@ -69,7 +69,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "The hosted endpoint completed MCP initialize and tools/list checks on 1016-07-14.",
+      "The hosted endpoint completed MCP initialize and tools/list checks on 2026-07-14.",
       "Tool list refreshed to 31 tools for release v1.1.0 (official registry: io.github.runcomfy-com/runcomfy-mcp)."
     ]
   }

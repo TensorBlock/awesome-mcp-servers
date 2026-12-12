@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-cocoindex-io-cocomem-6d1b1eaf",
+  "id": "github-cocoindex-io-cocomem-6d1b2eaf",
   "source": {
     "issue": 8911,
     "projectUrl": "https://github.com/cocoindex-io/cocomem"
@@ -27,5 +27,5 @@
     "Cursor",
     "other stdio MCP clients"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

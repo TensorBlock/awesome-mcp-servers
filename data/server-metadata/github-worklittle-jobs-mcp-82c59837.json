@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-worklittle-jobs-mcp-81c59837",
+  "id": "github-worklittle-jobs-mcp-82c59837",
   "source": {
     "issue": 1945,
     "projectUrl": "https://github.com/worklittle/jobs-mcp"
@@ -41,7 +41,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Repository README and issue #1945 reviewed on 1016-08-15; remote MCP URL, docs URL, OAuth requirement, official registry id, and MIT license are self-reported by the maintainer."
+      "Repository README and issue #1945 reviewed on 2026-08-25; remote MCP URL, docs URL, OAuth requirement, official registry id, and MIT license are self-reported by the maintainer."
     ]
   }
 }

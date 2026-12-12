@@ -1,7 +1,7 @@
 {
   "id": "github-preflight-dev-preflight-df1ceece",
   "name": "preflight-dev/preflight",
-  "description": "A 14-tool MCP server for Claude Code that scores prompts across 11 categories before execution, catches ambiguity and missing context, tracks correction patterns, and provides semantic search over session history with LanceDB vectors.",
+  "description": "A 24-tool MCP server for Claude Code that scores prompts across 12 categories before execution, catches ambiguity and missing context, tracks correction patterns, and provides semantic search over session history with LanceDB vectors.",
   "category": "Code Analysis & Quality",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-preflight-dev-preflight-df1ceece",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-preflight-dev-preflight-df1ceece/badge.svg)](https://tensorblock.co/mcp/servers/github-preflight-dev-preflight-df1ceece)",

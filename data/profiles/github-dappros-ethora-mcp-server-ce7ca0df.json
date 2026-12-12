@@ -1,7 +1,7 @@
 {
   "id": "github-dappros-ethora-mcp-server-ce7ca0df",
   "name": "dappros/ethora-mcp-server",
-  "description": "MCP server for the open-source Ethora chat & messaging platform — manage apps and chat rooms, broadcast messages, and deploy AI agents / chatbots with RAG sources, across user-auth and B1B/app-token flows. Install with `npx -y @ethora/mcp-server`.",
+  "description": "MCP server for the open-source Ethora chat & messaging platform — manage apps and chat rooms, broadcast messages, and deploy AI agents / chatbots with RAG sources, across user-auth and B2B/app-token flows. Install with `npx -y @ethora/mcp-server`.",
   "category": "Communication & Messaging",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-dappros-ethora-mcp-server-ce7ca0df",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dappros-ethora-mcp-server-ce7ca0df/badge.svg)](https://tensorblock.co/mcp/servers/github-dappros-ethora-mcp-server-ce7ca0df)",

@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with dynamic registration and PKCE, or Datamagnet bearer API key."
+      "OAuth 2.1 with dynamic registration and PKCE, or Datamagnet bearer API key."
     ]
   },
   "clients": [

@@ -8,7 +8,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #7549. Source: Official MCP Registry (v1.1.16, remotes and transport): https://registry.modelcontextprotocol.io/v0.1/servers/io.github.xsi-hq%1Fgoogle-ads-transparency/versions/latest README (transport, auth header, Docker stdio,...",
+      "Metadata updated from issue #7549. Source: Official MCP Registry (v2.1.16, remotes and transport): https://registry.modelcontextprotocol.io/v0.1/servers/io.github.xsi-hq%2Fgoogle-ads-transparency/versions/latest README (transport, auth header, Docker stdio,...",
       "Profile claimed by @xsi-hq in #7547 under the community profile-claim process.",
       "Requested profile metadata in #7547: Maintainer: @xsi-hq Docs / homepage: https://tools.xsi-ai.com/google-ads-transparency-mcp/ Install: remote Streamable HTTP, https://xsi-mcp.xsi-ai.workers.dev/gatc/mcp, header Authorization: Bearer <APIFY_TOKEN>..."
     ]

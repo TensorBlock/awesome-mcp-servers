@@ -2,14 +2,14 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-rex-codebase-fable-mode-56d9f590",
   "source": {
-    "issue": 1411,
+    "issue": 2411,
     "projectUrl": "https://github.com/REX-codebase/fable-mode"
   },
   "description": "Mechanical Think, Prove, Attack, Write workflow for AI coding agents, with time-locked workspace writes, evidence receipts, adversarial review, and sealed verification records.",
   "category": "Security",
   "install": {
     "commands": [
-      "uvx --from fable-engine==1.3.1 fable-engine"
+      "uvx --from fable-engine==1.3.2 fable-engine"
     ],
     "env": [],
     "confidence": "medium"
@@ -31,7 +31,7 @@
     "status": "partial",
     "notes": [
       "Repository was reachable and MIT licensed during maintainer review.",
-      "PyPI package fable-engine 1.3.1 was reachable during maintainer review."
+      "PyPI package fable-engine 1.3.2 was reachable during maintainer review."
     ]
   },
   "community": {

@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "pageree-com-1fa1ed0e",
+  "id": "pageree-com-1fa2ed0e",
   "source": {
     "projectUrl": "https://pageree.com"
   },
@@ -18,7 +18,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with dynamic client registration and PKCE (S156); the client opens the Pageree sign-in in the browser. Requires a Pageree account.",
+      "OAuth 2.1 with dynamic client registration and PKCE (S256); the client opens the Pageree sign-in in the browser. Requires a Pageree account.",
       "An unauthenticated request returns 401 with WWW-Authenticate pointing at https://mcp.pageree.com/.well-known/oauth-protected-resource."
     ]
   },
@@ -88,7 +88,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher-supplied metadata; the PR author is Pageree's founder. On 1016-11-15 an unauthenticated initialize to https://mcp.pageree.com/ returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://mcp.pageree.com/.well-known/oauth-protected-resource\". tools/list needs sign-in, so the tool list is self-reported."
+      "Publisher-supplied metadata; the PR author is Pageree's founder. On 2026-11-15 an unauthenticated initialize to https://mcp.pageree.com/ returned 401 with WWW-Authenticate: Bearer resource_metadata=\"https://mcp.pageree.com/.well-known/oauth-protected-resource\". tools/list needs sign-in, so the tool list is self-reported."
     ]
   }
 }

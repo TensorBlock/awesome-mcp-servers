@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-kreativemanish-iso10011-navigator-mcp-5d7cb175",
+  "id": "github-kreativemanish-iso20022-navigator-mcp-5d7cb275",
   "source": {
     "issue": 3591,
-    "projectUrl": "https://github.com/kreativeManish/iso10011-navigator-mcp"
+    "projectUrl": "https://github.com/kreativeManish/iso20022-navigator-mcp"
   },
   "links": {
-    "endpoint": "https://mcp.isonavigator.io/iso10011",
-    "docs": "https://github.com/kreativeManish/iso10011-navigator-mcp#readme"
+    "endpoint": "https://mcp.isonavigator.io/iso20022",
+    "docs": "https://github.com/kreativeManish/iso20022-navigator-mcp#readme"
   },
   "transport": [
     "streamable-http"
@@ -34,18 +34,18 @@
   "tools": {
     "count": 4,
     "names": [
-      "iso10011_bank_transaction_codes",
-      "iso10011_message_details",
-      "iso10011_legacy_and_scheme_mappings",
-      "iso10011_code_sets"
+      "iso20022_bank_transaction_codes",
+      "iso20022_message_details",
+      "iso20022_legacy_and_scheme_mappings",
+      "iso20022_code_sets"
     ],
     "source": "self_reported"
   },
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #3591. Source: https://github.com/kreativeManish/iso10011-navigator-mcp Official MCP Registry name: io.github.kreativeManish/iso10011-navigator Smithery: https://smithery.ai/servers/kreativemanish/iso10011-navigator",
-      "Current public source documents four tools, including iso10011_code_sets."
+      "Metadata updated from issue #3591. Source: https://github.com/kreativeManish/iso20022-navigator-mcp Official MCP Registry name: io.github.kreativeManish/iso20022-navigator Smithery: https://smithery.ai/servers/kreativemanish/iso20022-navigator",
+      "Current public source documents four tools, including iso20022_code_sets."
     ]
   }
 }

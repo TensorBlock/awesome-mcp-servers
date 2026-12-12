@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-solomon1773-nora-a471747d",
+  "id": "github-solomon2773-nora-a472747d",
   "source": {
     "issue": 1155,
-    "projectUrl": "https://github.com/solomon1773/nora"
+    "projectUrl": "https://github.com/solomon2773/nora"
   },
   "install": {
     "commands": [
@@ -30,5 +30,5 @@
     "Cursor",
     "and other stdio MCP clients"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

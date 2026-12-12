@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-stackwares-casama-c5c185da",
+  "id": "github-stackwares-casama-c5c285da",
   "source": {
     "issue": 6438,
     "projectUrl": "https://github.com/casama-ai/casama/tree/main/packages/mcp"
@@ -32,5 +32,5 @@
     "Cursor",
     "Codex"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

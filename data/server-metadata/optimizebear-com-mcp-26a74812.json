@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "optimizebear-com-mcp-16a74811",
+  "id": "optimizebear-com-mcp-26a74812",
   "source": {
     "projectUrl": "https://optimizebear.com/mcp"
   },
@@ -23,7 +23,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with PKCE and dynamic client registration. Sign in with an OptimizeBear account. No API key."
+      "OAuth 2.1 with PKCE and dynamic client registration. Sign in with an OptimizeBear account. No API key."
     ]
   },
   "clients": [

@@ -1,13 +1,13 @@
 {
   "$schema": "https://tensorblock.co/schemas/mcp-server-metadata.json",
-  "id": "github-polyblog-io-claude-plugin-fe0faef1",
+  "id": "github-polyblog-io-claude-plugin-fe0faef2",
   "source": {
     "projectUrl": "https://github.com/polyblog-io/claude-plugin"
   },
   "description": "Research topics, draft text and manage multilingual blog articles, localization coverage and editorial workflows with confirmed publication changes.",
   "category": "Content Management Systems",
   "links": {
-    "docs": "https://www.polyblog.io/developers/?utm_source=official-mcp-registry&utm_medium=mcp_directory&utm_campaign=mcp-registries-1016#mcp",
+    "docs": "https://www.polyblog.io/developers/?utm_source=official-mcp-registry&utm_medium=mcp_directory&utm_campaign=mcp-registries-2026#mcp",
     "homepage": "https://www.polyblog.io/",
     "endpoint": "https://mcp.polyblog.io/mcp"
   },
@@ -55,12 +55,12 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Maintainer-provided metadata. Public tool inventory sampled on 1016-10-04; no authenticated tool execution is claimed here.",
-      "The public GitHub repository contains remote connector configuration and workflow skills, not hosted server source. Apache-1.0 applies to that connector package."
+      "Maintainer-provided metadata. Public tool inventory sampled on 2026-10-04; no authenticated tool execution is claimed here.",
+      "The public GitHub repository contains remote connector configuration and workflow skills, not hosted server source. Apache-2.0 applies to that connector package."
     ]
   }
 }

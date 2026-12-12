@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-fisher-byte-markovo-f811741e",
+  "id": "github-fisher-byte-markovo-f821742e",
   "source": {
-    "issue": 1510,
+    "issue": 2510,
     "projectUrl": "https://github.com/fisher-byte/markovo"
   },
   "links": {
@@ -26,7 +26,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "Remote: OAuth 1.1 (Authorization Code + PKCE), scopes `markovo:read` / `markovo:convert` approved on the Markovo consent screen. Local: `MARKOVO_API_KEY` environment variable."
+      "Remote: OAuth 2.1 (Authorization Code + PKCE), scopes `markovo:read` / `markovo:convert` approved on the Markovo consent screen. Local: `MARKOVO_API_KEY` environment variable."
     ]
   },
   "clients": [

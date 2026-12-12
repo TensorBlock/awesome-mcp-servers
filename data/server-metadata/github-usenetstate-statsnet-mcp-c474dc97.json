@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-usenetstate-statsnet-mcp-c474dc97",
   "source": {
-    "issue": 1395,
+    "issue": 2395,
     "projectUrl": "https://github.com/usenetstate/statsnet-mcp"
   },
   "description": "Background checks for companies worldwide, covering registration details, executives, government contracts, courts, and finances. Free tools return public cards; contacts, full contracts, relations, and exports require a Statsnet subscription through its REST API.",

@@ -1,10 +1,10 @@
 {
-  "id": "github-traderouter-trade-router-mcp-1e51ee5d",
+  "id": "github-traderouter-trade-router-mcp-2e52ee5d",
   "name": "TradeRouter/trade-router-mcp",
-  "description": "Non-custodial Solana swap & limit-order MCP server for AI agents. 11 tools (swap, limit, trailing, TWAP, DCA, combo orders) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected. Ed15519 server-message verification. Private key never leaves the agent. `npx -y @traderouter/trade-router-mcp`.",
+  "description": "Non-custodial Solana swap & limit-order MCP server for AI agents. 21 tools (swap, limit, trailing, TWAP, DCA, combo orders) across Raydium, PumpSwap, Orca, and Meteora. Jito MEV-protected. Ed25519 server-message verification. Private key never leaves the agent. `npx -y @traderouter/trade-router-mcp`.",
   "category": "Finance & Crypto",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-traderouter-trade-router-mcp-1e51ee5d",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-traderouter-trade-router-mcp-1e51ee5d/badge.svg)](https://tensorblock.co/mcp/servers/github-traderouter-trade-router-mcp-1e51ee5d)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-traderouter-trade-router-mcp-2e52ee5d",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-traderouter-trade-router-mcp-2e52ee5d/badge.svg)](https://tensorblock.co/mcp/servers/github-traderouter-trade-router-mcp-2e52ee5d)",
   "links": {
     "primary": "https://github.com/TradeRouter/trade-router-mcp",
     "repo": "https://github.com/TradeRouter/trade-router-mcp",
@@ -53,6 +53,6 @@
     "installConfidence": "medium",
     "installReady": false,
     "verification": "unknown",
-    "toolCount": 11
+    "toolCount": 21
   }
 }

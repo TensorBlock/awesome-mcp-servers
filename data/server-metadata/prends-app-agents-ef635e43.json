@@ -16,7 +16,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with dynamic client registration and PKCE. Public tools are also available without sign-in at https://prends.app/mcp/public."
+      "OAuth 2.1 with dynamic client registration and PKCE. Public tools are also available without sign-in at https://prends.app/mcp/public."
     ]
   },
   "clients": [

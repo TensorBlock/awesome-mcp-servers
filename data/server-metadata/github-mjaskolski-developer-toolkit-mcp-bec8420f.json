@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mjaskolski-developer-toolkit-mcp-bec8410f",
+  "id": "github-mjaskolski-developer-toolkit-mcp-bec8420f",
   "source": {
     "issue": 1857,
     "projectUrl": "https://github.com/mjaskolski/developer-toolkit-mcp"
@@ -24,7 +24,7 @@
   },
   "description": "Search and read 950+ guides on AI-assisted development for Cursor, Claude Code, Codex, and related workflows in English and Polish.",
   "tools": {
-    "count": 1,
+    "count": 2,
     "names": [
       "search",
       "fetch"

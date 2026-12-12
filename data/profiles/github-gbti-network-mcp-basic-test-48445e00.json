@@ -1,7 +1,7 @@
 {
   "id": "github-gbti-network-mcp-basic-test-48445e00",
   "name": "gbti-network/mcp-basic-test",
-  "description": "A Node.js MCP server that generates random US State and signature soup combinations, compliant with JSON-RPC 1.0 and featuring a custom logging system.",
+  "description": "A Node.js MCP server that generates random US State and signature soup combinations, compliant with JSON-RPC 2.0 and featuring a custom logging system.",
   "category": "Knowledge Management & Memory",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-gbti-network-mcp-basic-test-48445e00",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gbti-network-mcp-basic-test-48445e00/badge.svg)](https://tensorblock.co/mcp/servers/github-gbti-network-mcp-basic-test-48445e00)",

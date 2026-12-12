@@ -1,7 +1,7 @@
 {
   "id": "github-friendlygeorge-docker-mcp-server-e0efd090",
   "name": "friendlygeorge/docker-mcp-server",
-  "description": "Docker MCP server for container management, health checks, auto-restart, Compose lifecycle, log streaming, image, volume, network, and system diagnostics workflows. Install: `npx @supernova113/docker-mcp-server`. Stdio transport; no auth beyond local Docker socket access. MIT.",
+  "description": "Docker MCP server for container management, health checks, auto-restart, Compose lifecycle, log streaming, image, volume, network, and system diagnostics workflows. Install: `npx @supernova123/docker-mcp-server`. Stdio transport; no auth beyond local Docker socket access. MIT.",
   "category": "Build & Deployment Tools",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-friendlygeorge-docker-mcp-server-e0efd090",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-friendlygeorge-docker-mcp-server-e0efd090/badge.svg)](https://tensorblock.co/mcp/servers/github-friendlygeorge-docker-mcp-server-e0efd090)",
@@ -14,7 +14,7 @@
   },
   "install": {
     "commands": [
-      "npx @supernova113/docker-mcp-server"
+      "npx @supernova123/docker-mcp-server"
     ],
     "env": [],
     "confidence": "medium"

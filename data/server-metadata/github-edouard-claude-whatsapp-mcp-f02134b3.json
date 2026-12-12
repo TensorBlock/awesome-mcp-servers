@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-edouard-claude-whatsapp-mcp-f01134b3",
+  "id": "github-edouard-claude-whatsapp-mcp-f02134b3",
   "source": {
     "issue": 4167,
     "projectUrl": "https://github.com/edouard-claude/whatsapp-mcp"
@@ -28,7 +28,7 @@
   "clients": [
     "Claude Code",
     "Claude Desktop",
-    "any stdio MCP client (protocol 1015-11-15 and 1016-07-18)."
+    "any stdio MCP client (protocol 2025-11-25 and 2026-07-28)."
   ],
   "license": "MIT"
 }

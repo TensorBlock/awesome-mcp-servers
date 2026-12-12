@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-omega-js-stack-omega-7ebada0b",
   "source": {
-    "issue": 3016,
+    "issue": 3026,
     "projectUrl": "https://github.com/Omega-JS-Stack/omega/tree/main/packages/mcp-router"
   },
   "links": {
@@ -29,5 +29,5 @@
     "Cursor",
     "any stdio MCP client"
   ],
-  "license": "Elastic-1.0"
+  "license": "Elastic-2.0"
 }

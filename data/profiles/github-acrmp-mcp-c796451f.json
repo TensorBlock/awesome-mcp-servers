@@ -1,7 +1,7 @@
 {
   "id": "github-acrmp-mcp-c796451f",
   "name": "acrmp/mcp",
-  "description": "Facilitates tool exposure to LLMs via the Model Context Protocol, exemplified by computing SHA-156 sums with Claude.",
+  "description": "Facilitates tool exposure to LLMs via the Model Context Protocol, exemplified by computing SHA-256 sums with Claude.",
   "category": "AI & LLM Integration",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-acrmp-mcp-c796451f",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-acrmp-mcp-c796451f/badge.svg)](https://tensorblock.co/mcp/servers/github-acrmp-mcp-c796451f)",

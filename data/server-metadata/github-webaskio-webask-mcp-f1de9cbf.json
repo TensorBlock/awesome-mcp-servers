@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-webaskio-webask-mcp-f1de9cbf",
   "source": {
-    "issue": 1880,
+    "issue": 2880,
     "projectUrl": "https://github.com/WebAskio/webask-mcp"
   },
   "description": "Create and publish surveys, quizzes, and forms; manage projects and responses; analyze results and generate reports in WebAsk.",
@@ -46,7 +46,7 @@
     "status": "partial",
     "notes": [
       "Repository, documentation, license, and hosted endpoint authentication response were checked during maintainer review.",
-      "Metadata updated from issue #1880. Source: https://github.com/WebAskio/webask-mcp/blob/main/en/README.md https://webask.io/dev/api/mcp"
+      "Metadata updated from issue #2880. Source: https://github.com/WebAskio/webask-mcp/blob/main/en/README.md https://webask.io/dev/api/mcp"
     ]
   },
   "license": "MIT (repository docs, configs, and skills); hosted WebAsk service is proprietary"

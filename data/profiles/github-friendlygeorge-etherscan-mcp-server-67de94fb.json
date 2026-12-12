@@ -1,7 +1,7 @@
 {
   "id": "github-friendlygeorge-etherscan-mcp-server-67de94fb",
   "name": "Etherscan MCP Server",
-  "description": "Ethereum blockchain data: balances, transactions, contract ABIs, and token transfers. 11 tools. Free tier available. Install: `npx -y etherscan-mcp-server`. Transport: stdio. License: MIT.",
+  "description": "Ethereum blockchain data: balances, transactions, contract ABIs, and token transfers. 12 tools. Free tier available. Install: `npx -y etherscan-mcp-server`. Transport: stdio. License: MIT.",
   "category": "Finance & Crypto",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-friendlygeorge-etherscan-mcp-server-67de94fb",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-friendlygeorge-etherscan-mcp-server-67de94fb/badge.svg)](https://tensorblock.co/mcp/servers/github-friendlygeorge-etherscan-mcp-server-67de94fb)",
@@ -53,6 +53,6 @@
     "installConfidence": "medium",
     "installReady": true,
     "verification": "unknown",
-    "toolCount": 11
+    "toolCount": 12
   }
 }

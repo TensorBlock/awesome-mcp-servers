@@ -33,14 +33,14 @@
     "other local stdio MCP clients that support Docker command configuration"
   ],
   "tools": {
-    "count": 1,
+    "count": 2,
     "names": [
       "jet_browser_capabilities",
       "jet_browser_verify"
     ],
     "source": "self_reported"
   },
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [

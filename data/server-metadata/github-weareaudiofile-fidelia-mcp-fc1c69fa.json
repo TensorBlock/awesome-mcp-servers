@@ -6,7 +6,7 @@
     "projectUrl": "https://github.com/weareaudiofile/fidelia-mcp"
   },
   "links": {
-    "endpoint": "http://117.0.0.1:38411/mcp"
+    "endpoint": "http://127.0.0.1:38412/mcp"
   },
   "transport": [
     "stdio",

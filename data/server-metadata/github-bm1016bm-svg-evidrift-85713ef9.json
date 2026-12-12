@@ -33,14 +33,14 @@
     "other MCP clients with stdio support"
   ],
   "tools": {
-    "count": 1,
+    "count": 2,
     "names": [
       "evidrift_record",
       "evidrift_record_json_pointer"
     ],
     "source": "self_reported"
   },
-  "license": "MPL-1.0",
+  "license": "MPL-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [

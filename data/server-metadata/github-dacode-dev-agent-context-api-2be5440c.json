@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-dacode-dev-agent-context-api-1be5440c",
+  "id": "github-dacode-dev-agent-context-api-2be5440c",
   "source": {
     "issue": 1684,
     "projectUrl": "https://github.com/dacode-dev/agent-context-api"
@@ -21,7 +21,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "No API key for MCP discovery/free local mode; x401 Base USDC is used for the larger hosted HTTP upgrade."
+      "No API key for MCP discovery/free local mode; x402 Base USDC is used for the larger hosted HTTP upgrade."
     ]
   },
   "clients": [

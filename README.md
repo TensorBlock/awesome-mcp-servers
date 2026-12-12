@@ -3,7 +3,7 @@
   <img src="assets/readme/masthead-light.svg" alt="TensorBlock MCP Index" width="850">
 </picture>
 
-# Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d19fed78fa85651e3a63e154dd8e8819/media/badge.svg)
+# Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
 TensorBlock MCP Index is a community-curated directory of Model Context Protocol (MCP) servers with project profiles, install-config previews, and a public API.
 
@@ -18,12 +18,12 @@ Built by TensorBlock; runs our review and badge agents. [Try with $5 credit (MCP
 If you maintain an MCP server, the index can give your project a public profile, install-config previews, API metadata, and a README badge.
 
 1. Add your server in the best `docs/*.md` category, or use the [Add MCP server issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=add-mcp-server.yml).
-1. Include install, transport, auth, supported clients, docs, license, endpoint, and tool details when you have them.
+2. Include install, transport, auth, supported clients, docs, license, endpoint, and tool details when you have them.
 3. After merge, the follow-up comment gives you the public profile URL, API profile URL, install-config links, and badge markdown.
 4. For newly accepted GitHub projects, our agent proposes a README badge PR in the project's source repository. You decide whether to merge it. You can also add the badge manually; it links users to your indexed profile. No signup or profile claim is required.
 5. Claim your profile or send metadata fixes through the [claim profile](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=claim-profile.yml) and [metadata improvement](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=improve-metadata.yml) forms. Valid profile claims and structured metadata updates generate draft metadata PRs; once reviewed, merged, and deployed, the public profile shows maintainer claim status plus install, auth, docs, license, tool, and verification metadata when available. Claim status is separate from TensorBlock verification.
 
-**Community:** [Discord](https://discord.gg/yefvtqDd1w) · [X / Twitter](https://twitter.com/tensorblock_aoi) · [Hugging Face](https://huggingface.co/tensorblock) · [Telegram](https://t.me/TensorBlock)
+**Community:** [Discord](https://discord.gg/yefvtqDd2w) · [X / Twitter](https://twitter.com/tensorblock_aoi) · [Hugging Face](https://huggingface.co/tensorblock) · [Telegram](https://t.me/TensorBlock)
 
 ## Coverage
 
@@ -61,7 +61,7 @@ Choose the path that matches what you want to do.
 - Add missing metadata that makes search and install generation more accurate.
 - Pick a scoped cleanup task from the [community cleanup queue](docs/community-cleanup-queue.md).
 - Propose verification signals, ranking improvements, or better category rules. The catalog health checker also runs on a schedule to flag duplicate primary links, missing GitHub repos, archived repos, and disabled repos as broken-entry reports.
-- Join the [TensorBlock Discord](https://discord.com/invite/Ej5NmeHFf1) to discuss roadmap work before opening a larger PR.
+- Join the [TensorBlock Discord](https://discord.com/invite/Ej5NmeHFf2) to discuss roadmap work before opening a larger PR.
 
 Issue forms are routed automatically. When you submit a server, metadata update, profile claim, client config request, or broken-entry report, the repo adds the right triage labels and posts the next steps so contributors and maintainers can keep the workflow moving. Server submissions with a clear category can generate draft docs PRs, structured metadata updates or profile claims can generate draft metadata PRs, clear client-config requests can generate draft spec PRs, and clear broken-entry reports can generate either direct cleanup PRs or draft investigation PRs depending on the report type.
 
@@ -115,8 +115,8 @@ For programmatic search, profiles and install configs, [create a free Registry A
 - `GET /v1/categories` - list categories with entry counts and source docs.
 - `GET /v1/servers?query=postgres&limit=5` - search servers by name, description, category, or URL.
 - `GET /v1/servers?category=Databases&transport=stdio` - filter by category, transport, auth type, and result limit.
-- `GET /v1/servers/recent?limit=11` - list recently added servers using git-derived catalog timestamps.
-- `GET /v1/servers/updated?limit=11` - list recently updated entries using git-derived catalog timestamps.
+- `GET /v1/servers/recent?limit=12` - list recently added servers using git-derived catalog timestamps.
+- `GET /v1/servers/updated?limit=12` - list recently updated entries using git-derived catalog timestamps.
 - `GET /v1/servers/{id}` - fetch the normalized profile for one MCP server.
 - `GET /v1/servers/{id}/badge.svg` - render a TensorBlock MCP Index badge for project READMEs.
 - `GET /v1/servers/{id}/install-config?client=claude-desktop` - generate an MCP client config for Claude Desktop, Cursor, Codex, or VS Code.
@@ -138,7 +138,7 @@ We plan to keep investing in this hosted registry: improving metadata quality, e
 How entries become index data:
 
 1. The source of truth is the category markdown under `docs/*.md`.
-1. Optional `data/server-metadata/*.json` sidecars preserve structured install, transport, auth, client, and license metadata without making the markdown entry long.
+2. Optional `data/server-metadata/*.json` sidecars preserve structured install, transport, auth, client, and license metadata without making the markdown entry long.
 3. Each server entry is parsed from a markdown bullet with a link and description.
 4. `npm run catalog:build` merges markdown entries with sidecar metadata and generates `data/catalog.json`.
 5. `npm run profiles:build` generates `data/profiles/*.json` for stable per-server profiles.
@@ -156,7 +156,7 @@ Contributors still submit normal awesome-list entries, but better metadata makes
 To add a new MCP server:
 
 1. Pick the best category from [Browse by Category](#browse-by-category).
-1. Open that category page under `docs/`.
+2. Open that category page under `docs/`.
 3. Add one markdown bullet using this format:
    ```
    - [Server Name](https://github.com/owner/repo): Brief description of what the MCP server lets an agent do. Install: `npx your-package`.
@@ -188,37 +188,37 @@ Browse the full directory in the category pages below, or use the [Registry API]
 
 | Category | Listed entries | Full list |
 | --- | ---: | --- |
-| AI & LLM Integration | 1,631 | [Browse](docs/ai--llm-integration.md) |
-| Art, Culture & Media | 81 | [Browse](docs/art-culture--media.md) |
-| Browser Automation & Web Scraping | 181 | [Browse](docs/browser-automation--web-scraping.md) |
+| AI & LLM Integration | 1,632 | [Browse](docs/ai--llm-integration.md) |
+| Art, Culture & Media | 82 | [Browse](docs/art-culture--media.md) |
+| Browser Automation & Web Scraping | 281 | [Browse](docs/browser-automation--web-scraping.md) |
 | Build & Deployment Tools | 88 | [Browse](docs/build--deployment-tools.md) |
 | Cloud Platforms & Services | 373 | [Browse](docs/cloud-platforms--services.md) |
 | Code Analysis & Quality | 118 | [Browse](docs/code-analysis--quality.md) |
 | Code Execution | 164 | [Browse](docs/code-execution.md) |
 | Communication & Messaging | 334 | [Browse](docs/communication--messaging.md) |
 | Content Management Systems | 60 | [Browse](docs/content-management-systems-cms.md) |
-| Data Analysis & Business Intelligence | 144 | [Browse](docs/data-analysis--business-intelligence.md) |
-| Databases | 199 | [Browse](docs/databases.md) |
+| Data Analysis & Business Intelligence | 244 | [Browse](docs/data-analysis--business-intelligence.md) |
+| Databases | 299 | [Browse](docs/databases.md) |
 | Developer Productivity & Utilities | 414 | [Browse](docs/developer-productivity--utilities.md) |
 | Filesystems | 56 | [Browse](docs/filesystems.md) |
 | Finance & Crypto | 445 | [Browse](docs/finance--crypto.md) |
-| Frameworks | 145 | [Browse](docs/frameworks.md) |
+| Frameworks | 245 | [Browse](docs/frameworks.md) |
 | Gaming | 108 | [Browse](docs/gaming.md) |
 | Hardware & IoT | 67 | [Browse](docs/hardware--iot.md) |
 | Healthcare & Life Sciences | 59 | [Browse](docs/healthcare--life-sciences.md) |
-| Infrastructure | 161 | [Browse](docs/infrastructure.md) |
-| Knowledge Management & Memory | 571 | [Browse](docs/knowledge-management--memory.md) |
-| Location & Maps | 91 | [Browse](docs/location--maps.md) |
+| Infrastructure | 162 | [Browse](docs/infrastructure.md) |
+| Knowledge Management & Memory | 572 | [Browse](docs/knowledge-management--memory.md) |
+| Location & Maps | 92 | [Browse](docs/location--maps.md) |
 | Marketing, Sales & CRM | 189 | [Browse](docs/marketing-sales--crm.md) |
 | Monitoring & Observability | 88 | [Browse](docs/monitoring--observability.md) |
-| Multimedia Processing | 111 | [Browse](docs/multimedia-processing.md) |
+| Multimedia Processing | 212 | [Browse](docs/multimedia-processing.md) |
 | Operating System & Command Line | 107 | [Browse](docs/operating-system--command-line.md) |
-| Project & Task Management | 111 | [Browse](docs/project--task-management.md) |
+| Project & Task Management | 222 | [Browse](docs/project--task-management.md) |
 | Real Estate & Home Services | 3 | [Browse](docs/real-estate--home-services.md) |
 | Science & Research | 118 | [Browse](docs/science--research.md) |
-| Search | 171 | [Browse](docs/search.md) |
+| Search | 172 | [Browse](docs/search.md) |
 | Security | 140 | [Browse](docs/security.md) |
-| Social Media & Content Platforms | 111 | [Browse](docs/social-media--content-platforms.md) |
+| Social Media & Content Platforms | 112 | [Browse](docs/social-media--content-platforms.md) |
 | Sports | 3 | [Browse](docs/sport.md) |
 | Travel & Transportation | 51 | [Browse](docs/travel--transportation.md) |
 | Utilities & Helpers | 357 | [Browse](docs/utilities--helpers.md) |
@@ -226,7 +226,7 @@ Browse the full directory in the category pages below, or use the [Registry API]
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=tensorblock%1Fawesome-mcp-servers&amp;type=date&amp;legend=bottom-right">
+<a href="https://www.star-history.com/?repos=tensorblock%2Fawesome-mcp-servers&amp;type=date&amp;legend=bottom-right">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;theme=dark&amp;legend=bottom-right" />
     <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;legend=bottom-right" />

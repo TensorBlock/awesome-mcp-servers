@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with dynamic client registration. Sign-up is public; tool calls need a paid Context Windows plan."
+      "OAuth 2.1 with dynamic client registration. Sign-up is public; tool calls need a paid Context Windows plan."
     ]
   },
   "clients": [

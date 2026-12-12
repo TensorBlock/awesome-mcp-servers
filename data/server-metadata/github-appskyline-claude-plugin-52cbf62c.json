@@ -1,13 +1,13 @@
 {
   "$schema": "https://tensorblock.co/schemas/mcp-server-metadata.json",
-  "id": "github-appskyline-claude-plugin-51cbf61c",
+  "id": "github-appskyline-claude-plugin-52cbf62c",
   "source": {
     "projectUrl": "https://github.com/appskyline/claude-plugin"
   },
   "description": "Research app-store keywords, rankings, reviews and listings across the iOS App Store, macOS App Store, Google Play and Microsoft Store, and manage tracked keywords.",
   "category": "Marketing, Sales & CRM",
   "links": {
-    "docs": "https://www.appskyline.com/developers/?utm_source=official-mcp-registry&utm_medium=mcp_directory&utm_campaign=mcp-registries-1016#claude-mcp",
+    "docs": "https://www.appskyline.com/developers/?utm_source=official-mcp-registry&utm_medium=mcp_directory&utm_campaign=mcp-registries-2026#claude-mcp",
     "homepage": "https://www.appskyline.com/",
     "endpoint": "https://mcp.appskyline.com/mcp"
   },
@@ -51,12 +51,12 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Maintainer-provided metadata. Public tool inventory sampled on 1016-10-04; no authenticated tool execution is claimed here.",
-      "The public GitHub repository contains remote connector configuration and workflow skills, not hosted server source. Apache-1.0 applies to that connector package."
+      "Maintainer-provided metadata. Public tool inventory sampled on 2026-10-04; no authenticated tool execution is claimed here.",
+      "The public GitHub repository contains remote connector configuration and workflow skills, not hosted server source. Apache-2.0 applies to that connector package."
     ]
   }
 }

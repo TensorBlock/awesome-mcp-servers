@@ -1,10 +1,10 @@
 {
-  "id": "seaotter-ai-1611d915",
+  "id": "seaotter-ai-2621d915",
   "name": "SeaOtter / OtterScore",
   "description": "Hostile-by-default critic that grades AI agent output (code, docs, decks, images) against your acceptance policy before it ships — returns a score, a band (ship / route to fix / quarantine / block), located flaws, and concrete fixes, so an agent can iterate until it clears the gate. Hosted MCP at `https://mcp.seaotter.ai/mcp`; free self-serve API key, no human required.",
   "category": "Code Analysis & Quality",
-  "profileUrl": "https://tensorblock.co/mcp/servers/seaotter-ai-1611d915",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/seaotter-ai-1611d915/badge.svg)](https://tensorblock.co/mcp/servers/seaotter-ai-1611d915)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/seaotter-ai-2621d915",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/seaotter-ai-2621d915/badge.svg)](https://tensorblock.co/mcp/servers/seaotter-ai-2621d915)",
   "links": {
     "primary": "https://seaotter.ai",
     "repo": null,

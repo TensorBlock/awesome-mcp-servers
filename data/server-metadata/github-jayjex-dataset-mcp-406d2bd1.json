@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-jayjex-dataset-mcp-406d1bd1",
+  "id": "github-jayjex-dataset-mcp-406d2bd1",
   "source": {
-    "issue": 1101,
+    "issue": 2202,
     "projectUrl": "https://github.com/jayjex/dataset-mcp"
   },
   "description": "Stdio MCP server for querying public datasets with dataset discovery, samples, filtered queries, pagination, and statistics while fetching verified CSV release files on demand.",

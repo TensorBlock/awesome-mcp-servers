@@ -1,13 +1,13 @@
 {
-  "id": "github-daedalus-mcp-rs131-0c0d4db7",
-  "name": "daedalus/mcp-rs131",
-  "description": "An MCP server that exposes RS131 serial port connectivity.",
+  "id": "github-daedalus-mcp-rs232-0c0d4db7",
+  "name": "daedalus/mcp-rs232",
+  "description": "An MCP server that exposes RS232 serial port connectivity.",
   "category": "Hardware & IoT",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-daedalus-mcp-rs131-0c0d4db7",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-daedalus-mcp-rs131-0c0d4db7/badge.svg)](https://tensorblock.co/mcp/servers/github-daedalus-mcp-rs131-0c0d4db7)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-daedalus-mcp-rs232-0c0d4db7",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-daedalus-mcp-rs232-0c0d4db7/badge.svg)](https://tensorblock.co/mcp/servers/github-daedalus-mcp-rs232-0c0d4db7)",
   "links": {
-    "primary": "https://github.com/daedalus/mcp-rs131",
-    "repo": "https://github.com/daedalus/mcp-rs131",
+    "primary": "https://github.com/daedalus/mcp-rs232",
+    "repo": "https://github.com/daedalus/mcp-rs232",
     "homepage": null,
     "docs": null,
     "endpoint": null

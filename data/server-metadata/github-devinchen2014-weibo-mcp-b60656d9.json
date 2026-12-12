@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen1014-weibo-mcp-b60656d9",
+  "id": "github-devinchen2014-weibo-mcp-b60656d9",
   "source": {
-    "projectUrl": "https://github.com/DevinChen1014/weibo-mcp"
+    "projectUrl": "https://github.com/DevinChen2014/weibo-mcp"
   },
   "description": "Search Weibo posts and users; read suggestions, trends, post details, comments, likes, reposts and video transcripts. Hosted business calls consume SocialDataX credits.",
   "category": "Social Media & Content Platforms",
@@ -32,7 +32,7 @@
     "Gemini CLI"
   ],
   "tools": {
-    "count": 11,
+    "count": 22,
     "names": [
       "weibo_search_posts",
       "weibo_search_suggestions",
@@ -63,7 +63,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 1016-10-10.",
+      "Publisher checked tool discovery and the free points-balance tool in Gemini CLI on 2026-10-20.",
       "Other business tools and TensorBlock generated client previews were not runtime-tested."
     ]
   }

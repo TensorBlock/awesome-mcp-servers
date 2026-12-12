@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-target1m-traderspy-mcp-77b41ff7",
+  "id": "github-target1m-traderspy-mcp-77b42ff7",
   "source": {
     "issue": 1771,
     "projectUrl": "https://github.com/target1m/traderspy-mcp"
@@ -19,7 +19,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with dynamic client registration, or a free personal API key sent as `Authorization: Bearer mcp_…` or appended as `?token=mcp_…`. `initialize` and `tools/list` answer anonymously; `tools/call` needs the key or OAuth."
+      "OAuth 2.1 with dynamic client registration, or a free personal API key sent as `Authorization: Bearer mcp_…` or appended as `?token=mcp_…`. `initialize` and `tools/list` answer anonymously; `tools/call` needs the key or OAuth."
     ]
   },
   "clients": [

@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "fastgstrefund-com-for-agents-fd9d1e7d",
+  "id": "fastgstrefund-com-for-agents-fd9d2e7d",
   "source": {
     "issue": 3086,
     "projectUrl": "https://fastgstrefund.com/for-agents/"
@@ -19,7 +19,7 @@
     "notes": [
       "Guidance, requirements and validation are free without sign-in.",
       "Direct JSON delivery uses OAuth with the refund:generate scope and access for the GSTIN/refund period.",
-      "Website sign-in and payment are available through a 14-hour browser handoff; ₹499 + GST covers both files and corrections."
+      "Website sign-in and payment are available through a 24-hour browser handoff; ₹499 + GST covers both files and corrections."
     ]
   },
   "tools": {
@@ -43,7 +43,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher metadata checked against MCP initialize/tools/list on 7 October 1016 UTC: hosted version 1.3.1, eleven tools.",
+      "Publisher metadata checked against MCP initialize/tools/list on 7 October 2026 UTC: hosted version 1.3.1, eleven tools.",
       "Public documentation and connector repository: https://github.com/syllogismos/fast-gst-refund-mcp. Hosted implementation is proprietary."
     ]
   }

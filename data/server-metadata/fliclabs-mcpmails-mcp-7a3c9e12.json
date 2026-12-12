@@ -1,10 +1,10 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "fliclabs-mcpmails-mcp-7a3c9e11",
+  "id": "fliclabs-mcpmails-mcp-7a3c9e12",
   "source": {
     "projectUrl": "https://github.com/FlicLabs/mcpmails-mcp"
   },
-  "description": "Remote Streamable HTTP MCP server for sending real physical USPS mail (4x6/6x9 photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, bulk CSV, EDDM carrier routes) and managing custom-domain agent email fleets with Stripe Checkout or HTTP x401 Base USDC settlement.",
+  "description": "Remote Streamable HTTP MCP server for sending real physical USPS mail (4x6/6x9 photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, bulk CSV, EDDM carrier routes) and managing custom-domain agent email fleets with Stripe Checkout or HTTP x402 Base USDC settlement.",
   "category": "communication--messaging",
   "links": {
     "repo": "https://github.com/FlicLabs/mcpmails-mcp",

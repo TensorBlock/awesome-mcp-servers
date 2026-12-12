@@ -26,7 +26,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "Claude Desktop uses OAuth 1.1; Cursor, Windsurf, and other clients can use bearer/API-key auth"
+      "Claude Desktop uses OAuth 2.1; Cursor, Windsurf, and other clients can use bearer/API-key auth"
     ]
   },
   "clients": [

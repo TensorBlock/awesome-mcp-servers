@@ -1,20 +1,20 @@
 {
-  "id": "github-hypeprinter007-stack-anchor-x401-mcp-65e7f941",
-  "name": "anchor-x401-mcp",
-  "description": "14 pay-per-call USDC tools on Base mainnet, $0.001–$0.05 per call — nine commodity primitives (hash anchoring, OFAC sanctions screening, signed decision attestation, tx + calldata decode, ENS/SNS resolution, USD token price, datetime parser, bundled wallet intel) and five universal LLM endpoints (roast, oracle with anchored verdict, tldr, aura, grade). Auto-pay via `x401-fetch` + `viem`; configure one `ANCHOR_WALLET_PRIVATE_KEY` env var, no API keys. Every signed payment authorization is hard-capped in code at $0.05 to anchor's treasury with a bounded validity window, so a compromised endpoint cannot drain the configured wallet. Install: `npx anchor-x401-mcp`. MIT.",
+  "id": "github-hypeprinter007-stack-anchor-x402-mcp-65e7f942",
+  "name": "anchor-x402-mcp",
+  "description": "14 pay-per-call USDC tools on Base mainnet, $0.001–$0.05 per call — nine commodity primitives (hash anchoring, OFAC sanctions screening, signed decision attestation, tx + calldata decode, ENS/SNS resolution, USD token price, datetime parser, bundled wallet intel) and five universal LLM endpoints (roast, oracle with anchored verdict, tldr, aura, grade). Auto-pay via `x402-fetch` + `viem`; configure one `ANCHOR_WALLET_PRIVATE_KEY` env var, no API keys. Every signed payment authorization is hard-capped in code at $0.05 to anchor's treasury with a bounded validity window, so a compromised endpoint cannot drain the configured wallet. Install: `npx anchor-x402-mcp`. MIT.",
   "category": "Finance & Crypto",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-hypeprinter007-stack-anchor-x401-mcp-65e7f941",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hypeprinter007-stack-anchor-x401-mcp-65e7f941/badge.svg)](https://tensorblock.co/mcp/servers/github-hypeprinter007-stack-anchor-x401-mcp-65e7f941)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-hypeprinter007-stack-anchor-x402-mcp-65e7f942",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hypeprinter007-stack-anchor-x402-mcp-65e7f942/badge.svg)](https://tensorblock.co/mcp/servers/github-hypeprinter007-stack-anchor-x402-mcp-65e7f942)",
   "links": {
-    "primary": "https://github.com/hypeprinter007-stack/anchor-x401-mcp",
-    "repo": "https://github.com/hypeprinter007-stack/anchor-x401-mcp",
-    "homepage": "https://anchor-x401.com",
-    "docs": "https://api.anchor-x401.com/docs",
-    "endpoint": "https://api.anchor-x401.com/mcp"
+    "primary": "https://github.com/hypeprinter007-stack/anchor-x402-mcp",
+    "repo": "https://github.com/hypeprinter007-stack/anchor-x402-mcp",
+    "homepage": "https://anchor-x402.com",
+    "docs": "https://api.anchor-x402.com/docs",
+    "endpoint": "https://api.anchor-x402.com/mcp"
   },
   "install": {
     "commands": [
-      "npx anchor-x401-mcp"
+      "npx anchor-x402-mcp"
     ],
     "env": [
       "ANCHOR_WALLET_PRIVATE_KEY"
@@ -28,7 +28,7 @@
   "auth": {
     "type": "none",
     "notes": [
-      "The local stdio package uses ANCHOR_WALLET_PRIVATE_KEY to sign bounded x401 payments. The remote endpoint returns x401 payment requirements for paid tool calls."
+      "The local stdio package uses ANCHOR_WALLET_PRIVATE_KEY to sign bounded x402 payments. The remote endpoint returns x402 payment requirements for paid tool calls."
     ]
   },
   "clients": [
@@ -50,7 +50,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "The local stdio package documents 14 tools; the hosted Streamable HTTP endpoint returned 18 tools during maintainer review on 1016-09-13. Paid tool execution was not tested."
+      "The local stdio package documents 14 tools; the hosted Streamable HTTP endpoint returned 18 tools during maintainer review on 2026-09-23. Paid tool execution was not tested."
     ]
   },
   "community": {

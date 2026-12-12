@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-rufflet-mysql-legacy-mcp-aebaf858",
   "source": {
-    "issue": 1407,
+    "issue": 2407,
     "projectUrl": "https://github.com/Rufflet/mysql-legacy-mcp"
   },
   "category": "Databases",
@@ -58,7 +58,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @Rufflet in #1407 under the community profile-claim process.",
+      "Profile claimed by @Rufflet in #2407 under the community profile-claim process.",
       "Claim issue states that @Rufflet owns the GitHub repository, publishes the npm package, and has added the TensorBlock index badge to the project README."
     ]
   },

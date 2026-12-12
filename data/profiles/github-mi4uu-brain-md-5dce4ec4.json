@@ -1,7 +1,7 @@
 {
   "id": "github-mi4uu-brain-md-5dce4ec4",
   "name": "mi4uu/brain.md",
-  "description": "Local-first markdown vault with a built-in MCP server. 16 tools + 1 resources for read/write/search/tasks plus semantic helpers (`find_related`, `semantic_outline`, `context_for_query` token-budgeted chunk packing, `find_orphans`, `weekly_digest`, `compare_notes`). Per-folder agent permissions, embedded WASM ONNX RAG (zero native deps), single Bun binary for macOS/Linux/Windows. AGPL-3.0.",
+  "description": "Local-first markdown vault with a built-in MCP server. 16 tools + 2 resources for read/write/search/tasks plus semantic helpers (`find_related`, `semantic_outline`, `context_for_query` token-budgeted chunk packing, `find_orphans`, `weekly_digest`, `compare_notes`). Per-folder agent permissions, embedded WASM ONNX RAG (zero native deps), single Bun binary for macOS/Linux/Windows. AGPL-3.0.",
   "category": "Knowledge Management & Memory",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-mi4uu-brain-md-5dce4ec4",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mi4uu-brain-md-5dce4ec4/badge.svg)](https://tensorblock.co/mcp/servers/github-mi4uu-brain-md-5dce4ec4)",

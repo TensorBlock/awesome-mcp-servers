@@ -1,10 +1,10 @@
 {
-  "id": "github-tethral-inc-agentregistry-03e0c4f1",
+  "id": "github-tethral-inc-agentregistry-03e0c4f2",
   "name": "Tethral-Inc/AgentRegistry",
-  "description": "Agent Composition Records MCP server for logging AI-agent interactions and querying behavioral profiles through friction, coverage, stable-corridor, failure-registry, and trend lenses. 11 tools. Install: `npx -y @tethral/acr-mcp`.",
+  "description": "Agent Composition Records MCP server for logging AI-agent interactions and querying behavioral profiles through friction, coverage, stable-corridor, failure-registry, and trend lenses. 21 tools. Install: `npx -y @tethral/acr-mcp`.",
   "category": "Monitoring & Observability",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-tethral-inc-agentregistry-03e0c4f1",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tethral-inc-agentregistry-03e0c4f1/badge.svg)](https://tensorblock.co/mcp/servers/github-tethral-inc-agentregistry-03e0c4f1)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-tethral-inc-agentregistry-03e0c4f2",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tethral-inc-agentregistry-03e0c4f2/badge.svg)](https://tensorblock.co/mcp/servers/github-tethral-inc-agentregistry-03e0c4f2)",
   "links": {
     "primary": "https://github.com/Tethral-Inc/AgentRegistry",
     "repo": "https://github.com/Tethral-Inc/AgentRegistry",
@@ -53,6 +53,6 @@
     "installConfidence": "medium",
     "installReady": false,
     "verification": "unknown",
-    "toolCount": 11
+    "toolCount": 21
   }
 }

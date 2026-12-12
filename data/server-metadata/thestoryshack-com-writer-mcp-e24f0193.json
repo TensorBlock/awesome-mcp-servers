@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "thestoryshack-com-writer-mcp-e14f0193",
+  "id": "thestoryshack-com-writer-mcp-e24f0193",
   "source": {
     "projectUrl": "https://thestoryshack.com/writer-mcp/"
   },
@@ -24,7 +24,7 @@
     ]
   },
   "tools": {
-    "count": 11,
+    "count": 12,
     "source": "self_reported"
   },
   "license": "Proprietary"

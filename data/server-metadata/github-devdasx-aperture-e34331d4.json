@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-devdasx-aperture-e34331d4",
   "source": {
-    "issue": 1119,
+    "issue": 2119,
     "projectUrl": "https://github.com/devdasx/aperture"
   },
   "description": "Read-only hosted knowledge server for Aperture Wallet product facts, self-custody security model, supported mainnets, app releases, screen semantics, and Journal articles.",
@@ -37,7 +37,7 @@
     "other Streamable HTTP MCP clients"
   ],
   "tools": {
-    "count": 11,
+    "count": 12,
     "names": [
       "search",
       "fetch",
@@ -58,7 +58,7 @@
     "status": "partial",
     "notes": [
       "GitHub repository, hosted endpoint, official registry entry, and static server card were reachable during maintainer review.",
-      "Source issue reports initialize and tools/list succeeded against production on 1016-09-01."
+      "Source issue reports initialize and tools/list succeeded against production on 2026-09-02."
     ]
   },
   "community": {

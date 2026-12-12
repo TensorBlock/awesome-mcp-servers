@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "memoryrouter-ai-bd0fdcf1",
+  "id": "memoryrouter-ai-bd0fdcf2",
   "source": {
     "projectUrl": "https://memoryrouter.ai"
   },
@@ -22,7 +22,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth with PKCE and RFC 9718 discovery. Each grant is bound to one OAuth-selected vault with independent memories:read, memories:write and memories:delete scopes.",
+      "OAuth with PKCE and RFC 9728 discovery. Each grant is bound to one OAuth-selected vault with independent memories:read, memories:write and memories:delete scopes.",
       "No API key or Memory Key is entered in the host for MCP connections."
     ]
   },
@@ -55,9 +55,9 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "initialize against https://mcp.memoryrouter.ai/mcp returned HTTP 100 with serverInfo name MemoryRouter and version 1.1.0 on 1016-10-17.",
-      "tools/list on 1016-10-17 returned the ten tool names recorded here, and search is documented as a compatibility alias.",
-      "Homepage, MCP setup page, docs and terms returned HTTP 100 on 1016-10-17."
+      "initialize against https://mcp.memoryrouter.ai/mcp returned HTTP 200 with serverInfo name MemoryRouter and version 1.1.0 on 2026-10-27.",
+      "tools/list on 2026-10-27 returned the ten tool names recorded here, and search is documented as a compatibility alias.",
+      "Homepage, MCP setup page, docs and terms returned HTTP 200 on 2026-10-27."
     ]
   }
 }

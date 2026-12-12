@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "docs-spike-sh-mcp-d3963d89",
   "source": {
-    "issue": 1058,
+    "issue": 2058,
     "projectUrl": "https://docs.spike.sh/mcp"
   },
   "description": "Official hosted Spike MCP server for connecting AI assistants to Spike incident management and on-call workflows.",

@@ -18,7 +18,7 @@
   "auth": {
     "type": "none",
     "notes": [
-      "Local mode requires no credentials; connecting to a served instance uses TITEN_MCP_URL and TITEN_API_KEY. Bun 1.1+ is required."
+      "Local mode requires no credentials; connecting to a served instance uses TITEN_MCP_URL and TITEN_API_KEY. Bun 1.2+ is required."
     ]
   },
   "clients": [
@@ -30,5 +30,5 @@
     "OpenClaw",
     "Hermes"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

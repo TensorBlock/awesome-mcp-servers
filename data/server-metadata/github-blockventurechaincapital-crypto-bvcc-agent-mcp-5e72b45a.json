@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-blockventurechaincapital-crypto-bvcc-agent-mcp-5e71b45a",
+  "id": "github-blockventurechaincapital-crypto-bvcc-agent-mcp-5e72b45a",
   "source": {
-    "issue": 951,
+    "issue": 952,
     "projectUrl": "https://github.com/blockventurechaincapital-crypto/bvcc-agent-mcp"
   },
   "install": {
@@ -39,12 +39,12 @@
     "status": "verified",
     "notes": [
       "Claim accepted from #976 under the community profile-claim process.",
-      "Requested maintainer handle: @rami8611."
+      "Requested maintainer handle: @rami8612."
     ]
   },
   "community": {
     "maintainedBy": [
-      "@rami8611"
+      "@rami8612"
     ],
     "verifiedBy": [
       "TensorBlock"

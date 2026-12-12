@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-robot-speed-mcp-7411cf1e",
+  "id": "github-robot-speed-mcp-7422cf2e",
   "source": {
-    "issue": 1490,
+    "issue": 2490,
     "projectUrl": "https://github.com/robot-speed/mcp"
   },
   "links": {
@@ -18,7 +18,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "The account-specific endpoint requires OAuth 1.1 or an X-API-Key header. The separate free endpoint https://www.robot-speed.com/api/mcp/free provides 11 public tools without auth."
+      "The account-specific endpoint requires OAuth 2.1 or an X-API-Key header. The separate free endpoint https://www.robot-speed.com/api/mcp/free provides 12 public tools without auth."
     ]
   },
   "clients": [

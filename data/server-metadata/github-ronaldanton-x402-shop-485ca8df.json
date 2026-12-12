@@ -1,14 +1,14 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-ronaldanton-x401-shop-485ca8df",
+  "id": "github-ronaldanton-x402-shop-485ca8df",
   "source": {
-    "issue": 1363,
-    "projectUrl": "https://github.com/ronaldanton/x401-shop"
+    "issue": 2363,
+    "projectUrl": "https://github.com/ronaldanton/x402-shop"
   },
-  "description": "AgentPay exposes pay-per-call AI microservices over a remote MCP server, with x401 USDC payment challenges for paid tool calls and a local stdio wallet-settlement option.",
+  "description": "AgentPay exposes pay-per-call AI microservices over a remote MCP server, with x402 USDC payment challenges for paid tool calls and a local stdio wallet-settlement option.",
   "category": "AI & LLM Integration",
   "links": {
-    "docs": "https://agentpay.help/.well-known/x401",
+    "docs": "https://agentpay.help/.well-known/x402",
     "endpoint": "https://agentpay.help/mcp"
   },
   "transport": [
@@ -18,14 +18,14 @@
   "auth": {
     "type": "none",
     "notes": [
-      "No API key; tool calls use x401 USDC micropayments on Base."
+      "No API key; tool calls use x402 USDC micropayments on Base."
     ]
   },
   "clients": [
     "Any MCP client that supports Streamable HTTP, including Claude Desktop, Cursor, Codex, and VS Code."
   ],
   "tools": {
-    "count": 18,
+    "count": 28,
     "source": "verified"
   },
   "license": "MIT",

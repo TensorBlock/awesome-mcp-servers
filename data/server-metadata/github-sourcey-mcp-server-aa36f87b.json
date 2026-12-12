@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-sourcey-mcp-server-aa36f87b",
   "source": {
-    "issue": 1049,
+    "issue": 2049,
     "projectUrl": "https://github.com/sourcey/mcp-server"
   },
   "description": "Search current startup credits and deals, inspect source evidence, check eligibility, and read Agent Readiness report cards from Sourcey's catalog.",

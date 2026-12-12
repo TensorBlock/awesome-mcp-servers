@@ -1,7 +1,7 @@
 {
   "id": "github-infai-tech-vulnfeed-mcp-14ee1545",
   "name": "infai-tech/vulnfeed-mcp",
-  "description": "Dependency vulnerability scanner with EPSS exploit probability scoring. Scans lockfiles (npm, pip, Go, Cargo, Ruby, Composer, Gradle, NuGet, Mix), prioritizes by real-world exploit likelihood, recommends fix versions. 9 MCP tools for scanning, monitoring, and alerting. Free tier + x401 micropayments. `pip install vulnfeed-mcp`.",
+  "description": "Dependency vulnerability scanner with EPSS exploit probability scoring. Scans lockfiles (npm, pip, Go, Cargo, Ruby, Composer, Gradle, NuGet, Mix), prioritizes by real-world exploit likelihood, recommends fix versions. 9 MCP tools for scanning, monitoring, and alerting. Free tier + x402 micropayments. `pip install vulnfeed-mcp`.",
   "category": "Security",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-infai-tech-vulnfeed-mcp-14ee1545",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-infai-tech-vulnfeed-mcp-14ee1545/badge.svg)](https://tensorblock.co/mcp/servers/github-infai-tech-vulnfeed-mcp-14ee1545)",

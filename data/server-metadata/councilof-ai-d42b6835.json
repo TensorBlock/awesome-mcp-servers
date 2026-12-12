@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "councilof-ai-d41b6835",
+  "id": "councilof-ai-d42b6835",
   "source": {
     "issue": 3547,
     "projectUrl": "https://councilof.ai"
@@ -25,7 +25,7 @@
   "auth": {
     "type": "none",
     "notes": [
-      "The submitted MCP endpoint and public board are reachable without an API key; paid evidence packs use x401 on Base."
+      "The submitted MCP endpoint and public board are reachable without an API key; paid evidence packs use x402 on Base."
     ]
   },
   "clients": [

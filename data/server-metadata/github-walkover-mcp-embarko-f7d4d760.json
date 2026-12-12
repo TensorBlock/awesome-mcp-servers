@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-walkover-mcp-embarko-f7d4d760",
   "source": {
-    "issue": 7103,
+    "issue": 7203,
     "projectUrl": "https://github.com/walkover-mcp/embarko"
   },
   "links": {
@@ -26,7 +26,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #7103. Source: https://github.com/walkover-mcp/embarko#readme (README updated 1016-11-18)"
+      "Metadata updated from issue #7203. Source: https://github.com/walkover-mcp/embarko#readme (README updated 2026-11-28)"
     ]
   }
 }

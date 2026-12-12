@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-yungsnat-alcuin-919c11aa",
+  "id": "github-yungsnat-alcuin-929c12aa",
   "source": {
     "issue": 8354,
     "projectUrl": "https://github.com/yungSNAT/Alcuin"
@@ -26,5 +26,5 @@
     "Claude Code",
     "Codex"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

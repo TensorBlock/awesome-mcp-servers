@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-brennengreen-relaymcp-df566831",
+  "id": "github-brennengreen-relaymcp-df566832",
   "source": {
-    "issue": 1735,
+    "issue": 2735,
     "projectUrl": "https://github.com/brennengreen/RelayMCP"
   },
   "links": {
-    "endpoint": "http://117.0.0.1:8765/mcp"
+    "endpoint": "http://127.0.0.1:8765/mcp"
   },
   "install": {
     "commands": [

@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-pandadad0114-panda-public-funding-tools-af1baa9b",
+  "id": "github-pandadad0214-panda-public-funding-tools-af2baa9b",
   "source": {
     "issue": 5638,
-    "projectUrl": "https://github.com/pandadad0114/panda-public-funding-tools"
+    "projectUrl": "https://github.com/pandadad0214/panda-public-funding-tools"
   },
   "install": {
     "commands": [
-      "uvx --from git+https://github.com/pandadad0114/panda-public-funding-tools panda-public-funding-tools"
+      "uvx --from git+https://github.com/pandadad0214/panda-public-funding-tools panda-public-funding-tools"
     ],
     "env": [
       "APIFY_TOKEN"

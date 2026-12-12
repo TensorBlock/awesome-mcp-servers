@@ -21,7 +21,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with PKCE, dynamic client registration and client ID metadata documents. A Schedurly account on a paid plan (free trial available)."
+      "OAuth 2.1 with PKCE, dynamic client registration and client ID metadata documents. A Schedurly account on a paid plan (free trial available)."
     ]
   },
   "clients": [

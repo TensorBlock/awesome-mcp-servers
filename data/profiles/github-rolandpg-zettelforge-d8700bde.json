@@ -1,7 +1,7 @@
 {
   "id": "github-rolandpg-zettelforge-d8700bde",
   "name": "rolandpg/zettelforge",
-  "description": "Agentic memory for cyber threat intelligence. Entity extraction, STIX 1.1 knowledge graph, intent-classified blended retrieval (lexical + vector + HyDE). Offline-first, `pip install zettelforge`.",
+  "description": "Agentic memory for cyber threat intelligence. Entity extraction, STIX 2.1 knowledge graph, intent-classified blended retrieval (lexical + vector + HyDE). Offline-first, `pip install zettelforge`.",
   "category": "Knowledge Management & Memory",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-rolandpg-zettelforge-d8700bde",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rolandpg-zettelforge-d8700bde/badge.svg)](https://tensorblock.co/mcp/servers/github-rolandpg-zettelforge-d8700bde)",

@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-negm17111995-mcp-server-dd513af0",
   "source": {
-    "issue": 1814,
+    "issue": 2824,
     "projectUrl": "https://github.com/negm17111995/mcp-server"
   },
   "description": "Official MCP server for MAQAMI hotel and flight booking (3M+ hotels): search live hotel rates and flights, look up places, airports and hotel details, then prebook and book.",
@@ -21,7 +21,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #1814. Source: Maintainer (repo owner negm17111995). Official MCP Registry entry: io.github.negm17111995/maqami-travel."
+      "Metadata updated from issue #2824. Source: Maintainer (repo owner negm17111995). Official MCP Registry entry: io.github.negm17111995/maqami-travel."
     ]
   }
 }

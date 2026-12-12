@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-pangolin-spg-pangolinfo-mcp-475fef37",
   "source": {
-    "issue": 1114,
+    "issue": 2214,
     "projectUrl": "https://github.com/pangolinfo/pangolinfo-mcp"
   },
   "description": "Read-only Amazon product, review, ranking, seller, category, niche and AI-search research; WIPO lookup optionally includes US patent litigation. 18 business tools plus a free local introspection helper.",

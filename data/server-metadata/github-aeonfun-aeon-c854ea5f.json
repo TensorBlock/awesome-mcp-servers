@@ -16,7 +16,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with PKCE and dynamic client registration; sign in with GitHub and select an Aeon agent repository."
+      "OAuth 2.1 with PKCE and dynamic client registration; sign in with GitHub and select an Aeon agent repository."
     ]
   },
   "clients": [

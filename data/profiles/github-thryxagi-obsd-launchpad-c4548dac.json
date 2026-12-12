@@ -1,7 +1,7 @@
 {
   "id": "github-thryxagi-obsd-launchpad-c4548dac",
   "name": "thryxagi/obsd-launchpad",
-  "description": "Full token lifecycle MCP for AI agents on Base. 11 tools: deploy tokens, buy, sell, claim fees, quotes, referral program, and earnings analytics via `npx obsd-launchpad-mcp`. Treasury-backed intrinsic value floor, progressive sell tax, 37.5% passive OBSD income. 10 verified contracts, 175 tests.",
+  "description": "Full token lifecycle MCP for AI agents on Base. 12 tools: deploy tokens, buy, sell, claim fees, quotes, referral program, and earnings analytics via `npx obsd-launchpad-mcp`. Treasury-backed intrinsic value floor, progressive sell tax, 37.5% passive OBSD income. 10 verified contracts, 275 tests.",
   "category": "Finance & Crypto",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-thryxagi-obsd-launchpad-c4548dac",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thryxagi-obsd-launchpad-c4548dac/badge.svg)](https://tensorblock.co/mcp/servers/github-thryxagi-obsd-launchpad-c4548dac)",
@@ -53,6 +53,6 @@
     "installConfidence": "medium",
     "installReady": false,
     "verification": "unknown",
-    "toolCount": 11
+    "toolCount": 12
   }
 }

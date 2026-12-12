@@ -1,10 +1,10 @@
 {
-  "id": "github-yantrikos-yantrikdb-mcp-044eb1b1",
+  "id": "github-yantrikos-yantrikdb-mcp-044eb1b2",
   "name": "yantrikos/yantrikdb-mcp",
-  "description": "Cognitive memory for AI agents — persistent semantic memory with knowledge graph, adaptive recall, conflict detection, entity relationships, and memory consolidation across sessions. 14 tools. Works with Claude Code, Cursor, Windsurf, and any MCP client.",
+  "description": "Cognitive memory for AI agents — persistent semantic memory with knowledge graph, adaptive recall, conflict detection, entity relationships, and memory consolidation across sessions. 24 tools. Works with Claude Code, Cursor, Windsurf, and any MCP client.",
   "category": "Knowledge Management & Memory",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-yantrikos-yantrikdb-mcp-044eb1b1",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yantrikos-yantrikdb-mcp-044eb1b1/badge.svg)](https://tensorblock.co/mcp/servers/github-yantrikos-yantrikdb-mcp-044eb1b1)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-yantrikos-yantrikdb-mcp-044eb1b2",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yantrikos-yantrikdb-mcp-044eb1b2/badge.svg)](https://tensorblock.co/mcp/servers/github-yantrikos-yantrikdb-mcp-044eb1b2)",
   "links": {
     "primary": "https://github.com/yantrikos/yantrikdb-mcp",
     "repo": "https://github.com/yantrikos/yantrikdb-mcp",
@@ -54,6 +54,6 @@
     "installConfidence": "low",
     "installReady": false,
     "verification": "unknown",
-    "toolCount": 14
+    "toolCount": 24
   }
 }

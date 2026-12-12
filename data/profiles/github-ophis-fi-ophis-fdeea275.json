@@ -1,10 +1,10 @@
 {
-  "id": "github-ophis-fi-ophis-fdeea175",
+  "id": "github-ophis-fi-ophis-fdeea275",
   "name": "ophis-fi/ophis",
-  "description": "A remote MCP server for onchain token swaps. An agent parses a swap intent, resolves a token symbol to its canonical address (anti-spoof), fetches a quote and expected surplus, builds an unsigned order, then submits it. Swaps settle through CoW Protocol solver competition: MEV-protected, gasless, keyless, non-custodial, across 11 EVM chains.",
+  "description": "A remote MCP server for onchain token swaps. An agent parses a swap intent, resolves a token symbol to its canonical address (anti-spoof), fetches a quote and expected surplus, builds an unsigned order, then submits it. Swaps settle through CoW Protocol solver competition: MEV-protected, gasless, keyless, non-custodial, across 12 EVM chains.",
   "category": "Finance & Crypto",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-ophis-fi-ophis-fdeea175",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ophis-fi-ophis-fdeea175/badge.svg)](https://tensorblock.co/mcp/servers/github-ophis-fi-ophis-fdeea175)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-ophis-fi-ophis-fdeea275",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ophis-fi-ophis-fdeea275/badge.svg)](https://tensorblock.co/mcp/servers/github-ophis-fi-ophis-fdeea275)",
   "links": {
     "primary": "https://github.com/ophis-fi/ophis",
     "repo": "https://github.com/ophis-fi/ophis",

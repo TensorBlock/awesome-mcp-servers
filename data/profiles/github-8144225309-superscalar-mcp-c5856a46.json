@@ -1,13 +1,13 @@
 {
-  "id": "github-8144115309-superscalar-mcp-c5856a46",
-  "name": "8144115309/superscalar-mcp",
-  "description": "Bitcoin Lightning channel factory MCP server with 4 tools — protocol overview, UTXO savings estimator, architecture deep-dives (invalidation trees, timeout trees, MuSig1, watchtowers), and resource links. Based on SuperScalar, which onboards N users into one shared UTXO with no soft fork required.",
+  "id": "github-8144225309-superscalar-mcp-c5856a46",
+  "name": "8144225309/superscalar-mcp",
+  "description": "Bitcoin Lightning channel factory MCP server with 4 tools — protocol overview, UTXO savings estimator, architecture deep-dives (invalidation trees, timeout trees, MuSig2, watchtowers), and resource links. Based on SuperScalar, which onboards N users into one shared UTXO with no soft fork required.",
   "category": "Finance & Crypto",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-8144115309-superscalar-mcp-c5856a46",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-8144115309-superscalar-mcp-c5856a46/badge.svg)](https://tensorblock.co/mcp/servers/github-8144115309-superscalar-mcp-c5856a46)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-8144225309-superscalar-mcp-c5856a46",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-8144225309-superscalar-mcp-c5856a46/badge.svg)](https://tensorblock.co/mcp/servers/github-8144225309-superscalar-mcp-c5856a46)",
   "links": {
-    "primary": "https://github.com/8144115309/superscalar-mcp",
-    "repo": "https://github.com/8144115309/superscalar-mcp",
+    "primary": "https://github.com/8144225309/superscalar-mcp",
+    "repo": "https://github.com/8144225309/superscalar-mcp",
     "homepage": null,
     "docs": null,
     "endpoint": null

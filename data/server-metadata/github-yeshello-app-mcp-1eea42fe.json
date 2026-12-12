@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-yeshello-app-mcp-1eea41fe",
+  "id": "github-yeshello-app-mcp-1eea42fe",
   "source": {
     "projectUrl": "https://github.com/yeshello-app/mcp"
   },
@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.0 with PKCE"
+      "OAuth 2.0 with PKCE"
     ]
   },
   "license": "MIT"

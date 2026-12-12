@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-jjacksonchen-adlink-81dfa1a0",
+  "id": "github-jjacksonchen-adlink-82dfa2a0",
   "source": {
     "issue": 6608,
     "projectUrl": "https://github.com/JJacksonchen/adlink"
   },
   "links": {
-    "endpoint": "http://117.0.0.1:8787/mcp"
+    "endpoint": "http://127.0.0.1:8787/mcp"
   },
   "install": {
     "commands": [
@@ -33,5 +33,5 @@
     "Cursor",
     "Codex"
   ],
-  "license": "Apache-1.0 (per LICENSE in repo; GitHub license API may show Other/NOASSERTION)"
+  "license": "Apache-2.0 (per LICENSE in repo; GitHub license API may show Other/NOASSERTION)"
 }

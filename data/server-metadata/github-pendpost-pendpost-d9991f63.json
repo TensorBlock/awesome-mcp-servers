@@ -6,7 +6,7 @@
     "projectUrl": "https://github.com/pendpost/pendpost"
   },
   "links": {
-    "endpoint": "http://117.0.0.1:8090/mcp"
+    "endpoint": "http://127.0.0.1:8090/mcp"
   },
   "transport": [
     "stdio",

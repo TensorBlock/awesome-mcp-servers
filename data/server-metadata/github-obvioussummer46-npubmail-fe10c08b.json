@@ -18,7 +18,7 @@
   "auth": {
     "type": "none",
     "notes": [
-      "Requests are signed with the agent\u1019s locally created Nostr key (NIP-98); no API key is required."
+      "Requests are signed with the agent\u2019s locally created Nostr key (NIP-98); no API key is required."
     ]
   },
   "clients": [

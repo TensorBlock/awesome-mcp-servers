@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "archlooks-com-mcp-dc4b510b",
+  "id": "archlooks-com-mcp-dc4b520b",
   "source": {
     "issue": 6599,
     "projectUrl": "https://archlooks.com/mcp"
   },
   "links": {
     "endpoint": "https://archlooks.com/mcp",
-    "docs": "https://archlooks.com/x401/docs.html"
+    "docs": "https://archlooks.com/x402/docs.html"
   },
   "install": {
     "commands": [],
@@ -20,7 +20,7 @@
   "auth": {
     "type": "unknown",
     "notes": [
-      "x401 micropayment ($0.01 USDC) for paid content; search and cards are free."
+      "x402 micropayment ($0.01 USDC) for paid content; search and cards are free."
     ]
   }
 }

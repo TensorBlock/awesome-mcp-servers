@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-nutshell1000-agent-data-tools-0aa6f66a",
+  "id": "github-nutshell2000-agent-data-tools-0aa6f66a",
   "source": {
     "issue": 5978,
-    "projectUrl": "https://github.com/Nutshell1000/agent-data-tools"
+    "projectUrl": "https://github.com/Nutshell2000/agent-data-tools"
   },
   "links": {
-    "endpoint": "https://agent-data-tools.revmesh1074.workers.dev/mcp"
+    "endpoint": "https://agent-data-tools.revmesh2074.workers.dev/mcp"
   },
   "install": {
     "commands": [],

@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "lodestarstamp-com-91e74a9e",
   "source": {
-    "issue": 1133,
+    "issue": 2133,
     "projectUrl": "https://lodestarstamp.com"
   },
   "description": "Read-only stdio MCP server for dated trust receipts on named entities before agent actions, backed by Lodestar Stamp's public discovery card and REST API.",
@@ -35,7 +35,7 @@
     "other stdio MCP clients"
   ],
   "tools": {
-    "count": 1,
+    "count": 2,
     "names": [
       "get_receipt",
       "list_index"

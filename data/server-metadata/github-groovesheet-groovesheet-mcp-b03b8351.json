@@ -14,7 +14,7 @@
   "auth": {
     "type": "none",
     "notes": [
-      "Public endpoint requires no authentication; signed-in endpoint https://api.groovesheet.net/mcp uses OAuth 1.1."
+      "Public endpoint requires no authentication; signed-in endpoint https://api.groovesheet.net/mcp uses OAuth 2.1."
     ]
   },
   "clients": [

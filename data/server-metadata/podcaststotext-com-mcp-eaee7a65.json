@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "podcaststotext-com-mcp-eaee7a65",
   "source": {
-    "issue": 3019,
+    "issue": 3029,
     "projectUrl": "https://podcaststotext.com/mcp"
   },
   "links": {
@@ -21,7 +21,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with dynamic client registration; a PodcastsToText API key can also be used as a bearer token."
+      "OAuth 2.1 with dynamic client registration; a PodcastsToText API key can also be used as a bearer token."
     ]
   },
   "clients": [

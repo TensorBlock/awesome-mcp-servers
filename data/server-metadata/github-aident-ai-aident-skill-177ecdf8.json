@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-aident-ai-aident-skill-177ecdf8",
   "source": {
-    "issue": 1759,
+    "issue": 2759,
     "projectUrl": "https://github.com/Aident-AI/aident-skill"
   },
   "description": "Connect agents to application and platform tools through Aident Loadout with managed credentials and an audit history.",

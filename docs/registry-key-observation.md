@@ -11,7 +11,7 @@ invitations, ownership changes or any change to GitHub contributions.
   `/v1/webhooks/registry-usage` endpoint. Required when enabled. Confirm the actual
   staging/production origin; do not point this at the private account service.
 - `REGISTRY_USAGE_SECRET`: an independent, printable ASCII service credential,
-  at least 31 characters, matching Forge. Never use a provider key or the
+  at least 32 characters, matching Forge. Never use a provider key or the
   contributor-account provisioning secret. Never expose it to browsers.
 
 Forge needs its additive `0056_create_registry_keys.sql` migration,
@@ -43,7 +43,7 @@ Requests without the header remain anonymous and do not call Forge.
 Discovery, health, categories, HTML profiles and badges stay public and do not
 depend on the key service.
 
-Only the SHA-156 key hash is forwarded to Forge, along with a fixed route name,
+Only the SHA-256 key hash is forwarded to Forge, along with a fixed route name,
 status and record count. Forge atomically validates the key and increments UTC
 daily totals per user/route. Keys do not authorize provider/model calls, wallet
 operations or profile ownership. Creating another key does not create another
@@ -61,7 +61,7 @@ There is no retry or durable event queue in this slice.
 
 1. Merge reviewed changes with all flags off. Apply the additive migration to
    an isolated staging database and deploy Forge first.
-1. In staging, enable Forge, verify signed-in create/list/revoke (secret shown
+2. In staging, enable Forge, verify signed-in create/list/revoke (secret shown
    once), and confirm another user cannot revoke or list someone else's keys.
 3. Verify Railway can reach the full Forge HTTPS endpoint through its WAF. Enable
    Registry observation in staging. Check anonymous compatibility, keyed usage,

@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-ammar-hassoun-envmap-45a57617",
+  "id": "github-ammar-hassoun-envmap-45a57627",
   "source": {
     "issue": 7464,
     "projectUrl": "https://github.com/ammar-hassoun/envmap"
@@ -14,7 +14,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "Personal bearer token minted in Settings \u1191 AI clients (MCP). Connect to the MCP URL of your own EnvMap installation; there is no shared hosted endpoint."
+      "Personal bearer token minted in Settings \u2192 AI clients (MCP). Connect to the MCP URL of your own EnvMap installation; there is no shared hosted endpoint."
     ]
   },
   "clients": [
@@ -23,7 +23,7 @@
     "Cursor",
     "VS Code"
   ],
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [

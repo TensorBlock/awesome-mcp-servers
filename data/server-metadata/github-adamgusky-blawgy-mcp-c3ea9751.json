@@ -26,7 +26,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with PKCE and dynamic client registration (metadata at https://app.blawgy.com/.well-known/oauth-authorization-server), or a Blawgy API key sent as Authorization: Bearer <key>.",
+      "OAuth 2.1 with PKCE and dynamic client registration (metadata at https://app.blawgy.com/.well-known/oauth-authorization-server), or a Blawgy API key sent as Authorization: Bearer <key>.",
       "Requires a Blawgy account on a paid plan (free trial available). MCP access is included on every paid plan."
     ]
   },
@@ -42,7 +42,7 @@
     "Cline"
   ],
   "tools": {
-    "count": 113,
+    "count": 123,
     "names": [
       "get_plan",
       "generate_plan",
@@ -89,7 +89,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Maintainer-provided metadata. Tool inventory taken from the listing repo README (113 tools).",
+      "Maintainer-provided metadata. Tool inventory taken from the listing repo README (123 tools).",
       "The public GitHub repository holds the listing (README, server.json, logo) under MIT. The hosted server at app.blawgy.com/mcp is proprietary."
     ]
   },

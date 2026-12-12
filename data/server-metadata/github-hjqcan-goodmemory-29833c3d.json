@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-hjqcan-goodmemory-19833c3d",
+  "id": "github-hjqcan-goodmemory-29833c3d",
   "source": {
     "issue": 1534,
     "projectUrl": "https://github.com/hjqcan/GoodMemory"
@@ -55,7 +55,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @hjqcan in #1187 under the community profile-claim process.",
+      "Profile claimed by @hjqcan in #1287 under the community profile-claim process.",
       "GoodMemory metadata has been refreshed across public capability descriptors and releases through v0.7.5. Transport remains stdio, local standalone mode has no required API key, and the default profile remains read-only unless --allow-write is enabled.",
       "Install commands refreshed to the published GoodMemory v0.7.5 release. Sources: https://github.com/hjqcan/GoodMemory/blob/v0.7.5/.well-known/goodmemory.json, https://github.com/hjqcan/GoodMemory/releases/tag/v0.7.5, and https://www.npmjs.com/package/goodmemory/v/0.7.5."
     ]

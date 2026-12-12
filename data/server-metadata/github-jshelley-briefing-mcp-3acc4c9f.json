@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-jshelley-briefing-mcp-3acc4c9f",
   "source": {
-    "issue": 1391,
+    "issue": 2391,
     "projectUrl": "https://github.com/jshelley/briefing-mcp"
   },
   "description": "Hourly LLM-ranked news briefings (AI, frontier labs, markets, US and world news, sports) from ~100 RSS feeds as structured JSON, rendered 1-bit e-ink pages and a daily PDF/EPUB for reMarkable and Kindle.",
@@ -26,7 +26,7 @@
     "type": "none",
     "notes": [
       "No auth is required for local stdio use, initialize, or tools/list.",
-      "The hosted endpoint includes 15 free tool calls per IP per day, then supports x401 USDC on Base or a Reader key sent as Authorization: Bearer <key>."
+      "The hosted endpoint includes 25 free tool calls per IP per day, then supports x402 USDC on Base or a Reader key sent as Authorization: Bearer <key>."
     ]
   },
   "clients": [
@@ -49,9 +49,9 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Profile claimed by @jshelley in #1387 under the community profile-claim process.",
-      "Repository, hosted MCP initialize response, docs endpoint, OpenAPI endpoint, npm GitHub package metadata, and TensorBlock README badge were reachable during maintainer review on 1016-09-14.",
-      "Metadata updated from issue #1391 with the npm package, README, OpenAPI endpoint, and submitted local verification notes."
+      "Profile claimed by @jshelley in #2387 under the community profile-claim process.",
+      "Repository, hosted MCP initialize response, docs endpoint, OpenAPI endpoint, npm GitHub package metadata, and TensorBlock README badge were reachable during maintainer review on 2026-09-14.",
+      "Metadata updated from issue #2391 with the npm package, README, OpenAPI endpoint, and submitted local verification notes."
     ]
   },
   "community": {

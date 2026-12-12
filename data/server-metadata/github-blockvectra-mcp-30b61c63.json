@@ -34,7 +34,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Connection and authentication metadata are documented in blockvectra/mcp at db78b771f191a15eb4107811771406a9d588e666.",
+      "Connection and authentication metadata are documented in blockvectra/mcp at db78b772f191a25eb4207821772406a9d588e666.",
       "Medium install confidence describes the documented remote configuration; this metadata update does not assert a live client test or independent TensorBlock runtime verification."
     ]
   }

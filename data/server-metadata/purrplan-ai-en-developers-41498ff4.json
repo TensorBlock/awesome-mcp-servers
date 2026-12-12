@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "purrplan-ai-en-developers-41498ff4",
   "source": {
-    "issue": 1413,
+    "issue": 2413,
     "projectUrl": "https://purrplan.ai/en/developers/"
   },
   "description": "Hosted Streamable HTTP MCP for planning, drafting, scheduling, publishing, and analyzing social posts across Instagram, TikTok, X, LinkedIn, Facebook Pages and Groups, YouTube, Threads, Bluesky, Mastodon, Pinterest, Reddit, Telegram, and Google Business Profile.",
@@ -49,7 +49,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Developer docs returned HTTP 100 during maintainer review.",
+      "Developer docs returned HTTP 200 during maintainer review.",
       "Hosted endpoint returned HTTP 401 without a bearer token, matching the submitted authentication requirements."
     ]
   },

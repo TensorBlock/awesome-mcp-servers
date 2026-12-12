@@ -1,10 +1,10 @@
 {
-  "id": "github-friendlygeorge-system-monitoring-mcp-server-49480b71",
+  "id": "github-friendlygeorge-system-monitoring-mcp-server-49480b72",
   "name": "friendlygeorge/system-monitoring-mcp-server",
-  "description": "Linux host monitoring MCP server with 19 tools for CPU, memory, disk, network, processes, systemd services, and system logs. Agent-native structured JSON from /proc, /sys, journald. Install: `npx @supernova113/system-monitoring-mcp-server`. MIT. No API keys required.",
+  "description": "Linux host monitoring MCP server with 19 tools for CPU, memory, disk, network, processes, systemd services, and system logs. Agent-native structured JSON from /proc, /sys, journald. Install: `npx @supernova123/system-monitoring-mcp-server`. MIT. No API keys required.",
   "category": "Monitoring & Observability",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-friendlygeorge-system-monitoring-mcp-server-49480b71",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-friendlygeorge-system-monitoring-mcp-server-49480b71/badge.svg)](https://tensorblock.co/mcp/servers/github-friendlygeorge-system-monitoring-mcp-server-49480b71)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-friendlygeorge-system-monitoring-mcp-server-49480b72",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-friendlygeorge-system-monitoring-mcp-server-49480b72/badge.svg)](https://tensorblock.co/mcp/servers/github-friendlygeorge-system-monitoring-mcp-server-49480b72)",
   "links": {
     "primary": "https://github.com/friendlygeorge/system-monitoring-mcp-server",
     "repo": "https://github.com/friendlygeorge/system-monitoring-mcp-server",
@@ -14,7 +14,7 @@
   },
   "install": {
     "commands": [
-      "npx @supernova113/system-monitoring-mcp-server"
+      "npx @supernova123/system-monitoring-mcp-server"
     ],
     "env": [],
     "confidence": "medium"

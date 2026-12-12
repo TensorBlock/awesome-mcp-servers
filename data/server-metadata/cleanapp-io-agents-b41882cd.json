@@ -1,6 +1,6 @@
 {
   "$schema": "https://tensorblock.co/schemas/mcp-server-metadata.json",
-  "id": "cleanapp-io-agents-b41881cd",
+  "id": "cleanapp-io-agents-b41882cd",
   "source": {
     "projectUrl": "https://www.cleanapp.io/agents"
   },
@@ -35,7 +35,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher-supplied metadata. On 1016-11-14, initialization returned CleanApp 1.1.0 and tools/list returned these five tools without credentials. No tool was invoked and no report was submitted."
+      "Publisher-supplied metadata. On 2026-11-14, initialization returned CleanApp 1.1.0 and tools/list returned these five tools without credentials. No tool was invoked and no report was submitted."
     ]
   }
 }

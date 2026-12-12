@@ -1,7 +1,7 @@
 {
   "id": "github-bash0c7-mcp-ruby-skeleton-dcc1d93f",
   "name": "bash0C7/mcp-ruby-skeleton",
-  "description": "A Ruby-based framework for experimenting with LLM integrations via a Model Context Protocol server, featuring random number generation and JSON-RPC 1.0 compliance.",
+  "description": "A Ruby-based framework for experimenting with LLM integrations via a Model Context Protocol server, featuring random number generation and JSON-RPC 2.0 compliance.",
   "category": "Frameworks",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-bash0c7-mcp-ruby-skeleton-dcc1d93f",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bash0c7-mcp-ruby-skeleton-dcc1d93f/badge.svg)](https://tensorblock.co/mcp/servers/github-bash0c7-mcp-ruby-skeleton-dcc1d93f)",

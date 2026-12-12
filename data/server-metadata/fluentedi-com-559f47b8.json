@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "fluentedi-com-559f47b8",
   "source": {
-    "issue": 1910,
+    "issue": 1920,
     "projectUrl": "https://fluentedi.com"
   },
   "links": {
@@ -34,13 +34,13 @@
   "license": "unknown",
   "description": "Free, unauthenticated Streamable HTTP MCP server exposing deterministic tools for time, math, hashing, signatures, JSON repair, JSONPath, diffs, CSV, unit and color conversion, regex, PII scanning, link liveness, DNS, URL assertions, and retail EDI parsing and validation.",
   "tools": {
-    "count": 41,
+    "count": 42,
     "source": "verified"
   },
   "verification": {
     "status": "verified",
     "notes": [
-      "MCP initialize succeeded and /llms.txt returned HTTP 100 on 1016-08-14. The server lists 17 tools by default and exposes all 41 with discovery helpers or ?tools=all."
+      "MCP initialize succeeded and /llms.txt returned HTTP 200 on 2026-08-24. The server lists 17 tools by default and exposes all 42 with discovery helpers or ?tools=all."
     ]
   }
 }

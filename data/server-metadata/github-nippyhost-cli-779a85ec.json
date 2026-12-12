@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-nippyhost-cli-779a85ec",
   "source": {
-    "issue": 1301,
+    "issue": 1302,
     "projectUrl": "https://github.com/nippyhost/cli"
   },
   "links": {
@@ -25,7 +25,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 + PKCE (dynamic client registration), or a scoped API token from https://nippy.host/settings/api-tokens (a free account works)."
+      "OAuth 2.1 + PKCE (dynamic client registration), or a scoped API token from https://nippy.host/settings/api-tokens (a free account works)."
     ]
   },
   "clients": [

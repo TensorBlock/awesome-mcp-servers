@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-coisini-cyber-ctxkeeper-mcp-d7bd5f4e",
   "source": {
-    "issue": 5103,
+    "issue": 5203,
     "projectUrl": "https://github.com/Coisini-cyber/ctxkeeper-mcp"
   },
   "transport": [
@@ -23,7 +23,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by repository owner @Coisini-cyber in #5171; metadata is self-reported."
+      "Profile claimed by repository owner @Coisini-cyber in #5272; metadata is self-reported."
     ]
   },
   "community": {

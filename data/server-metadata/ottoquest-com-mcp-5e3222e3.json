@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "ottoquest-com-mcp-5e3111e3",
+  "id": "ottoquest-com-mcp-5e3222e3",
   "source": {
-    "issue": 5617,
+    "issue": 5627,
     "projectUrl": "https://ottoquest.com/mcp"
   },
   "links": {
@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth A free OttoQuest account is required. The client discovers OAuth 1.1 and identifies itself via a Client ID Metadata Document (CIMD). No API key is needed."
+      "oauth A free OttoQuest account is required. The client discovers OAuth 2.1 and identifies itself via a Client ID Metadata Document (CIMD). No API key is needed."
     ]
   },
   "license": "Hosted service; public setup documentation."

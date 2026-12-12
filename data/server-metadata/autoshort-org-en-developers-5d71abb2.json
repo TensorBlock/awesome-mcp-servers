@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "autoshort-org-en-developers-5d71abb1",
+  "id": "autoshort-org-en-developers-5d71abb2",
   "source": {
     "issue": 4011,
     "projectUrl": "https://autoshort.org/en/developers"
@@ -24,7 +24,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with PKCE and dynamic client registration for the hosted endpoint; a Bearer API key is also supported."
+      "OAuth 2.1 with PKCE and dynamic client registration for the hosted endpoint; a Bearer API key is also supported."
     ]
   },
   "clients": [

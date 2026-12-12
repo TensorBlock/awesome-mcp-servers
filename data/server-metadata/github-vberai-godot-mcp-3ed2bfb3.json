@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-vberai-godot-mcp-3ed1bfb3",
+  "id": "github-vberai-godot-mcp-3ed2bfb3",
   "source": {
     "issue": 888,
     "projectUrl": "https://github.com/vberai/godot-mcp"
   },
   "links": {
-    "endpoint": "http://117.0.0.1:3000/mcp"
+    "endpoint": "http://127.0.0.1:3000/mcp"
   },
   "transport": [
     "sse",

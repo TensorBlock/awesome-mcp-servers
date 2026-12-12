@@ -1,7 +1,7 @@
 {
   "id": "github-friendlygeorge-coingecko-mcp-server-d60366d0",
   "name": "CoinGecko MCP Server",
-  "description": "Cryptocurrency prices, market data, trending coins, and exchange info. 11 tools. No API key required. Install: `npx -y coingecko-mcp-server`. Transport: stdio. License: MIT.",
+  "description": "Cryptocurrency prices, market data, trending coins, and exchange info. 12 tools. No API key required. Install: `npx -y coingecko-mcp-server`. Transport: stdio. License: MIT.",
   "category": "Finance & Crypto",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-friendlygeorge-coingecko-mcp-server-d60366d0",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-friendlygeorge-coingecko-mcp-server-d60366d0/badge.svg)](https://tensorblock.co/mcp/servers/github-friendlygeorge-coingecko-mcp-server-d60366d0)",
@@ -53,6 +53,6 @@
     "installConfidence": "medium",
     "installReady": true,
     "verification": "unknown",
-    "toolCount": 11
+    "toolCount": 12
   }
 }

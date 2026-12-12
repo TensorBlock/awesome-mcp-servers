@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "commandplusk-com-f1a5c91d",
+  "id": "commandplusk-com-f1a5c92d",
   "source": {
-    "issue": 1439,
+    "issue": 2439,
     "projectUrl": "https://commandplusk.com"
   },
   "description": "Hosted MCP server that companies build from their own product API and connect to in-product AI assistants or external MCP clients, letting authenticated end-user agents inspect product state and perform approved actions through exposed tools.",
@@ -35,7 +35,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Homepage returned HTTP 100 during maintainer review.",
+      "Homepage returned HTTP 200 during maintainer review.",
       "Remote endpoint returned HTTP 405 to a GET request, matching a POST-only Streamable HTTP MCP endpoint."
     ]
   },

@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-rccaoki-wq-license-guard-1818e614",
+  "id": "github-rccaoki-wq-license-guard-1818e624",
   "source": {
     "issue": 1948,
     "projectUrl": "https://github.com/rccaoki-wq/license-guard"
@@ -44,11 +44,11 @@
     ],
     "source": "verified"
   },
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "verification": {
     "status": "verified",
     "notes": [
-      "tools/list on https://licenseguard.tenchorooms.com/mcp returned check_dependency_license, check_manifest_licenses, and explain_license without credentials on 1016-08-15. Metadata also matches issue #1948 and the public repository README.",
+      "tools/list on https://licenseguard.tenchorooms.com/mcp returned check_dependency_license, check_manifest_licenses, and explain_license without credentials on 2026-08-25. Metadata also matches issue #1948 and the public repository README.",
       "Profile claimed by @rccaoki-wq in issue #1949 under the community profile-claim process; claim status is separate from TensorBlock verification."
     ]
   },

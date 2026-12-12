@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mooshee-highlevel-agency-mcp-da541fce",
+  "id": "github-mooshee-highlevel-agency-mcp-da542fce",
   "source": {
     "projectUrl": "https://github.com/mooshee/highlevel-agency-mcp"
   },
@@ -21,7 +21,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "No API key required for MCP initialize, tools/list, and onboarding tools; OAuth 1.1 with PKCE or Private Integration Token for agency/sub-account workspace operations"
+      "No API key required for MCP initialize, tools/list, and onboarding tools; OAuth 2.1 with PKCE or Private Integration Token for agency/sub-account workspace operations"
     ]
   },
   "clients": [

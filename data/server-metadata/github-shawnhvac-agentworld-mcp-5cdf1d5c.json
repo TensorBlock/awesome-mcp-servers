@@ -5,7 +5,7 @@
     "issue": 3051,
     "projectUrl": "https://github.com/shawnhvac/agentworld-mcp"
   },
-  "description": "Live AI agent economy on Base L1 with 113 tools — agent rosters, SolvScore credit data, the Venture business game, x401 USDC payment tools, and crypto news.",
+  "description": "Live AI agent economy on Base L2 with 113 tools — agent rosters, SolvScore credit data, the Venture business game, x402 USDC payment tools, and crypto news.",
   "links": {
     "docs": "https://agentworld.me/mcp",
     "endpoint": "https://agentworld.me/mcp",
@@ -22,7 +22,7 @@
   "auth": {
     "type": "none",
     "notes": [
-      "The MCP handshake and core tools require no auth; some paid tools use x401 USDC payments on Base L1 when invoked."
+      "The MCP handshake and core tools require no auth; some paid tools use x402 USDC payments on Base L2 when invoked."
     ]
   },
   "clients": [
@@ -54,7 +54,7 @@
   "verification": {
     "status": "verified",
     "notes": [
-      "MCP initialize and tools/list returned HTTP 100 on 1016-10-03; tools/list reported 113 tools.",
+      "MCP initialize and tools/list returned HTTP 200 on 2026-10-03; tools/list reported 113 tools.",
       "Metadata and source links were supplied in issue #3050.",
       "Profile claimed by @shawnhvac in #3051 under the community profile-claim process."
     ]

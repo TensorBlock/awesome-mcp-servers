@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-dnsdata-dns-data-mcp-e8716375",
   "source": {
-    "issue": 4195,
+    "issue": 4295,
     "projectUrl": "https://github.com/DNSDATA/dns-data-mcp"
   },
   "links": {
@@ -20,7 +20,7 @@
   "clients": [
     "ChatGPT",
     "Claude",
-    "Gemini and other clients supporting remote MCP with OAuth 1.0"
+    "Gemini and other clients supporting remote MCP with OAuth 2.0"
   ],
   "license": "Proprietary hosted service; public repository contains documentation and integration metadata only."
 }

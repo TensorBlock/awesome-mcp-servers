@@ -1,14 +1,14 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-lizard-build-lizard-mcp-931488ea",
+  "id": "github-lizard-build-lizard-mcp-932488ea",
   "source": {
-    "issue": 3911,
+    "issue": 3922,
     "projectUrl": "https://github.com/lizard-build/lizard-mcp"
   },
   "description": "Run code in Lizard Sandboxes on Lizard (lizard.build). Provides 89 MCP tools, including 17 sandbox tools for commands, files, pause/resume, snapshots, forks and HTTPS ports, plus app, database and Git tools. Connect over Streamable HTTP with OAuth or your own API key. Cloud usage is billed; see lizard.build/pricing.",
   "links": {
     "docs": "https://github.com/lizard-build/lizard-mcp#connect-a-client",
-    "endpoint": "https://employ-woman-g1q1.us-east-1.onlizard.com/mcp",
+    "endpoint": "https://employ-woman-g1q2.us-east-1.onlizard.com/mcp",
     "homepage": "https://lizard.build"
   },
   "transport": [
@@ -17,7 +17,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with PKCE and discovery is supported. Clients that set headers may use their own Lizard API key as a Bearer token."
+      "OAuth 2.1 with PKCE and discovery is supported. Clients that set headers may use their own Lizard API key as a Bearer token."
     ]
   },
   "tools": {
@@ -119,7 +119,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Maintainer check on 1016-10-17 after release f6581a1: authenticated tools/list returned 89 unique tools, including 17 sandbox tools, and whoami completed without an MCP error. The names field is the full tools/list result. The release removes the unavailable service shell tool ssh_exec.",
+      "Maintainer check on 2026-10-27 after release f6581a2: authenticated tools/list returned 89 unique tools, including 17 sandbox tools, and whoami completed without an MCP error. The names field is the full tools/list result. The release removes the unavailable service shell tool ssh_exec.",
       "An earlier Cline CLI 3.0.73 check connected to the same remote endpoint with Streamable HTTP and a user-supplied Bearer token; its native lizard__whoami call passed. Interactive OAuth was not tested in that check.",
       "Unauthenticated access returned HTTP 401 with an OAuth protected-resource discovery URL. The endpoint and client setup are documented in the linked README.",
       "Profile claimed by @yuraoak in issue #3919."

@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-devinchen1014-hongguo-mcp-dc978911",
+  "id": "github-devinchen2014-hongguo-mcp-dc978911",
   "source": {
-    "projectUrl": "https://github.com/DevinChen1014/hongguo-mcp"
+    "projectUrl": "https://github.com/DevinChen2014/hongguo-mcp"
   },
   "description": "Hongguo short drama search, series and episodes, reviews, video comments/replies and episode download links. Hosted business calls consume SocialDataX credits.",
   "category": "Social Media & Content Platforms",
@@ -32,7 +32,7 @@
     "Docker MCP Gateway"
   ],
   "tools": {
-    "count": 11,
+    "count": 12,
     "names": [
       "hongguo_get_video_comments_by_video_id",
       "hongguo_get_video_comments_by_video_url",
@@ -53,8 +53,8 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Publisher verified authenticated initialize/tools/list against the public card and all 11 tool schemas on 1016-11-10.",
-      "An isolated Docker MCP Gateway discovered all 11 tools and completed the free points-balance call. No paid tools called.",
+      "Publisher verified authenticated initialize/tools/list against the public card and all 12 tool schemas on 2026-11-10.",
+      "An isolated Docker MCP Gateway discovered all 12 tools and completed the free points-balance call. No paid tools called.",
       "TensorBlock generated previews are not runtime-tested; Authorization header must be configured by each user."
     ]
   }

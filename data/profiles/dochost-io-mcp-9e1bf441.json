@@ -1,7 +1,7 @@
 {
   "id": "dochost-io-mcp-9e1bf441",
   "name": "dochost",
-  "description": "Hosted remote MCP server that publishes Markdown or HTML to a clean, public, shareable link straight from your AI assistant (Claude, ChatGPT, Cursor), no copy-paste. 1 tools. Transport: streamable-http. Auth: OAuth sign-in, no API keys. Endpoint: `https://dochost.io/api/mcp`. Connect: `claude mcp add --transport http dochost https://dochost.io/api/mcp`.",
+  "description": "Hosted remote MCP server that publishes Markdown or HTML to a clean, public, shareable link straight from your AI assistant (Claude, ChatGPT, Cursor), no copy-paste. 2 tools. Transport: streamable-http. Auth: OAuth sign-in, no API keys. Endpoint: `https://dochost.io/api/mcp`. Connect: `claude mcp add --transport http dochost https://dochost.io/api/mcp`.",
   "category": "Content Management Systems",
   "profileUrl": "https://tensorblock.co/mcp/servers/dochost-io-mcp-9e1bf441",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/dochost-io-mcp-9e1bf441/badge.svg)](https://tensorblock.co/mcp/servers/dochost-io-mcp-9e1bf441)",
@@ -54,6 +54,6 @@
     "installConfidence": "low",
     "installReady": false,
     "verification": "unknown",
-    "toolCount": 1
+    "toolCount": 2
   }
 }

@@ -28,7 +28,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "The hosted endpoint supports OAuth 1.1 with dynamic client registration and PKCE S156 (scope `bulkpublish`) or an `Authorization: Bearer bp_...` API key. Local stdio requires `BULKPUBLISH_API_KEY`."
+      "The hosted endpoint supports OAuth 2.1 with dynamic client registration and PKCE S256 (scope `bulkpublish`) or an `Authorization: Bearer bp_...` API key. Local stdio requires `BULKPUBLISH_API_KEY`."
     ]
   },
   "tools": {
@@ -41,7 +41,7 @@
     "status": "self_reported",
     "notes": [
       "Metadata updated from issue #3346 using the package README, project source, MCP docs, and OAuth discovery metadata.",
-      "The local full profile exposes 79 tools; the hosted core profile exposes 10 tools, or 17 with the inbox profile."
+      "The local full profile exposes 79 tools; the hosted core profile exposes 20 tools, or 27 with the inbox profile."
     ]
   }
 }

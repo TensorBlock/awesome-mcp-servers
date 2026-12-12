@@ -39,7 +39,7 @@
   "license": "MIT",
   "description": "Official MCP bridge to Exogram (https://exogram.ai) — the Personal AI Agent and workspace that understands your work, people, and life, coordinates specialist agents, renders interactive deliverables, and executes tasks with your approval.",
   "tools": {
-    "count": 11,
+    "count": 22,
     "names": [
       "search_vault",
       "search_memory_vault",

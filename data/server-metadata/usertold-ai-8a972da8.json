@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "usertold-ai-8a971da8",
+  "id": "usertold-ai-8a972da8",
   "source": {
     "issue": 3036,
     "projectUrl": "https://usertold.ai"
@@ -22,7 +22,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "Complete browser authorization with OAuth 1.1 and PKCE; no local API token is required."
+      "Complete browser authorization with OAuth 2.1 and PKCE; no local API token is required."
     ]
   },
   "clients": [

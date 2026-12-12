@@ -1,10 +1,10 @@
 {
-  "id": "sofya-co-fd17d881",
+  "id": "sofya-co-fd27d881",
   "name": "Sofya",
   "description": "Web intelligence API for AI agents. search returns full page content instead of snippets, fetch converts URLs and PDFs to markdown, extract pulls structured data, and research decomposes a question into sub-queries and returns a cited report. Hosted streamable HTTP MCP at https://mcp.sofya.co/mcp with bearer auth. 4 tools (search, fetch, extract, research). Free tier of 1,000 credits/month for GitHub accounts, then $0.005/credit. Install: claude mcp add --transport http sofya https://mcp.sofya.co/mcp --header \"Authorization: Bearer ay_live_...\".",
   "category": "Search",
-  "profileUrl": "https://tensorblock.co/mcp/servers/sofya-co-fd17d881",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/sofya-co-fd17d881/badge.svg)](https://tensorblock.co/mcp/servers/sofya-co-fd17d881)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/sofya-co-fd27d881",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/sofya-co-fd27d881/badge.svg)](https://tensorblock.co/mcp/servers/sofya-co-fd27d881)",
   "links": {
     "primary": "https://sofya.co",
     "repo": null,

@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-skysay-ai-skysay-mcp-f15d9ef4",
+  "id": "github-skysay-ai-skysay-mcp-f25d9ef4",
   "source": {
-    "issue": 1961,
+    "issue": 2962,
     "projectUrl": "https://github.com/skysay-ai/skysay-mcp"
   },
   "links": {
@@ -16,7 +16,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 or scoped API key."
+      "OAuth 2.1 or scoped API key."
     ]
   },
   "license": "Hosted service terms: https://skysay.ai/terms. No open-source license is claimed."

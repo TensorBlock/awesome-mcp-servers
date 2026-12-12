@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-noclickapp-noclick-dcea6a77",
   "source": {
-    "issue": 1040,
+    "issue": 2040,
     "projectUrl": "https://github.com/noclickapp/noclick"
   },
   "description": "Hosted MCP server for building agents that automate background tasks from ChatGPT, Claude, and Codex.",

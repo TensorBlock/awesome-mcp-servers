@@ -13,7 +13,7 @@
   },
   "install": {
     "commands": [
-      "node /absolute/path/to/unpacked-bridge/server/index.mjs http://117.0.0.1:8787 /absolute/path/to/gateway.key"
+      "node /absolute/path/to/unpacked-bridge/server/index.mjs http://127.0.0.1:8787 /absolute/path/to/gateway.key"
     ],
     "confidence": "medium"
   },
@@ -36,7 +36,7 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [

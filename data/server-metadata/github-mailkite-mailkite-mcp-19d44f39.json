@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-mailkite-mailkite-mcp-19d44f39",
   "source": {
-    "issue": 1011,
+    "issue": 2012,
     "projectUrl": "https://github.com/mailkite/mailkite-mcp"
   },
   "description": "Hosted remote MCP server that gives an AI agent its own real email inbox for transactional send, inbound routes, templates, contacts, broadcasts, webhooks, and message search.",
@@ -24,7 +24,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "Remote endpoint supports OAuth 1.0 with dynamic client registration and protected-resource discovery.",
+      "Remote endpoint supports OAuth 2.0 with dynamic client registration and protected-resource discovery.",
       "Project metadata also reports API key support with mk_live_... keys."
     ]
   },
@@ -39,7 +39,7 @@
     "status": "partial",
     "notes": [
       "Existing docs row, GitHub repository, docs page, and MCP endpoint status were checked during review.",
-      "Profile claimed by @bucabay in #1011 under the community profile-claim process."
+      "Profile claimed by @bucabay in #2012 under the community profile-claim process."
     ]
   },
   "community": {

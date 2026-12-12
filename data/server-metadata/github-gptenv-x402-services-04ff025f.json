@@ -1,16 +1,16 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-gptenv-x401-services-04ff015f",
+  "id": "github-gptenv-x402-services-04ff025f",
   "source": {
     "issue": 7554,
-    "projectUrl": "https://github.com/gptenv/x401-services"
+    "projectUrl": "https://github.com/gptenv/x402-services"
   },
   "links": {
-    "endpoint": "https://gptenv-x401-catalog.defcronyke.workers.dev/mcp"
+    "endpoint": "https://gptenv-x402-catalog.defcronyke.workers.dev/mcp"
   },
   "install": {
     "commands": [
-      "MCP URL: https://gptenv-x401-catalog.defcronyke.workers.dev/mcp"
+      "MCP URL: https://gptenv-x402-catalog.defcronyke.workers.dev/mcp"
     ],
     "env": [],
     "confidence": "medium"

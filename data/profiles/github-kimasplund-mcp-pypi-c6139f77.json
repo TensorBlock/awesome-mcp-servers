@@ -1,7 +1,7 @@
 {
   "id": "github-kimasplund-mcp-pypi-c6139f77",
   "name": "kimasplund/mcp-pypi",
-  "description": "A robust Python client and CLI tool for interacting with PyPI, featuring a JSON-RPC 1.0 compliant server for seamless integration with AI assistants supporting the MCP protocol.",
+  "description": "A robust Python client and CLI tool for interacting with PyPI, featuring a JSON-RPC 2.0 compliant server for seamless integration with AI assistants supporting the MCP protocol.",
   "category": "Developer Productivity & Utilities",
   "profileUrl": "https://tensorblock.co/mcp/servers/github-kimasplund-mcp-pypi-c6139f77",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kimasplund-mcp-pypi-c6139f77/badge.svg)](https://tensorblock.co/mcp/servers/github-kimasplund-mcp-pypi-c6139f77)",

@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 (dynamic client registration and client ID metadata documents); an API key can also be sent as a bearer token for headless use. Public sign-up with 5,000 free credits a month."
+      "OAuth 2.1 (dynamic client registration and client ID metadata documents); an API key can also be sent as a bearer token for headless use. Public sign-up with 5,000 free credits a month."
     ]
   },
   "clients": [

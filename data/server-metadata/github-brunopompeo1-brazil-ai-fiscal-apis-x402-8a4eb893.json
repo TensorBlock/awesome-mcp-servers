@@ -1,19 +1,19 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-brunopompeo1-brazil-ai-fiscal-apis-x401-8a4eb893",
+  "id": "github-brunopompeo1-brazil-ai-fiscal-apis-x402-8a4eb893",
   "source": {
     "issue": 6097,
-    "projectUrl": "https://github.com/brunopompeo1/brazil-ai-fiscal-apis-x401"
+    "projectUrl": "https://github.com/brunopompeo1/brazil-ai-fiscal-apis-x402"
   },
   "links": {
-    "endpoint": "https://br-nfe-xml-auditor-x401.architect-x401.workers.dev/mcp"
+    "endpoint": "https://br-nfe-xml-auditor-x402.architect-x402.workers.dev/mcp"
   },
   "install": {
     "commands": [
-      "npx -y github:brunopompeo1/brazil-ai-fiscal-apis-x401"
+      "npx -y github:brunopompeo1/brazil-ai-fiscal-apis-x402"
     ],
     "env": [
-      "X401_PRIVATE_KEY"
+      "X402_PRIVATE_KEY"
     ],
     "confidence": "medium"
   },

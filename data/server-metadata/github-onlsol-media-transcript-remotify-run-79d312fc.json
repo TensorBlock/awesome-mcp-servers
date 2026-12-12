@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-onlsol-media-transcript-remotify-run-79d311fc",
+  "id": "github-onlsol-media-transcript-remotify-run-79d312fc",
   "source": {
     "issue": 6895,
     "projectUrl": "https://github.com/onlsol/media-transcript.remotify.run"
@@ -24,9 +24,9 @@
     "Cursor",
     "Codex CLI",
     "Gemini CLI",
-    "OpenCode V1"
+    "OpenCode V2"
   ],
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "description": "Fetches and searches existing YouTube captions, publisher-linked podcast transcripts and local SRT, VTT or JSON files, returning timestamped passages and source links. Uses a local stdio connector with the hosted service at https://media-transcript.remotify.run. Does not transcribe audio.",
   "links": {
     "docs": "https://github.com/onlsol/media-transcript.remotify.run#readme",

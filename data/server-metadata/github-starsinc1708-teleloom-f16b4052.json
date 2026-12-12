@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-starsinc1708-teleloom-f16b4051",
+  "id": "github-starsinc1708-teleloom-f16b4052",
   "source": {
     "issue": 3307,
     "projectUrl": "https://github.com/starsinc1708/teleloom"
@@ -27,7 +27,7 @@
   "clients": [
     "Codex",
     "Claude Code",
-    "OpenCode 1",
+    "OpenCode 2",
     "OpenCode 1",
     "Hermes",
     "Pi"

@@ -1,7 +1,7 @@
 {
   "id": "api-intelica-dev-f809e4ba",
   "name": "Intelica",
-  "description": "Competitive intelligence MCP server returning structured moat scoring, competitor mapping, market-entry analysis, and strategic recommendations benchmarked against 3,600+ companies. Tool: `analyze_competitor`. Streamable HTTP endpoint at `https://api.intelica.dev/mcp`; x401 pay-per-call; discovery at `https://api.intelica.dev/llms.txt`.",
+  "description": "Competitive intelligence MCP server returning structured moat scoring, competitor mapping, market-entry analysis, and strategic recommendations benchmarked against 3,600+ companies. Tool: `analyze_competitor`. Streamable HTTP endpoint at `https://api.intelica.dev/mcp`; x402 pay-per-call; discovery at `https://api.intelica.dev/llms.txt`.",
   "category": "Data Analysis & Business Intelligence",
   "profileUrl": "https://tensorblock.co/mcp/servers/api-intelica-dev-f809e4ba",
   "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/api-intelica-dev-f809e4ba/badge.svg)](https://tensorblock.co/mcp/servers/api-intelica-dev-f809e4ba)",

@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "agent-carmotif-com-57df466a",
   "source": {
-    "issue": 1313,
+    "issue": 2313,
     "projectUrl": "https://agent.carmotif.com/"
   },
   "description": "Hosted Streamable HTTP MCP server for searching automotive design references by brand, model, year, color, body type, parts, view tags, and natural language prompts.",
@@ -49,7 +49,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Homepage returned HTTP 100 during review.",
+      "Homepage returned HTTP 200 during review.",
       "Hosted endpoint returned an authentication-required response for an initialize request without a bearer token."
     ]
   },

@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-shruti11xt-klype-mcp-65560b49",
+  "id": "github-shruti12xt-klype-mcp-65560b49",
   "source": {
     "issue": 3894,
-    "projectUrl": "https://github.com/shruti11XT/klype-mcp"
+    "projectUrl": "https://github.com/shruti12XT/klype-mcp"
   },
   "links": {
     "endpoint": "https://api.klype.ai/api/v1/mcp",
@@ -15,7 +15,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "OAuth 1.1 with dynamic client registration, or a Klype API key as Bearer token."
+      "OAuth 2.1 with dynamic client registration, or a Klype API key as Bearer token."
     ]
   },
   "clients": [

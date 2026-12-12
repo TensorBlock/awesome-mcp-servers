@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-cello305-carddeals-mcp-e150b5c7",
   "source": {
-    "issue": 1191,
+    "issue": 2191,
     "projectUrl": "https://github.com/cello305/carddeals-mcp"
   },
   "description": "Remote read-only MCP server for querying real-time discounted gift cards across 700+ brands and helping shopping agents find live gift card deals before checkout.",

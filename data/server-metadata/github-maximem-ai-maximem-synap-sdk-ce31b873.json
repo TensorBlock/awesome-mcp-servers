@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-maximem-ai-maximem-synap-sdk-ce31b873",
   "source": {
-    "issue": 1383,
+    "issue": 2383,
     "projectUrl": "https://github.com/maximem-ai/maximem_synap_sdk"
   },
   "description": "Remote Streamable HTTP MCP memory layer for logging conversation exchanges and recalling relevant user context, facts, preferences, and recent memories across sessions.",
@@ -40,7 +40,7 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "verification": {
     "status": "partial",
     "notes": [

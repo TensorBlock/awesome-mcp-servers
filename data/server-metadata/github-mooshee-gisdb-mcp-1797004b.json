@@ -21,7 +21,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "No account or API key required for public catalog discovery, product metadata, county record lookups, and guided lead search; OAuth 1.1 for saving workflows, managing subscriptions, and reading CSV deliveries"
+      "No account or API key required for public catalog discovery, product metadata, county record lookups, and guided lead search; OAuth 2.1 for saving workflows, managing subscriptions, and reading CSV deliveries"
     ]
   },
   "clients": [

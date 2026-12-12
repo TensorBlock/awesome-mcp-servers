@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-agentc11-x401engine-mcp-09175035",
+  "id": "github-agentc22-x402engine-mcp-09175035",
   "source": {
-    "projectUrl": "https://github.com/agentc11/x401engine-mcp"
+    "projectUrl": "https://github.com/agentc22/x402engine-mcp"
   },
-  "description": "Connects agents to 108 x401 pay-per-call APIs: 71 LLMs plus image/video generation, web search and scraping, code execution, crypto and wallet data, transaction simulation, TTS and transcription, travel, and IPFS. Pay with USDC on Base or Solana, or USDm on MegaETH.",
+  "description": "Connects agents to 108 x402 pay-per-call APIs: 72 LLMs plus image/video generation, web search and scraping, code execution, crypto and wallet data, transaction simulation, TTS and transcription, travel, and IPFS. Pay with USDC on Base or Solana, or USDm on MegaETH.",
   "links": {
-    "docs": "https://x401engine.app/docs",
-    "endpoint": "https://x401engine.app/mcp"
+    "docs": "https://x402engine.app/docs",
+    "endpoint": "https://x402engine.app/mcp"
   }
 }

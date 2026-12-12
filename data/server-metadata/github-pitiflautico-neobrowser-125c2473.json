@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-pitiflautico-neobrowser-115c1473",
+  "id": "github-pitiflautico-neobrowser-125c2473",
   "source": {
-    "issue": 1961,
+    "issue": 1962,
     "projectUrl": "https://github.com/pitiflautico/neobrowser"
   },
   "description": "MCP server that drives a real Google Chrome instance over CDP with logged-in session reuse, real file uploads, bot-wall detection, verified action statuses, search, screenshots, and multi-tab workflows.",
@@ -45,7 +45,7 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Issue #1961 and the public README confirm the real-Chrome CDP model, install paths, MCP config shape, 67-tool count, and MIT license. The tool count remains self-reported."
+      "Issue #1962 and the public README confirm the real-Chrome CDP model, install paths, MCP config shape, 67-tool count, and MIT license. The tool count remains self-reported."
     ]
   }
 }

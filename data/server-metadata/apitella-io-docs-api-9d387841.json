@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "apitella-io-docs-api-9d387841",
   "source": {
-    "issue": 1000,
+    "issue": 2000,
     "projectUrl": "https://www.apitella.io/docs/api#mcp"
   },
   "description": "Remote MCP server for schema-drift and security monitoring across MCP servers and REST APIs, plus a public keyless scanner endpoint.",
@@ -39,8 +39,8 @@
   "verification": {
     "status": "partial",
     "notes": [
-      "Profile claimed by @dodogeny in #1000 under the community profile-claim process.",
-      "Requested profile metadata in #1000: Category: Monitoring & Observability Transport: streamable-http Auth: api-key Install confidence: low License: unknown Verification: unknown",
+      "Profile claimed by @dodogeny in #2000 under the community profile-claim process.",
+      "Requested profile metadata in #2000: Category: Monitoring & Observability Transport: streamable-http Auth: api-key Install confidence: low License: unknown Verification: unknown",
       "Metadata correction requested in #1999 was verified against the Apitella API docs during review."
     ]
   },

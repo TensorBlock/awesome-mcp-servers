@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-nazar156-memheaven-d34b48fd",
+  "id": "github-nazar256-memheaven-d34b48fd",
   "source": {
     "issue": 1703,
-    "projectUrl": "https://github.com/nazar156/memheaven"
+    "projectUrl": "https://github.com/nazar256/memheaven"
   },
   "transport": [
     "streamable-http"

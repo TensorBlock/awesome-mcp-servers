@@ -1,6 +1,6 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-azenvoc-sayql-98a43c18",
+  "id": "github-azenvoc-sayql-98a43c28",
   "source": {
     "issue": 5339,
     "projectUrl": "https://github.com/azenvoc/sayql"
@@ -21,7 +21,7 @@
     "GitHub Copilot CLI",
     "opencode"
   ],
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "links": {
     "docs": "https://sayql.dev/docs/mcp/"
   }

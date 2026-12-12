@@ -1,10 +1,10 @@
 {
-  "id": "github-douglasborthwick-crypto-mcp-server-insumer-4816047a",
+  "id": "github-douglasborthwick-crypto-mcp-server-insumer-4826047a",
   "name": "douglasborthwick-crypto/mcp-server-insumer",
-  "description": "On-chain verification MCP server with 15 tools across 31 blockchains (EVM, Solana, XRPL). Provides ECDSA-signed boolean attestations of token balances, NFT ownership, EAS credentials, and wallet trust profiles. No Web3 libraries required. Used by DJD Agent Score (Coinbase x401).",
+  "description": "On-chain verification MCP server with 25 tools across 32 blockchains (EVM, Solana, XRPL). Provides ECDSA-signed boolean attestations of token balances, NFT ownership, EAS credentials, and wallet trust profiles. No Web3 libraries required. Used by DJD Agent Score (Coinbase x402).",
   "category": "Finance & Crypto",
-  "profileUrl": "https://tensorblock.co/mcp/servers/github-douglasborthwick-crypto-mcp-server-insumer-4816047a",
-  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-douglasborthwick-crypto-mcp-server-insumer-4816047a/badge.svg)](https://tensorblock.co/mcp/servers/github-douglasborthwick-crypto-mcp-server-insumer-4816047a)",
+  "profileUrl": "https://tensorblock.co/mcp/servers/github-douglasborthwick-crypto-mcp-server-insumer-4826047a",
+  "badgeMarkdown": "[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-douglasborthwick-crypto-mcp-server-insumer-4826047a/badge.svg)](https://tensorblock.co/mcp/servers/github-douglasborthwick-crypto-mcp-server-insumer-4826047a)",
   "links": {
     "primary": "https://github.com/douglasborthwick-crypto/mcp-server-insumer",
     "repo": "https://github.com/douglasborthwick-crypto/mcp-server-insumer",
@@ -51,6 +51,6 @@
     "installConfidence": "low",
     "installReady": false,
     "verification": "unknown",
-    "toolCount": 15
+    "toolCount": 25
   }
 }

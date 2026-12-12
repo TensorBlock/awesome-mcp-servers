@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npm package: dark-money-mcp@1.1.1",
+      "npm package: dark-money-mcp@1.1.2",
       "npx -y dark-money-mcp"
     ],
     "env": [],

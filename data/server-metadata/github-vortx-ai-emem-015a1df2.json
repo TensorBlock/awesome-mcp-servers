@@ -1,8 +1,8 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-vortx-ai-emem-015a1df1",
+  "id": "github-vortx-ai-emem-015a1df2",
   "source": {
-    "issue": 1599,
+    "issue": 2599,
     "projectUrl": "https://github.com/Vortx-AI/emem"
   },
   "links": {
@@ -25,5 +25,5 @@
     "Gemini CLI",
     "Dify"
   ],
-  "license": "Apache-1.0"
+  "license": "Apache-2.0"
 }

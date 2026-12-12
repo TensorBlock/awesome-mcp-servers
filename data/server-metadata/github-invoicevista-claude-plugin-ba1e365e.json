@@ -45,12 +45,12 @@
     ],
     "source": "self_reported"
   },
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Maintainer-provided metadata. Public tool inventory sampled on 1016-10-04; no authenticated tool execution is claimed here.",
-      "The public GitHub repository contains remote connector configuration and workflow skills, not hosted server source. Apache-1.0 applies to that connector package."
+      "Maintainer-provided metadata. Public tool inventory sampled on 2026-10-04; no authenticated tool execution is claimed here.",
+      "The public GitHub repository contains remote connector configuration and workflow skills, not hosted server source. Apache-2.0 applies to that connector package."
     ]
   }
 }

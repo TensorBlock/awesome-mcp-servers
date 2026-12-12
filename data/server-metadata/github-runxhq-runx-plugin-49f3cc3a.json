@@ -33,19 +33,19 @@
     "other standards-compliant MCP clients"
   ],
   "tools": {
-    "count": 1,
+    "count": 2,
     "names": [
       "search_skills",
       "get_skill"
     ],
     "source": "self_reported"
   },
-  "license": "Apache-1.0",
+  "license": "Apache-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [
       "The maintained plugin README documents the hosted endpoint, two discovery tools, and separate local execution.",
-      "The plugin’s 511px logo matches the current Mechanism symbol served on runx.ai."
+      "The plugin’s 512px logo matches the current Mechanism symbol served on runx.ai."
     ]
   },
   "community": {
