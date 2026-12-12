@@ -2,6 +2,7 @@
 
 Servers interacting with version control systems and platforms for repository management, issues, pull requests, etc.
 
+- [metraflaxtech-png/mcp-server-git-history](https://github.com/metraflaxtech-png/mcp-server-git-history): Read-only git history tools: log, file history across renames, blame, line history (`git log -L`), commit and diff views, and churn hot spots. Install: `uvx --from git+https://github.com/metraflaxtech-png/mcp-server-git-history.git mcp-server-git-history serve --root .`. Python, stdio, no dependencies. MIT.
 - [rog0x/mcp-git-tools](https://github.com/rog0x/mcp-git-tools): Git MCP tools for repository logs, diffs, blame, branch statistics, and local version-control workflows. Install from the `@rog0x` npm package family. MIT.
 - [rog0x/mcp-github-tools](https://github.com/rog0x/mcp-github-tools): GitHub MCP tools for repository analytics, pull requests, issues, and project activity workflows. Install from the `@rog0x` npm package family. MIT.
 - [alvnavraii/MCPGithub](https://github.com/alvnavraii/MCPGithub): Facilitates efficient and secure GitHub repository management through MCP integration, offering comprehensive tools for repository, branch, and pull request operations.
