@@ -7,9 +7,13 @@ export interface UsageEvent {
   status: number;
   records: number;
 }
+interface QuotaRefusal {
+  limit: "minute_requests" | "daily_requests" | "daily_records";
+  retryAfter: number;
+}
 export interface UsageObservation {
-  validateAndRecord: (event: UsageEvent) => Promise<boolean>;
-  log: (event: { route: UsageRoute; status: number; records: number; keyed: boolean }) => void;
+  validateAndRecord: (event: UsageEvent) => Promise<boolean | QuotaRefusal>;
+  log: (event: { route: UsageRoute; status: number; records: number; keyed: boolean; website: boolean }) => void;
 }
 
 export const hashRegistryKey = (authorization: string): string | undefined => {
@@ -39,6 +43,15 @@ export const loadUsageObservation = (env = process.env): UsageObservation | unde
       const result: unknown = await response.json();
       if (!result || typeof result !== "object" || !("valid" in result) || typeof result.valid !== "boolean") {
         throw new Error("Registry key service unavailable");
+      }
+      if ("limit" in result) {
+        const { limit } = result;
+        if (result.valid || (limit !== "minute_requests" && limit !== "daily_requests" && limit !== "daily_records")
+          || !("retry_after" in result) || typeof result.retry_after !== "number"
+          || !Number.isInteger(result.retry_after) || result.retry_after < 1 || result.retry_after > 86400) {
+          throw new Error("Registry key service unavailable");
+        }
+        return { limit, retryAfter: result.retry_after };
       }
       return result.valid;
     },
