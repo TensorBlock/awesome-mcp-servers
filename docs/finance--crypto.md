@@ -984,3 +984,5 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [gewenbo01-debug/gaspulse-x402](https://github.com/gewenbo01-debug/gaspulse-x402) 📇 🏠 - Zero-API-key Base L2 & EVM EIP-1559 fee percentiles (p25/p50/p75/p90), 5-chain tx USD cost estimator, and 5-chain ERC-20 balance scanner via Streamable HTTP/stdio MCP & x402 Base USDC.
 
 - [Solana CoinGecko Alpha & Risk MCP Server (driftwork-dev/solana-coingecko-agent)](https://github.com/driftwork-dev/solana-coingecko-agent): Zero-dependency Node.js MCP Server (stdio) + interactive web console for Solana DEX analytics, token safety/RugCheck scoring, top-10 holder concentration, and LP APR screening via CoinGecko Pro & Solana RPC.
+
+- [cryptomarkets-cc/crypto-listings-api](https://github.com/cryptomarkets-cc/crypto-listings-api): This remote MCP server lets agents answer what crypto exchanges listed, delisted or flagged, read from the exchanges' own announcement pages (Binance, OKX, Bybit, Bitget, MEXC, KuCoin, Upbit, Bithumb, Gate, Coinbase, Kraken and others). Four read-only tools: crypto_listings (listings, delistings and warning notices with assets, market, effective time...
