@@ -360,6 +360,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
 
 <br />
+- **[Meridian by Mountain Wave](https://github.com/aaronwestphal/meridian-mcp)** — Remote Streamable HTTP MCP server (`https://meridian.mountainwave.ai/mcp`) unifying 574.8M+ US & global public records across 17 verticals (FDA/Global Regulatory, USPTO Patents, SEC Form ADV/EDGAR, DOL ERISA 5500, USAspending GovCon, OFAC, Construction Permits, EPA, FDIC/NCUA) with 121 annotated tools, 5 interactive MCP Apps (`ui://`) widgets, OAuth 2.1 CIMD+DCR, and x402 Base USDC pay-per-call.
 
 ## 🤝 <a name="ai-services"></a>AI Services
 
