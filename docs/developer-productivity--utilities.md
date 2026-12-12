@@ -790,3 +790,5 @@ Servers enhancing developer workflows, integrating with IDEs, accessing document
 - [gewenbo01-debug/contextdiet-x402](https://github.com/gewenbo01-debug/contextdiet-x402) 📇 🏠 - Zero-dependency JSON columnar hoister, 3-gram RAG/log deduplicator, and SSRF-guarded HTML-to-Markdown/BM25 distiller via Streamable HTTP/stdio MCP & x402 Base USDC.
 
 - [juw12/precedent](https://github.com/juw12/precedent): Checks an AI coding agent's "I can't" and "done" claims against evidence from local agent history before they reach you, and denies patches that weaken tests. 5 MCP tools. Transport: stdio. Python 3.8+. MIT.
+
+- [LEGION EPOCH](https://github.com/zerogemo/legion-epoch): Inspect a local AI-agent fleet through six read-only MCP tools: discover project folders, distinguish declared capabilities from observed runtime, inspect candidate and archive/quarantine evidence, review capability gaps, and verify the append-only audit ledger. EPOCH does not treat folder presence or a running process as proof of functional task success.
