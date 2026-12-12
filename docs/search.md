@@ -582,3 +582,5 @@ Servers providing web search capabilities or interfacing with specialized search
 - [SourcingHQ](https://sourcinghq.ai/tools/chatgpt-and-claude): Draft an RFQ (request for quotation) from a list of items or a customer's enquiry, and compare 2 to 6 supplier quotes line by line. Each result comes with a link that opens it on sourcinghq.ai for 7 days. It works only from what the chat passes to it, and doesn't send requests to suppliers, collect quotes or find suppliers.
 
 - [DocFlow](https://getdocflow.eu): Private e-signature for AI agents — pay only per successfully signed document. E2EE, documents never stored, signers free, 9 MCP tools, 10 free signed docs/month.
+
+- [ARC (arcreport.ai): Agentic Report Card](https://www.arcreport.ai): This remote MCP server lets an agent ask, before checkout, whether AI agents can reach checkout at an online store, see what blocked them, find stores where a saved check returned a checkout link, and read which AI bots a store's robots.txt allows. Dated records; 38,000+ stores checked so far. Free, no key.
