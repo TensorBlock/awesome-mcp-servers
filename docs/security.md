@@ -405,4 +405,6 @@ Servers interacting with security tools and platforms, vulnerability databases, 
 
 - [Veto](https://github.com/ticklayer/withveto) ☁️ - Deterministic edge software supply-chain security gatekeeper and remote Streamable HTTP MCP server (`https://withveto.com/mcp`) returning `ALLOW / SUBSTITUTE / VETO` verdicts across npm, PyPI, Cargo, and Go with CISA KEV, FIRST EPSS, OpenSSF Scorecard, transitive SPDX license auditing, slopsquat detection, and Ed25519 receipts. Official MCP Registry: `com.withveto/veto`. [Website](https://withveto.com).
 
+- [gewenbo01-debug/canaryhook-x402](https://github.com/gewenbo01-debug/canaryhook-x402) 📇 🏠 - Zero-param $0.001 Base USDC x402 settlement canary, timing-safe Stripe/GitHub/Slack/Svix webhook HMAC verifier, and GitHub repo postinstall honeypot scanner via Streamable HTTP/stdio MCP.
+
 - [HailBytes Security MCP](https://github.com/HailBytes/security-mcp): 21 read-only security tools for agents: CVSS scoring, CVE lookup with CISA KEV and EPSS, SBOM scan/diff/quality, security headers and CSP, SPF/DKIM/DMARC, pentest scope checks and MCP config scanning. Endpoint: `https://hailbytes-security-mcp.hailbytes.workers.dev/mcp`. Transport: Streamable HTTP. Auth: RapidAPI key (`X-RapidAPI-Key`, free Basic plans). License: MIT.
