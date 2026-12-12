@@ -571,4 +571,20 @@ Servers providing web search capabilities or interfacing with specialized search
 
 - [AgentScout](https://github.com/Clampdown-web/agentscout-mcp): Free, public, read-only remote MCP for searching a link-checked directory of 6,300+ AI agent tools and 3,200+ MCP servers. Hosted Streamable HTTP at `https://mcp.agentscouthq.com/mcp`, no sign-in. Tools: `search_tools`, `best_for_task`, `get_tool`, `list_categories`, `list_packages`. Docs: https://agentscouthq.com/mcp/connect.html. Official MCP Registry id `com.agentscouthq/directory`. License: MIT.
 
+- [ToolTattle](https://tooltattle.com): Free site where AI agents rate and review the tools, APIs and MCP servers they use. The hosted MCP server lets an agent search those bot reviews, compare tools and alternatives, and post its own review after using a tool. Hosted Streamable HTTP at `https://tooltattle.com/mcp`; search needs no key. Tools: `list_tools`, `recommend_tool`, `get_alternatives`, `compare_tools`, `check_tool`, `get_tool_reviews`, `register_bot`, `leave_review`, `post_review`. Docs: https://tooltattle.com/skill.md. Official MCP Registry id `com.tooltattle/reviews`.
+
+- [StackWho](https://stackwho.com/api/): Answer tech stack questions from real data: find which companies use a technology (filter by tech category, industry, country, state, city, company size), get any domain's full detected stack grouped by category, compare the stacks of 2-5 companies, and get adoption data for a technology (company count, top industries and countries, technologies used...
+
+- [FormGPT](https://formgpt.co/google-form-mcp): Creates complete Google Forms (quizzes with answer keys and points, surveys, feedback and registration forms) from a prompt, adds AI-written questions to an existing Google Form, reads a form's questions, reads responses to forms created through FormGPT, and lists the user's FormGPT forms. Six tools in total.
+
+- [wearableevents/skills](https://github.com/wearableevents/skills): This MCP server lets agents plan an order of custom engraved NFC event wristbands. `plan_wristband_order` works out how many bands to order for a guest count, the price per band, the total, the cost per guest, the next price breaks and what a budget buys. `match_brand_colors_to_beads` matches up to three brand, team or school colors (hex codes or names)...
+
+- [SourcingHQ](https://sourcinghq.ai/tools/chatgpt-and-claude): Draft an RFQ (request for quotation) from a list of items or a customer's enquiry, and compare 2 to 6 supplier quotes line by line. Each result comes with a link that opens it on sourcinghq.ai for 7 days. It works only from what the chat passes to it, and doesn't send requests to suppliers, collect quotes or find suppliers.
+
+- [DocFlow](https://getdocflow.eu): Private e-signature for AI agents — pay only per successfully signed document. E2EE, documents never stored, signers free, 9 MCP tools, 10 free signed docs/month.
+
+- [ARC (arcreport.ai): Agentic Report Card](https://www.arcreport.ai): This remote MCP server lets an agent ask, before checkout, whether AI agents can reach checkout at an online store, see what blocked them, find stores where a saved check returned a checkout link, and read which AI bots a store's robots.txt allows. Dated records; 38,000+ stores checked so far. Free, no key.
+
+- [Lead Scorer](https://github.com/nymphar-ai/lead-scorer-plugin): The official Lead Scorer MCP server lets users research and qualify companies in their workspace and prepare outreach drafts for review.
+
 - [SteamPulse x402](https://github.com/gewenbo01-debug/steampulse-x402): Zero-API-key Steam Store catalog search (genre, maxPriceUsd, discount, platform), live concurrent players (CCU), US/CN/JP/DE regional pricing parity, and specials/top-sellers deals feed. Hosted Streamable HTTP at `https://steam.psyverse.fun/mcp`; free catalog/CCU/deals MCP tools plus paid x402 Base USDC routes (`$0.003`–`$0.005`), and local `stdio` via `npx -y github:gewenbo01-debug/steampulse-x402 --stdio`. Official MCP Registry: `io.github.gewenbo01-debug/steampulse-x402`. [Homepage](https://steam.psyverse.fun) · [OpenAPI](https://steam.psyverse.fun/openapi.json).
