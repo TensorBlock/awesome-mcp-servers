@@ -27,7 +27,7 @@ If you maintain an MCP server, the index can give your project a public profile,
 
 ## Coverage
 
-This repo currently indexes **7,747 unique MCP server links** from the category docs. The README stays lightweight while the full directory lives in `docs/*.md`, `data/catalog.json`, and the registry MCP server.
+Browse the [MCP Index](https://www.tensorblock.co/mcp) or explore the full directory in the category files under `docs/*.md`.
 
 ## Community Cleanup Queue
 
@@ -144,7 +144,7 @@ How entries become index data:
 5. `npm run profiles:build` generates `data/profiles/*.json` for stable per-server profiles.
 6. The deploy workflow publishes the refreshed catalog to the hosted API after changes land on `main`.
 
-For local development:
+For local development, run `npm ci` and `npm run catalog:build` before running tests or starting a server. The generated catalog is not committed.
 
 - `npm run registry:mcp` starts a local registry MCP server with `search_servers`, `get_server_profile`, and `get_install_config` tools.
 - `npm run registry:api:dev` starts a local HTTP API for search, category browsing, profiles, and install configs. See [TensorBlock MCP Index API](docs/index-api.md).
@@ -184,7 +184,7 @@ npm run build
 
 ## Browse by Category
 
-The README is now a lightweight entry point. Browse the full directory in the category pages below, or use `data/catalog.json` and the registry MCP server for agent-native search.
+Browse the full directory in the category pages below, or use the [Registry API](docs/index-api.md) for agent-native search.
 
 | Category | Listed entries | Full list |
 | --- | ---: | --- |
