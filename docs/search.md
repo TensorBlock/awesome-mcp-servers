@@ -584,3 +584,5 @@ Servers providing web search capabilities or interfacing with specialized search
 - [DocFlow](https://getdocflow.eu): Private e-signature for AI agents — pay only per successfully signed document. E2EE, documents never stored, signers free, 9 MCP tools, 10 free signed docs/month.
 
 - [ARC (arcreport.ai): Agentic Report Card](https://www.arcreport.ai): This remote MCP server lets an agent ask, before checkout, whether AI agents can reach checkout at an online store, see what blocked them, find stores where a saved check returned a checkout link, and read which AI bots a store's robots.txt allows. Dated records; 38,000+ stores checked so far. Free, no key.
+
+- [Lead Scorer](https://github.com/nymphar-ai/lead-scorer-plugin): The official Lead Scorer MCP server lets users research and qualify companies in their workspace and prepare outreach drafts for review.
