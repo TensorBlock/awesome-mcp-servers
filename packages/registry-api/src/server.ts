@@ -135,7 +135,40 @@ const handleRequest = async (
       return;
     }
 
+    if (url.pathname === "/internal/website-seo") {
+      response.setHeader("Cache-Control", "private, no-store");
+      response.setHeader("Vary", "Authorization");
+      if (!state.websiteAccess) {
+        sendError(response, 404, "Not found");
+        return;
+      }
+      // A single client bucket for builds, independent of visitor IPs.
+      const refusal = state.websiteAccess.authorize(request.headers.authorization ?? "", "0".repeat(64), true);
+      if (refusal) {
+        if (refusal.retryAfter) response.setHeader("Retry-After", refusal.retryAfter);
+        sendError(response, refusal.status, refusal.message);
+        return;
+      }
+      const profiles = state.catalog.map(({ id, name, category, description, links, transport, auth, install, source }) => ({
+        id, name, category, description, transport,
+        links: { primary: links.primary, repo: links.repo, homepage: links.homepage, docs: links.docs },
+        auth: { type: auth.type },
+        install: { confidence: install.confidence },
+        lastUpdatedAt: source.lastUpdatedAt,
+      }));
+      response.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
+      response.end(JSON.stringify(profiles));
+      return;
+    }
+
+    if (url.pathname === "/robots.txt") {
+      response.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });
+      response.end("User-agent: *\nAllow: /\n");
+      return;
+    }
+
     if (segments[0] === "servers" && segments.length === 2) {
+      response.setHeader("X-Robots-Tag", "noindex, follow");
       const entry = findServer(state.catalog, segments[1]);
 
       if (!entry) {
@@ -214,6 +247,16 @@ const handleRequest = async (
         if (hash) {
           try {
             const valid = await observation.validateAndRecord({ key_hash: hash, route: usageRoute, status: 200, records: count });
+            if (typeof valid === "object") {
+              const reason = {
+                minute_requests: "Free per-minute request limit reached.",
+                daily_requests: "Free daily request limit reached.",
+                daily_records: "This response exceeds your remaining daily records. Try a smaller result set.",
+              }[valid.limit];
+              response.setHeader("Retry-After", valid.retryAfter);
+              sendError(response, 429, reason + " Check usage or get free unlimited Partner access at https://www.tensorblock.co/mcp/api-keys");
+              return false;
+            }
             if (!valid) {
               sendError(response, 401, "Invalid or revoked Registry API key");
               return false;
