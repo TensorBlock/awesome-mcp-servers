@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kopachelli-socrata-mcp-fd2c4a58",
+  "source": {
+    "issue": 9206,
+    "projectUrl": "https://github.com/Kopachelli/socrata-mcp"
+  },
+  "install": {
+    "commands": [
+      "socrata-mcp",
+      "npm install -g socrata-mcp"
+    ],
+    "env": [
+      "SOCRATA_APP_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}

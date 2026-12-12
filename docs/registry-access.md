@@ -75,6 +75,6 @@ or in the same deployment; turning off enforcement alone does not stop keyed
 validation calls. Disabling both restores anonymous API access as an emergency
 availability rollback, not an access-control solution.
 
-The repository's `data/catalog.json` and generated profiles remain public under
-the existing repository terms. HTML/SEO pages expose their visible metadata too.
-Do not describe this as preventing copying of all catalog data.
+The aggregate `data/catalog.json` is a build output, not a published download.
+Source entries, individual profiles and older Git revisions remain public.
+API authentication does not prevent rebuilding the catalog from those sources.
