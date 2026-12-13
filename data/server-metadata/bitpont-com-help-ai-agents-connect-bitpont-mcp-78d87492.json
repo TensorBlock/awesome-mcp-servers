@@ -13,7 +13,9 @@
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "Public discovery requires no API key within published limits. Transactional operations require the applicable wallet signing and permissions."
+    ]
   },
   "clients": [
     "See the official connection guide and https://www.bitpont.com/developers/ai-clients/ for client-specific setup."
