@@ -1104,6 +1104,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite)                                                                 | Read-only YouTube Studio channel analytics captured locally into SQLite          | TypeScript        |
 | [zaDojo](https://zadojo.com/docs/mcp)                                                                                                            | Search Console, GA4, rank tracking, SERP and AI visibility data for SEO and GEO  | Remote            |
 | [ZeroBounce MCP](https://github.com/zerobounce/zerobounce-mcp)                                                                                   | Email validation, scoring, finder, bulk cleaning and inbox placement             | TypeScript        |
+| [Zilfu](https://github.com/zilfu/app) | Schedule, draft and analyze social posts across 8 networks, self-hosted or cloud | PHP |
 
 ### Knowledge Management
 
