@@ -242,6 +242,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Tencent CloudBase AI Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit)                                                         | Tencent CloudBase database, auth, and cloud functions                            | TypeScript        |
 | [Termalin](https://termal.in/mcp/) | Run SSH commands, edit files and query databases on your own servers | Remote |
 | [Terraform MCP](https://github.com/hashicorp/terraform-mcp-server)                                                                               | Official HashiCorp Terraform / OpenTofu                                          | Go                |
+| [TiHub](https://github.com/ximmit/tihub-mcp) | Databricks, Snowflake, Redshift, Glue and AWS cost estimates on list prices | JavaScript |
 | [Vercel Next DevTools MCP](https://github.com/vercel/next-devtools-mcp)                                                                          | Official Next.js dev tools for coding agents                                     | TypeScript        |
 | [Zorven](https://github.com/tkodcumpeg4/zorven)                                                                                                  | Publish localhost services over HTTPS with private networking and MCP            | Go                |
 
