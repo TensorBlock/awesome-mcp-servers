@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-saahilgoel-rootscan-mcp-2dfa3467",
+  "source": {
+    "issue": 9154,
+    "projectUrl": "https://github.com/saahilgoel/rootscan-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.rootscan.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "ChatGPT",
+    "VS Code",
+    "Windsurf",
+    "Codex"
+  ],
+  "license": "MIT"
+}

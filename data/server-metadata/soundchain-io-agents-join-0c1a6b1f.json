@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "soundchain-io-agents-join-0c1a6b1f",
+  "source": {
+    "issue": 9100,
+    "projectUrl": "https://soundchain.io/agents/join"
+  },
+  "links": {
+    "endpoint": "https://web.anvil.soundchain.io/api/agent/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (claude.ai connectors",
+    "Claude Code)",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Hosted service (not open source)"
+}

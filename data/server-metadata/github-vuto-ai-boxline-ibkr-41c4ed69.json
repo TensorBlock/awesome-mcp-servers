@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vuto-ai-boxline-ibkr-41c4ed69",
+  "source": {
+    "issue": 9037,
+    "projectUrl": "https://github.com/vuto-ai/boxline-ibkr"
+  },
+  "links": {
+    "endpoint": "https://useboxline.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/vuto-ai/boxline-ibkr.git boxline-sync --doctor"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Codex CLI"
+  ],
+  "license": "MIT"
+}

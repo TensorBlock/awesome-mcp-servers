@@ -19,6 +19,7 @@ import { renderServerProfilePage } from "./profilePage.js";
 import { webProfileTemplate } from "./webProfile.js";
 import { renderBadgeSvg, renderMissingServerBadgeSvg } from "./badge.js";
 import { hashRegistryKey, loadUsageObservation, type UsageObservation, type UsageRoute } from "./usageObservation.js";
+import { loadWebsiteAccess, type WebsiteAccess } from "./websiteAccess.js";
 
 const CLIENT_ALIASES: Record<string, ClientName> = {
   "claude": "claude",
@@ -38,6 +39,8 @@ interface RegistryApiState {
   build: BuildInfo;
   bulkReadBackoff?: BulkReadBackoff;
   usageObservation?: UsageObservation;
+  requireApiKey?: boolean;
+  websiteAccess?: WebsiteAccess;
 }
 
 interface BulkReadBackoff {
@@ -73,10 +76,21 @@ export const loadBuildInfo = (buildInfoPath = process.env.BUILD_INFO_PATH ?? "da
   }
 };
 
-export const createRegistryApiServer = (state: RegistryApiState) =>
-  createServer((request, response) => {
+export const parseRequireApiKey = (value: string | undefined): boolean => {
+  if (value !== undefined && value !== "true" && value !== "false") {
+    throw new Error("REGISTRY_REQUIRE_API_KEY must be true or false");
+  }
+  return value === "true";
+};
+
+export const createRegistryApiServer = (state: RegistryApiState) => {
+  if (state.requireApiKey && !state.usageObservation) {
+    throw new Error("Mandatory Registry keys require usage validation");
+  }
+  return createServer((request, response) => {
     void handleRequest(request, response, state);
   });
+};
 
 const handleRequest = async (
   request: IncomingMessage,
@@ -95,7 +109,13 @@ const handleRequest = async (
     return;
   }
 
-  const url = new URL(request.url ?? "/", "http://localhost");
+  let url: URL;
+  try {
+    url = new URL(request.url ?? "/", "http://localhost");
+  } catch {
+    sendError(response, 400, "Invalid request URL");
+    return;
+  }
   const segments = url.pathname.split("/").filter(Boolean);
 
   try {
@@ -115,7 +135,40 @@ const handleRequest = async (
       return;
     }
 
+    if (url.pathname === "/internal/website-seo") {
+      response.setHeader("Cache-Control", "private, no-store");
+      response.setHeader("Vary", "Authorization");
+      if (!state.websiteAccess) {
+        sendError(response, 404, "Not found");
+        return;
+      }
+      // A single client bucket for builds, independent of visitor IPs.
+      const refusal = state.websiteAccess.authorize(request.headers.authorization ?? "", "0".repeat(64), true);
+      if (refusal) {
+        if (refusal.retryAfter) response.setHeader("Retry-After", refusal.retryAfter);
+        sendError(response, refusal.status, refusal.message);
+        return;
+      }
+      const profiles = state.catalog.map(({ id, name, category, description, links, transport, auth, install, source }) => ({
+        id, name, category, description, transport,
+        links: { primary: links.primary, repo: links.repo, homepage: links.homepage, docs: links.docs },
+        auth: { type: auth.type },
+        install: { confidence: install.confidence },
+        lastUpdatedAt: source.lastUpdatedAt,
+      }));
+      response.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
+      response.end(JSON.stringify(profiles));
+      return;
+    }
+
+    if (url.pathname === "/robots.txt") {
+      response.writeHead(200, { "Content-Type": "text/plain; charset=utf-8" });
+      response.end("User-agent: *\nAllow: /\n");
+      return;
+    }
+
     if (segments[0] === "servers" && segments.length === 2) {
+      response.setHeader("X-Robots-Tag", "noindex, follow");
       const entry = findServer(state.catalog, segments[1]);
 
       if (!entry) {
@@ -151,16 +204,42 @@ const handleRequest = async (
       : segments.length === 3 ? (segments[2] === "recent" || segments[2] === "updated" ? segments[2] : "profile")
       : segments.length === 4 && segments[3] === "install-config" ? "install_config" : undefined;
     let beforeSend: BeforeSend = async () => true;
-    if (state.usageObservation && usageRoute) {
+    let websiteRequest = false;
+    const observation = state.usageObservation;
+    const authorization = request.headers.authorization;
+    const keyed = authorization !== undefined;
+    let records = 0;
+    if (usageRoute && observation) {
+      response.on("finish", () => observation.log({ route: usageRoute, status: response.statusCode, records, keyed, website: websiteRequest }));
+    }
+    if (usageRoute && /^Bearer tbw_/i.test(request.headers.authorization ?? "")) {
       response.setHeader("Vary", "Authorization");
-      const observation = state.usageObservation;
-      const authorization = request.headers.authorization;
-      const keyed = authorization !== undefined;
-      let records = 0;
-      response.on("finish", () => observation.log({ route: usageRoute, status: response.statusCode, records, keyed }));
+      response.setHeader("Cache-Control", "private, no-store");
+      if (!state.websiteAccess) {
+        sendError(response, 401, "Invalid website credentials");
+        return;
+      }
+      const refusal = state.websiteAccess.authorize(request.headers.authorization!, request.headers["x-registry-website-client"],
+        usageRoute === "profile" || usageRoute === "install_config");
+      websiteRequest = !refusal || refusal.status === 429;
+      if (refusal) {
+        if (refusal.retryAfter) response.setHeader("Retry-After", refusal.retryAfter);
+        sendError(response, refusal.status, refusal.message);
+        return;
+      }
+    }
+    if (usageRoute && state.requireApiKey && request.headers.authorization === undefined) {
+      response.setHeader("Vary", "Authorization");
+      response.setHeader("Cache-Control", "private, no-store");
+      response.setHeader("WWW-Authenticate", 'Bearer realm="MCP Registry"');
+      sendError(response, 401, "Registry API key required. Create one at https://www.tensorblock.co/mcp/api-keys");
+      return;
+    }
+    if (observation && usageRoute) {
+      response.setHeader("Vary", "Authorization");
       if (keyed) response.setHeader("Cache-Control", "private, no-store");
-      const hash = keyed ? hashRegistryKey(authorization) : undefined;
-      if (keyed && !hash) {
+      const hash = keyed && !websiteRequest ? hashRegistryKey(authorization) : undefined;
+      if (keyed && !websiteRequest && !hash) {
         sendError(response, 401, "Invalid Registry API key");
         return;
       }
@@ -168,6 +247,16 @@ const handleRequest = async (
         if (hash) {
           try {
             const valid = await observation.validateAndRecord({ key_hash: hash, route: usageRoute, status: 200, records: count });
+            if (typeof valid === "object") {
+              const reason = {
+                minute_requests: "Free per-minute request limit reached.",
+                daily_requests: "Free daily request limit reached.",
+                daily_records: "This response exceeds your remaining daily records. Try a smaller result set.",
+              }[valid.limit];
+              response.setHeader("Retry-After", valid.retryAfter);
+              sendError(response, 429, reason + " Check usage or get free unlimited Partner access at https://www.tensorblock.co/mcp/api-keys");
+              return false;
+            }
             if (!valid) {
               sendError(response, 401, "Invalid or revoked Registry API key");
               return false;
@@ -494,6 +583,8 @@ export const main = (): void => {
     build: loadBuildInfo(),
     bulkReadBackoff,
     usageObservation: loadUsageObservation(),
+    requireApiKey: parseRequireApiKey(process.env.REGISTRY_REQUIRE_API_KEY),
+    websiteAccess: loadWebsiteAccess(),
   });
 
   server.listen(port, host, () => {

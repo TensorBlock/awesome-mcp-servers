@@ -6,5 +6,8 @@ export const webProfileBaseUrl = (): string =>
 export const webProfileUrl = (serverId: string): string =>
   `${webProfileBaseUrl()}/${encodeURIComponent(serverId)}`;
 
+export const canonicalWebProfileUrl = (serverId: string): string =>
+  `https://www.tensorblock.co/mcp/servers/${encodeURIComponent(serverId)}`;
+
 export const webProfileTemplate = (): string =>
   `${webProfileBaseUrl()}/{id}`;

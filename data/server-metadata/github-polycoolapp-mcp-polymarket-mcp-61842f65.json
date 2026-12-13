@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-polycoolapp-mcp-polymarket-mcp-61842f65",
+  "source": {
+    "issue": 8987,
+    "projectUrl": "https://github.com/polycoolapp-mcp/polymarket-mcp"
+  },
+  "links": {
+    "endpoint": "https://polycoolapp.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP registry name: com.polycoolapp/polymarket"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (claude.ai",
+    "Claude Code)",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "Codex"
+  ],
+  "license": "MIT"
+}

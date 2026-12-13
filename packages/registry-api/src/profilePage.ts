@@ -1,6 +1,6 @@
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
 import { badgeMarkdown } from "./badge.js";
-import { webProfileUrl } from "./webProfile.js";
+import { canonicalWebProfileUrl, webProfileUrl } from "./webProfile.js";
 
 const CLIENTS = ["claude-desktop", "cursor", "codex", "vscode"] as const;
 const DISCORD_URL = "https://discord.com/invite/Ej5NmeHFf2";
@@ -34,6 +34,8 @@ export const renderServerProfilePage = (entry: CatalogEntry): string => {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeAttribute(entry.description)}">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="${escapeAttribute(canonicalWebProfileUrl(entry.id))}">
   <style>
     :root {
       color-scheme: light;
@@ -246,7 +248,7 @@ export const renderServerProfilePage = (entry: CatalogEntry): string => {
         ${optionalLink("Homepage", entry.links.homepage)}
         ${optionalLink("Remote endpoint", entry.links.endpoint)}
         <a class="button" href="${escapeAttribute(profileUrl)}">Website profile</a>
-        <a class="button" href="/v1/servers/${encodeURIComponent(entry.id)}">JSON profile</a>
+        <a class="button" href="https://www.tensorblock.co/docs/registry/server-profile">Profile API docs</a>
       </div>
     </section>
 
@@ -271,7 +273,7 @@ export const renderServerProfilePage = (entry: CatalogEntry): string => {
         <dt>Environment</dt>
         <dd>${envVars}</dd>
         <dt>Generated configs</dt>
-        <dd>${CLIENTS.map((client) => `<a href="/v1/servers/${encodeURIComponent(entry.id)}/install-config?client=${client}${client === "codex" ? "&amp;format=toml" : ""}">${client === "codex" ? "Codex (config.toml)" : client}</a>`).join(" · ")}</dd>
+        <dd>${CLIENTS.map((client) => `<a href="${escapeAttribute(profileUrl)}?client=${client}">${client === "codex" ? "Codex (config.toml)" : client}</a>`).join(" · ")}</dd>
       </dl>
     </section>
 

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dextermos-dev-genesis-bounty-hunter-19e5ddb1",
+  "source": {
+    "issue": 9133,
+    "projectUrl": "https://github.com/dextermos-dev/genesis-bounty-hunter"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @dextermos-dev in #9133 under the community profile-claim process.",
+      "Requested profile metadata in #9133: Category: Security Transport: stdio, streamable-http Auth: unknown Install confidence: medium License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@dextermos-dev"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

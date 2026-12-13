@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "arcreport-ai-fb5656bf",
+  "source": {
+    "issue": 9175,
+    "projectUrl": "https://www.arcreport.ai"
+  },
+  "links": {
+    "endpoint": "https://www.arcreport.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "other MCP clients"
+  ],
+  "license": "MIT (repo abab7575/arc-mcp); data CC-BY-4.0"
+}

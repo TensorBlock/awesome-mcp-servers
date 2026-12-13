@@ -9,6 +9,16 @@ const env = {
 };
 const event = { key_hash: "a".repeat(64), route: "search" as const, status: 200, records: 2 };
 
+it("accepts only a well-formed account quota refusal", async () => {
+  const reply = { valid: false, limit: "daily_records", retry_after: 60 };
+  vi.stubGlobal("fetch", vi.fn()
+    .mockResolvedValueOnce(Response.json(reply))
+    .mockResolvedValueOnce(Response.json({ ...reply, retry_after: -1 })));
+  const usage = loadUsageObservation(env)!;
+  expect(await usage.validateAndRecord(event)).toEqual({ limit: "daily_records", retryAfter: 60 });
+  await expect(usage.validateAndRecord(event)).rejects.toThrow("Registry key service unavailable");
+});
+
 it("is default off and validates enabled service settings", () => {
   expect(loadUsageObservation({})).toBeUndefined();
   expect(() => loadUsageObservation({ REGISTRY_USAGE_ENABLED: "true" })).toThrow();

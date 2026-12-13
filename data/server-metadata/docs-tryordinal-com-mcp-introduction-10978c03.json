@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "docs-tryordinal-com-mcp-introduction-10978c03",
+  "source": {
+    "issue": 8898,
+    "projectUrl": "https://docs.tryordinal.com/mcp/introduction"
+  },
+  "links": {
+    "endpoint": "https://app.tryordinal.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "any MCP client with remote OAuth support"
+  ],
+  "license": "Proprietary hosted service"
+}

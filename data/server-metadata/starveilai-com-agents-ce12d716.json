@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "starveilai-com-agents-ce12d716",
+  "source": {
+    "issue": 9074,
+    "projectUrl": "https://starveilai.com/agents"
+  },
+  "links": {
+    "endpoint": "https://starveilai.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx skills add gdfsdjj145/starveil-comic-skill"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Cline",
+    "Codex",
+    "Antigravity",
+    "VS Code",
+    "and any Streamable HTTP + OAuth 2.1 MCP client"
+  ],
+  "license": "Hosted remote MCP service (free first comic page + first edit trial); companion 6 Agent Skills are MIT licensed..."
+}

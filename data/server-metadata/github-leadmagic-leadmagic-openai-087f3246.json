@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-leadmagic-leadmagic-openai-087f3246",
+  "source": {
+    "issue": 8965,
+    "projectUrl": "https://github.com/LeadMagic/leadmagic-openai"
+  },
+  "links": {
+    "endpoint": "https://mcp.leadmagic.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "ChatGPT",
+    "VS Code",
+    "Grok",
+    "other MCP clients"
+  ],
+  "license": "MIT"
+}
