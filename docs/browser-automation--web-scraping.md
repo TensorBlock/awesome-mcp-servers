@@ -487,4 +487,4 @@ Servers using tools for browser control, automation, and extracting content from
 
 - [mheci/money-md-mcp-actor](https://github.com/mheci/money-md-mcp-actor): Zero-dependency Node.js stdio MCP server and Apify Actor that crawls web pages to clean Markdown while preserving prefilled HTML form control state (`<input value>`, `<textarea>`, `<option selected>`) and generates `llms.txt` / `llms-full.txt` bundles with hard page budget caps. Live on Apify Store (`https://apify.com/tuxpixel/money-md-mcp-actor`).
 
-- [Testence](https://github.com/kiselas/testence): Inspect a live browser, run Playwright tests with pytest and read failure evidence in an initialized Testence project. Install: `uvx testence@0.1.0a3 mcp --project .`. Transport: stdio. License: Apache-2.0.
+- [Testence](https://github.com/kiselas/testence): Inspect a live browser, run Playwright tests with pytest and read failure evidence in an initialized Testence project. Install: `uvx testence@0.1.0a4 mcp --project .`. Transport: stdio. License: Apache-2.0.
