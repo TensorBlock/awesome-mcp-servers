@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jgravelle-jcodemunch-mcp-e6d346c5",
+  "source": {
+    "issue": 7580,
+    "projectUrl": "https://github.com/jgravelle/jcodemunch-mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "JCODEMUNCH_LICENSE_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Gemini",
+    "Windsurf",
+    "any MCP client"
+  ],
+  "license": "LicenseRef-jCodeMunch-Dual-Use-1 (free for non-commercial use; commercial use needs a one-time license)"
+}

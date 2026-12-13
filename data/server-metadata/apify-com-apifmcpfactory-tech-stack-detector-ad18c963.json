@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-tech-stack-detector-ad18c963",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/tech-stack-detector"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/tech-stack-detector",
+    "docs": "https://howthtechnologyfactory.pro/products/tech-stack-detector.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tech-stack-detector"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Add the URL as a remote MCP server and sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "apifmcpfactory--tech-stack-detector"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Authenticated initialize and tools/list succeeded. Actor execution was outside this check."
+    ]
+  }
+}

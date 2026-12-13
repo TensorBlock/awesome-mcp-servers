@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-simoncoombes-tradefloor-fc3ba646",
+  "source": {
+    "projectUrl": "https://github.com/simoncoombes/tradefloor"
+  },
+  "links": {
+    "docs": "https://github.com/simoncoombes/tradefloor/blob/main/docs/MCP.md"
+  },
+  "install": {
+    "commands": [
+      "pip install \"tradefloor[mcp]\"",
+      "tradefloor-mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

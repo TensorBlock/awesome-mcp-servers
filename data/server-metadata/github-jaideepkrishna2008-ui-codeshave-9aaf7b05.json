@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jaideepkrishna2008-ui-codeshave-9aaf7b05",
+  "source": {
+    "projectUrl": "https://github.com/jaideepkrishna2008-ui/codeshave"
+  },
+  "links": {
+    "docs": "https://github.com/jaideepkrishna2008-ui/codeshave#ready-made-configuration-code-for-ai-assistants"
+  },
+  "install": {
+    "commands": ["uvx codeshave mcp"],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": ["stdio"],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

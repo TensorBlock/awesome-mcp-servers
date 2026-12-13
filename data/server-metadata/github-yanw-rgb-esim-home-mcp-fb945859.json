@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yanw-rgb-esim-home-mcp-fb945859",
+  "source": {
+    "issue": 8080,
+    "projectUrl": "https://github.com/YANW-RGB/esim-home-mcp"
+  },
+  "links": {
+    "endpoint": "https://esim-home.com/api/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}

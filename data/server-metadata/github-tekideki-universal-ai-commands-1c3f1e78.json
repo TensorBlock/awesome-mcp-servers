@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tekideki-universal-ai-commands-1c3f1e78",
+  "source": {
+    "issue": 7782,
+    "projectUrl": "https://github.com/TekiDeki/Universal-AI-Commands"
+  },
+  "install": {
+    "commands": [
+      "npx -y universal-ai-commands mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "VS Code Copilot"
+  ],
+  "license": "Apache-2.0"
+}

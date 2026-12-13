@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gaugedb-com-chatgpt-2a1bf5e8",
+  "source": {
+    "issue": 8216,
+    "projectUrl": "https://gaugedb.com/chatgpt"
+  },
+  "links": {
+    "endpoint": "https://gaugedb.com/integrations/public-games/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "Proprietary (closed source, hosted)"
+}

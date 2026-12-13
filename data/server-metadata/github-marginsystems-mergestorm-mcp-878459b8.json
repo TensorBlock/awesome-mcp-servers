@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-marginsystems-mergestorm-mcp-878459b8",
+  "source": {
+    "issue": 7735,
+    "projectUrl": "https://github.com/marginsystems/mergestorm-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @marginsystems in #7735 under the community profile-claim process.",
+      "Requested profile metadata in #7735: - Description: Software factory for AI agents: GitHub issue and PR reviews (Vortex), automated finding fixes (Cyclone), stacked PRs, bounded stack recovery, and a verified merge queue. - Homepage:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@marginsystems"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "description": "Software factory for AI agents: issue and PR reviews, automated finding fixes, stacked PRs, bounded stack recovery and a verified merge queue.",
+  "links": {
+    "homepage": "https://mergestorm.ai",
+    "docs": "https://mergestorm.ai/docs#mcp",
+    "endpoint": "https://api.mergestorm.ai/api/v1/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y mergestorm-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Hosted endpoint uses OAuth 2.1; local stdio uses the local session."
+    ]
+  },
+  "license": "MIT"
+}

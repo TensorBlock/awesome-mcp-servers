@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sylphxai-repomap-c0f96cd1",
+  "source": {
+    "projectUrl": "https://github.com/SylphxAI/repomap"
+  },
+  "links": {
+    "docs": "https://github.com/SylphxAI/repomap#quickstart"
+  },
+  "install": {
+    "commands": [
+      "npx -y @sylphx/repomap mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

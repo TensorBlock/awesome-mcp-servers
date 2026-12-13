@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-arielonoriaga-iron-suite-02fb8125",
+  "source": {
+    "issue": 7337,
+    "projectUrl": "https://github.com/arielonoriaga/iron-suite"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @arielonoriaga in #7337 under the community profile-claim process.",
+      "Requested profile metadata in #7337: Category: Knowledge Management & Memory Transport: stdio Auth: unknown Install confidence: low License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@arielonoriaga"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

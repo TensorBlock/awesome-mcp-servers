@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mhrabea-tagteam-ai-0d0d8edc",
+  "source": {
+    "issue": 9148,
+    "projectUrl": "https://github.com/MHRabea/tagteam-ai"
+  },
+  "install": {
+    "commands": [
+      "npx -y -p tagteam-ai tagteam mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "any stdio MCP client"
+  ],
+  "license": "Apache-2.0"
+}

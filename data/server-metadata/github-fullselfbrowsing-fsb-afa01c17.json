@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-fullselfbrowsing-fsb-afa01c17",
+  "source": {
+    "projectUrl": "https://github.com/fullselfbrowsing/FSB"
+  },
+  "links": {
+    "docs": "https://github.com/fullselfbrowsing/FSB#manual-examples"
+  },
+  "install": {
+    "commands": [
+      "npx -y fsb-mcp-server@latest"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

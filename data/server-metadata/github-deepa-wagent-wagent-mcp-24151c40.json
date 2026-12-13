@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-deepa-wagent-wagent-mcp-24151c40",
+  "source": {
+    "issue": 8128,
+    "projectUrl": "https://github.com/deepa-wagent/wagent-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.wagent.sh/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (web and Desktop)",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "n8n",
+    "Make",
+    "Zapier"
+  ],
+  "license": "Listing repo (wagent-mcp) is MIT; the hosted service is proprietary."
+}

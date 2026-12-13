@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tubban1-vibe-monitor-5563f84b",
+  "source": {
+    "projectUrl": "https://github.com/tubban1/vibe-monitor"
+  },
+  "links": {
+    "docs": "https://github.com/tubban1/vibe-monitor#the-open-source-mcp-server"
+  },
+  "install": {
+    "commands": [
+      "npx -y --registry=https://registry.npmjs.org @vibe-monitor/setup@latest mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-publicrows-mcp-5d5b9b52",
+  "source": {
+    "issue": 7926,
+    "projectUrl": "https://github.com/publicrows/mcp/tree/main/plugins/publicrows-web"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=publicrows/web-search-api,publicrows/document-to-data,publicrows/website-contact-details,publicrows/domain-dns-whois,publicrows/google-maps-business-leads"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with Apify OAuth or supply an Apify API token as a Bearer token. Actor usage is billed per row."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Claude.ai connectors",
+    "Cursor",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT (repo); tools are pay-per-row Apify actors"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alex09x-kyb-f75716d1",
+  "source": {
+    "issue": 9061,
+    "projectUrl": "https://github.com/alex09x/kyb"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}

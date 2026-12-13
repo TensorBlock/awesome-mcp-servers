@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "typematchup-org-110a01a8",
+  "source": {
+    "issue": 7533,
+    "projectUrl": "https://www.typematchup.org/"
+  },
+  "links": {
+    "endpoint": "https://www.typematchup.org/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}

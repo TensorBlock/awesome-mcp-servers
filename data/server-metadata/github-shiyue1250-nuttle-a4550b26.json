@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-shiyue1250-nuttle-a4550b26",
+  "source": {
+    "issue": 8890,
+    "projectUrl": "https://github.com/shiyue1250/nuttle"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:8787/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "any MCP client"
+  ],
+  "license": "AGPL-3.0"
+}

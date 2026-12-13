@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-liusheng22-agy-codex-4e1c23f4",
+  "source": {
+    "issue": 8456,
+    "projectUrl": "https://github.com/liusheng22/agy-codex"
+  },
+  "install": {
+    "commands": [
+      "uvx agy-codex-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "See LICENSE in the repo"
+}

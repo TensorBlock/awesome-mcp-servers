@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "neurlead-com-connect-5f9b0d62",
+  "source": {
+    "issue": 8535,
+    "projectUrl": "https://neurlead.com/connect"
+  },
+  "links": {
+    "endpoint": "https://mcp.neurlead.com/connect/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "other clients that support remote MCP with OAuth"
+  ],
+  "license": "Proprietary (hosted service)"
+}

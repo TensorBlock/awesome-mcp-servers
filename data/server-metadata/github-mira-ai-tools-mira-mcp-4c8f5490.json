@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mira-ai-tools-mira-mcp-4c8f5490",
+  "source": {
+    "issue": 8467,
+    "projectUrl": "https://github.com/Mira-AI-Tools/mira-mcp"
+  },
+  "links": {
+    "endpoint": "https://mira-ai-skill.pro/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ]
+}

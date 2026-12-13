@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-proofscene-skills-d2389a29",
+  "source": {
+    "issue": 8250,
+    "projectUrl": "https://github.com/proofscene/skills"
+  },
+  "links": {
+    "endpoint": "https://proofscene.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y mcp-remote https://proofscene.com/api/mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "ChatGPT"
+  ],
+  "license": "MIT"
+}

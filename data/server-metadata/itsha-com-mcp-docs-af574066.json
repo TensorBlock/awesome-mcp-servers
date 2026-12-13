@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "itsha-com-mcp-docs-af574066",
+  "source": {
+    "issue": 8640,
+    "projectUrl": "https://itsha.com/mcp/docs"
+  },
+  "links": {
+    "endpoint": "https://itsha.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y mcp-remote https://itsha.com/mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Gemini CLI",
+    "Windsurf"
+  ],
+  "license": "proprietary (hosted service)"
+}

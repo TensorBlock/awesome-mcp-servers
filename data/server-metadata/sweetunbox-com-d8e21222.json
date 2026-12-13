@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sweetunbox-com-d8e21222",
+  "source": {
+    "issue": 7342,
+    "projectUrl": "https://sweetunbox.com"
+  },
+  "links": {
+    "endpoint": "https://sweetunbox.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Hosted service (source not public)"
+}

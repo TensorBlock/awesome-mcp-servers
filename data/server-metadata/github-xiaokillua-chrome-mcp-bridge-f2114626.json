@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-xiaokillua-chrome-mcp-bridge-f2114626",
+  "source": {
+    "issue": 7725,
+    "projectUrl": "https://github.com/xiaokillua/chrome-mcp-bridge"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "CHROME_MCP_CLIENT_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Codex",
+    "Claude Code"
+  ],
+  "license": "MIT"
+}

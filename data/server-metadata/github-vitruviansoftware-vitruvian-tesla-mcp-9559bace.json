@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vitruviansoftware-vitruvian-tesla-mcp-9559bace",
+  "source": {
+    "issue": 8458,
+    "projectUrl": "https://github.com/VitruvianSoftware/vitruvian-tesla-mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT",
+  "install": {
+    "commands": [
+      "go install github.com/VitruvianSoftware/vitruvian-tesla-mcp/cmd/teslactl@latest"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ]
+}

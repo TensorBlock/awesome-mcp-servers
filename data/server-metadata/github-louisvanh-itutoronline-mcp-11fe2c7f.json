@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-louisvanh-itutoronline-mcp-11fe2c7f",
+  "source": {
+    "issue": 7939,
+    "projectUrl": "https://github.com/LouisVanh/itutoronline-mcp"
+  },
+  "links": {
+    "endpoint": "https://itutoronline.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

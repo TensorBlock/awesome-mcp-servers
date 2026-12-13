@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sammcj-mcp-snyk-a71b61ba",
+  "source": {
+    "issue": 7388,
+    "projectUrl": "https://github.com/sammcj/mcp-snyk"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Repository was archived by its owner; entry remains indexed as a historical MCP implementation and is no longer actively maintained."
+    ]
+  }
+}

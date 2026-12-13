@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-chrisryugj-korean-law-mcp-a3fafd7f",
+  "source": {
+    "projectUrl": "https://github.com/chrisryugj/korean-law-mcp"
+  },
+  "links": {
+    "docs": "https://github.com/chrisryugj/korean-law-mcp#readme"
+  },
+  "install": {
+    "commands": [
+      "npm install --ignore-scripts --omit=optional -g korean-law-mcp",
+      "korean-law-mcp"
+    ],
+    "env": [
+      "LAW_OC"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Set LAW_OC to the user's Ministry of Government Legislation Open API key."
+    ]
+  }
+}

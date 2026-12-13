@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-benjammartin-formsdot-mcp-7686321a",
+  "source": {
+    "issue": 7249,
+    "projectUrl": "https://github.com/benjammartin/formsdot-mcp"
+  },
+  "links": {
+    "endpoint": "https://app.formsdot.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Cursor",
+    "VS Code",
+    "any MCP client that supports Streamable HTTP"
+  ],
+  "license": "MIT (public metadata repo only; the hosted product is proprietary)"
+}

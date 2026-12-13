@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gongzhang9396-ui-windows-computer-use-31d9c472",
+  "source": {
+    "issue": 8256,
+    "projectUrl": "https://github.com/gongzhang9396-ui/windows-computer-use"
+  },
+  "install": {
+    "commands": [
+      "python -m venv .venv",
+      "python -m win_cu.mcp_server"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Antigravity",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

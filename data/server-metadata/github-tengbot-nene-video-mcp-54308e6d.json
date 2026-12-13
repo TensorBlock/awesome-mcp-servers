@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tengbot-nene-video-mcp-54308e6d",
+  "source": {
+    "issue": 8107,
+    "projectUrl": "https://github.com/tengbot/nene-video-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.nene.video/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

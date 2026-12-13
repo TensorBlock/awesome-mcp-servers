@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-clampdown-web-agentscout-mcp-ab5a732d",
+  "source": {
+    "issue": 9194,
+    "projectUrl": "https://github.com/Clampdown-web/agentscout-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Clampdown-web in #9194 under the community profile-claim process.",
+      "Requested profile metadata in #9194: - Homepage: https://agentscouthq.com - Docs URL: https://agentscouthq.com/mcp/connect.html - Transport: streamable-http - Endpoint: https://mcp.agentscouthq.com/mcp - Auth: None (public, read-only remote MCP server;..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Clampdown-web"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

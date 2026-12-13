@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-shaodianzuo-code-zeroai-mcp-cbf5e4ce",
+  "source": {
+    "issue": 7814,
+    "projectUrl": "https://github.com/shaodianzuo-code/zeroai-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Cline"
+  ],
+  "license": "MIT",
+  "links": {
+    "repo": "https://github.com/shaodianzuo-code/zeroai-mcp"
+  }
+}

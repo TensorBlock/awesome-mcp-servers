@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-initmax-zabbix-mcp-server-71216841",
   "source": {
-    "issue": 4184,
+    "issue": 9022,
     "projectUrl": "https://github.com/initMAX/zabbix-mcp-server"
   },
   "transport": [
@@ -11,7 +11,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "Self-hosted: configure your Zabbix URL and API token, then use the admin portal Client MCP Wizard. OAuth 2.1 or Bearer tokens. Replace http://127.0.0.1:8080/mcp with your deployment URL."
+      "oauth, bearer token (unchanged)"
     ]
   },
   "clients": [
@@ -21,14 +21,35 @@
     "VS Code Copilot",
     "Cursor",
     "Cline",
+    "Roo Code",
+    "Kilo",
+    "Zed",
     "JetBrains AI",
+    "Gemini CLI",
+    "opencode",
+    "goose",
+    "LM Studio",
+    "Open WebUI",
+    "LibreChat",
     "n8n"
   ],
-  "license": "AGPL-3.0",
+  "license": "AGPL-3.0 (unchanged)",
   "install": {
     "confidence": "low"
   },
   "links": {
     "docs": "https://github.com/initMAX/zabbix-mcp-server/blob/main/INSTALL.md"
+  },
+  "description": "Query and manage Zabbix hosts, items, triggers, problems, templates and dashboards through 250+ MCP tools on Zabbix 5.0 to 8.0; investigate incidents, read the problems of a past time range, render metric graphs, detect anomalies, forecast capacity and generate PDF reports. Self-hosted, multi-server, with OAuth 2.1, bearer tokens and read-only access controls.",
+  "tools": {
+    "count": 256,
+    "names": [],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #9022. Source: Release v1.47: https://github.com/initMAX/zabbix-mcp-server/releases/tag/v1.47 The README lists the tools and the supported Zabbix versions. I am the maintainer of the project (the entry was added in #4184 / #4185)."
+    ]
   }
 }

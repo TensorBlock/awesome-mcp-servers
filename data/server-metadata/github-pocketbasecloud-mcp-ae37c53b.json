@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pocketbasecloud-mcp-ae37c53b",
+  "source": {
+    "issue": 8515,
+    "projectUrl": "https://github.com/pocketbasecloud/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.pocketbasecloud.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Gemini CLI"
+  ],
+  "license": "Apache-2.0"
+}

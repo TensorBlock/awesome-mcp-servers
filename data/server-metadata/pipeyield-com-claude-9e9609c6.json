@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "pipeyield-com-claude-9e9609c6",
+  "source": {
+    "issue": 8110,
+    "projectUrl": "https://pipeyield.com/claude"
+  },
+  "links": {
+    "endpoint": "https://app.pipeyield.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude"
+  ]
+}

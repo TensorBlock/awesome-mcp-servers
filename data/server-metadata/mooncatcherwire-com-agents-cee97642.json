@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mooncatcherwire-com-agents-cee97642",
+  "source": {
+    "issue": 8634,
+    "projectUrl": "https://www.mooncatcherwire.com/agents/"
+  },
+  "links": {
+    "endpoint": "https://mooncatcherwire.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (claude.ai and Claude Desktop)",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "other remote MCP clients"
+  ],
+  "license": "unknown"
+}

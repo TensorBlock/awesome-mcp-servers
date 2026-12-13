@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-sheet-transfer-review-7855fe9c",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/sheet-transfer-review"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/sheet-transfer-review",
+    "docs": "https://howthtechnologyfactory.pro/products/sheet-transfer-review.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/sheet-transfer-review"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Add the URL as a remote MCP server and sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "apifmcpfactory--sheet-transfer-review"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Authenticated initialize and tools/list succeeded. Actor execution was outside this check."
+    ]
+  }
+}

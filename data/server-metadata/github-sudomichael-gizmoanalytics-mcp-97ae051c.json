@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sudomichael-gizmoanalytics-mcp-97ae051c",
+  "source": {
+    "issue": 7268,
+    "projectUrl": "https://github.com/sudomichael/gizmoanalytics-mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth discovery and browser consent; an admin API key as a Bearer token is also supported."
+    ]
+  },
+  "license": "MIT",
+  "links": {
+    "endpoint": "https://gizmoanalytics.io/mcp"
+  }
+}

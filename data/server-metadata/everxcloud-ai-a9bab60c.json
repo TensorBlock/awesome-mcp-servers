@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "everxcloud-ai-a9bab60c",
+  "source": {
+    "issue": 9035,
+    "projectUrl": "https://everxcloud.ai"
+  },
+  "links": {
+    "endpoint": "https://everxcloud.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client that accepts a remote MCP URL"
+  ]
+}

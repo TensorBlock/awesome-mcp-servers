@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ryanduguid-ozfpa-86615c94",
+  "source": {
+    "issue": 8358,
+    "projectUrl": "https://github.com/ryanduguid/OzFPA"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Apache-2.0 (LICENSE file)"
+}

@@ -214,7 +214,6 @@ function claimProfileGuidance(body) {
     ? [
         "Profile links:",
         `- Public profile: ${webProfileUrl(serverId)}`,
-        `- API profile: ${apiProfileUrl(serverId)}`,
         "- README badge:",
         "",
         "```markdown",

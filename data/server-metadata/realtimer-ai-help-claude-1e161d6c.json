@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "realtimer-ai-help-claude-1e161d6c",
+  "source": {
+    "issue": 7842,
+    "projectUrl": "https://realtimer.ai/help/claude/"
+  },
+  "links": {
+    "endpoint": "https://realtimer.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (web and desktop)",
+    "Claude Code",
+    "Cursor",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Hosted SaaS (proprietary)"
+}

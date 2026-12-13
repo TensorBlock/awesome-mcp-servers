@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-guard-core-guard-core-mcp-b19feee1",
+  "source": {
+    "projectUrl": "https://github.com/Guard-Core/guard-core-mcp"
+  },
+  "description": "Validates Guard middleware configuration, searches its docs and checks request payloads using the Guard libraries installed in your project. Install with uv add --dev guard-core-mcp in that project, then replace /absolute/path/to/project with its absolute path in the launch command.",
+  "links": {
+    "docs": "https://github.com/Guard-Core/guard-core-mcp#install"
+  },
+  "install": {
+    "commands": [
+      "uv run --directory /absolute/path/to/project guard-core-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}

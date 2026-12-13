@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-rwachtendorff-agent-cost-guard-d93e865f",
+  "source": {
+    "issue": 7985,
+    "projectUrl": "https://github.com/rwachtendorff/agent-cost-guard"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @rwachtendorff in #7985 under the community profile-claim process.",
+      "Requested profile metadata in #7985: Category: Security Transport: stdio Auth: none Environment variables: none required Install: `uvx agent-cost-guard mcp-server` (or `pip install agent-cost-guard`) Supported clients: Claude Desktop, Claude Code,..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@rwachtendorff"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

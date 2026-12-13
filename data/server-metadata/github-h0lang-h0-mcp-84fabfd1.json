@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-h0lang-h0-mcp-84fabfd1",
+  "source": {
+    "issue": 7902,
+    "projectUrl": "https://github.com/h0lang/h0-mcp"
+  },
+  "links": {
+    "docs": "https://github.com/h0lang/h0-mcp#readme"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "h0_sha256",
+      "h0_base64",
+      "h0_merkle_root",
+      "h0_cabi_layout"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Project-owned interoperability checks; no independent certification or ownership claim."
+    ]
+  },
+  "description": "Local native stdio server with four tools. Before connecting, download the native binary for your host from the project releases, verify its published release SHA-256, and configure the actual absolute executable path. Native/MCPB provisioning is a prerequisite; no universal installer or hosted endpoint is implied. Project-owned interoperability checks are self-reported, not independent certification."
+}

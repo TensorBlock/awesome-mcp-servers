@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-meta-ad-change-review-10ff5d2e",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/meta-ad-change-review",
+    "issue": 8148
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/meta-ad-change-review",
+    "docs": "https://howthtechnologyfactory.pro/products/meta-ad-change-review.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/meta-ad-change-review"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Add the URL as a remote MCP server and sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "apifmcpfactory--meta-ad-change-review"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Authenticated initialize and tools/list succeeded. Actor execution was outside this check.",
+      "Profile claimed by @apifymcpfactory-droid in #8148 under the community profile-claim process.",
+      "Requested profile metadata in #8148: Maintainer: HTF Agentic (@apifymcpfactory-droid) Commercial product: https://apify.com/apifmcpfactory/meta-ad-change-review Docs: https://howthtechnologyfactory.pro/products/meta-ad-change-review.html Install:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@apifymcpfactory-droid"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

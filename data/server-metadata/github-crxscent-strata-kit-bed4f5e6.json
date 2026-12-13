@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-crxscent-strata-kit-bed4f5e6",
+  "source": {
+    "issue": 7501,
+    "projectUrl": "https://github.com/crxscent/strata-kit"
+  },
+  "links": {
+    "endpoint": "https://stratatester.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "any client with remote Streamable HTTP support"
+  ]
+}

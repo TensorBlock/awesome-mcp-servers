@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-navin4078-fig-mcp-619c1f0c",
+  "source": {
+    "issue": 7305,
+    "projectUrl": "https://github.com/navin4078/fig-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @navin4078 in #7305 under the community profile-claim process.",
+      "Requested profile metadata in #7305: Category: Marketing, Sales & CRM Transport: stdio Auth: api-key (FIG_API_KEY) Install: npx -y fig-mcp Homepage: https://fig.email Docs: https://fig.email/docs npm: https://www.npmjs.com/package/fig-mcp Supported..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@navin4078"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

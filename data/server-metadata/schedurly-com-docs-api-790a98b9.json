@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "schedurly-com-docs-api-790a98b9",
+  "source": {
+    "issue": 8865,
+    "projectUrl": "https://schedurly.com/docs/api"
+  },
+  "links": {
+    "endpoint": "https://mcp.schedurly.com"
+  },
+  "install": {
+    "commands": [
+      "npx -y mcp-remote https://mcp.schedurly.com"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE, dynamic client registration and client ID metadata documents. A Schedurly account on a paid plan (free trial available)."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "Raycast",
+    "other"
+  ],
+  "license": "Hosted service (agent plugins repo is MIT)"
+}
