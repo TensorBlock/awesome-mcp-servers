@@ -1136,6 +1136,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Scholarize](https://scholar.0xpi.com/llms.txt)                                                                                                  | Study plans, citations and thesis options; quizzes and flashcards on Pro         | Remote            |
 | [SQLite Graph Memory](https://github.com/tonydzi/sqlite-graph-memory)                                                                            | Graph RAG over Obsidian or markdown notes -- wikilinks as edges, SQLite store    | Python            |
 | [Ultra](https://github.com/ultramcp/ultra-plugins)                                                                                               | Team knowledge base, shared skills and work cards over remote MCP                | Remote            |
+| [Yople](https://github.com/sipyourdrink-ltd/yople)                                                                                               | Find workflow templates and inspect roles and human review points                | Python            |
 | [Zotero MCP](https://github.com/54yyyu/zotero-mcp)                                                                                               | Search and read your Zotero reference library                                    | Python            |
 
 ## Frameworks & Libraries
