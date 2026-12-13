@@ -737,6 +737,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Invntr](https://github.com/yashodhanmohan/Invntr)                                                                                               | Sandboxed verification lab (110 Rust tools, Seatbelt/Landlock, blind review)     | Rust              |
 | [mcp-contract-check](https://github.com/mheci/mcp-contract-check)                                                                                | Zero-dependency Node 22+ MCP server contract validator for stdio & HTTP JSON-RPC | JavaScript        |
 | [Oh My Android](https://github.com/ateymoori/oh-my-android)                                                                                      | Android Emulator control panel with built-in MCP server                          | Swift             |
+| [PassGEO MCP](https://github.com/dontmessdesign-hue/passgeo-mcp) | Audit websites for AI search (GEO, llms.txt) and WCAG 2.2 launch pre-flight | JavaScript |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp)                                                                                    | Official Microsoft Playwright browser automation                                 | TypeScript        |
 | [UI Verify](https://uiverify.ai/docs/visual-testing-mcp-server)                                                                                  | Shows a coding agent each visual change its edit made, to accept or deny         | Remote            |
 
