@@ -17,8 +17,10 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "bearer",
+    "notes": [
+      "No auth for stdio; bearer token for optional HTTP."
+    ]
   },
   "clients": [
     "Claude Desktop",
@@ -27,5 +29,5 @@
     "VS Code",
     "other MCP clients"
   ],
-  "license": "Apache-2.0 Before submitting: I searched the repo for this project URL; no duplicate found. I maintain the project..."
+  "license": "Apache-2.0"
 }
