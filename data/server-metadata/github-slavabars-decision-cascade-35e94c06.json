@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-slavabars-decision-cascade-35e94c06",
+  "source": {
+    "issue": 9336,
+    "projectUrl": "https://github.com/slavabars/decision-cascade"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "DECISION_MCP_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "other MCP clients"
+  ],
+  "license": "Apache-2.0 Before submitting: I searched the repo for this project URL; no duplicate found. I maintain the project..."
+}
