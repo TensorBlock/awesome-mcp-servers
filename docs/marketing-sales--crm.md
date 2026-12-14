@@ -725,4 +725,6 @@ Servers integrating with CRM platforms, marketing analytics, customer data platf
 
 - [MrKeyword (io.mrkeyword/seo)](https://mrkeyword.io/features/mcp-server): Official server for MrKeyword. 27 tools let an agent read your own Google Search Console and Bing rankings, site audits, keyword volumes and AI visibility. Hosted Streamable HTTP at `https://app.mrkeyword.io/mcp`, authenticated with a MrKeyword personal access token (Bearer).
 
+- [IndieCRM](https://github.com/danielsinewe/indiecrm-claude): Review sales pipelines, find saved contacts and companies, create and move deals, and record activities in an IndieCRM workspace. Hosted Streamable HTTP at `https://indiecrm.app/mcp`. Sign in with an IndieCRM account through OAuth. 7-day trial, then USD 9/month plus applicable taxes. MIT applies to the connector configuration and workflow skills. The hosted service has separate terms. [Setup](https://indiecrm.app/claude).
+
 - [PitchSeal](https://github.com/Bibarud/pitchseal): Open-source (MIT) self-hosted agency proposal, dynamic pricing, SHA-256 e-signature, and client onboarding platform in a single Rust binary with a native JSON-RPC 2.0 Streamable HTTP `/mcp` server (list, create, update, send proposals, templates, catalog, and pipeline deals). Self-hosted at `http://{host}:8080/mcp`. License: MIT.
