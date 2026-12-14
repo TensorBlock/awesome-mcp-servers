@@ -53,8 +53,12 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
+          ref: ${{ inputs.published_probe == true && 'refs/heads/main' || github.sha }}
           fetch-depth: 0
           persist-credentials: false
+
+      - name: Record checked-out commit
+        run: echo "DEPLOY_COMMIT_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - name: Set up Node
         uses: actions/setup-node@v4
@@ -108,7 +112,7 @@ jobs:
           import { appendFileSync, mkdirSync, writeFileSync } from "node:fs";
 
           const metadata = {
-            commitSha: process.env.GITHUB_SHA ?? null,
+            commitSha: process.env.DEPLOY_COMMIT_SHA || process.env.GITHUB_SHA || null,
             builtAt: new Date().toISOString(),
             requireProbe: Boolean(process.env.REMOTE_PROBE_SNAPSHOT_PATH),
           };
@@ -133,7 +137,7 @@ jobs:
           --service "$RAILWAY_SERVICE_ID"
           --environment "$RAILWAY_ENVIRONMENT"
           --detach
-          --message "Deploy registry API from ${GITHUB_SHA}"
+          --message "Deploy registry API from ${DEPLOY_COMMIT_SHA}"
 
       - name: Smoke test deployed registry API
         if: env.RAILWAY_TOKEN != ''
@@ -144,7 +148,7 @@ jobs:
           base_url="${REGISTRY_API_BASE_URL%/}"
           health_url="$base_url/health"
           badge_url="$base_url/v1/servers/postgres-mcp/badge.svg"
-          expected_commit_sha="$GITHUB_SHA"
+          expected_commit_sha="$DEPLOY_COMMIT_SHA"
           delay_seconds=10
           max_attempts=72
 
