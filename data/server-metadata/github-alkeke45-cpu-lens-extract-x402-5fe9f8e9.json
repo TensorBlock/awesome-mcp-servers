@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alkeke45-cpu-lens-extract-x402-5fe9f8e9",
+  "source": {
+    "issue": 9656,
+    "projectUrl": "https://github.com/alkeke45-cpu/lens-extract-x402"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @alkeke45-cpu in #9656 under the community profile-claim process.",
+      "Requested profile metadata in #9656: Maintainer: @alkeke45-cpu Docs URL: https://lens-extract-x402.alkeke45.workers.dev/openapi.json Auth: none to connect — no signup, no API key; per-call x402 payment (USDC on Base) to execute a tool. tools/list is..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@alkeke45-cpu"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
