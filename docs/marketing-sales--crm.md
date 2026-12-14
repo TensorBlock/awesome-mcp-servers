@@ -1,6 +1,7 @@
 ## 📈 Marketing, Sales & CRM
 
 Servers integrating with CRM platforms, marketing analytics, customer data platforms, or advertising platforms.
+- [Real Data Tech Stack](https://realdatahq.com/docs/tech-stack-api): Official hosted server for Real Data. Look up the technologies any website runs (CMS, ecommerce platform, analytics, payments, CRM, hosting) from its home page and DNS records, list the domains that use a given technology, and find sites that recently added or dropped one. 5 tools. Hosted Streamable HTTP at `https://realdatahq.com/mcp`; requires a paid Real Data API key in the `x-api-key` header. Official MCP Registry id `com.realdatahq/tech-stack`. Hosted service is proprietary.
 
 - [Helix (io.github.liltrickz/helix-mcp)](https://github.com/liltrickz/helix-mcp): Official hosted MCP server for Helix — AI Setter, WhatsApp Business API & Instagram DM CRM, native calendar booking, automations, and Meta Ads Conversion API (CAPI) for Spanish-speaking businesses that sell by call. Lets Claude, ChatGPT, Cursor, and VS Code query leads, conversations, funnel stages, and metrics, or propose changes with human approval before anything goes out to leads. Hosted Streamable HTTP at `https://mcp.gethelix.es/mcp`; OAuth with read-only or read-write permissions. Included in all Helix plans (from €297/month VAT included, 7-day trial). Official MCP Registry id `io.github.liltrickz/helix-mcp`. [Docs](https://gethelix.es/conecta-tu-ia).
 
