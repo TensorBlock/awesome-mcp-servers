@@ -3,7 +3,7 @@
   <img src="assets/readme/masthead-light.svg" alt="TensorBlock MCP Index" width="850">
 </picture>
 
-# Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
+# Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg) [![TensorBlock badge PRs merged](https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Awilsonccccc%20%22TensorBlock%20MCP%20Index%20badge%22%20in%3Atitle&label=TensorBlock%20badge%20PRs%20merged&color=15803d&labelColor=292524&logo=github&logoColor=white)](https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3Awilsonccccc%20%22TensorBlock%20MCP%20Index%20badge%22%20in%3Atitle&type=pullrequests)
 
 TensorBlock MCP Index is a community-curated directory of Model Context Protocol (MCP) servers with project profiles, install-config previews, and a public API.
 
