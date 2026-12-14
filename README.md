@@ -1258,6 +1258,7 @@ but not all of resources and prompts.
 - [Awesome Agent Skills](https://github.com/Sagargupta16/awesome-skills) - The sister list: Agent Skills, curated and checked by the same CI.
 - [TradingAIHub](https://tradingaihub.com) - Free directory of finance MCP servers, agent skills and APIs, re-checked weekly.
 - [AllMCPs](https://allmcps.com/) - Directory of 33,500 MCP servers with install configs and live health checks.
+- [Agent Skills & MCP Security Hub](https://github.com/IteraCompute/agent-skills-mcp) - Security-audited catalog of 727+ AI agent skills and MCP servers with SHA-256 verification and a public blocked-threat ledger.
 
 ---
 
