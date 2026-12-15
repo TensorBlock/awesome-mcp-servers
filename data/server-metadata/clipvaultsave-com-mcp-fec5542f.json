@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "clipvaultsave-com-mcp-fec5542f",
+  "source": {
+    "issue": 9882,
+    "projectUrl": "https://clipvaultsave.com/mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @clipvaultsave in #9882 under the community profile-claim process.",
+      "Requested profile metadata in #9882: Corrected maintainer metadata - please update the public profile (currently install target missing, transport/auth unknown, 31 platforms): - Maintainer: clipvaultsave - Description: Resolve public video links from..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@clipvaultsave"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
