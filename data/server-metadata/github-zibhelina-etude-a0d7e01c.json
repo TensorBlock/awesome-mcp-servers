@@ -9,14 +9,14 @@
     "docs": "https://etude.study/docs/mcp"
   },
   "install": {
-    "commands": [],
-    "env": [
-      "ETUDE_DB (optional",
-      "path to SQLite database)",
-      "ETUDE_MCP_PROFILE (optional",
-      "core` or `slim`)"
+    "commands": [
+      "etude mcp"
     ],
-    "confidence": "low"
+    "env": [
+      "ETUDE_DB",
+      "ETUDE_MCP_PROFILE"
+    ],
+    "confidence": "medium"
   },
   "transport": [
     "stdio"
