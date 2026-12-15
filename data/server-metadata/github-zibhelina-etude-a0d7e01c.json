@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zibhelina-etude-a0d7e01c",
+  "source": {
+    "issue": 9875,
+    "projectUrl": "https://github.com/Zibhelina/etude"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Zibhelina in #9875 under the community profile-claim process.",
+      "Requested profile metadata in #9875: Maintainer: @Zibhelina Homepage: https://etude.study Docs URL: https://etude.study/docs/mcp License: AGPL-3.0-only Transport: stdio (`etude mcp`) Auth: none (local-only)"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Zibhelina"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
