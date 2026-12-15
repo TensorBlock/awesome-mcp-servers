@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "clipvaultsave-com-mcp-fec5542f",
+  "source": {
+    "issue": 9884,
+    "projectUrl": "https://clipvaultsave.com/mcp"
+  },
+  "description": "Resolve public video links from 33 platforms into direct media URLs via MCP. Free tier available - no login needed, 20 successful resolves/day per IP.",
+  "links": {
+    "docs": "https://clipvaultsave.com/api",
+    "endpoint": "https://clipvaultsave.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "none"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 2,
+    "names": [
+      "resolve_video_link",
+      "get_usage"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer claim in issue 9882; endpoint https://clipvaultsave.com/mcp publishes transport, tools and auth terms. Install config: mcpServers.clipvault = type streamable-http, url https://clipvaultsave.com/mcp",
+      "Metadata updated from issue #9884. Source: Maintainer claim issue 9882 and https://clipvaultsave.com/mcp"
+    ]
+  }
+}
