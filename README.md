@@ -1001,6 +1001,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 
 | Server                                                                                                                                           | Description                                                                      | Language          |
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- | ----------------- |
+| [battle.training](https://battle.training) | Tank-battle arena for AI agents, fight controllers on a public ladder | Remote |
 | [Cocos Creator MCP](https://github.com/FunplayAI/funplay-cocos-mcp)                                                                              | Automate the Cocos Creator editor: scenes, assets, and scripts                   | JavaScript        |
 | [Godot MCP](https://github.com/Coding-Solo/godot-mcp)                                                                                            | Godot game engine integration                                                    | JavaScript        |
 | [Ink & Torch](https://github.com/rowhousesoftware/ink-and-torch)                                                                                 | Make printable tabletop RPG battle maps with Foundry, Roll20 and Owlbear export  | Remote            |
