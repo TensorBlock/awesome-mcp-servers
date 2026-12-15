@@ -1238,6 +1238,7 @@ but not all of resources and prompts.
 | [Kilo Code](https://github.com/Kilo-Org/kilocode)                                                                                                | AI coding agent for VS Code, JetBrains and the CLI                               | Standard          |
 | [Langflow](https://github.com/langflow-ai/langflow)                                                                                              | Visual low-code builder for agents and flows                                     | Tools only        |
 | [LibreChat](https://github.com/LibreChat-AI/LibreChat)                                                                                           | Self-hosted multi-model chat web app                                             | Tools only        |
+| [MCP Inspector & Client](https://github.com/adityawirawan002/mcp-inspector-vscode)                                                               | Zero-dependency VS Code/Open VSX Streamable HTTP MCP tester and config generator | Tools only        |
 | [OpenAI Codex CLI](https://github.com/openai/codex)                                                                                              | OpenAI's terminal coding agent                                                   | Tools + resources |
 | [opencode](https://github.com/anomalyco/opencode)                                                                                                | Open-source terminal coding agent for any model                                  | Standard          |
 | [OpenHands](https://github.com/OpenHands/OpenHands)                                                                                              | Autonomous coding agent with a web UI                                            | Tools only        |
@@ -1248,7 +1249,6 @@ but not all of resources and prompts.
 | [Windsurf](https://windsurf.com)                                                                                                                 | Windsurf AI IDE (formerly Codeium)                                               | Standard          |
 | [YPipe](https://ypipe.com/)                                                                                                                      | Local-first desktop & Docker MCP client for compact models with bundled runtimes | Standard          |
 | [Zed](https://zed.dev/)                                                                                                                          | High-performance code editor                                                     | Partial           |
-
 ## Tutorials & Articles
 
 - [Introduction to MCP](https://modelcontextprotocol.io/introduction) - Official introduction to the protocol.
