@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "thestoryshack-com-writer-mcp-e24f0193",
+  "source": {
+    "projectUrl": "https://thestoryshack.com/writer-mcp/"
+  },
+  "links": {
+    "docs": "https://thestoryshack.com/writer-mcp/",
+    "homepage": "https://quarry.thestoryshack.com/",
+    "endpoint": "https://mcp.quarry.thestoryshack.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with a Story Shack account to access your saved online Quarry worlds. Premium is required to save changes."
+    ]
+  },
+  "tools": {
+    "count": 12,
+    "source": "self_reported"
+  },
+  "license": "Proprietary"
+}

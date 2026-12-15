@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "healthvietnam-com-en-ai-agent-dda6c346",
+  "source": {
+    "projectUrl": "https://healthvietnam.com/en/ai-agent"
+  },
+  "links": {
+    "docs": "https://healthvietnam.com/en/ai-agent",
+    "homepage": "https://healthvietnam.com/en",
+    "endpoint": "https://healthvietnam.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public, read-only Streamable HTTP MCP server requiring no authentication."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "source": "self_reported"
+  },
+  "license": "Proprietary"
+}

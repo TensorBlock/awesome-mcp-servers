@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="56" viewBox="0 0 850 56" role="img" aria-labelledby="title desc">
+  <title id="title">LagrangeCloud</title>
+  <desc id="desc">Run your MCP-powered agent through an API or on a schedule. Built by TensorBlock.</desc>
+  <style>
+    .surface { fill: #f0f8fb; stroke: #d4e8ee; }
+    .name { fill: #236b96; }
+    .accent { fill: #177d78; }
+    .detail { fill: #41677c; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #14282d; stroke: #29464c; }
+      .name { fill: #8ccceb; }
+      .accent { fill: #81d2bd; }
+      .detail { fill: #b5d2df; }
+    }
+  </style>
+  <rect class="surface" x="0.5" y="0.5" width="849" height="55" rx="4"/>
+  <text class="name" x="18" y="36" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="600">Lagrange<tspan class="accent">Cloud</tspan></text>
+  <text class="detail" x="230" y="35" font-family="Arial, Helvetica, sans-serif" font-size="20">Run your MCP-powered agent via API or on a schedule.</text>
+</svg>

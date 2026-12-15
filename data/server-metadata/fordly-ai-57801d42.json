@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "fordly-ai-57801d42",
+  "source": {
+    "issue": 8771,
+    "projectUrl": "https://fordly.ai"
+  },
+  "links": {
+    "endpoint": "https://api.fordly.ai/mcp"
+  },
+  "install": {
+    "commands": [
+      "mcp.json:"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "ChatGPT",
+    "other remote-MCP clients"
+  ],
+  "license": "Proprietary (hosted service)"
+}

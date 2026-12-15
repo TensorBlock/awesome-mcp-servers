@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "volutiontechnology-com-apps-hiring-tracker-guides-hiring-signals-for-sales-target-accounts-2cd09a03",
+  "source": {
+    "issue": 9130,
+    "projectUrl": "https://volutiontechnology.com/apps/hiring-tracker/guides/hiring-signals-for-sales-target-accounts/"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=volutiontech/company-hiring-tracker"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary"
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "wonderai-network-mcp-048b6a28",
+  "source": {
+    "issue": 8922,
+    "projectUrl": "https://wonderai.network/mcp"
+  },
+  "links": {
+    "endpoint": "https://wonderai.network/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "WONDER_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "Codex"
+  ],
+  "license": "Wonder AI Proprietary License (Freeware)"
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "auth": {
+    "notes": [
+      "OAuth sign-in, or a Floo API key sent as Authorization: Bearer $FLOO_KEY (the FLOO_KEY environment variable)."
+    ],
+    "type": "oauth"
+  },
+  "category": "Build & Deployment Tools",
+  "clients": [
+    "Claude Code",
+    "any MCP client supporting Streamable HTTP"
+  ],
+  "community": {
+    "claimed": false,
+    "maintainedBy": [
+      "Floo"
+    ],
+    "verifiedBy": []
+  },
+  "description": "Floo - build and run production web apps with your agent: hosting, Postgres, auth, scheduled jobs and storage, managed through MCP.",
+  "id": "getfloo-com-019e6bb7",
+  "install": {
+    "commands": [
+      "claude mcp add --transport http floo https://api.getfloo.com/mcp --header \"Authorization: Bearer $FLOO_KEY\""
+    ],
+    "confidence": "medium",
+    "env": [
+      "FLOO_KEY"
+    ]
+  },
+  "license": "Proprietary hosted service; not an installable package.",
+  "links": {
+    "docs": "https://getfloo.com/docs/guides/mcp",
+    "endpoint": "https://api.getfloo.com/mcp",
+    "homepage": "https://getfloo.com"
+  },
+  "source": {
+    "projectUrl": "https://getfloo.com"
+  },
+  "tools": {
+    "count": 40,
+    "source": "self_reported"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "verification": {
+    "notes": [
+      "Endpoint, transport, auth, and tool count are from Floo's public MCP docs at https://getfloo.com/docs/guides/mcp; tool calls need a live Floo API key or OAuth sign-in to verify."
+    ],
+    "status": "self_reported"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zerogemo-legion-epoch-975f9190",
+  "source": {
+    "issue": 9235,
+    "projectUrl": "https://github.com/zerogemo/legion-epoch"
+  },
+  "install": {
+    "commands": [
+      "python3 -m pip install -r requirements-mcp.txt",
+      "python3 mcp_server.py stdio"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code and other MCP clients supporting stdio or Streamable HTTP"
+  ],
+  "license": "MIT"
+}

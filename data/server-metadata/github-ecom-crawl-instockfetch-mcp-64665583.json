@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ecom-crawl-instockfetch-mcp-64665583",
+  "source": {
+    "issue": 8920,
+    "projectUrl": "https://github.com/ecom-crawl/instockfetch-mcp"
+  },
+  "links": {
+    "endpoint": "https://instockfetch.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT for the public setup repository and connection examples. The hosted service implementation is proprietary."
+}

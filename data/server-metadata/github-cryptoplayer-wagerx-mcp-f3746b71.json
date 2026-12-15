@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cryptoplayer-wagerx-mcp-f3746b71",
+  "source": {
+    "issue": 8930,
+    "projectUrl": "https://github.com/cryptoplayer/wagerx-mcp"
+  },
+  "links": {
+    "endpoint": "https://wagerx.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

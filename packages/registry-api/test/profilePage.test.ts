@@ -56,10 +56,20 @@ const entry: CatalogEntry = {
 };
 
 describe("renderServerProfilePage", () => {
+  it("sets noindex and the canonical main site URL in the head", () => {
+    const html = renderServerProfilePage({ ...entry, id: "owner/unsafe demo" });
+    const head = html.split("</head>", 1)[0];
+
+    expect(head).toContain('<meta name="robots" content="noindex, follow">');
+    expect(head).toContain('<link rel="canonical" href="https://www.tensorblock.co/mcp/servers/owner%2Funsafe%20demo">');
+  });
+
   it("labels the Codex destination and links to copyable TOML", () => {
     const html = renderServerProfilePage(entry);
-    expect(html).toContain('install-config?client=codex&amp;format=toml">Codex (config.toml)</a>');
-    expect(html).toContain('install-config?client=cursor">cursor</a>');
+    expect(html).toContain('?client=codex">Codex (config.toml)</a>');
+    expect(html).toContain('?client=cursor">cursor</a>');
+    expect(html).toContain('https://www.tensorblock.co/docs/registry/server-profile');
+    expect(html).not.toContain('href="/v1/servers/');
   });
 
   it("escapes text and blocks unsafe links", () => {
