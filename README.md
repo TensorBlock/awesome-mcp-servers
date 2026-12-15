@@ -782,6 +782,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Oh My Android](https://github.com/ateymoori/oh-my-android)                                                                                      | Android Emulator control panel with built-in MCP server                          | Swift             |
 | [PassGEO MCP](https://github.com/dontmessdesign-hue/passgeo-mcp)                                                                                 | Audit websites for AI search (GEO, llms.txt) and WCAG 2.2 launch pre-flight      | JavaScript        |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp)                                                                                    | Official Microsoft Playwright browser automation                                 | TypeScript        |
+| [QuorumProof](https://quorumproof.com/docs/)                                                                                                     | Deterministic SQL, ERP, DMARC, and Ed25519 release verification tools            | Remote            |
 | [UI Verify](https://uiverify.ai/docs/visual-testing-mcp-server)                                                                                  | Shows a coding agent each visual change its edit made, to accept or deny         | Remote            |
 
 ### Security
