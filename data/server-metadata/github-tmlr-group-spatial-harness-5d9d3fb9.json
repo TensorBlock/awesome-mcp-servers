@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tmlr-group-spatial-harness-5d9d3fb9",
+  "source": {
+    "issue": 9943,
+    "projectUrl": "https://github.com/tmlr-group/Spatial-Harness/tree/main/spatial_harness/examples/mcp_server"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Aboriginer in #9943 under the community profile-claim process.",
+      "Requested profile metadata in #9943: Category: Science & Research Transport: stdio Auth: unknown Install confidence: medium License: Apache-2.0 Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Aboriginer"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
