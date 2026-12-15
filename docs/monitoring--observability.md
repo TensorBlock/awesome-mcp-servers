@@ -193,3 +193,5 @@ Servers connecting to monitoring systems, logging platforms, or providing system
 - [TrueNAS Remote MCP](https://github.com/corytron/truenas-remote-mcp): Check a TrueNAS SCALE system from a cloud assistant: current alerts with their level explained, pool, disk and snapshot-task health, system status (TrueNAS update, reboot needed, certificate expiry), installed apps and pending app updates. A change feed (`get_changes`) returns only what changed since the last call, so a scheduled assistant reports only...
 
 - [NKS Zabbix MCP](https://github.com/nks-hub/zabbix-mcp): Query Zabbix hosts, problems and metric history, and acknowledge events, using an API token or user credentials. Install: `npx -y @nks-hub/zabbix-mcp`. Transport: stdio. License: MIT.
+
+- [Agnost AI](https://docs.agnost.ai/agnost-mcp-server): Official Agnost AI server for AI agent monitoring and evals. Ask about an Agnost project's agent conversations, intents, tool-call failures, patterns, alerts and eval experiments; create and test a live evaluator on recent logs. Remote streamable HTTP at `https://mcp.agnost.ai/mcp`; OAuth 2.1 with dynamic client registration (sign in with Google), no API key.
