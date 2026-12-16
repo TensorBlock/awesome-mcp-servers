@@ -1045,6 +1045,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Universal E-Commerce Schema & Product API](https://github.com/tikzyre8-cmyk/universal-ecommerce-schema-api)                                     | Normalize JSON-LD, OpenGraph, Microdata & sitemaps across stores via Apify       | Remote            |
 | [Zaptu](https://zaptu.ai/agents/)                                                                                                                | US home-service contact requests (cleaning, pest, plumbing calls), not a booking | Remote            |
 | [Zovo Price Tracker](https://github.com/zovo-one/mcp-price-tracker)                                                                              | Check shop page prices and watch them for drops, with history and target alerts  | TypeScript        |
+| [Shopify Products & Price Drift MCP](https://github.com/tuan10208-prog/shopify-products-price-drift-mcp) | Extract Shopify store products, prices, stock availability and price drift | Python |
 
 ### Game Development
 
