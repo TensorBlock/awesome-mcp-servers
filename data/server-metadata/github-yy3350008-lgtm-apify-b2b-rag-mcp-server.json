@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yy3350008-lgtm-apify-b2b-rag-mcp-server",
+  "source": {
+    "projectUrl": "https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server"
+  },
+  "description": "Browserless Python MCP server (stdio + Streamable HTTP) exposing 10 B2B web extraction, Shopify SKU monitoring, AI Search (GEO) & /llms.txt auditing, SEC EDGAR XBRL financial filings, and scientific/OpenAPI RAG chunking tools.",
+  "links": {
+    "repo": "https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server",
+    "docs": "https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server#readme",
+    "endpoint": "https://yangzhiyiniubi2--zeitgeist-rapidapi-gateway-api.us-east.modal.run/mcp"
+  },
+  "install": {
+    "commands": [
+      "python server.py"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Unauthenticated MCP initialize and tools/list over Streamable HTTP; APIFY_TOKEN used for live cloud Actor runs."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}
