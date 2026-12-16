@@ -896,6 +896,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [webfetch.run](https://webfetch.run/docs)                                                                                                        | Fetch JS-rendered pages as markdown, HTML or screenshots                         | Remote            |
 | [webmcp-gate](https://github.com/hon2be/webmcp-gate)                                                                                             | Call tools of a logged-in web app tab from your MCP agent, with in-page approval | TypeScript        |
 | [Xquik MCP](https://github.com/Xquik-dev/x-twitter-scraper)                                                                                      | X/Twitter search, profile tweets, posting, and media tools                       | TypeScript        |
+| [App Release & Churn Radar MCP](https://github.com/tuan10208-prog/app-release-churn-radar-mcp) | Extract iOS App Store and Google Play reviews with churn regression radar | Python |
 
 ### Media & Entertainment
 
