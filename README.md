@@ -505,6 +505,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 
 | Server                                                                                                                                           | Description                                                                      | Language          |
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- | ----------------- |
+| [AIPriceChart MCP](https://github.com/usoftglobal/skillflare-open-ecosystem/tree/main/mcp-servers/packages/aipricechart-mcp) | Live LLM token, AI video/image pricing, and coding plan vs API break-even | TypeScript |
 | [AISOTools MCP](https://aisotools.com/mcp)                                                                                                       | AI-tool catalog search, comparison, and alternatives lookup                      | Remote            |
 | [AISoulKeeper](https://aisoulkeeper.com/llms.txt)                                                                                                | Hosted AI memory shared by ChatGPT, Claude, Gemini and other MCP clients         | Remote            |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom)                                                                                            | Self-hosted shared memory, document search and a code index for AI agents        | Python            |
