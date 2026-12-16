@@ -1,4 +1,5 @@
 {
+  "$schema": "../../schemas/server-metadata.schema.json",
   "clients": [
     "Claude Code",
     "Claude Desktop",
@@ -14,5 +15,18 @@
     "issue": 10056,
     "projectUrl": "https://github.com/suleymangunel/MCPWatch"
   },
-  "$schema": "../../schemas/server-metadata.schema.json"
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @suleymangunel in #10088 under the community profile-claim process.",
+      "Requested profile metadata in #10088: Transport: HTTP (JSON-RPC 2.0, POST /mcp on the watch itself; a bridge script gives stdio for Claude Desktop). The server runs on the ESP32-S3 watch, so there is no package to install. Auth: signed requests..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@suleymangunel"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
