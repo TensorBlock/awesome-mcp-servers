@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-altitudezhang-commits-code-review-mcp-90208b7c",
+  "source": {
+    "issue": 10422,
+    "projectUrl": "https://github.com/altitudezhang-commits/code-review-mcp"
+  },
+  "install": {
+    "commands": [
+      "mcp>=1.0"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "and other stdio MCP clients"
+  ],
+  "license": "MIT"
+}
