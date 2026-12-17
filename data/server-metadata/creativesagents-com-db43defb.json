@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "creativesagents-com-db43defb",
+  "source": {
+    "issue": 10484,
+    "projectUrl": "https://creativesagents.com/"
+  },
+  "links": {
+    "endpoint": "https://creativesagents.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "other MCP clients that support remote Streamable HTTP with OAuth"
+  ],
+  "license": "Proprietary hosted service (Claude plugin and marketplace repo: MIT)"
+}
