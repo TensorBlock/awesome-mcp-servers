@@ -40,7 +40,10 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Maintainer profile claimed by @primesoul-web in #10058; this claim is separate from independent TensorBlock verification."
+      "Maintainer profile claimed by @primesoul-web in #10058; this claim is separate from independent TensorBlock verification.",
+      "Profile claimed by @primesoul-web in #10058 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #10058: - GitHub repository owner: `@primesoul-web` (https://github.com/primesoul-web/blender-gemini-chat-mcp, original listing PR #9857) - Setup & documentation:...",
+      "Requested profile metadata in #10058: Category: Art, Culture & Media Transport: streamable-http Auth: oauth (OAuth 2.1 + S256 PKCE + pairing code; Bearer token in Local Only mode) Supported clients: Gemini Web, Claude, ChatGPT, VS Code, Streamable HTTP..."
     ]
   }
 }
