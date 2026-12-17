@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-thanvantuan-llms-txt-seo-auditor-bc60d94c",
+  "source": {
+    "issue": 10485,
+    "projectUrl": "https://github.com/thanvantuan/llms-txt-seo-auditor"
+  },
+  "links": {
+    "endpoint": "https://radar-day-gia.radardaygia.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}
