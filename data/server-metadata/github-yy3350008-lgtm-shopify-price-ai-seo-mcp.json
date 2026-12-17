@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yy3350008-lgtm-shopify-price-ai-seo-mcp",
+  "source": {
+    "projectUrl": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp"
+  },
+  "description": "Zero-dependency stdio MCP server, CLI, .mcpb bundle & GitHub Action for live Shopify competitor price/discount/stock monitoring and AI Search / GEO (llms.txt, GPTBot/ClaudeBot, Schema.org) website auditing.",
+  "category": "E-Commerce & SEO",
+  "links": {
+    "repo": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp",
+    "docs": "https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp#readme",
+    "homepage": "https://apify.com/ponderable_zeitgeist/ecommerce-shopify-price-stock-monitor"
+  },
+  "install": {
+    "commands": [
+      "uvx git+https://github.com/yy3350008-lgtm/shopify-price-ai-seo-mcp mcp",
+      "npx -y github:yy3350008-lgtm/shopify-price-ai-seo-mcp mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Offline --demo / demo=true works without authentication; APIFY_TOKEN (free $5/mo starter tier) enables live cloud Shopify and AI SEO/GEO runs."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "monitor_shopify_store",
+      "compare_shopify_competitors",
+      "audit_ai_seo_geo"
+    ],
+    "source": "verified"
+  },
+  "license": "MIT"
+}
