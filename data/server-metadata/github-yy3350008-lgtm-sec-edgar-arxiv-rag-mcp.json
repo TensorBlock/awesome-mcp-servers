@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yy3350008-lgtm-sec-edgar-arxiv-rag-mcp",
+  "source": {
+    "projectUrl": "https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp"
+  },
+  "description": "Zero-dependency stdio MCP server, CLI, .mcpb bundle & GitHub Action for SEC EDGAR 10-K/10-Q/8-K normalized US-GAAP XBRL financial filings RAG and arXiv / PubMed / OpenAlex scientific paper RAG.",
+  "category": "Finance & Research",
+  "links": {
+    "repo": "https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp",
+    "docs": "https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp#readme",
+    "homepage": "https://apify.com/ponderable_zeitgeist/sec-edgar-financial-filings-ai-rag-extractor"
+  },
+  "install": {
+    "commands": [
+      "uvx git+https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp mcp",
+      "npx -y github:yy3350008-lgtm/sec-edgar-arxiv-rag-mcp mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Offline --demo / demo=true works without authentication; APIFY_TOKEN (free $5/mo starter tier) enables live SEC EDGAR XBRL and arXiv/PubMed/OpenAlex queries."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "extract_sec_edgar_filings",
+      "compare_sec_financial_peers",
+      "search_arxiv_pubmed_rag"
+    ],
+    "source": "verified"
+  },
+  "license": "MIT"
+}
