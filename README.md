@@ -904,6 +904,8 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Coronium Proxy MCP](https://github.com/coroniumio/coronium-proxy-mcp)                                                                           | Manage dedicated 4G/5G mobile proxies: plans, stock, rotation, health, tickets   | TypeScript        |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai)                                                                                                | LLM-friendly web crawler and scraper with built-in MCP endpoints                 | Python            |
 | [Fast HTTP Markdown Crawler](https://github.com/tikzyre8-cmyk/fast-http-markdown-crawler)                                                        | Crawl URLs, sitemaps & llms.txt to clean RAG Markdown via Apify                  | Remote            |
+| [FetchX](https://fetchx.ai/docs/mcp) | Fetch web pages as HTML, markdown, text, links, JSON or screenshots | Remote |
+
 | [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server)                                                                               | Official Firecrawl web scraping and search                                       | TypeScript        |
 | [Geekflare MCP](https://github.com/geekflare/geekflare-api-mcp)                                                                                  | Official Geekflare web scraping, search, crawling and screenshots                | TypeScript        |
 | [Groundsocial](https://groundsocial.dev/docs/mcp)                                                                                                | Public data from 77 platforms incl. Reddit, X, TikTok, YouTube and Google        | Remote            |
