@@ -12,7 +12,8 @@
   },
   "install": {
     "commands": [
-      "python server.py"
+      "uvx git+https://github.com/yy3350008-lgtm/apify-b2b-rag-mcp-server mcp",
+      "npx -y github:yy3350008-lgtm/apify-b2b-rag-mcp-server mcp"
     ],
     "env": [
       "APIFY_TOKEN"
