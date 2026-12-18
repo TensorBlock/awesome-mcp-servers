@@ -1,6 +1,7 @@
 ## 💰 Finance & Crypto
 
 Servers dealing with financial data, stock markets, cryptocurrency exchanges/data, trading bots, banking APIs, accounting software, or blockchain interactions.
+- [Korea Tools](https://github.com/tlschs10038/korea-tools) - Remote MCP server for Korean deadlines, net salary, income tax, benefit matching, and car tax (`korea_deadlines`, `korea_net_salary`, `korea_income_tax`, `korea_benefit_match`, `korea_car_tax`). Endpoint: https://korea-tools.tlschs10038.workers.dev/mcp — Registry: `io.github.tlschs10038/korea-tools`.
 - [FranchisorMap MCP](https://franchisormap.com/mcp) - Free, read-only, no-auth remote MCP server exposing structured public records for 1,989 US franchise FDDs, 35,217 matched SBA 7(a)/504 loans across 1,751 banks, and 726 Item 8 supply-chain disclosures ([dataset](https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset)).
 - [fastFOREX API](https://www.fastforex.io/docs/mcp-server): Real-time and Historical Currency, FX, Crypto, Gold and Metals Data. 29 tools. Trusted by 37,000+ developers. Streamable HTTP at `https://mcp.fastforex.io/mcp`. Free API Key at [https://www.fastforex.io](https://www.fastforex.io). Docs: https://www.fastforex.io/docs/mcp-server
 - [CrCurrency Crypto MCP](https://github.com/crcurrency/crcurrency-mcp) - Free, read-only live crypto prices, market data, conversions, price history, ICOs and funding rounds for thousands of cryptocurrencies through 11 tools. Streamable HTTP at `https://crcurrency.com/mcp`. No auth, no API key. Docs: https://crcurrency.com/crypto-mcp-server
