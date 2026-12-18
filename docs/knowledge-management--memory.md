@@ -2,6 +2,7 @@
 
 Servers connecting to personal knowledge bases, flashcard apps, building/querying knowledge graphs, or providing persistent memory for LLMs.
 
+- [HaroMemory](https://github.com/harlliu/HaroMemory): Vectorless, single-SQLite-file, Prefix-KV-Cache-native long-term memory MCP server written in Rust with 7 proactive memory tools (`haro_remember`, `haro_remember_structured`, `haro_recall`, `haro_update`, `haro_forget`, `haro_stats`, `haro_compact`), semantic cross-lingual recall, LSM conflict resolution, and optional iCloud/Syncthing multi-device Op-Log sync (Apache-2.0, local stdio). Install: prebuilt binaries on GitHub Releases (`haro-mcp`) or `cargo build --release -p haro-mem-mcp`.
 - [Feason Context](https://www.feason.com/mcp): Source-grounded Scripture (World English Bible), creeds, councils, patristic writing, and theological research with verifiable citations, tradition perspectives, and permissioned study memory. Remote endpoint `https://www.feason.com/api/mcp` (Streamable HTTP). Auth: OAuth 2.1 or scoped API key. Docs: https://www.feason.com/developers. SDKs: https://github.com/feason-com/feason-context. Official MCP Registry id: `io.github.Feason-com/context`.
 - [Etude](https://github.com/Zibhelina/etude): Built-in local stdio MCP server for Etude, a free, open-source, local-first flashcard and Markdown notes app. Exposes tools for decks, programmable cards, study sessions, notes, canvases, kanban boards, databases, and study calendars. Docs: https://etude.study/docs/mcp.
   
