@@ -236,8 +236,7 @@ const handleRequest = async (
     if (usageRoute && state.requireApiKey && request.headers.authorization === undefined) {
       response.setHeader("Vary", "Authorization");
       response.setHeader("Cache-Control", "private, no-store");
-      response.setHeader("WWW-Authenticate", 'Bearer realm="MCP Registry"');
-      sendError(response, 401, "Registry API key required. Create one at https://www.tensorblock.co/mcp/api-keys");
+      sendRegistryKeyError(response, "Registry API key required.");
       return;
     }
     if (observation && usageRoute) {
@@ -245,7 +244,7 @@ const handleRequest = async (
       if (keyed) response.setHeader("Cache-Control", "private, no-store");
       const hash = keyed && !websiteRequest ? hashRegistryKey(authorization) : undefined;
       if (keyed && !websiteRequest && !hash) {
-        sendError(response, 401, "Invalid Registry API key");
+        sendRegistryKeyError(response, "Invalid Registry API key format.");
         return;
       }
       beforeSend = async (count) => {
@@ -263,7 +262,7 @@ const handleRequest = async (
               return false;
             }
             if (!valid) {
-              sendError(response, 401, "Invalid or revoked Registry API key");
+              sendRegistryKeyError(response, "Invalid or revoked Registry API key.");
               return false;
             }
           } catch {
@@ -525,6 +524,20 @@ const sendJson = (response: ServerResponse, statusCode: number, value: unknown):
   }
 
   response.end(`${JSON.stringify(value, null, 2)}\n`);
+};
+
+const sendRegistryKeyError = (response: ServerResponse, reason: string): void => {
+  const createKeyUrl = "https://www.tensorblock.co/mcp/api-keys";
+  const usage = "Authorization: Bearer <YOUR_API_KEY>";
+  response.setHeader("WWW-Authenticate", 'Bearer realm="MCP Registry"');
+  sendJson(response, 401, {
+    error: {
+      message: `${reason} Create a free API key at ${createKeyUrl} and send it in the request header: ${usage}`,
+      statusCode: 401,
+      create_key_url: createKeyUrl,
+      usage,
+    },
+  });
 };
 
 const sendError = (response: ServerResponse, statusCode: number, message: string): void => {

@@ -124,6 +124,30 @@ describe("registry API server", () => {
     expect(observation.validateAndRecord).not.toHaveBeenCalled();
   });
 
+  it.each([
+    [undefined, "Registry API key required."],
+    ["Bearer wrong", "Invalid Registry API key format."],
+    [authorization, "Invalid or revoked Registry API key."],
+  ] as const)("explains how to get and use a free key (case %#)", async (header, reason) => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue(false), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation, true);
+    const response = await fetch(baseUrl + "/v1/servers", { headers: header ? { authorization: header } : {} });
+    expect(response.status).toBe(401);
+    expect(response.headers.get("www-authenticate")).toContain("Bearer");
+    expect(response.headers.get("cache-control")).toBe("private, no-store");
+    const { error } = await response.json();
+    expect(error).toMatchObject({
+      statusCode: 401,
+      create_key_url: "https://www.tensorblock.co/mcp/api-keys",
+      usage: "Authorization: Bearer <YOUR_API_KEY>",
+    });
+    expect(error.message).toContain(reason);
+    expect(error.message).toContain("free API key");
+    expect(error.message).toContain(error.create_key_url);
+    expect(error.message).toContain(error.usage);
+    expect(JSON.stringify(error)).not.toContain(apiKey);
+  });
+
   it("requires keys only for data routes when enforcement is enabled", async () => {
     const observation = { validateAndRecord: vi.fn().mockResolvedValue(true), log: vi.fn() };
     const baseUrl = await startServer(catalog, undefined, undefined, observation, true);
