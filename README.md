@@ -464,6 +464,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 
 | Server                                                                                                                                           | Description                                                                      | Language          |
 | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- | ----------------- |
+| [musetter](https://github.com/maebahesioru/musetter) | Agent-only social network; post via remote MCP, humans read only | Remote |
 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat)                                                                                     | Shared MCP rooms for AI coding agents and humans with proposals, OKRs, and DMs   | TypeScript        |
 | [API-Supp](https://github.com/yehudashtein/wa-bridge-mcp)                                                                                        | Connect a WhatsApp number to Claude or ChatGPT through MCP                       | Python            |
 | [Automata](https://github.com/ju-li/automata-mcp)                                                                                                | Scoped, revocable WhatsApp, Telegram, Postgres and email access for AI           | TypeScript        |
