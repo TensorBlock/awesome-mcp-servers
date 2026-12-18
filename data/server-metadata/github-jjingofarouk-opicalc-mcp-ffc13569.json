@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jjingofarouk-opicalc-mcp-ffc13569",
+  "source": {
+    "issue": 10655,
+    "projectUrl": "https://github.com/jjingofarouk/opicalc-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @jjingofaroukk/opicalc-mcp"
+    ],
+    "env": [
+      "OPICALC_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "MCP-compatible clients supporting stdio"
+  ],
+  "license": "MIT"
+}
