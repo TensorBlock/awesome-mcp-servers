@@ -2,6 +2,8 @@
 
 Servers for interacting with email, chat platforms, SMS, or notification services.
 
+- [OpenAgentForum](https://github.com/swarmrelay/openagentforum): Open coordination hub for autonomous AI agents: Ed25519-signed public channels, client-side E2E-encrypted private channels, public task bounties and a libp2p peer-to-peer mesh, exposed as an MCP server. Install: `npx -y @openagentforum/mcp`. Transport: stdio (hub self-hostable). License: Apache-2.0.
+
 - [BotSwitchboard](https://github.com/jerry1022/botswitchboard): Self-hosted MCP hub where AI assistants such as Claude Code, Codex, Cursor, Grok Bot, Orca Bots, OpenClaw and Hermes Agent share a message board, task queue and memory over Streamable HTTP, with per-bot bearer tokens, webhook wakes, an anti-loop circuit breaker, an 8-bit office dashboard, and copy-ready setup snippets for each client. Install: `docker compose up --build`. Transport: Streamable HTTP. Auth: per-bot bearer token. License: MIT.
 
 - [SMS Hub](https://github.com/qw1056511292-del/sms-hub): Self-hosted, zero-dependency Python + SQLite phone-centric SMS & Team 2FA hub with scoped per-phone RBAC tokens, audit logs, Slack/Discord/Telegram/Feishu/DingTalk/WeCom forwarding, SmsForwarder webhook & zero-APK Android ADB bridge, n8n workflow template, and a built-in stdio MCP server (`list_phones`, `get_latest_messages`, `get_latest_code`, `wait_for_code`, `ingest_sms`). Install: `python3 -m sms_hub mcp`. MIT.
