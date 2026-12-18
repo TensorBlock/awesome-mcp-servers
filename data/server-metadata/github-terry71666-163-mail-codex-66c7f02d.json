@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-terry71666-163-mail-codex-66c7f02d",
   "source": {
-    "issue": 10498,
+    "issue": 10644,
     "projectUrl": "https://github.com/terry71666/163-mail-codex"
   },
   "transport": [
@@ -11,10 +11,37 @@
   "auth": {
     "type": "unknown",
     "notes": [
-      "unknown"
+      "Bind a NetEase app password in Read only mode in the Windows desktop app. Run as the same Windows user to reuse the Credential Manager binding. Keep credentials out of MCP configuration."
     ]
   },
   "clients": [
     "Codex (Windows x64)"
-  ]
+  ],
+  "description": "Read NetEase 163 Mail in Codex on Windows x64. Bind once in the desktop app. For manual setup, use Git and uv and keep one active registration per mailbox.",
+  "links": {
+    "docs": "https://github.com/terry71666/163-mail-codex/blob/main/MCP.md"
+  },
+  "install": {
+    "commands": [
+      "uvx --python 3.12 --from git+https://github.com/terry71666/163-mail-codex.git@ad0f70a98a0f6ee147ec111696a4e306784ae2d3 mail163-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "list_folders",
+      "search_mail",
+      "read_mail",
+      "batch_read_mail"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #10644. Source: I maintain this project. See the [configuration guide](https://github.com/terry71666/163-mail-codex/blob/main/MCP.md), [entry point](https://github.com/terry71666/163-mail-codex/blob/ad0f70a98a0f6ee147ec111696a4e30678..."
+    ]
+  }
 }
