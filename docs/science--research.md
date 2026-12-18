@@ -202,7 +202,7 @@ Servers accessing scientific databases, research platforms, or providing tools f
 
 - [PLAXIS 2D MCP Server](https://github.com/northlarkhq/plaxis-2d-mcp-server): Work in PLAXIS 2D Input and Output through their remote scripting servers: open, create and save projects; read and change materials, objects and staged values per phase (with inheritance); create phases and copy staging; mesh and calculate as background jobs with live progress; check the phase chain and Eurocode 7 design approaches; and read results,...
 
-- [lesong521-cell/COMSOL-MCP (comsol-mcp)](https://github.com/lesong521-cell/COMSOL-MCP): Verification-first MCP server for COMSOL Multiphysics (6.1–6.4) with 18 tools, 8 resources, and 2 prompts. Lets agents build geometries with a spatial boundary catalog, assign materials/physics/couplings, run preflight checks, isolate multi-study/frequency datasets, inspect .mph archives offline, run a zero-license Mock backend, attach to a live COMSOL...
+- [lesong521-cell/COMSOL-MCP (comsol-mcp)](https://github.com/lesong521-cell/COMSOL-MCP): Build and solve COMSOL Multiphysics models with 26 tools, 7 fixed resources, 2 resource templates and 5 prompts (v0.8.3). Local Mock: `uvx comsol-mcp serve --backend mock` uses synthetic data over stdio without a COMSOL license or MCP token. Licensed COMSOL: `comsol-mcp serve --session client-server --cores 4` runs real simulations on a licensed workstation.
 
 - [gewenbo01-debug/arxivpulse-x402](https://github.com/gewenbo01-debug/arxivpulse-x402) 📇 🏠 - Zero-API-key arXiv paper search, BibTeX/RIS/APA/Obsidian YAML citation compiler & sentence-aware RAG chunker via Streamable HTTP/stdio MCP & x402 Base USDC.
 
