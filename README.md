@@ -985,6 +985,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [computer-use-mini](https://github.com/joenayer/computer-use-mini)                                                                               | Control signed-in Chrome, background desktop UI, PTY terminals, and local files  | Rust              |
 | [Coronium Proxy MCP](https://github.com/coroniumio/coronium-proxy-mcp)                                                                           | Manage dedicated 4G/5G mobile proxies: plans, stock, rotation, health, tickets   | TypeScript        |
 | [Crawl4AI](https://github.com/unclecode/crawl4ai)                                                                                                | LLM-friendly web crawler and scraper with built-in MCP endpoints                 | Python            |
+| [CrawlSlim MCP](https://github.com/veltraxlabs-gif/crawlslim-mcp) | Extract Markdown and JSON from web pages, map links and crawl sites | Python |
 | [Fast HTTP Markdown Crawler](https://github.com/tikzyre8-cmyk/fast-http-markdown-crawler)                                                        | Crawl URLs, sitemaps & llms.txt to clean RAG Markdown via Apify                  | Remote            |
 | [FetchX](https://fetchx.ai/docs/mcp) | Fetch web pages as HTML, markdown, text, links, JSON or screenshots | Remote |
 
