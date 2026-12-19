@@ -1,4 +1,5 @@
 ## ✅ Project & Task Management
+- [qordjr2037-ctrl/b2b-free-tools (bid-matrix-mcp)](https://github.com/qordjr2037-ctrl/b2b-free-tools/tree/main/mcp-bid-matrix) - Offline SAM.gov & Federal RFP Compliance Matrix shredder (`shall`/`must`, FAR/DFARS, NIST 800-171) and Go/No-Go bid scorer MCP server (`io.github.qordjr2037-ctrl/bid-matrix-mcp`).
 
 Servers integrating with project management and task tracking tools.
 
