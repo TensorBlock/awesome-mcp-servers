@@ -2,11 +2,12 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "anc-dev-mcp-skill-b61eac96",
   "source": {
-    "issue": 10486,
+    "issue": 11054,
     "projectUrl": "https://anc.dev/mcp-skill"
   },
   "links": {
-    "endpoint": "https://anc.dev/mcp"
+    "endpoint": "https://anc.dev/mcp",
+    "docs": "https://anc.dev/mcp-skill"
   },
   "transport": [
     "streamable-http"
@@ -21,5 +22,11 @@
     "Cursor",
     "VS Code"
   ],
-  "license": "MIT (code); the spec text is CC BY 4.0"
+  "license": "MIT (code); the spec text is CC BY 4.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #11054. Source: The profile at https://www.tensorblock.co/mcp/servers/anc-dev-mcp-skill-b61eac96 shows Repository https://anc.dev/mcp-skill (the project URL) and Documentation docs/developer-productivity--utilities.md. The source..."
+    ]
+  }
 }
