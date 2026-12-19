@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mnemoverse-mcp-memory-server-730806dc",
+  "source": {
+    "issue": 11024,
+    "projectUrl": "https://github.com/mnemoverse/mcp-memory-server"
+  },
+  "tools": {
+    "count": 11,
+    "names": [],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #11024. Source: [Generated package manifest with all eleven names](https://github.com/mnemoverse/mcp-memory-server/blob/v0.20.0/tools.json)"
+    ]
+  }
+}
