@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "successioneinordine-com-agents-cc04463c",
+  "source": {
+    "issue": 10998,
+    "projectUrl": "https://successioneinordine.com/agents"
+  },
+  "links": {
+    "endpoint": "https://successioneinordine.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client with remote Streamable HTTP support (e.g. Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI)"
+  ],
+  "license": "Hosted service (manifests MIT: https://github.com/angelocastellani/successioneinordine-mcp)"
+}
