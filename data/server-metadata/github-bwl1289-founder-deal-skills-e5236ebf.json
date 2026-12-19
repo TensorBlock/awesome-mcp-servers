@@ -61,7 +61,15 @@
     "status": "self_reported",
     "notes": [
       "Maintainer check on 2026-12-18: `uvx --python 3.12 equity_calculator@latest mcp` (equity-calculator 0.8.3 from PyPI) completed MCP initialize and tools/list over stdio and listed these 21 tools, each annotated read-only, idempotent and closed-world.",
-      "Needs Python 3.12 or later and needs no environment variables, account or API key. Started with --output-dir DIR, the server adds a 22nd tool, equity_workbook, which writes a new .xlsx file inside DIR; without it the server writes nothing. The same server is also installed by `pip install equity_calculator` as the command equity_calculator_mcp, and by the project's Claude Code plugin."
+      "Needs Python 3.12 or later and needs no environment variables, account or API key. Started with --output-dir DIR, the server adds a 22nd tool, equity_workbook, which writes a new .xlsx file inside DIR; without it the server writes nothing. The same server is also installed by `pip install equity_calculator` as the command equity_calculator_mcp, and by the project's Claude Code plugin.",
+      "Profile claimed by @BwL1289 in #10910 under the community profile-claim process."
     ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@BwL1289"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }
