@@ -235,6 +235,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [XRef](https://github.com/alex09x/xref)                                                                                                          | Find cross-references in compiled binaries through a read-only MCP server        | Rust              |
 | [Zaru](https://myzaru.com/guides/one-endpoint-for-every-tool)                                                                                    | Hosted MCP gateway: one endpoint, per-key tool profiles, writes need approval    | Remote            |
 
+| [ChipRadar](https://github.com/RevenueClaw/mcp-chipradar) | SBC and edge-hardware prices plus LLM benchmark telemetry | Python |
 ### Cloud & Infrastructure
 
 | Server                                                                                                                                           | Description                                                                      | Language          |
