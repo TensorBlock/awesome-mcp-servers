@@ -2,6 +2,8 @@
 
 Servers connecting to personal knowledge bases, flashcard apps, building/querying knowledge graphs, or providing persistent memory for LLMs.
 
+- [ChronoWeave](https://github.com/antofallea/ChronoWeave): Zero-dependency Python temporal and evidence-aware vector memory engine and local MCP server scoring memories by semantic similarity, exponential recency decay, correlated-source-group capping, and corroboration strength, with durable fsync'd JSONL WAL persistence and optional FAISS backends. Tools: `remember`, `recall`, `corroborate`, `inspect`, `checkpoint`. Install: `pip install git+https://github.com/antofallea/ChronoWeave.git` and run `chronoweave-mcp`. Transport: stdio. Auth: none. License: MIT.
+
 - [Feason Context](https://www.feason.com/mcp): Source-grounded Scripture (World English Bible), creeds, councils, patristic writing, and theological research with verifiable citations, tradition perspectives, and permissioned study memory. Remote endpoint `https://www.feason.com/api/mcp` (Streamable HTTP). Auth: OAuth 2.1 or scoped API key. Docs: https://www.feason.com/developers. SDKs: https://github.com/feason-com/feason-context. Official MCP Registry id: `io.github.Feason-com/context`.
 - [Etude](https://github.com/Zibhelina/etude): Built-in local stdio MCP server for Etude, a free, open-source, local-first flashcard and Markdown notes app. Exposes tools for decks, programmable cards, study sessions, notes, canvases, kanban boards, databases, and study calendars. Docs: https://etude.study/docs/mcp.
   
