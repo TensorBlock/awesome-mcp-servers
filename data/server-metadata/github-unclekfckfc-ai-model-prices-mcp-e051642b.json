@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-unclekfckfc-ai-model-prices-mcp-e051642b",
+  "source": {
+    "issue": 10957,
+    "projectUrl": "https://github.com/unclekfckfc/ai-model-prices-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/unclekfckfc/ai-model-prices-mcp ai-model-prices-mcp",
+      "python3 server.py"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Cline",
+    "Continue",
+    "other stdio clients"
+  ],
+  "license": "MIT"
+}
