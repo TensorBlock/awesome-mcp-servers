@@ -907,3 +907,4 @@ Servers enhancing developer workflows, integrating with IDEs, accessing document
 
 - [Apify B2B & Compliance MCP Portfolio](https://github.com/NatanMyers/apify-mcp-portfolio): Pure-HTTP, zero-PII remote MCP servers for EU EUDR TRACES GeoJSON validation, EMA EU CTIS clinical trials, live cloud/AI crawler IP lookup, Israeli gov tenders (mr.gov.il), and Companies Registrar KYB (data.gov.il). Pay-per-event ($2–$25/1k); test free with Apify's $5/mo credit.
 - [tjwnsdhfz/datumguard](https://github.com/tjwnsdhfz/datumguard): Generate DXF drawings for floor plans, plates and pipes, then reopen the files to check geometry and tolerances against the design requirements.
+- [Gelatin UI](https://gelatinui.com/docs/mcp-server): Search React components and animated icons, compare component APIs, plan shadcn installs and check generated code. Connect over Streamable HTTP at `https://gelatinui.com/mcp`. Free items need no account or key. Pro source requires a bearer token.
