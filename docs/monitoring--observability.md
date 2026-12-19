@@ -2,6 +2,7 @@
 
 Servers connecting to monitoring systems, logging platforms, or providing system/application performance metrics.
 
+- [StayedLive](https://github.com/IRL-MCPs/stayed-live-mcp): Automated 24/7 website change, competitor offer, inventory restock, and backlink takedown monitoring with SHA-256 snapshot history and instant diffs. Hosted Streamable HTTP at `https://stayedlive.com/mcp` with OAuth 2.1 (PKCE + dynamic client registration). [Connect guide](https://stayedlive.com/connect). MIT.
 - [HuGR MCP](https://github.com/gustavomhss/hugr_mcp): Investigate checkout errors across releases, test whether missing version tags could reverse the comparison, and inspect supporting evidence. Run locally over stdio. Start a synthetic case with `npx --yes --ignore-scripts hugr-mcp@2.0.0 --init shop.json`, select `shop`, then use the printed client configuration.
 - [Moni Watch Cloud](https://monitor.monis.dpdns.org) - Keyless Streamable HTTP DevOps MCP (`https://monitor.monis.dpdns.org/mcp` · `npx -y moni-watch-cli`): 24h webhook catcher, instant JSON mock APIs, HTTP security-header probe, MCP endpoint probe, DNS/SPF/DMARC audit, webpage/JSON diff, and URL-to-Markdown reader.
 - [LLM Cost MCP Server](https://github.com/rxlee123/llm-cost-mcp-server): Estimate spend from token counts and custom rates, compare model budgets and detect retry storms in saved traces offline. Install: `uvx --from git+https://github.com/rxlee123/llm-cost-mcp-server@v1.0.3 llm-cost-mcp-server`. Transport: stdio. Auth: none. License: MIT.

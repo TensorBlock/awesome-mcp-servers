@@ -2,6 +2,7 @@
 
 Servers connecting to data warehouses, data query engines, analytics platforms, or specific data APIs.
 
+- [OverseasSalary](https://github.com/IRL-MCPs/overseas-salary-mcp): Compare 2026 offshore compensation benchmarks across the Philippines, Latin America, South Africa, and Eastern Europe and estimate hiring savings. Hosted Streamable HTTP at `https://overseassalary.com/mcp` with OAuth 2.1 (PKCE + dynamic client registration). [Connect guide](https://overseassalary.com/connect). MIT.
 - [Restaurant Web Presence (io.github.Samjyw/restaurant-web-presence)](https://github.com/Samjyw/restaurant-web-presence): Query Porch & Paige’s restaurant website coverage samples across 11 cities and retrieve multilingual reports with citation URLs. Five read-only tools over Streamable HTTP at `https://api.porchandpaige.com/mcp`. No account or API key. [Connection instructions](https://research.porchandpaige.com/developers/) · [Data terms](https://research.porchandpaige.com/licenses/).
 
 - [BestPriceChart MCP](https://github.com/usoftglobal/skillflare-open-ecosystem/tree/main/mcp-servers/packages/bestpricechart-mcp): Open-source MIT TypeScript MCP server (stdio, no API key required) exposing verified USD fair-price bands, accessory/parts-only listing trap checks, and category market benchmarks. Exposes three read-only tools: `search_fair_price`, `check_listing_trap`, and `get_category_price_band`. Install: `npx -y bestpricechart-mcp`. [Website](https://bestpricechart.com).
