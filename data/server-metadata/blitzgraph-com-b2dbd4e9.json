@@ -38,5 +38,12 @@
       "docs.overview"
     ],
     "source": "self_reported"
-  }
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Grok Build (Cursor)",
+    "Hermes",
+    "Antigravity"
+  ]
 }
