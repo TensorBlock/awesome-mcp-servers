@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "blitzgraph-com-b2dbd4e9",
+  "source": {
+    "projectUrl": "https://blitzgraph.com"
+  },
+  "description": "Build and host apps from your AI agent with a managed graph database, a frontend, authentication and automated workflows.",
+  "links": {
+    "repo": "https://github.com/Blitzapps/agent-plugins",
+    "docs": "https://blitzgraph.com/docs",
+    "homepage": "https://blitzgraph.com",
+    "endpoint": "https://blitzgraph.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Add the hosted URL directly in a client that supports OAuth Client ID Metadata Documents (CIMD) and PKCE with S256. Sign in to BlitzGraph and approve access to a Space. The available tools depend on the permissions granted."
+    ]
+  },
+  "tools": {
+    "names": [
+      "spaces.list",
+      "definitions.query",
+      "definitions.mutate",
+      "units.query",
+      "units.mutate",
+      "runs.query",
+      "runs.mutate",
+      "installations.query",
+      "docs.overview"
+    ],
+    "source": "self_reported"
+  }
+}
