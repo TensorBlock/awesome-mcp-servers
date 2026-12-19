@@ -109,7 +109,6 @@ Servers integrating with major cloud providers or specific cloud services.
 - [anniandnevi/remote-mcp-serverrrr](https://github.com/anniandnevi/remote-mcp-serverrrr): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool integration.
 - [adisuryanathan/modelcontextprotocol-servers](https://github.com/adisuryanathan/modelcontextprotocol-servers): Showcases diverse reference implementations of the Model Context Protocol, enabling secure and controlled access for LLMs to various tools and data sources.
 - [rose201107059/remote-mcp-server](https://github.com/rose201107059/remote-mcp-server): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool integration.
-- [eitanbar/remote-mcp-server](https://github.com/eitanbar/remote-mcp-server): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool integration.
 - [steventsao/remote-mcp-server](https://github.com/steventsao/remote-mcp-server): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool integration.
 - [Timandes/mcp-gateway](https://github.com/Timandes/mcp-gateway): Facilitates the translation of MCP tool calls into HTTP requests, enabling seamless integration with existing APIs.
 - [bjacobso/remote-mcp-server](https://github.com/bjacobso/remote-mcp-server): Deploy a remote MCP server on Cloudflare Workers with OAuth login, enabling seamless integration with tools like Claude Desktop.
@@ -209,9 +208,7 @@ Servers integrating with major cloud providers or specific cloud services.
 - [AzBuilder/mcp-server-terrakube](https://github.com/AzBuilder/mcp-server-terrakube): Facilitates Terrakube operations with comprehensive API integration for workspace, variable, module, and organization management.
 - [caretdev/mcp-server-iris](https://github.com/caretdev/mcp-server-iris): Facilitates seamless interaction and automation with InterSystems IRIS databases using the Model Context Protocol.
 - [basebandit/kai](https://github.com/basebandit/kai): Facilitates natural language interaction with Kubernetes resources via LLMs, enhancing cluster management and resource operations.
-- [ihatesea69/AWS-MCP](https://github.com/ihatesea69/AWS-MCP): AWS MCP enables AI assistants like Claude to interact with AWS environments using natural language, simplifying resource management without traditional AWS interfaces.
 - [coze-dev/coze-mcp-server](https://github.com/coze-dev/coze-mcp-server): Facilitates bot management and interaction through a Model Context Protocol server for coze resources.
-- [IcyKallen/aws-cli-mcp-server](https://github.com/IcyKallen/aws-cli-mcp-server): Facilitates AWS CLI command execution and service management through the MCP protocol, integrating seamlessly with Claude.
 - [complexdevel/mcp-cloud-pc](https://github.com/complexdevel/mcp-cloud-pc): Manage Azure Cloud PCs via Microsoft Graph API with tools for listing, rebooting, and renaming PCs.
 - [gitCarrot/mcp-server-aws-cognito](https://github.com/gitCarrot/mcp-server-aws-cognito): Connects to AWS Cognito for seamless user authentication and management, offering tools for sign-up, sign-in, and password management.
 - [rohitg00/kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server): Facilitates natural language interaction with Kubernetes clusters via AI assistants, leveraging the Model Context Protocol.
@@ -231,7 +228,6 @@ Servers integrating with major cloud providers or specific cloud services.
 - [aliyun/alibabacloud-hologres-mcp-server](https://github.com/aliyun/alibabacloud-hologres-mcp-server): Facilitates seamless interaction between AI Agents and Hologres databases, enabling metadata retrieval and SQL execution.
 - [crewAIInc/enterprise-mcp-server](https://github.com/crewAIInc/enterprise-mcp-server): Facilitates the initiation and monitoring of CrewAI workflow deployments.
 - [alexei-led/aws-mcp-server](https://github.com/alexei-led/aws-mcp-server): Facilitates AI assistants in executing AWS CLI commands securely via MCP for enhanced cloud management.
-- [okto-hq/okto-mcp-server](https://github.com/okto-hq/okto-mcp-server): Facilitates AI-driven management of Web3 transactions and portfolios with seamless authentication and multi-chain support.
 - [petrbroz/aps-mcp-server](https://github.com/petrbroz/aps-mcp-server): Provides secure access to Autodesk Platform Services API with fine-grained control using Secure Service Accounts.
 - [francisoliverlee/rocketmq-mcp](https://github.com/francisoliverlee/rocketmq-mcp): Facilitates message queuing and streaming with RocketMQ through a robust MCP server interface.
 - [gnuhpc/rtc-mcp-server](https://github.com/gnuhpc/rtc-mcp-server): Facilitates the management of Alibaba Cloud Realtime Compute for Apache Flink resources through a standardized interface.
@@ -296,7 +292,6 @@ Servers integrating with major cloud providers or specific cloud services.
 - [landicefu/mcp-client-configuration-server](https://github.com/landicefu/mcp-client-configuration-server): Facilitates seamless management of MCP client configurations across multiple AI-powered applications, ensuring consistent server settings and automated deployment.
 - [qiangge2008/weather-mcp-server](https://github.com/qiangge2008/weather-mcp-server): A weather server utilizing MCP to provide real-time weather data from multiple APIs with failover support.
 - [singlestore-labs/mcp-server-singlestore](https://github.com/singlestore-labs/mcp-server-singlestore): Facilitates seamless interaction with SingleStore's Management API using natural language through MCP protocol.
-- [fernandezpablo85/mcpiol](https://github.com/fernandezpablo85/mcpiol): Facilitates interaction with the Invertir Online API via Claude Desktop using the Model Context Protocol.
 - [osomai/servicenow-mcp](https://github.com/osomai/servicenow-mcp): Facilitates seamless interaction between Claude and ServiceNow instances, enabling data retrieval and action execution via the ServiceNow API.
 - [orvice/kube-mcp](https://github.com/orvice/kube-mcp): Kube-mcp offers a suite of tools for seamless management and interaction with Kubernetes clusters.
 - [yanmxa/multicluster-mcp-server](https://github.com/yanmxa/multicluster-mcp-server): Facilitates GenAI systems' interaction with multiple Kubernetes clusters for comprehensive operations and observability through MCP.
