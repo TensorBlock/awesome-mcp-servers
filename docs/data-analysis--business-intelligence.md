@@ -2,6 +2,7 @@
 
 Servers connecting to data warehouses, data query engines, analytics platforms, or specific data APIs.
 
+- [SaaSTCO MCP](https://github.com/usoftglobal/saastco-mcp): Open-source zero-dependency MIT Node.js MCP server and CLI (stdio, no API key required) for B2B SaaS Total Cost of Ownership modeling across 26 vendors (CRM, VoIP, Helpdesk, PM), including fixed seat-bucket waste audits, AI add-ons, SAML SSO taxes, VoIP 10DLC fees, and compliance packs. Tools: `calculate_saas_tco`, `compare_saas_category`, `audit_seat_bucket_waste`, `list_saas_vendors`. [Website](https://saastco.com).
 - [Restaurant Web Presence (io.github.Samjyw/restaurant-web-presence)](https://github.com/Samjyw/restaurant-web-presence): Query Porch & Paige’s restaurant website coverage samples across 11 cities and retrieve multilingual reports with citation URLs. Five read-only tools over Streamable HTTP at `https://api.porchandpaige.com/mcp`. No account or API key. [Connection instructions](https://research.porchandpaige.com/developers/) · [Data terms](https://research.porchandpaige.com/licenses/).
 
 - [BestPriceChart MCP](https://github.com/usoftglobal/skillflare-open-ecosystem/tree/main/mcp-servers/packages/bestpricechart-mcp): Open-source MIT TypeScript MCP server (stdio, no API key required) exposing verified USD fair-price bands, accessory/parts-only listing trap checks, and category market benchmarks. Exposes three read-only tools: `search_fair_price`, `check_listing_trap`, and `get_category_price_band`. Install: `npx -y bestpricechart-mcp`. [Website](https://bestpricechart.com).
