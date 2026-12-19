@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "simsoda-com-agents-8d912903",
+  "source": {
+    "issue": 11015,
+    "projectUrl": "https://simsoda.com/agents"
+  },
+  "links": {
+    "endpoint": "https://simsoda.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Any MCP client with remote Streamable HTTP and OAuth support (e.g. Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code)"
+  ],
+  "license": "Hosted service (source not public)"
+}
