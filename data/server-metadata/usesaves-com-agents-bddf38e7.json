@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "usesaves-com-agents-bddf38e7",
+  "source": {
+    "issue": 11013,
+    "projectUrl": "https://usesaves.com/agents"
+  },
+  "links": {
+    "endpoint": "https://usesaves.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Any MCP client with remote Streamable HTTP and OAuth support (e.g. Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code)"
+  ],
+  "license": "Hosted service (source not public)"
+}
