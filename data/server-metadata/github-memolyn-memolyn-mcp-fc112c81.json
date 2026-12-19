@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-memolyn-memolyn-mcp-fc112c81",
+  "source": {
+    "issue": 11020,
+    "projectUrl": "https://github.com/memolyn/memolyn-mcp"
+  },
+  "links": {
+    "endpoint": "https://memolyn.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "Hosted service. The public documentation and registry entry are MIT licensed. The server implementation is private."
+}
