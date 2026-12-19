@@ -474,6 +474,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Tivrin](https://github.com/Tivrin/tivrin-mcp-server)                                                                                            | AI job search, stated-pay benchmarks & 1-click apply across 600,000+ live roles  | Remote            |
 | [TRTcompare.co](https://trtcompare.co/assistants)                                                                                                | Dated US online TRT clinic prices, 12-month all-in cost and lab-number tools     | Remote            |
 | [Vegetable Yield Percentage MCP](https://github.com/theluckystrike/vegetable-yield-percentage-mcp)                                               | Edible portion, trim waste and produce to buy from USDA refuse data              | TypeScript        |
+| [Website AI-Readiness Audit Docs MCP](https://github.com/velaagentworks-bot/agent-readiness)                                                     | Search saved website docs: llms.txt, JSON-LD and robots.txt                      | Python            |
 | [zodiak.info.pl](https://zodiak.info.pl/dla-ai)                                                                                                  | Astrology from astronomy: birth charts, transits, synastry, Vedic chart          | Remote            |
 
 ### Communication
