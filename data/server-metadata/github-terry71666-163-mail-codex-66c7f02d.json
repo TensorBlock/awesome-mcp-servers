@@ -16,5 +16,19 @@
   },
   "clients": [
     "Codex (Windows x64)"
-  ]
+  ],
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @terry71666 in #10639 under the community profile-claim process.",
+      "Requested profile metadata in #10639: Maintained by @terry71666. Independent NetEase 163 Mail integration for Codex on Windows x64. Local stdio and read-only access by default. [Setup..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@terry71666"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
