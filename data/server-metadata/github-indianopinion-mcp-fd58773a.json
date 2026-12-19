@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-indianopinion-mcp-fd58773a",
+  "source": {
+    "issue": 10679,
+    "projectUrl": "https://github.com/IndianOpinion/mcp"
+  },
+  "links": {
+    "endpoint": "https://indianopinion.org/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "ChatGPT",
+    "any Streamable HTTP client"
+  ],
+  "license": "MIT"
+}
