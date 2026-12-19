@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "loftsize-com-agents-659c0645",
+  "source": {
+    "issue": 10986,
+    "projectUrl": "https://loftsize.com/agents"
+  },
+  "links": {
+    "endpoint": "https://loftsize.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client with remote Streamable HTTP support (e.g. Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI)"
+  ],
+  "license": "Hosted service (manifests MIT: https://github.com/angelocastellani/loftsize-mcp)"
+}
