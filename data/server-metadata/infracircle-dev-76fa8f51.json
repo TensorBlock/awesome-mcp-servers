@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "infracircle-dev-76fa8f51",
+  "source": {
+    "projectUrl": "https://infracircle.dev"
+  },
+  "description": "Find the best bare metal servers among the dedicated servers of thousands of providers, by cores, RAM, storage, budget a month and location, with each provider's reviews and rating.",
+  "links": {
+    "docs": "https://infracircle.dev/docs/mcp",
+    "endpoint": "https://infracircle.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 2,
+    "names": [
+      "find_servers",
+      "get_provider"
+    ],
+    "source": "self_reported"
+  }
+}
