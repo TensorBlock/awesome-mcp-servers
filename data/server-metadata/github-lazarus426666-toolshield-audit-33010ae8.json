@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lazarus426666-toolshield-audit-33010ae8",
+  "source": {
+    "issue": 10972,
+    "projectUrl": "https://github.com/lazarus426666/toolshield-audit"
+  },
+  "links": {
+    "endpoint": "https://app.toolshield-audit.workers.dev/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y toolshield-audit",
+      "MCP registry id: io.github.lazarus426666/toolshield-audit"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "any MCP client that supports Streamable HTTP"
+  ],
+  "license": "MIT"
+}
