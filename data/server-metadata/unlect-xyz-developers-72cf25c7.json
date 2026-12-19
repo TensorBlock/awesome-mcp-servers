@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "unlect-xyz-developers-72cf25c7",
+  "source": {
+    "issue": 11048,
+    "projectUrl": "https://unlect.xyz/developers"
+  },
+  "links": {
+    "endpoint": "https://unlect.xyz/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP JSON config (Claude Code / Cursor):"
+    ],
+    "env": [
+      "YOUR_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Proprietary (hosted service with free daily tier)"
+}
