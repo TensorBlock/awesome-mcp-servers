@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "certidaoapostilada-com-agents-9df5863f",
+  "source": {
+    "issue": 10994,
+    "projectUrl": "https://certidaoapostilada.com/agents"
+  },
+  "links": {
+    "endpoint": "https://certidaoapostilada.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client with remote Streamable HTTP support (e.g. Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI)"
+  ],
+  "license": "Hosted service (manifests MIT: https://github.com/angelocastellani/certidaoapostilada-mcp)"
+}
