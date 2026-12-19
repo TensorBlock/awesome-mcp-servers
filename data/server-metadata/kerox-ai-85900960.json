@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kerox-ai-85900960",
+  "source": {
+    "issue": 10744,
+    "projectUrl": "https://kerox.ai"
+  },
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "REST API at https://kerox.ai (docs for agents: https://kerox.ai/llms.txt). No MCP server yet; agents can call the REST endpoints directly with an API key from https://kerox.ai."
+    ]
+  }
+}
