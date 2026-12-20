@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-leijiexuray-art-pricegate-tools-d6adb470",
+  "source": {
+    "issue": 11034,
+    "projectUrl": "https://github.com/leijiexuray-art/pricegate-tools"
+  },
+  "links": {
+    "endpoint": "https://pricegate-tools.leijiexuray.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "Cline"
+  ],
+  "license": "MIT"
+}
