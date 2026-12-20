@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "arcopengovernance-org-desk-351d1de7",
+  "source": {
+    "issue": 11223,
+    "projectUrl": "https://arcopengovernance.org/desk"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "none"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "names": [
+      "arc_check",
+      "arc_verify_receipt",
+      "arc_agent_standing",
+      "arc_values_lookup",
+      "12"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #11223. Source: https://arcopengovernance.org/desk https://github.com/arc-open-governance/arc-standard-library https://github.com/TensorBlock/awesome-mcp-servers/issues/11220 https://github.com/TensorBlock/awesome-mcp-servers/pull/11222"
+    ]
+  }
+}
