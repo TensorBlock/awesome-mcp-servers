@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bluebnc-mcp-bluebnc-yacht-charter-mcp-726cc2b7",
+  "source": {
+    "issue": 11068,
+    "projectUrl": "https://github.com/bluebnc-mcp/bluebnc-yacht-charter-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.bluebnc.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "other"
+  ],
+  "license": "unknown"
+}

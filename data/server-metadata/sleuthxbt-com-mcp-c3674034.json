@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sleuthxbt-com-mcp-c3674034",
+  "source": {
+    "issue": 11063,
+    "projectUrl": "https://sleuthxbt.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://sleuthxbt.com/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SLEUTHXBT_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Remote endpoint: https://sleuthxbt.com/api/mcp (Streamable HTTP) Header: Authorization: Bearer <SLEUTHXBT_API_KEY> (free key at https://sleuthxbt.com, 5 free questions a month) Claude Code: claude mcp add --transport http sleuthxbt..."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Windsurf"
+  ],
+  "license": "Proprietary (hosted service)"
+}
