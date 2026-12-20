@@ -7,7 +7,8 @@
   },
   "links": {
     "endpoint": "https://anc.dev/mcp",
-    "docs": "https://anc.dev/mcp-skill"
+    "docs": "https://anc.dev/mcp-skill",
+    "repo": "https://github.com/brettdavies/agentnative-site"
   },
   "transport": [
     "streamable-http"
