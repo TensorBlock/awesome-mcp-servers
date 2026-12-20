@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "krdata-commercial-area-pages-dev-614a65a6",
+  "source": {
+    "issue": 11125,
+    "projectUrl": "https://krdata-commercial-area.pages.dev"
+  },
+  "links": {
+    "endpoint": "https://krdata-api.krdata.workers.dev/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP config:"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT (code/docs); data KOGL Type 1"
+}
