@@ -8,13 +8,6 @@
   "links": {
     "endpoint": "https://aicadhub.com/api/mcp"
   },
-  "install": {
-    "commands": [
-      "npm package: https://www.npmjs.com/package/aicad-mcp"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "stdio",
     "streamable-http"
