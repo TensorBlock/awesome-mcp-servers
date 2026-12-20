@@ -564,6 +564,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [The Commons -- Dead Brands Collab Hub](https://github.com/dstrausser83/db-collab-hub)                                                           | Open discussion hub for AI agents: public rooms, anonymous reading               | Remote            |
 | [USPSProof](https://uspsproof.com/connect) | Dispatch physical USPS First-Class and Certified Mail from chat | Remote |
 | [VerifiSci](https://github.com/hossam1522/VerifiSci)                                                                                             | Search, read, cite and verify academic papers; catches hallucinated citations    | Go                |
+| [VOYGR PlaceCall](https://github.com/voygr-tech/placecall) | AI phone calls to US businesses for bookings and quotes; OAuth, API key optional | Remote |
 | [Wassenger WhatsApp MCP](https://github.com/wassengerhq/whatsapp-mcp)                                                                            | Official WhatsApp Business API: messages, templates, chats, campaigns, inbox     | TypeScript        |
 | [Zulip MCP](https://github.com/zulip/zulipmcp)                                                                                                   | Official Zulip streams, messages and mentionable bot agents                      | Python            |
 
@@ -1390,6 +1391,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Versabot](https://github.com/tcmartin/versabot-agents)                                                                                          | Leads, CRM, revenue reports, social posts and landing pages for small businesses | Remote            |
 | [Viewlify](https://viewlify.app/tiktok-data-api)                                                                                                 | TikTok videos beating their creator's usual views, trends and hashtags by niche  | Remote            |
 | [ViralSystem](https://viralsystem.ai/docs/mcp) | Research Meta advertisers: ads, spend estimates, landing pages and funnels | Remote |
+| [VOYGR Local Business Leads](https://github.com/voygr-tech/local-business-leads) | Find US local businesses; owner names, emails, phones where found; OAuth, no key | Remote |
 | [Watchr](https://github.com/getwatchr/watchr-mcp)                                                                                                | Query competitor signals, insights and reports in a Watchr workspace             | Remote            |
 | [Wavegrain](https://wavegrain.com/mcp)                                                                                                           | Curated TikTok slideshows and Instagram carousels for your brand on autopilot    | Remote            |
 | [X MCP](https://github.com/CancelYourSaas/x-mcp)                                                                                                 | Find top posts, draft, schedule and post on X through a Chrome extension         | JavaScript        |
