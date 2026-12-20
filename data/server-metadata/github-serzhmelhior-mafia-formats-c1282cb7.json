@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-serzhmelhior-mafia-formats-c1282cb7",
+  "source": {
+    "issue": 11098,
+    "projectUrl": "https://github.com/SerzhMelhior/mafia-formats"
+  },
+  "install": {
+    "commands": [
+      "npx -y mafia-formats-mcp",
+      "npm: https://www.npmjs.com/package/mafia-formats-mcp\n- MCP Registry:"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "OpenCode",
+    "Codex",
+    "Cursor",
+    "VS Code (any MCP stdio client)"
+  ],
+  "license": "MIT"
+}
