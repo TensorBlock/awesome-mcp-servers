@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "x402-ratingplay-cc-af4517d2",
+  "source": {
+    "issue": 11175,
+    "projectUrl": "https://x402.ratingplay.cc/?src=tensorblock-mcp"
+  },
+  "links": {
+    "docs": "https://x402.ratingplay.cc/?src=tensorblock-mcp",
+    "endpoint": "https://x402.ratingplay.cc/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 1,
+    "names": [
+      "lookup_seller"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #11175. Source: - Live remote MCP endpoint: https://x402.ratingplay.cc/mcp (Streamable HTTP, no authentication or env vars required; `tools/list` exposes `lookup_seller`) - Open-source classifier repository (MIT):..."
+    ]
+  }
+}
