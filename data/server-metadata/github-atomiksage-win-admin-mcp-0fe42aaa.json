@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-atomiksage-win-admin-mcp-0fe42aaa",
+  "source": {
+    "issue": 11302,
+    "projectUrl": "https://github.com/AtomikSage/win-admin-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "any MCP-compatible client (protocol 2024-11-05)"
+  ],
+  "license": "MIT - [x] I searched the repo for this project URL or name to avoid duplicates."
+}
