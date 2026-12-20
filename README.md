@@ -238,6 +238,9 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Zaru](https://myzaru.com/guides/one-endpoint-for-every-tool)                                                                                    | Hosted MCP gateway: one endpoint, per-key tool profiles, writes need approval    | Remote            |
 
 | [ChipRadar](https://github.com/RevenueClaw/mcp-chipradar) | SBC and edge-hardware prices plus LLM benchmark telemetry | Python |
+| [x402-agent-tools](https://github.com/Csababoss-ai/x402-agent-tools) | 100 pay-per-call x402 API tools for web, SEO, dev, finance, and crypto | TypeScript |
+
+
 ### Cloud & Infrastructure
 
 | Server                                                                                                                                           | Description                                                                      | Language          |
