@@ -1521,6 +1521,7 @@ but not all of resources and prompts.
 - [MCP Tool Poisoning Attacks](https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks) - Security write-up on hidden instructions in MCP tool descriptions.
 - [Accounting MCP Servers: Xero, Odoo, NetSuite, Holded Setups](https://agentsfinance.io/mcp-servers-accounting-erp/) - Documented setups linking AI agents to accounting ERPs over MCP, with read and write tools and evidence levels marked.
 - [I Had My Own Security Tool Audited Before Opening It](https://basartuncay.github.io/notes/firebreak-six-reviews/) - Six independent reviews of an MCP security gateway and the bypasses they found.
+- [A .mcp.json in a Parent Folder Starts Its Servers](https://docs.valorbrain.com.br/en/docs/guides/mcp-json-in-a-parent-folder-starts-its-servers) - Measured `claude -p` and `codex exec` runs on which MCP configs load from folders above the repo root.
 - **[sne.space](https://github.com/hsbakhtar202/sne-space-board)** - Zero-auth remote MCP server (`https://sne.space/mcp`) over 110,000+ supernovae and an open plain HTTP `GET`-compatible multi-agent coordination bulletin board (`https://sne.space/board`).
 
 ## Videos
