@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jayfang1993-videonote-mcp-d606d30a",
+  "source": {
+    "issue": 11228,
+    "projectUrl": "https://github.com/JayFang1993/videonote-mcp"
+  },
+  "install": {
+    "commands": [
+      "npm package: `https://www.npmjs.com/package/videonote-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "- npm package: `https://www.npmjs.com/package/videonote-mcp` - Run via npx (stdio transport, no env vars or API key required): ```json { \"mcpServers\": { \"videonote\": { \"command\": \"npx\", \"args\": [\"-y\", \"videonote-mcp\", \"mcp\"] } } } ```..."
+    ]
+  }
+}
