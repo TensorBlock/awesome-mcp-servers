@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-spideydata-spideydata-mcp-2d4ae343",
+  "source": {
+    "issue": 11101,
+    "projectUrl": "https://github.com/spideydata/spideydata-mcp"
+  },
+  "links": {
+    "endpoint": "https://kieapi.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
