@@ -9,9 +9,7 @@
     "endpoint": "https://unlect.xyz/mcp"
   },
   "install": {
-    "commands": [
-      "MCP JSON config (Claude Code / Cursor):"
-    ],
+    "commands": [],
     "env": [
       "YOUR_KEY"
     ],
