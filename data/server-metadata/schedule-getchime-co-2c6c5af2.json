@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "schedule-getchime-co-2c6c5af2",
   "source": {
-    "issue": 9196,
+    "issue": 11171,
     "projectUrl": "https://schedule.getchime.co"
   },
   "links": {
@@ -23,5 +23,12 @@
     "Cursor",
     "Gemini CLI"
   ],
-  "license": "Proprietary (Chime Scheduler Free Use License; the server is closed source)"
+  "license": "Proprietary (Chime Scheduler Free Use License; the server is closed source)",
+  "description": "Schedule and publish posts to 18 networks, including Facebook Pages, Instagram, Threads, LinkedIn, X, YouTube and Pinterest, for $0 a month where Buffer charges $30, Postiz $29 and Sprout Social $99 (list prices, 1 user, 5 channels, billed monthly). X is the one paid network: 5 cents a post, 75 cents with a link.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #11171. Source: Facebook Pages, Instagram and Threads went live on 20 Dec 2026: https://schedule.getchime.co/networks?utm_source=gh-tensorblock-awesome-mcp-servers&utm_medium=directory&utm_campaign=scheduler_listings (the profile..."
+    ]
+  }
 }
