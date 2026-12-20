@@ -7,8 +7,7 @@
   },
   "install": {
     "commands": [
-      "npx -y mafia-formats-mcp",
-      "npm: https://www.npmjs.com/package/mafia-formats-mcp\n- MCP Registry:"
+      "npx -y mafia-formats-mcp"
     ],
     "env": [],
     "confidence": "medium"
