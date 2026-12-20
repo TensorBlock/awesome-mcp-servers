@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "developers-lydie-co-mcp-7c985585",
+  "source": {
+    "issue": 7444,
+    "projectUrl": "https://developers.lydie.co/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.lydie.co/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop (via mcp-remote)",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Hosted service; the server code is closed source. The Lydie app (web and Mac) is AGPL-3.0:..."
+}

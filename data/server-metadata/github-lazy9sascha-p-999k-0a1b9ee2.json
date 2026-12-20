@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lazy9sascha-p-999k-0a1b9ee2",
+  "source": {
+    "projectUrl": "https://github.com/lazy9sascha/p-999k"
+  },
+  "description": "A self-hosted MCP message queue for agents. Each mailbox links replies to the original request. For local stdio, install the CLI, enable the hub socket, and replace the example paths with your local paths.",
+  "links": {
+    "docs": "https://github.com/lazy9sascha/p-999k/blob/main/docs/quickstart.md#local-mcp-on-macos",
+    "homepage": "https://lazy9sascha.github.io/p-999k/"
+  },
+  "install": {
+    "commands": [
+      "/absolute/path/to/999k stdio-mcp --home /absolute/path/to/hub-home --mailbox instinct --bearer-file /absolute/path/to/private-bearer-file"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Use the running hub and a mounted mailbox. The example uses Instinct from the quickstart. Pass the absolute path to its private bearer file. Keep the bearer value out of the client configuration."
+    ]
+  },
+  "license": "MIT"
+}

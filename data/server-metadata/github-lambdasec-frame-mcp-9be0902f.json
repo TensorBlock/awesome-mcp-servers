@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lambdasec-frame-mcp-9be0902f",
+  "source": {
+    "issue": 7806,
+    "projectUrl": "https://github.com/lambdasec/frame-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx frame-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Gemini CLI",
+    "Zed"
+  ],
+  "license": "Apache-2.0"
+}

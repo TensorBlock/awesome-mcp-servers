@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-priya-sundaram-dev-whoosh-01e64319",
+  "description": "Local, offline full-text search over Markdown, text and reStructuredText files, with BM25 ranking and highlighting. Replace /absolute/path/to/documents with the folder to index. The stdio MCP server exposes search and fetch without a cloud service or API key.",
+  "source": {
+    "projectUrl": "https://github.com/priya-sundaram-dev/whoosh"
+  },
+  "links": {
+    "docs": "https://github.com/priya-sundaram-dev/whoosh#documentation"
+  },
+  "install": {
+    "commands": ["uvx --from 'whoosh3[mcp]' whoosh-mcp /absolute/path/to/documents"],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": ["stdio"],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "BSD-2-Clause"
+}

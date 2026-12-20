@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "signalview-xyz-hyperliquid-mcp-server-0cb6f6d1",
+  "source": {
+    "issue": 8114,
+    "projectUrl": "https://www.signalview.xyz/hyperliquid-mcp-server"
+  },
+  "links": {
+    "endpoint": "https://www.signalview.xyz/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "any client that accepts a remote Streamable HTTP URL"
+  ]
+}

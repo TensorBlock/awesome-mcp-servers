@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jakubro-dbprint-19e3411e",
+  "description": "Read-only MCP server over dbprint's committed database snapshots, including schema, joins, value lists and statistics. Replace /absolute/path/to/project with the directory containing .dbprint.yaml and its committed prints. No database connection or credentials are required.",
+  "source": {
+    "projectUrl": "https://github.com/jakubro/dbprint"
+  },
+  "links": {
+    "docs": "https://github.com/jakubro/dbprint#connecting-an-agent"
+  },
+  "install": {
+    "commands": ["uvx --from 'dbprint[mcp]' dbprint serve --project /absolute/path/to/project"],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": ["stdio"],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Apache-2.0"
+}

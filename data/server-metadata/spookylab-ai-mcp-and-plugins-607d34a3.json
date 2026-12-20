@@ -25,5 +25,18 @@
     "Cline",
     "Gemini CLI"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @incrediblecrab in #7293 under the community profile-claim process."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@incrediblecrab"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }

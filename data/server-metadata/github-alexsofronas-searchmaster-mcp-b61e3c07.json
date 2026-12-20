@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alexsofronas-searchmaster-mcp-b61e3c07",
+  "source": {
+    "issue": 7616,
+    "projectUrl": "https://github.com/alexsofronas/searchmaster-mcp"
+  },
+  "links": {
+    "docs": "https://searchmaster.app/docs/mcp",
+    "endpoint": "https://oowilxxepsyzpjnubyyk.supabase.co/functions/v1/get-top-competitors"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT (public MCP repository)"
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "merageo-com-guides-connect-your-coding-agent-21d57122",
+  "source": {
+    "issue": 7810,
+    "projectUrl": "https://merageo.com/guides/connect-your-coding-agent"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "and any MCP client with OAuth support"
+  ],
+  "license": "Proprietary (hosted service)"
+}

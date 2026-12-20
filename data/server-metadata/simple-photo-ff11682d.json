@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "simple-photo-ff11682d",
+  "source": {
+    "projectUrl": "https://simple.photo/"
+  },
+  "links": {
+    "homepage": "https://simple.photo/",
+    "docs": "https://simple.photo/connect-ai/",
+    "endpoint": "https://app.simple.photo/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Simple Photo Gallery account authorization is required."
+    ]
+  }
+}

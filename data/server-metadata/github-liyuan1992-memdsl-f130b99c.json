@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-liyuan1992-memdsl-f130b99c",
+  "source": {
+    "projectUrl": "https://github.com/Liyuan1992/memdsl"
+  },
+  "install": {
+    "commands": [
+      "uvx --from \"memdsl[mcp]==0.9.2\" memdsl-mcp --workspace /path/to/workspace --scopes read:summary,read:search"
+    ],
+    "env": [],
+    "confidence": "high"
+  }
+}

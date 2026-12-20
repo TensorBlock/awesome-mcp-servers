@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mishafyi-openfigma-mcp-0a492f31",
+  "source": {
+    "issue": 7484,
+    "projectUrl": "https://github.com/mishafyi/OpenFigma-MCP"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mishafyi/openfigma-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Zed"
+  ],
+  "license": "MIT"
+}

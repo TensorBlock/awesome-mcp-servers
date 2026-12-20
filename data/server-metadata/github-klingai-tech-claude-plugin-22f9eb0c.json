@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-klingai-tech-claude-plugin-22f9eb0c",
   "source": {
-    "issue": 6398,
+    "issue": 7858,
     "projectUrl": "https://github.com/klingai-tech/claude-plugin"
   },
   "description": "Official Kling AI Global hosted MCP for image and video generation, reference-image workflows, reusable Elements, motion control and task tracking. OAuth uses a Global-region Kling account; generation consumes that account's credits. Global and China accounts and credits are separate.",
@@ -28,18 +28,31 @@
     "Claude web/desktop",
     "Claude Code",
     "Gemini CLI",
-    "MCP clients supporting Streamable HTTP and OAuth"
+    "MCP clients supporting Streamable HTTP and OAuth",
+    "Qwen Code",
+    "GitHub Copilot CLI",
+    "VS Code",
+    "Antigravity CLI",
+    "Kiro"
   ],
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Setup metadata submitted in #6350 and checked against the official Global plugin documentation. Runtime connection not tested.",
-      "Metadata updated from issue #6398. Source: - Global remote endpoint and OAuth setup: https://kling.ai/app/mcp/guide - Claude plugin and Gemini CLI extension: https://github.com/klingai-tech/claude-plugin - Cursor client plugin:..."
+      "Client compatibility and alternative plugin/CLI setup routes checked against official Global Plugin README for issue #7858. These commands install client integrations, not local MCP server executables. Runtime connections not tested."
     ]
   },
   "install": {
     "commands": [
-      "claude mcp add --transport http kling-ai-global https://kling.ai/mcp/plugin"
+      "claude mcp add --transport http kling-ai-global https://kling.ai/mcp/plugin",
+      "claude plugin marketplace add klingai-tech/claude-plugin",
+      "claude plugin install kling-ai@klingai",
+      "qwen extensions install klingai-tech/claude-plugin:kling-ai",
+      "copilot plugin marketplace add klingai-tech/claude-plugin",
+      "copilot plugin install kling-ai@klingai",
+      "gemini extensions install https://github.com/klingai-tech/claude-plugin",
+      "agy plugin install kling-ai@antigravity-plugins-partners",
+      "npm i -g @klingai/plugin-global@latest --registry=https://registry.npmjs.org --allow-scripts=@klingai/plugin-global",
+      "npm i -g @klingai/cli-global --registry=https://registry.npmjs.org"
     ],
     "env": [],
     "confidence": "high"

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "copantry-com-mcp-be95ea7d",
+  "source": {
+    "issue": 7773,
+    "projectUrl": "https://www.copantry.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.copantry.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (connectors directory)",
+    "ChatGPT (plugin directory)",
+    "any client that supports remote MCP with OAuth"
+  ],
+  "license": "Proprietary hosted service (free account); no source repository"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-flowa-labs-flowa-browser-mcp-86d1d6c4",
+  "source": {
+    "issue": 8007,
+    "projectUrl": "https://github.com/flowa-labs/flowa-browser-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "any MCP client that runs a stdio server"
+  ],
+  "license": "Apache-2.0"
+}

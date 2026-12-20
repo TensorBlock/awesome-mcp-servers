@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-jobs-api-all-sources-6165e7fd",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/jobs-api-all-sources"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/jobs-api-all-sources",
+    "docs": "https://howthtechnologyfactory.pro/products/jobs-api-all-sources.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/jobs-api-all-sources"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Add the URL as a remote MCP server and sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "apifmcpfactory--jobs-api-all-sources"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Authenticated initialize and tools/list succeeded. Actor execution was outside this check."
+    ]
+  }
+}

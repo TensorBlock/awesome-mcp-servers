@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aistudio12-socialmediascraper-mcp-1821f9aa",
+  "source": {
+    "issue": 7429,
+    "projectUrl": "https://github.com/aistudio12/socialmediascraper-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/aistudio12/socialmediascraper-mcp@724ae6103d7f12b5212e3e60ad5399f2b64fd36e socialmediascraper-mcp"
+    ],
+    "env": [
+      "SOCIALMEDIASCRAPER_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Local catalog discovery, parameter inspection and unsent request preview need no API key.",
+      "Paid retrieval requires the customer API key and prepaid balance. The pinned source defaults to execution disabled and process budget 0; explicit operator opt-in, positive budget, confirmation and price/version inputs are separate requirements.",
+      "Estimated costs are not a server-side billing cap or credit reservation; failed requests can be billed and the adapter does not automatically retry."
+    ]
+  },
+  "clients": [
+    "MCP Python SDK 2.3.0 (real stdio tests)",
+    "no application UI certification claimed."
+  ],
+  "license": "MIT",
+  "links": {
+    "homepage": "https://socialmediascraper.org/",
+    "docs": "https://socialmediascraper.org/docs/"
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "list_operations",
+      "describe_operation",
+      "preview_request",
+      "execute_request"
+    ],
+    "source": "self_reported"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-f0rr0-hinge-mcp-0ea00e85",
+  "source": {
+    "issue": 7879,
+    "projectUrl": "https://github.com/f0rr0/hinge-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code"
+  ],
+  "license": "PolyForm Shield 1.0.0"
+}

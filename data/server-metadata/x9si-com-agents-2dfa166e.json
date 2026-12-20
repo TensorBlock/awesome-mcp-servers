@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "x9si-com-agents-2dfa166e",
+  "source": {
+    "issue": 8365,
+    "projectUrl": "https://x9si.com/agents/"
+  },
+  "links": {
+    "endpoint": "https://prod-mcp.x9si.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Cline",
+    "Codex"
+  ],
+  "license": "unknown"
+}

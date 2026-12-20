@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "schedule-getchime-co-2c6c5af2",
+  "source": {
+    "issue": 9196,
+    "projectUrl": "https://schedule.getchime.co"
+  },
+  "links": {
+    "endpoint": "https://schedule.getchime.co/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Cursor",
+    "Gemini CLI"
+  ],
+  "license": "Proprietary (Chime Scheduler Free Use License; the server is closed source)"
+}

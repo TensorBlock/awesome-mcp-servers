@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "visualmade-ai-en-developers-mcp-f1835ed5",
+  "source": {
+    "issue": 7831,
+    "projectUrl": "https://visualmade.ai/en/developers/mcp"
+  },
+  "links": {
+    "endpoint": "https://visualmade.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "ChatGPT Developer Mode",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Hosted SaaS (Pay-as-you-go)"
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "optimizebear-com-mcp-26a74812",
+  "source": {
+    "projectUrl": "https://optimizebear.com/mcp"
+  },
+  "description": "Scan a live site the way Google, AI assistants and visitors see it. Get each fix as a clear instruction your agent can apply, then check it worked.",
+  "category": "marketing-sales--crm",
+  "links": {
+    "docs": "https://optimizebear.com/mcp",
+    "homepage": "https://www.optimizebear.com",
+    "endpoint": "https://optimizebear.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "Connect an OAuth-capable MCP client to https://optimizebear.com/api/mcp and sign in with your OptimizeBear account. Setup steps for each client, including one-click installs for Cursor, VS Code and Replit, are at https://optimizebear.com/mcp."
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE and dynamic client registration. Sign in with an OptimizeBear account. No API key."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Replit",
+    "Lovable",
+    "Base44",
+    "Bolt",
+    "v0",
+    "Perplexity",
+    "Codex",
+    "Gemini CLI",
+    "Windsurf"
+  ],
+  "tools": {
+    "count": 11,
+    "source": "self_reported"
+  },
+  "license": "Hosted server is proprietary. The npm CLI installer (optimizebear) is MIT. There is no public server repository."
+}

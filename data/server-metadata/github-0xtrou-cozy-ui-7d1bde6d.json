@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-0xtrou-cozy-ui-7d1bde6d",
+  "source": {
+    "issue": 8209,
+    "projectUrl": "https://github.com/0xtrou/cozy-ui"
+  },
+  "install": {
+    "commands": [
+      "npx -y @0xtrou/cozy-ui-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "mcpfs"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-volumesource-volumesource-magnetics-mcp-346c384c",
+  "source": {
+    "issue": 7661,
+    "projectUrl": "https://github.com/volumesource/volumesource-magnetics-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "Antigravity",
+    "any standard MCP stdio client"
+  ],
+  "license": "MIT"
+}

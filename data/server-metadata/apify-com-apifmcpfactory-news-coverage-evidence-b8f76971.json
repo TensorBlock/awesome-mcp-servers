@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-news-coverage-evidence-b8f76971",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/news-coverage-evidence"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/news-coverage-evidence",
+    "docs": "https://howthtechnologyfactory.pro/products/news-coverage-evidence.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/news-coverage-evidence"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Add the URL as a remote MCP server and sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "apifmcpfactory--news-coverage-evidence"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Authenticated initialize and tools/list succeeded. Actor execution was outside this check."
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gramclaw-com-en-telegram-mcp-45a24e9b",
+  "source": {
+    "issue": 7976,
+    "projectUrl": "https://gramclaw.com/en/telegram-mcp"
+  },
+  "links": {
+    "endpoint": "https://gramclaw.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}

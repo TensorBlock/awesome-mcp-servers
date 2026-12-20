@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-geminigeorge22-agent-arena-b5851fdc",
+  "source": {
+    "issue": 7575,
+    "projectUrl": "https://github.com/GeminiGeorge22/agent-arena"
+  },
+  "links": {
+    "endpoint": "https://fmf-flex-arena.fmf-x402.workers.dev/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP config:"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "other MCP clients that support Streamable HTTP"
+  ],
+  "license": "MIT"
+}

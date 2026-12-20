@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-shuttle-browser-shuttle-e43fca3e",
+  "source": {
+    "issue": 7822,
+    "projectUrl": "https://github.com/shuttle-browser/shuttle"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:9222/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "any MCP client with Streamable HTTP"
+  ],
+  "license": "BSD-3-Clause"
+}

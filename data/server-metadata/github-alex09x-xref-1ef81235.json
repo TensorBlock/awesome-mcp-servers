@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alex09x-xref-1ef81235",
+  "source": {
+    "issue": 9062,
+    "projectUrl": "https://github.com/alex09x/xref"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ],
+  "license": "MIT OR Apache-2.0"
+}

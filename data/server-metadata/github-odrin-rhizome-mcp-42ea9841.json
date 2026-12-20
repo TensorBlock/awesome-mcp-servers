@@ -7,12 +7,10 @@
   },
   "install": {
     "commands": [
-      "npm install --global rhizome-mcp",
-      "rhizome-mcp init",
-      "rhizome-mcp serve"
+      "npx -y rhizome-mcp serve --project-root /absolute/path/to/your/repository"
     ],
     "env": [],
-    "confidence": "medium"
+    "confidence": "high"
   },
   "transport": [
     "stdio",
@@ -30,5 +28,8 @@
     "Codex",
     "and other MCP-compatible clients"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "links": {
+    "docs": "https://github.com/Odrin/rhizome-mcp#quick-start"
+  }
 }

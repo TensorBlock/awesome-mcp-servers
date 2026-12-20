@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-tiktok-discovery-review-2f3489c6",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/tiktok-discovery-review"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/tiktok-discovery-review",
+    "docs": "https://howthtechnologyfactory.pro/products/tiktok-discovery-review.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/tiktok-discovery-review"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Add the URL as a remote MCP server and sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "apifmcpfactory--tiktok-discovery-review"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Authenticated initialize and tools/list succeeded. Actor execution was outside this check."
+    ]
+  }
+}

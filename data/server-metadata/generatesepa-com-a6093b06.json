@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "generatesepa-com-a6093b06",
+  "source": {
+    "issue": 7255,
+    "projectUrl": "https://www.generatesepa.com"
+  },
+  "links": {
+    "endpoint": "https://www.generatesepa.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code and any client that supports remote Streamable HTTP servers."
+  ],
+  "license": "Proprietary hosted service (free tools are free to use)."
+}

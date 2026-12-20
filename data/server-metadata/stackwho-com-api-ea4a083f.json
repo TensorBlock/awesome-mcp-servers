@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "stackwho-com-api-ea4a083f",
+  "source": {
+    "issue": 9273,
+    "projectUrl": "https://stackwho.com/api/"
+  },
+  "links": {
+    "endpoint": "https://stackwho.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude.ai",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary (hosted service)"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "leftunsaid-app-cd83132a",
+  "source": {
+    "issue": 7909,
+    "projectUrl": "https://leftunsaid.app/"
+  },
+  "links": {
+    "endpoint": "https://leftunsaid.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

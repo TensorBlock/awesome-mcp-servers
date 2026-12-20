@@ -1,0 +1,74 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "cto-legends-com-gambit-cc598de5",
+  "source": {
+    "projectUrl": "https://cto-legends.com/gambit"
+  },
+  "links": {
+    "repo": "https://github.com/avalonreset/cto-legends",
+    "docs": "https://cto-legends.com/gambit",
+    "homepage": "https://cto-legends.com/gambit",
+    "endpoint": "https://gambit.cto-legends.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "initialize, tools/list, gambit_onboard, and gambit_help work without authentication.",
+      "Account and metered tool calls support OAuth 2.1 with PKCE (RFC 9728 discovery) or an Authorization: Bearer API key from https://cto-legends.com/gambit."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "ChatGPT",
+    "any MCP client supporting Streamable HTTP"
+  ],
+  "tools": {
+    "count": 16,
+    "names": [
+      "gambit_onboard",
+      "gambit_help",
+      "gambit_balance",
+      "gambit_topup_link",
+      "gambit_disable_auto_topup",
+      "gambit_quote",
+      "gambit_execute",
+      "gambit_status",
+      "gambit_result",
+      "gambit_ask",
+      "geogrid_plan",
+      "geogrid_audit",
+      "keyword_demand",
+      "competitor_teardown",
+      "verified_serp",
+      "market_brief"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Proprietary hosted service; open-source CLI companion (MIT)",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @avalonreset, maintainer of Legends Gambit (com.cto-legends/gambit) and https://github.com/avalonreset/cto-legends. Claiming is separate from TensorBlock verification.",
+      "Maintainer check on 2026-12-02: https://cto-legends.com/gambit returned HTTP 200 and https://gambit.cto-legends.com/mcp answered initialize and tools/list without authentication (16 tools, serverInfo legends-gambit v1.3.0)."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@avalonreset"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

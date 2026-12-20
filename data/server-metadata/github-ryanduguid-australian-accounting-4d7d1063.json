@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ryanduguid-australian-accounting-4d7d1063",
+  "source": {
+    "issue": 8357,
+    "projectUrl": "https://github.com/ryanduguid/australian-accounting"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "Antigravity",
+    "Windsurf"
+  ],
+  "license": "AGPL-3.0 (LICENSE file), with section 7(b) attribution terms in NOTICE"
+}

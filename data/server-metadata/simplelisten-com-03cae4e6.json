@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "simplelisten-com-03cae4e6",
+  "source": {
+    "projectUrl": "https://simplelisten.com/"
+  },
+  "links": {
+    "homepage": "https://simplelisten.com/",
+    "docs": "https://simplelisten.com/llms.txt",
+    "endpoint": "https://simplelisten.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "SimpleListen account authorization is required."
+    ]
+  }
+}

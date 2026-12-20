@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "simplepost-social-18738ad8",
+  "source": {
+    "projectUrl": "https://simplepost.social/"
+  },
+  "links": {
+    "homepage": "https://simplepost.social/",
+    "docs": "https://docs.simplepost.social/mcp",
+    "endpoint": "https://app.simplepost.social/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "SimplePost account authorization is required."
+    ]
+  }
+}

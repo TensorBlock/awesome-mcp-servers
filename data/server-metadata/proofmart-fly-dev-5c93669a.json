@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "proofmart-fly-dev-5c93669a",
+  "source": {
+    "issue": 8159,
+    "projectUrl": "https://proofmart.fly.dev"
+  },
+  "links": {
+    "endpoint": "https://proofmart.fly.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Cursor",
+    "VS Code",
+    "Claude Code",
+    "Claude Desktop (via mcp-remote",
+    "see docs)"
+  ],
+  "license": "unknown (public repo has no LICENSE file)"
+}

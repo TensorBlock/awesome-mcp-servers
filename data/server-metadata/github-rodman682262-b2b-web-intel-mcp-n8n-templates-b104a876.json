@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-rodman682262-b2b-web-intel-mcp-n8n-templates-b104a876",
+  "source": {
+    "issue": 8201,
+    "projectUrl": "https://github.com/rodman682262/b2b-web-intel-mcp-n8n-templates"
+  },
+  "install": {
+    "commands": [
+      "python server.py",
+      "docker build -t tsfm-b2b-mcp . && docker run -i -e APIFY_TOKEN=... tsfm-b2b-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "license": "MIT"
+}
