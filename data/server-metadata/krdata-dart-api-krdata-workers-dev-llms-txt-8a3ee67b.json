@@ -8,13 +8,6 @@
   "links": {
     "endpoint": "https://krdata-dart-api.krdata.workers.dev/mcp"
   },
-  "install": {
-    "commands": [
-      "MCP config:"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "streamable-http"
   ],
