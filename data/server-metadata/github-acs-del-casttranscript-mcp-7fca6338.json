@@ -8,13 +8,6 @@
   "links": {
     "endpoint": "https://casttranscript.com/mcp"
   },
-  "install": {
-    "commands": [
-      "npm package: https://www.npmjs.com/package/@casttranscript/mcp"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "streamable-http"
   ],
