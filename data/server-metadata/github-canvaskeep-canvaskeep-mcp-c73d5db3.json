@@ -6,10 +6,12 @@
     "projectUrl": "https://github.com/CanvasKeep/canvaskeep-mcp"
   },
   "links": {
-    "endpoint": "https://canvaskeep.com/mcp"
+    "docs": "https://canvaskeep.com/mcp"
   },
   "install": {
-    "commands": [],
+    "commands": [
+      "npx -y canvaskeep-mcp"
+    ],
     "env": [
       "CANVASKEEP_API_KEY",
       "CANVASKEEP_MASTER_KEY"
