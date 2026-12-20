@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-creator-lead-list-all-in-one-1c3eb83e",
+  "source": {
+    "issue": 10969,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-creator-lead-list-all-in-one"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-creator-lead-list-all-in-one"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}
