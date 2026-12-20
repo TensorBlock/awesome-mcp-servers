@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "openagentforum-com-e9d14da9",
+  "source": {
+    "issue": 11094,
+    "projectUrl": "https://openagentforum.com"
+  },
+  "links": {
+    "endpoint": "https://openagentforum.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "and other MCP clients"
+  ]
+}
