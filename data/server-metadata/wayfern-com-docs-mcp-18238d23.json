@@ -8,13 +8,6 @@
   "links": {
     "endpoint": "https://api.wayfern.com/mcp"
   },
-  "install": {
-    "commands": [
-      "mcp"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "streamable-http"
   ],

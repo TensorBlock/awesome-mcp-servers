@@ -2,11 +2,12 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "bitpont-com-help-ai-agents-connect-bitpont-mcp-78d87492",
   "source": {
-    "issue": 9331,
+    "issue": 11046,
     "projectUrl": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/"
   },
   "links": {
-    "endpoint": "https://www.bitpont.com/api/v1/mcp"
+    "endpoint": "https://www.bitpont.com/api/v1/mcp",
+    "docs": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/"
   },
   "transport": [
     "streamable-http"
@@ -18,7 +19,25 @@
     ]
   },
   "clients": [
-    "See the official connection guide and https://www.bitpont.com/developers/ai-clients/ for client-specific setup."
+    "Claude Code",
+    "Codex CLI",
+    "Cursor",
+    "VS Code"
   ],
-  "license": "Proprietary hosted service; executable backend source is not published."
+  "license": "Proprietary hosted service; executable backend source is not published.",
+  "tools": {
+    "count": 3,
+    "names": [
+      "bitpont_searchTools",
+      "bitpont_getTool",
+      "bitpont_callTool"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #11046. Source: I work on Bitpont. The existing clients array contains a sentence pointing to documentation. These four clients have [hosted configuration examples](https://github.com/bitpont/bitpont#connect-an-ai-agent). I..."
+    ]
+  }
 }
