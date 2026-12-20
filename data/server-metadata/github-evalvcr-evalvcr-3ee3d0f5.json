@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-evalvcr-evalvcr-3ee3d0f5",
+  "source": {
+    "issue": 11211,
+    "projectUrl": "https://github.com/evalvcr/evalvcr"
+  },
+  "links": {
+    "docs": "https://evalvcr.mintlify.site"
+  },
+  "install": {
+    "commands": [
+      "npx -y evalvcr mcp"
+    ],
+    "env": [
+      "None required (runs 100% locally offline",
+      "zero API keys)"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "Antigravity"
+  ],
+  "tools": {
+    "count": 4,
+    "names": [
+      "evalvcr_inspect_cassette",
+      "evalvcr_verify_cassette",
+      "evalvcr_scrub_check",
+      "evalvcr_diff_reports"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "verified",
+    "notes": [
+      "Official MCP Registry (`io.github.evalvcr/evalvcr` v0.6.0), OpenSSF Best Practices Silver (project 17957), OpenSSF Scorecard 8.6, Glama Author Verified, M8ven Verified Publisher",
+      "Metadata updated from issue #11211. Source: - Repository README and MCP docs: https://github.com/evalvcr/evalvcr and https://evalvcr.mintlify.site - Official MCP Registry (v0.6.0): https://registry.modelcontextprotocol.io/v0/servers?search=evalvcr - Glama..."
+    ]
+  }
+}
