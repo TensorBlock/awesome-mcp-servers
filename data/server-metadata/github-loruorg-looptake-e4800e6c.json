@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-loruorg-looptake-e4800e6c",
+  "source": {
+    "issue": 11088,
+    "projectUrl": "https://github.com/loruorg/looptake"
+  },
+  "links": {
+    "endpoint": "https://looptake.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @looptake/mcp"
+    ],
+    "env": [
+      "LOOPTAKE_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT (the MCP server). The studio is AGPL-3.0."
+}
