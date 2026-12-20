@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-edtool79-collab-filltrace-mcp-21d143eb",
+  "source": {
+    "issue": 11056,
+    "projectUrl": "https://github.com/edtool79-collab/filltrace-mcp"
+  },
+  "links": {
+    "endpoint": "https://filltrace.citedcart.com/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Proprietary, public source"
+}
