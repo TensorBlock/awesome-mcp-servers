@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "aeuphoraex-github-io-jinxai-nexus-mcp-8522afc3",
+  "source": {
+    "issue": 11484,
+    "projectUrl": "https://aeuphoraex.github.io/jinxai-nexus-mcp/"
+  },
+  "description": "Zero-Python Rust + 200 KB WASM AI host and native MCP 2.0 (2025-06-18) Streamable HTTP gateway for GGUF v3 tensor inspection, 2.5-bit ternary block compression (12.8x vs FP32), and multi-device edge offload planning.",
+  "category": "AI & LLM Integration",
+  "links": {
+    "repo": "https://github.com/aeuphoraex/jinxai-nexus-mcp",
+    "docs": "https://github.com/aeuphoraex/jinxai-nexus-mcp/wiki",
+    "homepage": "https://mcp.dubwarz.live/",
+    "endpoint": "https://mcp.dubwarz.live/MCP"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http jinxai-nexus https://mcp.dubwarz.live/MCP"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Discovery and MCP initialize handshake require no authentication.",
+      "Metered compute tools answer HTTP 402 with an x402 v1 body on Base USDC (eip155:8453)."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "gguf_inspect",
+      "btc158_compress",
+      "edge_offload_plan"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @aeuphoraex (issue #11483, PR #11380 author).",
+      "Active on Official MCP Registry as io.github.aeuphoraex/jinxai-nexus-mcp (v0.3.0).",
+      "Live initialize handshake verified HTTP 200 OK; SEP-1649 Server Card live at https://mcp.dubwarz.live/.well-known/mcp/server-card.json; A2A Agent Card live at https://mcp.dubwarz.live/.well-known/agent.json."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@aeuphoraex"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
