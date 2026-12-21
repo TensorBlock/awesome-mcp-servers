@@ -6,11 +6,13 @@
     "projectUrl": "https://github.com/pathprobe-dev/jackedin-mcp"
   },
   "install": {
-    "commands": [],
+    "commands": [
+      "jackedin mcp"
+    ],
     "env": [
       "JACKEDIN_API_TOKEN"
     ],
-    "confidence": "low"
+    "confidence": "medium"
   },
   "transport": [
     "stdio"
