@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vibe-tool-org-vibepay-skill-dc506880",
+  "source": {
+    "issue": 11371,
+    "projectUrl": "https://github.com/Vibe-Tool-Org/vibepay-skill"
+  },
+  "links": {
+    "endpoint": "https://payment.vibetool.org/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}
