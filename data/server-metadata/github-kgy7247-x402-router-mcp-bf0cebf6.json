@@ -7,12 +7,9 @@
   },
   "install": {
     "commands": [
-      "npm: https://www.npmjs.com/package/x402-router-mcp"
+      "npx -y x402-router-mcp"
     ],
-    "env": [
-      "X402_ROUTER_URL",
-      "X402_SCANNER_URL"
-    ],
+    "env": [],
     "confidence": "medium"
   },
   "transport": [
