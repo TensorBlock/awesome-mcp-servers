@@ -234,7 +234,6 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Vulnify](https://github.com/vulnify/vulnify-mcp)                                                                                                | Runtime authorization for AI agent actions: ALLOW, REVIEW or BLOCK               | TypeScript        |
 | [x402-agent-tools](https://github.com/Csababoss-ai/x402-agent-tools)                                                                             | 100 pay-per-call x402 API tools for web, SEO, dev, finance, and crypto           | TypeScript        |
 | [XcodeBuildMCP](https://github.com/getsentry/MobileBuildMCP)                                                                                     | Build, run and debug Xcode iOS and macOS projects from an agent                  | TypeScript        |
-
 | [XRef](https://github.com/alex09x/xref)                                                                                                          | Find cross-references in compiled binaries through a read-only MCP server        | Rust              |
 | [Zaru](https://myzaru.com/guides/one-endpoint-for-every-tool)                                                                                    | Hosted MCP gateway: one endpoint, per-key tool profiles, writes need approval    | Remote            |
 
@@ -979,7 +978,6 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [DataToll](https://datatoll.app/developers)                                                                                                      | Query Google Ads, ATS jobs, Shopify, YouTube, app reviews, patents and filings   | Remote            |
 | [Fast HTTP Markdown Crawler](https://github.com/tikzyre8-cmyk/fast-http-markdown-crawler)                                                        | Crawl URLs, sitemaps & llms.txt to clean RAG Markdown via Apify                  | Remote            |
 | [FetchX](https://fetchx.ai/docs/mcp)                                                                                                             | Fetch web pages as HTML, markdown, text, links, JSON or screenshots              | Remote            |
-
 | [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server)                                                                               | Official Firecrawl web scraping and search                                       | TypeScript        |
 | [Geekflare MCP](https://github.com/geekflare/geekflare-api-mcp)                                                                                  | Official Geekflare web scraping, search, crawling and screenshots                | TypeScript        |
 | [Groundsocial](https://groundsocial.dev/docs/mcp)                                                                                                | Public data from 77 platforms incl. Reddit, X, TikTok, YouTube and Google        | Remote            |

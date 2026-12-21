@@ -191,7 +191,7 @@ python scripts/validate.py
 python scripts/validate.py --fix
 ```
 
-`--fix` repairs alphabetical order, table alignment, trailing whitespace, and dashes. Everything else -- an over-long description, a duplicate, an unknown category -- needs a real edit. It will not touch a file that still has merge conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`), because re-padding would mangle the table around them: resolve the conflict first. `validate.py` reports any marker left behind as an error.
+`--fix` repairs alphabetical order, table alignment, a blank line inside a table (GitHub ends the table there and shows the rows after it as plain text), trailing whitespace, and dashes. Everything else -- an over-long description, a duplicate, an unknown category -- needs a real edit. It will not touch a file that still has merge conflict markers (`<<<<<<<`, `=======`, `>>>>>>>`), because re-padding would mangle the table around them: resolve the conflict first. `validate.py` reports any marker left behind as an error.
 
 To preview the submission gate the way CI runs it:
 

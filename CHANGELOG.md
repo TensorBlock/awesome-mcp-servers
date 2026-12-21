@@ -2,6 +2,12 @@
 
 Version headings below are documentation milestones. No git tag or GitHub release has been cut for any of them yet.
 
+## [2.13.1] - 2026-12-21
+
+### Fixed
+
+- Two tables ended early. A blank line sat between two rows of Developer Tools (before XRef) and of Web Browsing & Scraping (before Firecrawl MCP), and GitHub ends a table at a blank line, so every row after it showed as plain text with its pipes. Neither the validator nor awesome-lint noticed: the rows still parsed as entries, and awesome-lint read them as a paragraph. `validate.py` now reports a blank line between two table rows as an error, and `--fix` deletes it. Before, `--fix` sorted rows into fixed line positions and left the blank line in place, between whichever rows landed around it.
+
 ## [2.13.0] - 2026-12-21
 
 ### Changed

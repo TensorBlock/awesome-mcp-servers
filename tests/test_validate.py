@@ -626,3 +626,30 @@ def test_fix_flag_leaves_a_file_with_conflict_markers_unwritten(tmp_path, monkey
     run_fix_flag(readme, monkeypatch)
 
     assert readme.read_text(encoding="utf-8") == CONFLICTED
+
+
+SPLIT_TABLE = (
+    "| Server | Description | Language |\n"
+    "|---|---|---|\n"
+    "| [Alpha](https://x.dev/a) | Alpha widget | Go |\n"
+    "\n"
+    "| [Beta](https://x.dev/b) | Beta widget | Go |\n"
+    "\n"
+    "Prose after the table.\n"
+)
+
+
+def test_a_blank_line_between_table_rows_is_reported():
+    """GitHub shows every row after it as plain text (2026-12-21, two tables)."""
+    rep = validate.Report()
+
+    validate.check_split_tables(SPLIT_TABLE.splitlines(keepends=True), rep)
+
+    assert [e.split(":")[1] for e in rep.errors] == ["4"]
+
+
+def test_fix_removes_a_blank_line_between_table_rows_only():
+    fixed = validate.fix(SPLIT_TABLE.splitlines(keepends=True))
+
+    assert validate.split_table_lines(fixed) == []
+    assert fixed[-2:] == ["\n", "Prose after the table.\n"]
