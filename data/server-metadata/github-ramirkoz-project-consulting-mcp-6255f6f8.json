@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ramirkoz-project-consulting-mcp-6255f6f8",
+  "source": {
+    "issue": 11317,
+    "projectUrl": "https://github.com/ramirkoz/project-consulting-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @ramirkoz/project-consulting-mcp@0.1.6"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client that supports local stdio servers (not verified client by client)."
+  ],
+  "license": "MIT"
+}
