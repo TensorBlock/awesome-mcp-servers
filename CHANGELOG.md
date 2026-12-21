@@ -2,6 +2,12 @@
 
 Version headings below are documentation milestones. No git tag or GitHub release has been cut for any of them yet.
 
+## [2.13.2] - 2026-12-21
+
+### Fixed
+
+- The format comment blamed pull requests for problems they inherited. It judged a pull request's README against main alone, so a problem main fixed after the branch was cut looked new: once 2.13.1 removed two blank lines from main and made them an error, a dispatched sweep posted on 72 pull requests that each "added" them. A problem present where the pull request branched off main (its merge base, from the compare API) now counts as inherited. The lookup runs only for a pull request that shows problems main does not have. The 72 comments were corrected: deleted where nothing else was wrong, rewritten where something was.
+
 ## [2.13.1] - 2026-12-21
 
 ### Fixed

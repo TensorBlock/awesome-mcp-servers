@@ -78,6 +78,32 @@ def test_a_bad_row_is_reported_and_only_its_problems():
     assert any("max 80" in p for p in problems)
 
 
+def test_a_problem_inherited_from_the_fork_point_is_not_reported():
+    """Main fixed it after the branch was cut; the pull request did not add it."""
+    forked = _break_first_row(BASE)
+
+    assert format_comment.new_problems(forked, BASE, fork_text=forked) == []
+
+
+def test_a_problem_added_on_top_of_the_fork_point_is_still_reported():
+    assert format_comment.new_problems(_break_first_row(BASE), BASE, fork_text=BASE)
+
+
+def test_the_fork_point_is_read_at_the_merge_base(monkeypatch):
+    merge_base = "c" * 40
+    paths = []
+
+    def fake(method, path, payload=None, token=None):
+        paths.append(path)
+        return {"merge_base_commit": {"sha": merge_base}}, None
+
+    monkeypatch.setattr(format_comment, "api", fake)
+    monkeypatch.setattr(format_comment, "head_readme", lambda sha: (sha, ""))
+
+    assert format_comment.fork_point_readme("d" * 40) == merge_base
+    assert paths == [f"repos/{format_comment.REPO}/compare/main...{'d' * 40}"]
+
+
 def test_the_body_cannot_close_its_own_code_block():
     body = format_comment.problems_body(["README.md:1: has ```` and `ticks`"], "x")
     fenced = body.split("```text\n", 1)[1].split("\n```", 1)[0]
@@ -155,4 +181,5 @@ def test_a_refused_write_fails_the_run(monkeypatch):
     )
     pr = {"number": 7, "head": {"sha": "a" * 40}, "user": {"login": "someone"}}
     assert format_comment.check(pr, BASE, dry_run=False) is False
-    assert calls == ["GET", "POST"]
+    # the fork point lookup, the comment lookup, then the refused post
+    assert calls == ["GET", "GET", "POST"]

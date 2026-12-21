@@ -59,15 +59,38 @@ def head_readme(sha: str) -> tuple[str | None, str]:
         return None, f"undecodable content ({exc})"
 
 
-def new_problems(head_text: str, base_text: str) -> list[str]:
-    """Problems in `head_text` that `base_text` does not already have.
+def fork_point_readme(sha: str) -> str | None:
+    """README.md where the pull request branched off main, or None if unknown.
+
+    The head carries every problem main had at that point. When main fixes one
+    later, the head still has it, and comparing with main alone blamed the
+    pull request for it: on 2026-12-21 a validator rule plus a main fix flagged
+    two inherited blank lines on 72 pull requests.
+    """
+    data, err = api("GET", f"repos/{REPO}/compare/main...{sha}")
+    base = (data.get("merge_base_commit") or {}) if isinstance(data, dict) else {}
+    merge_base = "" if err else str(base.get("sha") or "")
+    if not SHA_RE.fullmatch(merge_base):
+        return None
+    text, _ = head_readme(merge_base)
+    return text
+
+
+def new_problems(
+    head_text: str, base_text: str, fork_text: str | None = None
+) -> list[str]:
+    """Problems in `head_text` that `base_text` (main) does not already have.
 
     Matched by validate.problem_key, so a row added above an old problem does
-    not make that problem look new.
+    not make that problem look new. A problem the README already had where the
+    pull request branched off (`fork_text`) is inherited, not added.
     """
     head, _, _ = validate.run_checks(head_text.splitlines(keepends=True))
-    base, _, _ = validate.run_checks(base_text.splitlines(keepends=True))
-    known = {validate.problem_key(e) for e in base}
+    known = set()
+    for text in (base_text, fork_text):
+        if text is not None:
+            errors, _, _ = validate.run_checks(text.splitlines(keepends=True))
+            known |= {validate.problem_key(e) for e in errors}
     return [e for e in head if validate.problem_key(e) not in known]
 
 
@@ -137,6 +160,9 @@ def check(pr: dict, base_text: str, dry_run: bool) -> bool:
         return True
 
     problems = new_problems(head_text, base_text)
+    if problems:
+        # only then is the fork point worth a lookup: a clean head needs none
+        problems = new_problems(head_text, base_text, fork_point_readme(sha))
     existing = our_comment(number)
     if problems:
         body = problems_body(problems, (pr.get("user") or {}).get("login", ""))
