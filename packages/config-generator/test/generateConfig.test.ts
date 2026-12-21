@@ -60,6 +60,34 @@ const createEntry = (overrides: Partial<CatalogEntry> = {}): CatalogEntry => ({
 });
 
 describe("generateClientConfig", () => {
+  it.each(["action-hub start", "action-hub connect", "/usr/local/bin/action-hub start"])("recognizes %s as a stdio launch command", (command) => {
+    const [binary, subcommand] = command.split(" ");
+    const entry = createEntry({ install: { commands: [command], env: [], confidence: "high" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command: binary, args: [subcommand] });
+  });
+
+  it("does not treat action-hub harness installer commands as an MCP server launch command", () => {
+    const entry = createEntry({ install: { commands: ["action-hub harness cursor install --write"], env: [], confidence: "low" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command: "<command>", args: ["<args>"] });
+  });
+
+  it("generates runnable Action Hub stdio configs from the actual catalog entry and metadata", () => {
+    const path = "docs/developer-productivity--utilities.md";
+    const result = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = result.entries.find(item => item.id === "github-1solomonwakhungu-action-hub-4d5146b9")!;
+    expect(entry.installReady).toBe(true);
+    expect(entry.links.endpoint).toBeNull();
+    expect(entry.links.docs).toBe("https://1solomonwakhungu.github.io/action-hub/");
+    expect(entry.links.homepage).toBe("https://1solomonwakhungu.github.io/action-hub/");
+    expect(entry.tools).toEqual({ count: 1, names: ["action_hub"], source: "self_reported" });
+    expect(entry.community.claimed).toBe(true);
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({ command: "action-hub", args: ["start"] });
+      expect(generated.confidence).toBe("high");
+    }
+  });
+
   it("keeps Atto Wallet setup in the terminal, not the four client launch configs", () => {
     const path = "docs/finance--crypto.md";
     const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
