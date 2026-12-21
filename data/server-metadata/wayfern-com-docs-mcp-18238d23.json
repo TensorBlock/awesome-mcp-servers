@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "wayfern-com-docs-mcp-18238d23",
+  "source": {
+    "issue": 11090,
+    "projectUrl": "https://wayfern.com/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.wayfern.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "any client that reads mcpServers JSON"
+  ],
+  "license": "Proprietary (hosted service, paid plans from $19 a month)"
+}
