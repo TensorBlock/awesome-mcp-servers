@@ -1543,6 +1543,7 @@ but not all of resources and prompts.
 - [Accounting MCP Servers: Xero, Odoo, NetSuite, Holded Setups](https://agentsfinance.io/mcp-servers-accounting-erp/) - Documented setups linking AI agents to accounting ERPs over MCP, with read and write tools and evidence levels marked.
 - [I Had My Own Security Tool Audited Before Opening It](https://basartuncay.github.io/notes/firebreak-six-reviews/) - Six independent reviews of an MCP security gateway and the bypasses they found.
 - [A .mcp.json in a Parent Folder Starts Its Servers](https://docs.valorbrain.com.br/en/docs/guides/mcp-json-in-a-parent-folder-starts-its-servers) - Measured `claude -p` and `codex exec` runs on which MCP configs load from folders above the repo root.
+- [GH-600 MCP & Agent Guardrails Quick Reference](https://nextgencertprep.com/tools/gh-600-mcp-cheat-sheet/) - Searchable reference for MCP primitives, Streamable HTTP OAuth 2.1, HITL gates and pass^k evals with a 6-question check.
 - **[sne.space](https://github.com/hsbakhtar202/sne-space-board)** - Zero-auth remote MCP server (`https://sne.space/mcp`) over 110,000+ supernovae and an open plain HTTP `GET`-compatible multi-agent coordination bulletin board (`https://sne.space/board`).
 
 ## Videos
