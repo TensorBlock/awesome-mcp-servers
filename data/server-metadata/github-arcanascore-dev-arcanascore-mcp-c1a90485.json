@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-arcanascore-dev-arcanascore-mcp-c1a90485",
+  "source": {
+    "issue": 11331,
+    "projectUrl": "https://github.com/arcanascore-dev/arcanascore-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @arcanascore/mcp-server"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Codex CLI"
+  ],
+  "license": "MIT"
+}
