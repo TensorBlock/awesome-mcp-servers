@@ -685,6 +685,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [CryptoMarkets MCP](https://github.com/cryptomarkets-cc/cryptomarkets-mcp) | Crypto exchange listings, delistings and delisting warnings with sources | TypeScript |
 | [Dark Money](https://github.com/jamesdamonstone/dark-money-mcp)                                                                                  | Cashback at 200+ stores: search programs and generate cashback links             | TypeScript        |
 | [Deep Blue Alpha](https://deepbluealpha.io/mcp)                                                                                                  | Ethereum whale moves, exchange flows and a daily whale index; no API key         | Remote            |
+| [DexTrading](https://dextrading.com/mcp) | Ranked on-chain traders to copy, wallet report cards, smart money and narratives | Remote |
 | [DilutionScan](https://dilutionscan.com/ai-agents)                                                                                               | Small-cap dilution from SEC filings: warrants, ATMs, shelves, cash runway        | Remote            |
 | [DisputeProof MCP](https://github.com/dontmessdesign-hue/disputeproof-mcp) | Zero-refund-permission Stripe & Shopify chargeback defense and Visa CE 3.0 | JavaScript |
 | [DSCR Loan Calculator MCP](https://github.com/theluckystrike/dscr-loan-calculator-mcp)                                                           | DSCR, max loan, rent needed and amortization for rental property loans           | TypeScript        |
