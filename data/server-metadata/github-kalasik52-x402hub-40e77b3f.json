@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kalasik52-x402hub-40e77b3f",
+  "source": {
+    "issue": 11298,
+    "projectUrl": "https://github.com/kalasik52/x402hub"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
