@@ -6,7 +6,7 @@
     "projectUrl": "https://app.vibetool.org/mcp"
   },
   "links": {
-    "endpoint": "https://app.vibetool.org/mcp"
+    "endpoint": "https://app.vibetool.org/mcp/all"
   },
   "transport": [
     "streamable-http"
