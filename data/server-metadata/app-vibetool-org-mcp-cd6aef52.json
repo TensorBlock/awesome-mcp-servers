@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "app-vibetool-org-mcp-cd6aef52",
+  "source": {
+    "issue": 11372,
+    "projectUrl": "https://app.vibetool.org/mcp"
+  },
+  "links": {
+    "endpoint": "https://app.vibetool.org/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}
