@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "arcopengovernance-org-for-agents-a7facf20",
+  "source": {
+    "issue": 11424,
+    "projectUrl": "https://arcopengovernance.org/for-agents"
+  },
+  "category": "Security",
+  "links": {
+    "endpoint": "https://arc-filing-door.fly.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "names": [
+      "file_case (tool count 1)"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0 Maintainer: @Syzygy-research Project URL: https://arcopengovernance.org/for-agents Install config...",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #11424. Source: https://arcopengovernance.org/for-agents"
+    ]
+  }
+}
