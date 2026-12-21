@@ -7,9 +7,11 @@
   },
   "install": {
     "commands": [
-      "MCP client config:"
+      "python3 -m v3.protocol --mcp"
     ],
-    "env": [],
+    "env": [
+      "V3_HOME"
+    ],
     "confidence": "medium"
   },
   "transport": [
