@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npm package: `https://www.npmjs.com/package/videonote-mcp"
+      "npx -y videonote-mcp mcp"
     ],
     "env": [],
     "confidence": "medium"
@@ -16,9 +16,8 @@
     "stdio"
   ],
   "auth": {
-    "type": "api-key",
-    "notes": [
-      "- npm package: `https://www.npmjs.com/package/videonote-mcp` - Run via npx (stdio transport, no env vars or API key required): ```json { \"mcpServers\": { \"videonote\": { \"command\": \"npx\", \"args\": [\"-y\", \"videonote-mcp\", \"mcp\"] } } } ```..."
-    ]
-  }
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
 }
