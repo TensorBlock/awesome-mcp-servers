@@ -5,13 +5,6 @@
     "issue": 11255,
     "projectUrl": "https://github.com/ownrun/myctx"
   },
-  "install": {
-    "commands": [
-      "Docker image: `ghcr.io/ownrun/myctx:v0.1.0` (linux/amd64, linux/arm64) or release binaries at https://github.com/ownrun/myctx/releases"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "streamable-http"
   ],
