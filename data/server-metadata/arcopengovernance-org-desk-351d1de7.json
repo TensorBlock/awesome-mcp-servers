@@ -2,8 +2,23 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "arcopengovernance-org-desk-351d1de7",
   "source": {
-    "issue": 11223,
+    "issue": 11220,
     "projectUrl": "https://arcopengovernance.org/desk"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Syzygy-research in #11220 under the community profile-claim process.",
+      "Requested profile metadata in #11220: Category: Security Transport: streamable-http Auth: none (zero-auth for initialize and tools/list) Endpoint: https://noetica-public.fly.dev/mcp Install config (Cursor): {\"mcpServers\":...",
+      "Metadata updated from issue #11223. Source: https://arcopengovernance.org/desk https://github.com/arc-open-governance/arc-standard-library https://github.com/TensorBlock/awesome-mcp-servers/issues/11220 https://github.com/TensorBlock/awesome-mcp-servers/pull/11222"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Syzygy-research"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   },
   "transport": [
     "streamable-http"
@@ -23,12 +38,6 @@
     "count": 12
   },
   "license": "Apache-2.0",
-  "verification": {
-    "status": "self_reported",
-    "notes": [
-      "Metadata updated from issue #11223. Source: https://arcopengovernance.org/desk https://github.com/arc-open-governance/arc-standard-library https://github.com/TensorBlock/awesome-mcp-servers/issues/11220 https://github.com/TensorBlock/awesome-mcp-servers/pull/11222"
-    ]
-  },
   "links": {
     "endpoint": "https://noetica-public.fly.dev/mcp"
   }
