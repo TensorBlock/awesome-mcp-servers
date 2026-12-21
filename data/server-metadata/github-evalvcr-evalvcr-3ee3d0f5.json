@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-evalvcr-evalvcr-3ee3d0f5",
+  "source": {
+    "issue": 11210,
+    "projectUrl": "https://github.com/evalvcr/evalvcr"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @northgardtracker in #11210 under the community profile-claim process.",
+      "Requested profile metadata in #11210: Maintainer: @northgardtracker Auth: none Transport: stdio Install: `npx -y evalvcr mcp` Docs URL: https://evalvcr.mintlify.site Playground: https://evalvcr.vercel.app License: MIT Official MCP Registry:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@northgardtracker"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
