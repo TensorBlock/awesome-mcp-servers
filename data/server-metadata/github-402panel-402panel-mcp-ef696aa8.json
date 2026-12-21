@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-402panel-402panel-mcp-ef696aa8",
+  "source": {
+    "issue": 10632,
+    "projectUrl": "https://github.com/402panel/402panel-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.402panel.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "Kiro",
+    "other"
+  ],
+  "license": "MIT"
+}

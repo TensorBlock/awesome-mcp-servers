@@ -16,7 +16,7 @@ import {
   searchCatalog,
 } from "./search.js";
 import { renderServerProfilePage } from "./profilePage.js";
-import { webProfileTemplate } from "./webProfile.js";
+import { canonicalWebProfileUrl, webProfileTemplate } from "./webProfile.js";
 import { renderBadgeSvg, renderMissingServerBadgeSvg } from "./badge.js";
 import { hashRegistryKey, loadUsageObservation, type UsageObservation, type UsageRoute } from "./usageObservation.js";
 import { loadWebsiteAccess, type WebsiteAccess } from "./websiteAccess.js";
@@ -149,8 +149,8 @@ const handleRequest = async (
         sendError(response, refusal.status, refusal.message);
         return;
       }
-      const profiles = state.catalog.map(({ id, name, category, description, links, transport, auth, install, source }) => ({
-        id, name, category, description, transport,
+      const profiles = state.catalog.map(({ id, previousIds, name, category, description, links, transport, auth, install, source }) => ({
+        id, previousIds, name, category, description, transport,
         links: { primary: links.primary, repo: links.repo, homepage: links.homepage, docs: links.docs },
         auth: { type: auth.type },
         install: { confidence: install.confidence },
@@ -176,6 +176,11 @@ const handleRequest = async (
         return;
       }
 
+      if (entry.previousIds?.includes(segments[1])) {
+        response.writeHead(308, { Location: canonicalWebProfileUrl(entry.id) });
+        response.end();
+        return;
+      }
       sendHtml(response, 200, renderServerProfilePage(entry));
       return;
     }
@@ -231,8 +236,7 @@ const handleRequest = async (
     if (usageRoute && state.requireApiKey && request.headers.authorization === undefined) {
       response.setHeader("Vary", "Authorization");
       response.setHeader("Cache-Control", "private, no-store");
-      response.setHeader("WWW-Authenticate", 'Bearer realm="MCP Registry"');
-      sendError(response, 401, "Registry API key required. Create one at https://www.tensorblock.co/mcp/api-keys");
+      sendRegistryKeyError(response, "Registry API key required.");
       return;
     }
     if (observation && usageRoute) {
@@ -240,7 +244,7 @@ const handleRequest = async (
       if (keyed) response.setHeader("Cache-Control", "private, no-store");
       const hash = keyed && !websiteRequest ? hashRegistryKey(authorization) : undefined;
       if (keyed && !websiteRequest && !hash) {
-        sendError(response, 401, "Invalid Registry API key");
+        sendRegistryKeyError(response, "Invalid Registry API key format.");
         return;
       }
       beforeSend = async (count) => {
@@ -258,7 +262,7 @@ const handleRequest = async (
               return false;
             }
             if (!valid) {
-              sendError(response, 401, "Invalid or revoked Registry API key");
+              sendRegistryKeyError(response, "Invalid or revoked Registry API key.");
               return false;
             }
           } catch {
@@ -447,8 +451,12 @@ const handleInstallConfig = async (
   }
 
   const generated = generateClientConfig(entry, client);
-  if (!await beforeSend(1)) return;
-  if (format === "toml" && generated.nativeConfig) {
+  if (!await beforeSend(format === "toml" && !generated.nativeConfig ? 0 : 1)) return;
+  if (format === "toml") {
+    if (!generated.nativeConfig) {
+      sendError(response, 422, "No compatible Codex launch target. Use JSON to inspect the install notes.");
+      return;
+    }
     response.writeHead(200, {
       "Access-Control-Allow-Origin": "*",
       "Access-Control-Allow-Methods": "GET, OPTIONS",
@@ -516,6 +524,20 @@ const sendJson = (response: ServerResponse, statusCode: number, value: unknown):
   }
 
   response.end(`${JSON.stringify(value, null, 2)}\n`);
+};
+
+const sendRegistryKeyError = (response: ServerResponse, reason: string): void => {
+  const createKeyUrl = "https://www.tensorblock.co/mcp/api-keys";
+  const usage = "Authorization: Bearer <YOUR_API_KEY>";
+  response.setHeader("WWW-Authenticate", 'Bearer realm="MCP Registry"');
+  sendJson(response, 401, {
+    error: {
+      message: `${reason} Create a free API key at ${createKeyUrl} and send it in the request header: ${usage}`,
+      statusCode: 401,
+      create_key_url: createKeyUrl,
+      usage,
+    },
+  });
 };
 
 const sendError = (response: ServerResponse, statusCode: number, message: string): void => {

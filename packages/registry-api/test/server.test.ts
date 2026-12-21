@@ -124,6 +124,30 @@ describe("registry API server", () => {
     expect(observation.validateAndRecord).not.toHaveBeenCalled();
   });
 
+  it.each([
+    [undefined, "Registry API key required."],
+    ["Bearer wrong", "Invalid Registry API key format."],
+    [authorization, "Invalid or revoked Registry API key."],
+  ] as const)("explains how to get and use a free key (case %#)", async (header, reason) => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue(false), log: vi.fn() };
+    const baseUrl = await startServer(catalog, undefined, undefined, observation, true);
+    const response = await fetch(baseUrl + "/v1/servers", { headers: header ? { authorization: header } : {} });
+    expect(response.status).toBe(401);
+    expect(response.headers.get("www-authenticate")).toContain("Bearer");
+    expect(response.headers.get("cache-control")).toBe("private, no-store");
+    const { error } = await response.json();
+    expect(error).toMatchObject({
+      statusCode: 401,
+      create_key_url: "https://www.tensorblock.co/mcp/api-keys",
+      usage: "Authorization: Bearer <YOUR_API_KEY>",
+    });
+    expect(error.message).toContain(reason);
+    expect(error.message).toContain("free API key");
+    expect(error.message).toContain(error.create_key_url);
+    expect(error.message).toContain(error.usage);
+    expect(JSON.stringify(error)).not.toContain(apiKey);
+  });
+
   it("requires keys only for data routes when enforcement is enabled", async () => {
     const observation = { validateAndRecord: vi.fn().mockResolvedValue(true), log: vi.fn() };
     const baseUrl = await startServer(catalog, undefined, undefined, observation, true);
@@ -171,7 +195,7 @@ describe("registry API server", () => {
     const headers = { authorization: `Bearer ${secret}` };
     expect((await fetch(await startServer(catalog) + path, { headers })).status).toBe(404);
     const website = loadWebsiteAccess({ REGISTRY_WEBSITE_SECRET: secret });
-    const entry = catalogEntry({ source: { lastUpdatedAt: "2026-12-11" } });
+    const entry = catalogEntry({ previousIds: ["original-12345678"], source: { lastUpdatedAt: "2026-12-11" } });
     const base = await startServer([entry], undefined, undefined, undefined, false, website);
     for (const bad of [undefined, { authorization }, { authorization: `Bearer tbw_${"x".repeat(43)}` }]) {
       expect((await fetch(base + path, { headers: bad })).status).toBe(401);
@@ -180,7 +204,7 @@ describe("registry API server", () => {
     expect(response.status).toBe(200);
     expect(response.headers.get("cache-control")).toBe("private, no-store");
     expect(await response.json()).toEqual([{
-      id: entry.id, name: entry.name, category: entry.category, description: entry.description,
+      id: entry.id, previousIds: entry.previousIds, name: entry.name, category: entry.category, description: entry.description,
       transport: entry.transport, lastUpdatedAt: "2026-12-11", auth: { type: "api-key" },
       install: { confidence: "high" },
       links: { primary: entry.links.primary, repo: entry.links.repo, homepage: null, docs: null },
@@ -359,6 +383,17 @@ describe("registry API server", () => {
     expect(await textResponse.text()).toBe(body.nativeConfig.content);
   });
 
+  it("does not return placeholder TOML for an unavailable target", async () => {
+    const observation = { validateAndRecord: vi.fn().mockResolvedValue(true), log: vi.fn() };
+    const baseUrl = await startServer([{ ...catalog[0], links: { ...catalog[0].links, endpoint: null },
+      install: { ...catalog[0].install, commands: [] }, installReady: false }], undefined, undefined, observation);
+    const response = await fetch(`${baseUrl}/v1/servers/postgres-mcp/install-config?client=codex&format=toml`,
+      { headers: { authorization } });
+    expect(response.status).toBe(422);
+    expect(observation.validateAndRecord).toHaveBeenCalledWith(expect.objectContaining({ records: 0 }));
+    expect(await response.text()).not.toContain("<command>");
+  });
+
   it.each(["client=cursor&format=toml", "client=codex&format=yaml"])(
     "rejects unsupported install output %s", async (query) => {
       const baseUrl = await startServer();
@@ -481,6 +516,21 @@ describe("registry API server", () => {
     expect(body).toContain("TensorBlock");
     expect(body).toContain("MCP Indexed");
     expect(body).toContain("Postgres MCP is indexed on TensorBlock MCP Index");
+  });
+
+  it("resolves retired IDs before name aliases for profiles, badges and install configs", async () => {
+    const old = "original-12345678";
+    const moved = catalogEntry({ previousIds: [old], community: { ...catalog[0].community, claimed: true } });
+    const base = await startServer([moved, catalogEntry({ id: "unrelated", name: old })]);
+    const redirect = await fetch(`${base}/servers/${old}`, { redirect: "manual" });
+    expect(redirect.status).toBe(308);
+    expect(redirect.headers.get("location")).toBe(`https://www.tensorblock.co/mcp/servers/${moved.id}`);
+    for (const suffix of ["", "/badge.svg", "/install-config?client=cursor"]) {
+      const get = (id: string) => fetch(`${base}/v1/servers/${id}${suffix}`);
+      const response = await get(old);
+      expect(response.status).toBe(200);
+      expect(await response.text()).toEqual(await (await get(moved.id)).text());
+    }
   });
 
   it("serves a branded SVG badge through a unique repo slug alias", async () => {
