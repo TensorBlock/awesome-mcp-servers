@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-steel-lantern-carrier-ledger-docs-938dce54",
+  "source": {
+    "projectUrl": "https://github.com/steel-lantern/carrier-ledger-docs",
+    "previousProjectUrls": [
+      "https://github.com/equinoxaifinance-rgb/carrier-ledger-docs"
+    ]
+  },
+  "links": {
+    "endpoint": "https://carrierledger.steellantern.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ]
+}
