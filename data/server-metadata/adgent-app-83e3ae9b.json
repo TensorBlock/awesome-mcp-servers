@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "adgent-app-83e3ae9b",
+  "source": {
+    "issue": 11225,
+    "projectUrl": "https://adgent.app"
+  },
+  "links": {
+    "endpoint": "https://mcp.adgent.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Any client that supports remote Streamable HTTP servers with OAuth client ID metadata documents"
+  ],
+  "license": "Proprietary (hosted service, no public repository)"
+}
