@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "x402-ratingplay-cc-af4517d2",
+  "source": {
+    "issue": 11174,
+    "projectUrl": "https://x402.ratingplay.cc/?src=tensorblock-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @cipherhouse-hq in #11174 under the community profile-claim process.",
+      "Requested profile metadata in #11174: - Transport: streamable-http - Endpoint: https://x402.ratingplay.cc/mcp - Auth: none (no API key or env vars required) - Tools: lookup_seller (1 tool) - License: MIT - Repository:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@cipherhouse-hq"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
