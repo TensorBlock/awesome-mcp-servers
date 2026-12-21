@@ -366,6 +366,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Overleaf MCP](https://github.com/yangzichao/mcp-server-overleaf)                                                                                | Read, edit, and compile shared Overleaf LaTeX projects                           | TypeScript        |
 | [Plane MCP](https://github.com/makeplane/plane-mcp-server)                                                                                       | Official Plane projects, work items and cycles automation                        | Python            |
 | [PortalFiler](https://portalfiler.com/connect) | Submit legacy web portals, licenses, FOIA, and permit forms with proof | Remote |
+| [RefinKit](https://www.refinkit.com/en/mcp) | Deterministic refining and petrochemical process engineering calculators | Remote |
 | [ReleasePad](https://www.releasepad.io/features/mcp-server/)                                                                                     | Draft, publish, schedule and analyze ReleasePad changelog posts                  | Remote            |
 | [Script.it](https://docs.script.it/channels/ai-assistants)                                                                                       | Cloud automations you can see and trust, run from your agent                     | Remote            |
 | [ShareMyReport](https://sharemyreport.com/connect) | Publish HTML and Markdown reports to hosted URLs with view tracking | Remote |
