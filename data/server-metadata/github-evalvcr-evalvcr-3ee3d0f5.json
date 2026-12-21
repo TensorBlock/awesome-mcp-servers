@@ -9,7 +9,9 @@
     "status": "self_reported",
     "notes": [
       "Profile claimed by @northgardtracker in #11210 under the community profile-claim process.",
-      "Requested profile metadata in #11210: Maintainer: @northgardtracker Auth: none Transport: stdio Install: `npx -y evalvcr mcp` Docs URL: https://evalvcr.mintlify.site Playground: https://evalvcr.vercel.app License: MIT Official MCP Registry:..."
+      "Requested profile metadata in #11210: Maintainer: @northgardtracker Auth: none Transport: stdio Install: `npx -y evalvcr mcp` Docs URL: https://evalvcr.mintlify.site Playground: https://evalvcr.vercel.app License: MIT Official MCP Registry:...",
+      "Official MCP Registry (`io.github.evalvcr/evalvcr` v0.6.0), OpenSSF Best Practices Silver (project 17957), OpenSSF Scorecard 8.6, Glama Author Verified, M8ven Verified Publisher",
+      "Metadata updated from issue #11211. Source: - Repository README and MCP docs: https://github.com/evalvcr/evalvcr and https://evalvcr.mintlify.site - Official MCP Registry (v0.6.0): https://registry.modelcontextprotocol.io/v0/servers?search=evalvcr - Glama..."
     ]
   },
   "community": {
@@ -18,5 +20,42 @@
     ],
     "verifiedBy": [],
     "claimed": true
-  }
+  },
+  "links": {
+    "docs": "https://evalvcr.mintlify.site"
+  },
+  "install": {
+    "commands": [
+      "npx -y evalvcr mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "Antigravity"
+  ],
+  "tools": {
+    "count": 4,
+    "names": [
+      "evalvcr_inspect_cassette",
+      "evalvcr_verify_cassette",
+      "evalvcr_scrub_check",
+      "evalvcr_diff_reports"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
 }
