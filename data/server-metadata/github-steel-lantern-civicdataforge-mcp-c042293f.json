@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-steel-lantern-civicdataforge-mcp-c042293f",
+  "source": {
+    "projectUrl": "https://github.com/steel-lantern/civicdataforge-mcp",
+    "previousProjectUrls": [
+      "https://github.com/equinoxaifinance-rgb/civicdataforge-mcp"
+    ]
+  },
+  "links": {
+    "endpoint": "https://civicdataforge.steellantern.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ]
+}
