@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vibe-tool-org-vibetool-api-skill-d663421d",
+  "source": {
+    "issue": 11370,
+    "projectUrl": "https://github.com/Vibe-Tool-Org/vibetool-api-skill"
+  },
+  "links": {
+    "endpoint": "https://api.vibetool.org/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "maestrogtm-com-b2b-ad-library-connect-11aaf21f",
+  "source": {
+    "issue": 11350,
+    "projectUrl": "https://maestrogtm.com/b2b-ad-library/connect/"
+  },
+  "links": {
+    "endpoint": "https://library.maestrogtm.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "Proprietary hosted service"
+}
