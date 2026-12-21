@@ -77,8 +77,8 @@ describe("generateClientConfig", () => {
     const entry = result.entries.find(item => item.id === "github-1solomonwakhungu-action-hub-4d5146b9")!;
     expect(entry.installReady).toBe(true);
     expect(entry.links.endpoint).toBeNull();
-    expect(entry.links.docs).toBe("https://1solomonwakhungu.github.io/action-hub/");
-    expect(entry.links.homepage).toBe("https://1solomonwakhungu.github.io/action-hub/");
+    expect(entry.links.docs).toBe("https://action-hub.harlo.dev/");
+    expect(entry.links.homepage).toBe("https://action-hub.harlo.dev/");
     expect(entry.tools).toEqual({ count: 1, names: ["action_hub"], source: "self_reported" });
     expect(entry.community.claimed).toBe(true);
     for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
