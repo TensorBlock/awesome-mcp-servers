@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "aeuphoraex-github-io-jinxai-nexus-mcp-8522afc3",
+  "source": {
+    "issue": 11484,
+    "projectUrl": "https://aeuphoraex.github.io/jinxai-nexus-mcp/"
+  },
+  "description": "Zero-Python Rust + 200 KB WASM AI host and native MCP 2.0 (2025-06-18) Streamable HTTP gateway for GGUF v3 tensor inspection, 2.5-bit ternary block compression (12.8x vs FP32), and multi-device edge offload planning.",
+  "links": {
+    "docs": "https://github.com/aeuphoraex/jinxai-nexus-mcp/wiki",
+    "endpoint": "https://mcp.dubwarz.live/MCP"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "none required (remote Streamable HTTP endpoint requires no local env vars)"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "gguf_inspect",
+      "btc158_compress",
+      "edge_offload_plan"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Active on Official MCP Registry (io.github.aeuphoraex/jinxai-nexus-mcp v0.3.0), live initialize handshake returns HTTP 200 OK, SEP-1649 Server Card live at https://mcp.dubwarz.live/.well-known/mcp/server-card.json, A2A Agent Card live...",
+      "Metadata updated from issue #11484. Source: - Official MCP Registry: https://registry.modelcontextprotocol.io/v0.1/servers?search=jinxai-nexus-mcp - SEP-1649 Server Card: https://mcp.dubwarz.live/.well-known/mcp/server-card.json - A2A Agent Card:..."
+    ]
+  }
+}
