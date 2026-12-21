@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alphadl-mesh-repair-mcp-e6e7f68f",
+  "source": {
+    "issue": 11191,
+    "projectUrl": "https://github.com/alphadl/mesh-repair-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @alphadl in #11191 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #11191: I own the repository and submitted the original listing in #11065. The public [release](https://github.com/alphadl/mesh-repair-mcp/releases/tag/v0.3.1) and [PyPI...",
+      "Requested profile metadata in #11191: Please list @alphadl as the maintainer. The [client setup page](https://liamding.cc/mesh-repair-mcp/install/) covers local stdio access to the four CAD tools without an API key."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@alphadl"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
