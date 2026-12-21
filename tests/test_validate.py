@@ -297,6 +297,23 @@ def test_a_row_narrower_than_the_widest_changes_no_other_line():
     assert [ln for ln in aligned if "Beta" not in ln] == base
 
 
+def test_removing_the_widest_row_changes_no_other_line():
+    """Narrowing a column re-padded 1,300 rows on 2026-12-21."""
+    base = validate.align_tables(
+        _lines(
+            "| Server | Description | Language |\n"
+            "|---|---|---|\n"
+            "| [Alpha](https://x.dev/a) | Alpha widget | Go |\n"
+            "| [Zeta](https://x.dev/zeta-with-a-very-long-path) | Zeta | TypeScript |"
+        )
+    )
+    removed = [ln for ln in base if "Zeta" not in ln]
+
+    aligned = validate.align_tables(removed)
+
+    assert aligned == removed
+
+
 def test_align_tables_keeps_alignment_colons():
     lines = _lines("| A | B |\n|:---|---:|\n| x | y |")
 

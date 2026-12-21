@@ -2,6 +2,22 @@
 
 Version headings below are documentation milestones. No git tag or GitHub release has been cut for any of them yet.
 
+## [2.13.0] - 2026-12-21
+
+### Changed
+
+- `validate.py --fix` never narrows a column. An aligned separator row (`| --- |`) now counts toward the shared column width, so removing the widest row leaves every other line alone. The widest Server cell on main was a dead entry, and dropping it re-padded 1,300 rows, which would have put all 281 open pull requests in conflict. An unpadded separator (`|---|`) still says nothing about width.
+
+### Fixed
+
+- The pull request bots ran again. Since 2026-12-02 23:40 UTC GitHub blocks `pull_request_target` in public repositories by default, so every run of auto-merge, star-check (pull request events), format-comment and thanks (hand merges) failed at startup, and new pull requests got no star ask, no auto-merge and no format comment. A repository Actions policy (Settings, Actions, Policies; id 37533) now allows `pull_request_target`, `schedule`, `watch`, `workflow_dispatch` and `workflow_run` for those four workflows only. None of them checks out or runs pull request code.
+- sne.space (#1016) was a server listed as a bold item under Tutorials & Articles, which awesome-lint rejects. It is now a `Remote` row under Communication, the category its pull request named.
+- Make MCP pointed at `integromat/make-mcp-server`, which is gone. Make now runs the server itself (`https://mcp.make.com/v2`, documented at developers.make.com/mcp-server), so the row links the docs and is `Remote`.
+
+### Removed
+
+- 85 entries whose links return 404, which had failed main's daily link check since 2026-11-16. 58 were theluckystrike's (the account is deleted), one more was its `zovo-one` transfer, and 26 came from 23 other owners, including BuyWhere MCP and three hosted pages (depot.fitness, a specgate workers.dev page and a Codespaces URL). Three of them (two theluckystrike repositories and `sonnyman2014/solana-rent-rug-shield-mcp`) never showed in the link check, most likely because of its two-day cache; a GraphQL lookup of all 952 linked repositories found them.
+
 ## [2.12.1] - 2026-11-17
 
 ### Fixed
