@@ -7,8 +7,7 @@
   },
   "install": {
     "commands": [
-      "npx -y @arcanascore/mcp-server",
-      "npm: https://www.npmjs.com/package/@arcanascore/mcp-server"
+      "npx -y @arcanascore/mcp-server"
     ],
     "env": [],
     "confidence": "medium"
