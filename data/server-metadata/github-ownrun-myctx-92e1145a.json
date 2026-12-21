@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ownrun-myctx-92e1145a",
+  "source": {
+    "issue": 11255,
+    "projectUrl": "https://github.com/ownrun/myctx"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Gemini",
+    "any Streamable HTTP OAuth 2.1 MCP client"
+  ],
+  "license": "Apache-2.0"
+}
