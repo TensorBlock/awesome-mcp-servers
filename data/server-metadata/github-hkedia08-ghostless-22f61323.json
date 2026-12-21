@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-hkedia08-ghostless-22f61323",
+  "source": {
+    "issue": 11240,
+    "projectUrl": "https://github.com/hkedia08/ghostless"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "GitHub Copilot",
+    "Codex"
+  ],
+  "license": "MIT"
+}
