@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "aeuphoraex-github-io-jinxai-nexus-mcp-8522afc3",
+  "source": {
+    "issue": 11483,
+    "projectUrl": "https://aeuphoraex.github.io/jinxai-nexus-mcp/"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @aeuphoraex in #11483 under the community profile-claim process.",
+      "Requested profile metadata in #11483: Maintainer: @aeuphoraex Homepage: https://mcp.dubwarz.live/ Repository: https://github.com/aeuphoraex/jinxai-nexus-mcp Docs URL: https://github.com/aeuphoraex/jinxai-nexus-mcp/wiki Transport: streamable-http..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@aeuphoraex"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
