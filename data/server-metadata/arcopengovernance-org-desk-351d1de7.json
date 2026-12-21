@@ -5,13 +5,6 @@
     "issue": 11223,
     "projectUrl": "https://arcopengovernance.org/desk"
   },
-  "install": {
-    "commands": [],
-    "env": [
-      "none"
-    ],
-    "confidence": "low"
-  },
   "transport": [
     "streamable-http"
   ],
@@ -24,10 +17,10 @@
       "arc_check",
       "arc_verify_receipt",
       "arc_agent_standing",
-      "arc_values_lookup",
-      "12"
+      "arc_values_lookup"
     ],
-    "source": "self_reported"
+    "source": "self_reported",
+    "count": 12
   },
   "license": "Apache-2.0",
   "verification": {
@@ -35,5 +28,8 @@
     "notes": [
       "Metadata updated from issue #11223. Source: https://arcopengovernance.org/desk https://github.com/arc-open-governance/arc-standard-library https://github.com/TensorBlock/awesome-mcp-servers/issues/11220 https://github.com/TensorBlock/awesome-mcp-servers/pull/11222"
     ]
+  },
+  "links": {
+    "endpoint": "https://noetica-public.fly.dev/mcp"
   }
 }
