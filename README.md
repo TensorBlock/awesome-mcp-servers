@@ -1386,6 +1386,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [StackWho](https://stackwho.com/api/)                                                                                                            | Find companies by the technologies they use, with stacks and CTO contacts        | Remote            |
 | [Starpop](https://starpop.ai/docs/integrations/mcp)                                                                                              | Generate UGC video and image ads from Claude, ChatGPT or Gemini                  | Remote            |
 | [SubmitMyDir](https://submitmydir.com/connect) | Launch products across 50+ startup, SaaS, AI, and MCP directories | Remote |
+| [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) | Free local GEO/SEO audits (robots.txt, sitemap, Meta/JSON-LD) + AI citations | TypeScript |
 | [SwipeHarbor](https://github.com/Media-Atlas-Team/swipeharbor-mcp)                                                                               | Search 12 ad networks, HTTP redirect chains, funnels and Rumble transcripts      | Remote            |
 | [Technical SEO & llms.txt AI Auditor](https://craftcamp1.github.io/apify-mcp-servers/#seo-llms-auditor)                                          | Technical SEO page audits, XML sitemaps, AI crawler rules, and llms.txt checks   | Remote            |
 | [traxy](https://docs.traxy.ai/integrations/ai-clients) | Find ICP-matched leads, draft LinkedIn and email outreach, handle replies | Remote |
