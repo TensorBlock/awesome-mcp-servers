@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-raitoxlol-teresis-a3c54cd6",
+  "source": {
+    "issue": 11643,
+    "projectUrl": "https://github.com/raitoxlol/teresis"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Hermes Agent"
+  ],
+  "license": "Apache-2.0"
+}
