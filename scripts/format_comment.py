@@ -32,7 +32,7 @@ import sys
 from pathlib import Path
 
 import validate
-from star_check import BOT, seg
+from star_check import BOT, open_prs, seg
 from thank_contributors import REPO, api
 
 MARKER = f"<!-- {REPO.split('/')[-1]}:format-check -->"
@@ -196,14 +196,6 @@ def check(pr: dict, base_text: str, dry_run: bool) -> bool:
         return False
     print(f"  #{number}: {len(problems)} new problem(s), comment {action}")
     return True
-
-
-def open_prs() -> list[dict]:
-    prs, err = api("GET", f"repos/{REPO}/pulls?state=open&per_page=100")
-    if err:
-        print(f"could not list pull requests ({err})", file=sys.stderr)
-        return []
-    return prs
 
 
 def main() -> int:

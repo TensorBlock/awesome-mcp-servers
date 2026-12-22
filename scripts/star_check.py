@@ -191,7 +191,8 @@ def flag(pr: dict, dry_run: bool) -> None:
     print(f"  #{number}: {login} has not starred, labelling {LABEL}")
     if dry_run:
         return
-    api("POST", f"repos/{REPO}/issues/{seg(number)}/labels", {"labels": [LABEL]})
+    if LABEL not in labels_of(pr):
+        api("POST", f"repos/{REPO}/issues/{seg(number)}/labels", {"labels": [LABEL]})
     upsert_comment(number, ask_body(login), create=True)
 
 
@@ -369,11 +370,25 @@ def check(pr: dict, dry_run: bool, release_held: bool = False) -> None:
 
 
 def open_prs() -> list[dict]:
-    prs, err = api("GET", f"repos/{REPO}/pulls?state=open&per_page=100")
-    if err:
-        print(f"error: could not list open pull requests ({err})", file=sys.stderr)
-        return []
-    return prs
+    """Every open pull request, newest first.
+
+    One page holds 100. With 245 open, a single page hid the older ones: the
+    sweep never reached them, and a star from one of their authors was logged as
+    "no open pull request of theirs" and released nothing.
+    """
+    prs: list[dict] = []
+    page = 1
+    while True:
+        batch, err = api(
+            "GET", f"repos/{REPO}/pulls?state=open&per_page=100&page={page}"
+        )
+        if err:
+            print(f"error: could not list open pull requests ({err})", file=sys.stderr)
+            return prs
+        prs += batch or []
+        if len(batch or []) < 100:
+            return prs
+        page += 1
 
 
 def on_star(login: str, dry_run: bool) -> None:

@@ -460,3 +460,51 @@ def test_starred_probe_exit_code(fake, monkeypatch, stars, code):
     monkeypatch.setattr("sys.argv", ["star_check.py", "--starred", "fan"])
 
     assert star_check.main() == code
+
+
+# --- more than one page of open pull requests --------------------------------------
+
+
+def _two_pages(path: str):
+    """100 pull requests on page 1, one older one by `early` on page 2."""
+    if path.endswith("&page=2"):
+        return [_pr("early", labels=[star_check.LABEL])], None
+    return [_pr("other", number=n) for n in range(200, 100, -1)], None
+
+
+OPEN_LIST = ("GET", f"repos/{star_check.REPO}/pulls?state=open")
+
+
+def test_every_page_of_open_pull_requests_is_read(fake):
+    """The sweep saw the newest 100 of 245 open pull requests (2026-12-22)."""
+    fake({OPEN_LIST: _two_pages})
+
+    prs = star_check.open_prs()
+
+    assert len(prs) == 101
+    assert prs[-1]["number"] == 7
+
+
+def test_a_star_reaches_a_pull_request_past_the_first_page(fake):
+    pull = f"repos/{star_check.REPO}/pulls/7"
+    api = fake(
+        {
+            OPEN_LIST: _two_pages,
+            NO_COMMENTS: ([], None),
+            ("GET", f"{pull}/files"): ([{"filename": "README.md"}], None),
+            ("GET", pull): ({"mergeable_state": "clean"}, None),
+        }
+    )
+
+    star_check.on_star("early", dry_run=False)
+
+    label = f"repos/{star_check.REPO}/issues/7/labels/{star_check.LABEL}"
+    assert api.writes() == [("DELETE", label), ("PUT", f"{pull}/merge")]
+
+
+def test_a_label_already_there_is_not_added_again(fake):
+    api = fake({NO_COMMENTS: ([], None)})
+
+    star_check.flag(_pr(labels=[star_check.LABEL]), dry_run=False)
+
+    assert not [p for _, p in api.writes() if p.endswith("/labels")]

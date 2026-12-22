@@ -2,6 +2,12 @@
 
 Version headings below are documentation milestones. No git tag or GitHub release has been cut for any of them yet.
 
+## [2.13.3] - 2026-12-22
+
+### Fixed
+
+- A star did nothing for an older pull request. `star_check.py` and `format_comment.py` listed open pull requests with one request, which returns at most 100, and 245 were open. The 6-hourly sweep never reached the other 145, and when one of their authors starred, the bot logged "no open pull request of theirs", left `missing-star` on and released nothing. Both now read every page. The sweep also stops re-adding a label a pull request already has, one request less for each of them.
+
 ## [2.13.2] - 2026-12-21
 
 ### Fixed
