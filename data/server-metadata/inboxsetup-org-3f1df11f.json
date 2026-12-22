@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "inboxsetup-org-3f1df11f",
+  "source": {
+    "issue": 11523,
+    "projectUrl": "https://inboxsetup.org"
+  },
+  "links": {
+    "endpoint": "https://inboxsetup.org/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "ChatGPT (custom connector)"
+  ],
+  "license": "Proprietary hosted service, closed source, free to use"
+}
