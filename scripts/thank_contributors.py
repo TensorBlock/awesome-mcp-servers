@@ -104,6 +104,10 @@ def site_link(name: str) -> str:
     return f"{build_site.SITE_URL}?q={urllib.parse.quote(name)}"
 
 
+MAINTAINER_GITHUB = "https://github.com/Sagargupta16"
+MAINTAINER_LINKEDIN = "https://www.linkedin.com/in/sagar-gupta-16-10/"
+
+
 def render_thanks(login: str, entries: list[tuple[str, str]], lead: str = "") -> str:
     """The comment body. `lead` prefixes a sentence, as on a form issue."""
     names = [f"**{name}**" for name, _ in entries]
@@ -127,6 +131,10 @@ def render_thanks(login: str, entries: list[tuple[str, str]], lead: str = "") ->
             "",
             f"And if the list is useful to you, a [star]({build_site.REPO_URL}) helps "
             "other people find it. The badge is optional.",
+            "",
+            "To see what else the maintainer builds, follow Sagar on "
+            f"[GitHub]({MAINTAINER_GITHUB}) or [LinkedIn]({MAINTAINER_LINKEDIN}). "
+            "That is optional too.",
         ]
     )
 

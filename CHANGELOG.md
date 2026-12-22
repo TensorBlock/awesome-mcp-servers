@@ -2,6 +2,12 @@
 
 Version headings below are documentation milestones. No git tag or GitHub release has been cut for any of them yet.
 
+## [2.14.0] - 2026-12-22
+
+### Added
+
+- The thank-you comment after a merge ends with one optional line: follow the maintainer on GitHub or LinkedIn. The website footer has the same two links and a link to GitHub Sponsors. Following is never a condition for a merge, and the comment does not ask for money.
+
 ## [2.13.4] - 2026-12-22
 
 ### Removed

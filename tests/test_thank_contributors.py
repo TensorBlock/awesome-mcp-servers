@@ -107,6 +107,15 @@ def test_the_comment_carries_the_marker_badge_and_a_search_link():
     assert f"{build_site.SITE_URL}?q=Acme%20MCP" in body
 
 
+def test_the_follow_line_is_optional_and_never_asks_for_money():
+    body = thank_contributors.render_thanks("someone", [("Acme MCP", "https://x")])
+
+    assert thank_contributors.MAINTAINER_GITHUB in body
+    assert thank_contributors.MAINTAINER_LINKEDIN in body
+    assert "That is optional too" in body
+    assert "sponsor" not in body.lower()
+
+
 def test_the_star_ask_says_it_is_optional():
     body = thank_contributors.render_thanks("someone", [("Acme MCP", "https://x")])
 
