@@ -683,8 +683,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [RyanSalehTechConsultation/xmagic-mcp](https://github.com/RyanSalehTechConsultation/xmagic-mcp): Magic Component Platform (MCP) leverages AI to generate modern UI components from natural language descriptions, integrating seamlessly with popular IDEs for an enhanced development workflow.
 - [Atotti/mozisu-mcp-server](https://github.com/Atotti/mozisu-mcp-server): Facilitates precise character count for LLM-generated text, supporting multibyte characters like Japanese and emojis.
 - [cantpr09ram/TKU-MCP](https://github.com/cantpr09ram/TKU-MCP): Facilitates interaction between TronClass and Claude AI using the Model Context Protocol.
-- [merge-api/merge-mcp](https://github.com/merge-api/merge-mcp): Facilitates natural language interaction with Merge API data across multiple categories, leveraging LLMs through the MCP protocol.
-- [pddhkt/remote-mcp-server](https://github.com/pddhkt/remote-mcp-server): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool integration.
 - [JordanDalton/RestCsvMcpServer](https://github.com/JordanDalton/RestCsvMcpServer): Facilitates integration with RestCSV through a generated MCP server using MCPGen.
 - [william-Dic/Self-Reflection-Claude](https://github.com/william-Dic/Self-Reflection-Claude): An autonomous learning system for Claude that enhances its error detection and correction capabilities using the Model Context Protocol.
 - [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp): Enhance JADX decompiler with real-time AI-driven code analysis and reverse engineering capabilities through MCP integration.
@@ -741,7 +739,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [cjavier/McpServerBasic](https://github.com/cjavier/McpServerBasic): Facilitates AI assistants' interaction with external services and data sources through a Model Context Protocol server compatible with Claude.
 - [totto2727-org/mcp](https://github.com/totto2727-org/mcp): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool integration.
 - [ashleyhindle/croft](https://github.com/ashleyhindle/croft): Enhance Laravel projects with an MCP server for improved AI pair programming and streamlined development tasks.
-- [James-Leslie/mcp-servers](https://github.com/James-Leslie/mcp-servers): A suite of local Python MCP servers designed for seamless integration with Cursor.
 - [mikhashev/pct-mcp-server](https://github.com/mikhashev/pct-mcp-server): Facilitates AI personalization by enabling persistent context storage and management for AI assistants using the Model Context Protocol.
 - [li-longjie/mcpo-Test-items_for-ai_agent](https://github.com/li-longjie/mcpo-Test-items_for-ai_agent): MCPO seamlessly transforms MCP tools into OpenAPI-compliant HTTP servers, enabling standardized access to services like time queries and web content retrieval within a Flask-based chat system.
 - [Paul60209/Langchain_with_MCP](https://github.com/Paul60209/Langchain_with_MCP): Integrates Langchain, Chainlit, and MCP to create an AI application with tool servers for weather, database, and PowerPoint translation queries.
@@ -789,7 +786,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [mollygu/AI](https://github.com/mollygu/AI): A Python-based MCP server utilizing FastMCP for local execution and tool integration.
 - [tuning113/mamamelo](https://github.com/tuning113/mamamelo): Facilitates the integration of MCP Server with Cursor IDE for enhanced AI-assisted code development on Windows and Ubuntu environments.
 - [FelippeFarias/refine-prompt](https://github.com/FelippeFarias/refine-prompt): Refine Prompt enhances ordinary prompts into structured instructions for any LLM, leveraging Claude's capabilities for improved AI interactions.
-- [cnndabbler/remote-mcp-server](https://github.com/cnndabbler/remote-mcp-server): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool integration.
 - [d33disc/claude-mcp-toolkit](https://github.com/d33disc/claude-mcp-toolkit): Enhance AI-powered development with the Sequential Thinking MCP Server for Claude Desktop, integrating filesystem and desktop commands for dynamic problem-solving.
 - [playcations/MCP-Calculator](https://github.com/playcations/MCP-Calculator): A Python-based MCP server offering a containerized API for performing advanced mathematical operations using scipy and numpy.
 - [cagritrk/spring-ai-mcp-server](https://github.com/cagritrk/spring-ai-mcp-server): A Spring-based MCP server project showcasing CRUD operations with an in-memory data store for experimenting with AI integrations.
@@ -819,7 +815,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [quarkus-mcp/jbang-catalog](https://github.com/quarkus-mcp/jbang-catalog): A community-curated catalog of Quarkus MCP Servers, accessible via JBang, UVX, and NPM commands.
 - [cccntu/mcp-registry](https://github.com/cccntu/mcp-registry): MCP Registry streamlines the management of multiple MCP server configurations with a user-friendly CLI and Python library, ensuring synchronized settings across various clients.
 - [fourlexboehm/corrode-mcp](https://github.com/fourlexboehm/corrode-mcp): Corrode MCP Server provides Rust developers with tools for seamless integration of LLMs with Rust code analysis, crate management, and shell command execution.
-- [gustavoespindola/mcp-codegpt](https://github.com/gustavoespindola/mcp-codegpt): Facilitates seamless integration with CodeGPT agents and Code Graphs through a standardized MCP interface.
 - [smat-dev/jinni](https://github.com/smat-dev/jinni): Jinni efficiently consolidates project context for LLMs, offering customizable filtering and integration with AI tools via an MCP server.
 - [tgeselle/bugsnag-mcp](https://github.com/tgeselle/bugsnag-mcp): Facilitates LLM tools like Cursor and Claude to efficiently manage and resolve Bugsnag issues through a Model Context Protocol server.
 - [AI-Agent-Hub/ai-agent-marketplace-index-mcp](https://github.com/AI-Agent-Hub/ai-agent-marketplace-index-mcp): Facilitates AI assistants in searching and indexing AI agents by keywords or categories within the AI Agent Marketplace.
