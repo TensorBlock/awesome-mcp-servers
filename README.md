@@ -904,6 +904,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Webflow MCP](https://github.com/webflow/mcp-server)                                                                                             | Official Webflow server for sites, pages, CMS, and components                    | TypeScript        |
 | [WeddingQR](https://weddingqr.app/for-agents)                                                                                                    | Create wedding QR photo galleries synced to Drive, OneDrive or Dropbox           | Remote            |
 | [Widejoin](https://widejoin.com/docs/connect/)                                                                                                   | WordPress pages, 8 page builders, WooCommerce and SEO plugins, with undo         | Remote            |
+| [YapCam](https://yapcam.cc/assistants)                                                                                                           | Time spoken video scripts and open them in a web or iPhone teleprompter          | Remote            |
 | [Zebracat](https://www.zebracat.ai/mcp)                                                                                                          | Plan, price and make short AI videos with voiceover, music and captions          | Remote            |
 
 ### Testing & QA
