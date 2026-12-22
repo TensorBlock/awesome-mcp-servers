@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zsthimself-fatedial-bazi-mcp-5d4ab26c",
+  "source": {
+    "issue": 11721,
+    "projectUrl": "https://github.com/zsthimself/fatedial-bazi-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y fatedial-bazi-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Cline"
+  ],
+  "license": "MIT"
+}
