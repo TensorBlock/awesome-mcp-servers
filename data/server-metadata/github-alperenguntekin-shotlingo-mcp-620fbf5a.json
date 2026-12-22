@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alperenguntekin-shotlingo-mcp-620fbf5a",
+  "source": {
+    "issue": 11658,
+    "projectUrl": "https://github.com/AlperenGuntekin/shotlingo-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.shotlingo.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (claude.ai connector directory)",
+    "Claude Code",
+    "other MCP clients with OAuth support"
+  ],
+  "license": "MIT"
+}
