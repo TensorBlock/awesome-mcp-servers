@@ -2,6 +2,12 @@
 
 Version headings below are documentation milestones. No git tag or GitHub release has been cut for any of them yet.
 
+## [2.13.4] - 2026-12-22
+
+### Removed
+
+- Legia Spain Legal MCP (#1528) and PostalCodes.info MCP (#1524). Their owner's GitHub account, `PabloCirre`, was deleted within a day of the entries being listed, so both links return 404 and failed main's link check. A lookup of all 921 linked repositories found no others gone.
+
 ## [2.13.3] - 2026-12-22
 
 ### Fixed
