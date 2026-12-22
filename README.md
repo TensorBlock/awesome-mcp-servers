@@ -1531,6 +1531,7 @@ but not all of resources and prompts.
 - [I Had My Own Security Tool Audited Before Opening It](https://basartuncay.github.io/notes/firebreak-six-reviews/) - Six independent reviews of an MCP security gateway and the bypasses they found.
 - [A .mcp.json in a Parent Folder Starts Its Servers](https://docs.valorbrain.com.br/en/docs/guides/mcp-json-in-a-parent-folder-starts-its-servers) - Measured `claude -p` and `codex exec` runs on which MCP configs load from folders above the repo root.
 - [GH-600 MCP & Agent Guardrails Quick Reference](https://nextgencertprep.com/tools/gh-600-mcp-cheat-sheet/) - Searchable reference for MCP primitives, Streamable HTTP OAuth 2.1, HITL gates and pass^k evals with a 6-question check.
+- [Best AI MCP Tools (2026): 12 Clients, Servers & Gateways](https://aiworkflows.tools/blog/best-ai-mcp-tools-2026) - Comparison of 12 MCP hosts, official servers, and gateways covering context token overhead, December 2026 pricing, and role-based stacks.
 
 ## Videos
 
