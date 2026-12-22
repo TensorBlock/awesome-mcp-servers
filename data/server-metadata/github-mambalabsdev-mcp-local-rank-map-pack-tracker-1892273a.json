@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-local-rank-map-pack-tracker-1892273a",
+  "source": {
+    "issue": 11648,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-local-rank-map-pack-tracker"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-local-rank-map-pack-tracker"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}
