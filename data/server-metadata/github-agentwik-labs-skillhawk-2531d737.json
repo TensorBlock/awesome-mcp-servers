@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-agentwik-labs-skillhawk-2531d737",
+  "source": {
+    "issue": 11578,
+    "projectUrl": "https://github.com/agentwik-labs/skillhawk"
+  },
+  "install": {
+    "commands": [
+      "npx -y skillhawk mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Gemini CLI",
+    "Cursor",
+    "VS Code",
+    "Copilot CLI",
+    "Claude Desktop"
+  ],
+  "license": "MIT"
+}
