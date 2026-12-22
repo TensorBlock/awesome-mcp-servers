@@ -1049,6 +1049,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Vouchity](https://www.vouchity.com/api-docs)                                                                                                    | Trust scores and install-safety checks for MCP servers                           | Remote            |
 | [Vulnerability Exposure MCP](https://github.com/MRFrazer25/Vulnerability-Exposure-MCP)                                                           | Check IPs, domains, CVEs and software versions for confirmed vulnerabilities     | Python            |
 | [web-intel-cli](https://github.com/tuonili/web-intel-cli)                                                                                        | Zero-dep website audit: tech stack, DNS/SPF/DMARC, RDAP/WHOIS, llms.txt & RSS    | Python            |
+| [Xcelcor](https://xcelcor.com/developers)                                                                                                        | Scam alerts, data breaches, exploited flaws and FTC-backed checks                | Remote            |
 
 ### Web Browsing & Scraping
 
