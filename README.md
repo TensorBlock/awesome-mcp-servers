@@ -576,6 +576,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [VOYGR PlaceCall](https://github.com/voygr-tech/placecall)                                                                                       | AI phone calls to US businesses for bookings and quotes; OAuth, API key optional | Remote            |
 | [Wassenger WhatsApp MCP](https://github.com/wassengerhq/whatsapp-mcp)                                                                            | Official WhatsApp Business API: messages, templates, chats, campaigns, inbox     | TypeScript        |
 | [Whappy](https://docs.whappy.ai/integrations/mcp)                                                                                                | Read WhatsApp and Instagram chats and contacts, build AI assistant campaigns     | Remote            |
+| [WhatsApp Data API](https://github.com/eduair94/whatsapp-mcp-server)                                                                             | Check if numbers are on WhatsApp, read public profiles, search business numbers  | Remote            |
 | [Zulip MCP](https://github.com/zulip/zulipmcp)                                                                                                   | Official Zulip streams, messages and mentionable bot agents                      | Python            |
 
 ### File Systems & Storage
