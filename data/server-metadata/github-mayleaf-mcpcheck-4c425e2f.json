@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mayleaf-mcpcheck-4c425e2f",
+  "source": {
+    "issue": 11469,
+    "projectUrl": "https://github.com/mayleaf/mcpcheck"
+  },
+  "links": {
+    "endpoint": "https://mcpcheck.mayleaf.dev/api/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex CLI",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
