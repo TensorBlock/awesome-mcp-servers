@@ -2,20 +2,21 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-staticbox-co-staticbox-d53b755c",
   "source": {
-    "issue": 11387,
+    "issue": 11565,
     "projectUrl": "https://github.com/staticbox-co/staticbox"
   },
   "links": {
-    "endpoint": "https://staticbox.co/mcp"
+    "endpoint": "https://staticbox.co/mcp",
+    "docs": "https://staticbox.co/docs",
+    "homepage": "https://staticbox.co"
   },
   "install": {
     "commands": [
-      "npx skills add staticbox-co/staticbox --skill staticbox"
+      "claude mcp add --scope user --transport http staticbox https://staticbox.co/mcp",
+      "codex mcp add staticbox --url https://staticbox.co/mcp"
     ],
-    "env": [
-      "STATICBOX_KEY"
-    ],
-    "confidence": "medium"
+    "env": [],
+    "confidence": "high"
   },
   "transport": [
     "streamable-http"
@@ -23,7 +24,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "oauth (OAuth 2.1 with PKCE and dynamic client registration; Bearer key optional)"
     ]
   },
   "clients": [
@@ -37,5 +38,47 @@
     "Gemini CLI",
     "VS Code"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "tools": {
+    "count": 30,
+    "names": [
+      "browser_navigate",
+      "browser_read",
+      "browser_snapshot",
+      "browser_click",
+      "browser_type",
+      "browser_press",
+      "browser_select",
+      "browser_upload",
+      "browser_scroll",
+      "browser_wait",
+      "browser_tabs",
+      "browser_screenshot",
+      "browser_back",
+      "browser_forward",
+      "browser_reload",
+      "browser_evaluate",
+      "browser_captcha",
+      "browser_check_page",
+      "browser_network",
+      "browser_console",
+      "browser_viewport",
+      "browser_logins",
+      "browser_login",
+      "browser_otp",
+      "browser_sessions",
+      "browser_handoff",
+      "browser_handoff_status",
+      "browser_status",
+      "browser_stop",
+      "browser_pay"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #11565. Source: - Setup docs: https://staticbox.co/docs (connect with no key; the client opens an approval page once) - Protected resource metadata: https://staticbox.co/.well-known/oauth-protected-resource - Authorization server..."
+    ]
+  }
 }
