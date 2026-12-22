@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mcpize-com-mcp-sports-data-intelligence-5f6cea61",
+  "source": {
+    "projectUrl": "https://mcpize.com/mcp/sports-data-intelligence"
+  },
+  "description": "Live sports data for AI agents: Cricbuzz cricket scores and scorecards, Flashscore matches for 16 sports with statistics, lineups and odds, and ATP/WTA tennis rankings, draws and head-to-head.",
+  "category": "Sports",
+  "links": {
+    "docs": "https://mcpize.com/mcp/sports-data-intelligence",
+    "homepage": "https://mcpize.com/mcp/sports-data-intelligence",
+    "endpoint": "https://sports-data-intelligence.mcpize.run/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "MCPize API key in the Authorization: Bearer header",
+      "Keyless requests to the hosted endpoint return HTTP 401"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "other MCP clients"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "get_cricbuzz_scores",
+      "search_flashscore_matches",
+      "get_tennis_data"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Product page answered HTTP 200 on 2026-12-21 with 3 tools and plans Free 50 calls, Pro $9 for 1,232 calls, Business $29 for 3,972 calls.",
+      "Hosted gateway answered HTTP 401 without a key; discovery and tool calls need an MCPize API key."
+    ]
+  }
+}

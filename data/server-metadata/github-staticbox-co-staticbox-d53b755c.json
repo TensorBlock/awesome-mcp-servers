@@ -7,16 +7,16 @@
   },
   "links": {
     "endpoint": "https://staticbox.co/mcp",
-    "docs": "https://staticbox.co/docs"
+    "docs": "https://staticbox.co/docs",
+    "homepage": "https://staticbox.co"
   },
   "install": {
-    "commands": [],
-    "env": [
-      "none required (optional: `STATICBOX_KEY",
-      "Bearer key for headless or CI use)",
-      "STATICBOX_KEY"
+    "commands": [
+      "claude mcp add --scope user --transport http staticbox https://staticbox.co/mcp",
+      "codex mcp add staticbox --url https://staticbox.co/mcp"
     ],
-    "confidence": "low"
+    "env": [],
+    "confidence": "high"
   },
   "transport": [
     "streamable-http"
