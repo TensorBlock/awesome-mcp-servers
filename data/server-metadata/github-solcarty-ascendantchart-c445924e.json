@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-solcarty-ascendantchart-c445924e",
+  "source": {
+    "issue": 11529,
+    "projectUrl": "https://github.com/solcarty/ascendantchart"
+  },
+  "links": {
+    "endpoint": "https://ascendantchart.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Gemini CLI"
+  ],
+  "license": "Apache-2.0"
+}

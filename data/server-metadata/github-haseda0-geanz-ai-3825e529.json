@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-haseda0-geanz-ai-3825e529",
+  "source": {
+    "issue": 11433,
+    "projectUrl": "https://github.com/haseda0/GEANZ-AI"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/haseda0/GEANZ-AI geanz-mcp"
+    ],
+    "env": [
+      "GEANZ_MCP_AUTH_TOKEN",
+      "GEANZ_BRIDGE_URL"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Local stdio requires no token by default; optional Streamable HTTP requires GEANZ_MCP_AUTH_TOKEN (at least 16 characters). Device commands are blocked in read-only mode and require a pinned bridge for non-loopback access."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}
