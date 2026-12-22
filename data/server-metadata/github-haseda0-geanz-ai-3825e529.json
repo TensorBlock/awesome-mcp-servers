@@ -20,8 +20,10 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "bearer",
+    "notes": [
+      "Local stdio requires no token by default; optional Streamable HTTP requires GEANZ_MCP_AUTH_TOKEN (at least 16 characters). Device commands are blocked in read-only mode and require a pinned bridge for non-loopback access."
+    ]
   },
   "clients": [
     "Claude Desktop",
