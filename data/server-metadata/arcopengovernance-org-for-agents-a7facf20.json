@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "arcopengovernance-org-for-agents-a7facf20",
+  "source": {
+    "issue": 11422,
+    "projectUrl": "https://arcopengovernance.org/for-agents"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Syzygy-research in #11422 under the community profile-claim process.",
+      "Requested profile metadata in #11422: Category: Security Transport: streamable-http Auth: none (zero-auth for initialize and tools/list) Install confidence: low License: Apache-2.0 Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Syzygy-research"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
