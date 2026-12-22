@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-btb-finance-btbfrontend-5fc7a07f",
+  "source": {
+    "issue": 11327,
+    "projectUrl": "https://github.com/btb-finance/BTBFrontend"
+  },
+  "links": {
+    "endpoint": "https://mcp.btb.finance/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Cline",
+    "any Streamable HTTP client"
+  ],
+  "license": "MIT"
+}

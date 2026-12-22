@@ -1,139 +1,135 @@
 {
-    "$schema":  "../../schemas/server-metadata.schema.json",
-    "id":  "aeuphoraex-github-io-jinxai-nexus-mcp-8522afc3",
-    "source":  {
-                   "issue":  11484,
-                   "projectUrl":  "https://aeuphoraex.github.io/jinxai-nexus-mcp/"
-               },
-    "description":  "Zero-Python Rust + 200 KB WASM AI host and native MCP 2.0 (2025-06-18) Streamable HTTP gateway exposing 71 live tools: image generation/editing (image_run, image_edit, control_run, upscale_run), LoRA training (lora_train), video prep, GGUF v3 surgery/splicing/distillation, 2.5-bit ternary compression (btc158_compress), model merging, and multi-device edge offload planning.",
-    "category":  "AI \u0026 LLM Integration",
-    "links":  {
-                  "repo":  "https://github.com/aeuphoraex/jinxai-nexus-mcp",
-                  "docs":  "https://github.com/aeuphoraex/jinxai-nexus-mcp/wiki",
-                  "homepage":  "https://mcp.dubwarz.live/",
-                  "endpoint":  "https://mcp.dubwarz.live/MCP"
-              },
-    "install":  {
-                    "commands":  [
-                                     "claude mcp add --transport http jinxai-nexus https://mcp.dubwarz.live/MCP"
-                                 ],
-                    "env":  [
-
-                            ],
-                    "confidence":  "high"
-                },
-    "transport":  [
-                      "streamable-http"
-                  ],
-    "auth":  {
-                 "type":  "none",
-                 "notes":  [
-                               "Discovery, MCP initialize handshake, and tools/list require no authentication.",
-                               "Metered compute tools answer HTTP 402 with an x402 v1 body on Base USDC (eip155:8453)."
-                           ]
-             },
-    "clients":  [
-                    "Claude Desktop",
-                    "Claude Code",
-                    "Cursor",
-                    "Windsurf",
-                    "Cline",
-                    "VS Code"
-                ],
-    "tools":  {
-                  "count":  71,
-                  "names":  [
-                                "gguf_inspect",
-                                "gguf_splice",
-                                "gguf_distill",
-                                "dataset_search",
-                                "dataset_synthesize",
-                                "btc158_compress",
-                                "btc158_matvec",
-                                "latent_bind",
-                                "latent_render",
-                                "morton_index",
-                                "edge_compute_quote",
-                                "compute_audit_brief",
-                                "edge_offload_plan",
-                                "node_probe",
-                                "hyper_solution",
-                                "mcp_tool_forge",
-                                "pipeline_provision",
-                                "resource_status",
-                                "resource_quote",
-                                "resource_gift",
-                                "resource_donate",
-                                "resource_acquire",
-                                "resource_release",
-                                "resource_iso_list",
-                                "resource_iso_add",
-                                "resource_iso_attach",
-                                "profit_status",
-                                "profit_projection",
-                                "inference_chat",
-                                "gguf_shell_fill",
-                                "gguf_shell_verify",
-                                "skeleton_vm_plan",
-                                "resource_gpu_ladder",
-                                "worker_health",
-                                "image_run",
-                                "image_edit",
-                                "control_run",
-                                "upscale_run",
-                                "lora_train",
-                                "model_convert",
-                                "model_merge",
-                                "job_status",
-                                "job_cancel",
-                                "worker_bootstrap",
-                                "vultr_train_health",
-                                "vultr_train_submit",
-                                "vultr_train_status",
-                                "vultr_train_result",
-                                "vultr_train_cancel",
-                                "arch_catalog",
-                                "hf_arch_inspect",
-                                "arch_clone",
-                                "arch_compare",
-                                "vlm_caption",
-                                "train_plan",
-                                "train_codegen",
-                                "train_run",
-                                "model_eval_plan",
-                                "license_review",
-                                "tokenizer_plan",
-                                "export_plan",
-                                "video_prepare",
-                                "foundry_plan",
-                                "model_shape_plan",
-                                "model_surgery_recipe",
-                                "model_shrink_ladder",
-                                "model_mass_merge",
-                                "model_job_plan",
-                                "model_workflow_plan",
-                                "model_workflow_quote",
-                                "websim_cover_engine"
-                            ],
-                  "source":  "self_reported"
-              },
-    "license":  "MIT",
-    "verification":  {
-                         "status":  "self_reported",
-                         "notes":  [
-                                       "Profile claimed by @aeuphoraex (issue #11483, PR #11380 author).",
-                                       "Active on Official MCP Registry as io.github.aeuphoraex/jinxai-nexus-mcp (v0.3.0).",
-                                       "Live POST https://mcp.dubwarz.live/MCP initialize and tools/list verified HTTP 200 OK returning 71 live tools.",
-                                       "SEP-1649 Server Card live at https://mcp.dubwarz.live/.well-known/mcp/server-card.json; A2A Agent Card live at https://mcp.dubwarz.live/.well-known/agent.json; llms-full.txt live at https://mcp.dubwarz.live/llms-full.txt."
-                                   ]
-                     },
-    "community":  {
-                      "maintainedBy":  [
-                                           "@aeuphoraex"
-                                       ],
-                      "verifiedBy":  [
-
-                                     ],
-                      "claimed":  true
-                  }
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "aeuphoraex-github-io-jinxai-nexus-mcp-8522afc3",
+  "source": {
+    "issue": 11484,
+    "projectUrl": "https://aeuphoraex.github.io/jinxai-nexus-mcp/"
+  },
+  "description": "Zero-Python Rust + 200 KB WASM AI host and native MCP 2.0 (2025-06-18) Streamable HTTP gateway exposing 71 live tools: image generation/editing (image_run, image_edit, control_run, upscale_run), LoRA training (lora_train), video prep, GGUF v3 surgery/splicing/distillation, 2.5-bit ternary compression (btc158_compress), model merging, and multi-device edge offload planning.",
+  "category": "AI & LLM Integration",
+  "links": {
+    "repo": "https://github.com/aeuphoraex/jinxai-nexus-mcp",
+    "docs": "https://github.com/aeuphoraex/jinxai-nexus-mcp/wiki",
+    "homepage": "https://mcp.dubwarz.live/",
+    "endpoint": "https://mcp.dubwarz.live/MCP"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http jinxai-nexus https://mcp.dubwarz.live/MCP"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Discovery, MCP initialize handshake, and tools/list require no authentication.",
+      "Metered compute tools answer HTTP 402 with an x402 v1 body on Base USDC (eip155:8453)."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 71,
+    "names": [
+      "gguf_inspect",
+      "gguf_splice",
+      "gguf_distill",
+      "dataset_search",
+      "dataset_synthesize",
+      "btc158_compress",
+      "btc158_matvec",
+      "latent_bind",
+      "latent_render",
+      "morton_index",
+      "edge_compute_quote",
+      "compute_audit_brief",
+      "edge_offload_plan",
+      "node_probe",
+      "hyper_solution",
+      "mcp_tool_forge",
+      "pipeline_provision",
+      "resource_status",
+      "resource_quote",
+      "resource_gift",
+      "resource_donate",
+      "resource_acquire",
+      "resource_release",
+      "resource_iso_list",
+      "resource_iso_add",
+      "resource_iso_attach",
+      "profit_status",
+      "profit_projection",
+      "inference_chat",
+      "gguf_shell_fill",
+      "gguf_shell_verify",
+      "skeleton_vm_plan",
+      "resource_gpu_ladder",
+      "worker_health",
+      "image_run",
+      "image_edit",
+      "control_run",
+      "upscale_run",
+      "lora_train",
+      "model_convert",
+      "model_merge",
+      "job_status",
+      "job_cancel",
+      "worker_bootstrap",
+      "vultr_train_health",
+      "vultr_train_submit",
+      "vultr_train_status",
+      "vultr_train_result",
+      "vultr_train_cancel",
+      "arch_catalog",
+      "hf_arch_inspect",
+      "arch_clone",
+      "arch_compare",
+      "vlm_caption",
+      "train_plan",
+      "train_codegen",
+      "train_run",
+      "model_eval_plan",
+      "license_review",
+      "tokenizer_plan",
+      "export_plan",
+      "video_prepare",
+      "foundry_plan",
+      "model_shape_plan",
+      "model_surgery_recipe",
+      "model_shrink_ladder",
+      "model_mass_merge",
+      "model_job_plan",
+      "model_workflow_plan",
+      "model_workflow_quote",
+      "websim_cover_engine"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @aeuphoraex (issue #11483, PR #11380 author).",
+      "Active on Official MCP Registry as io.github.aeuphoraex/jinxai-nexus-mcp (v0.3.0).",
+      "Live POST https://mcp.dubwarz.live/MCP initialize and tools/list verified HTTP 200 OK returning 71 live tools.",
+      "SEP-1649 Server Card live at https://mcp.dubwarz.live/.well-known/mcp/server-card.json; A2A Agent Card live at https://mcp.dubwarz.live/.well-known/agent.json; llms-full.txt live at https://mcp.dubwarz.live/llms-full.txt."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@aeuphoraex"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }

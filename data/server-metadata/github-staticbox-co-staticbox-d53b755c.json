@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-staticbox-co-staticbox-d53b755c",
+  "source": {
+    "issue": 11387,
+    "projectUrl": "https://github.com/staticbox-co/staticbox"
+  },
+  "links": {
+    "endpoint": "https://staticbox.co/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx skills add staticbox-co/staticbox --skill staticbox"
+    ],
+    "env": [
+      "STATICBOX_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode",
+    "Windsurf",
+    "Goose",
+    "OpenHands",
+    "Gemini CLI",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
