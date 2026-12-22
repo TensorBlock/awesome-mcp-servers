@@ -5,11 +5,31 @@
     "issue": 11422,
     "projectUrl": "https://arcopengovernance.org/for-agents"
   },
+  "category": "Security",
+  "links": {
+    "endpoint": "https://arc-filing-door.fly.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "names": [
+      "file_case"
+    ],
+    "count": 1,
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [
       "Profile claimed by @Syzygy-research in #11422 under the community profile-claim process.",
-      "Requested profile metadata in #11422: Category: Security Transport: streamable-http Auth: none (zero-auth for initialize and tools/list) Install confidence: low License: Apache-2.0 Verification: unknown"
+      "Requested profile metadata in #11422: Category: Security Transport: streamable-http Auth: none (zero-auth for initialize and tools/list) Install confidence: low License: Apache-2.0 Verification: unknown",
+      "Metadata updated from issue #11424; project documentation: https://arcopengovernance.org/for-agents."
     ]
   },
   "community": {
