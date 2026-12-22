@@ -13,7 +13,6 @@
       "npx -y synthcue-mcp@latest install claude-code"
     ],
     "env": [
-      "YOUR_SYNTHCUE_API_KEY",
       "SYNTHCUE_API_KEY"
     ],
     "confidence": "medium"
