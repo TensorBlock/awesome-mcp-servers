@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "arcopengovernance-org-for-agents-a7facf20",
   "source": {
-    "issue": 11424,
+    "issue": 11422,
     "projectUrl": "https://arcopengovernance.org/for-agents"
   },
   "category": "Security",
@@ -18,15 +18,25 @@
   },
   "tools": {
     "names": [
-      "file_case (tool count 1)"
+      "file_case"
     ],
+    "count": 1,
     "source": "self_reported"
   },
-  "license": "Apache-2.0 Maintainer: @Syzygy-research Project URL: https://arcopengovernance.org/for-agents Install config...",
+  "license": "Apache-2.0",
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #11424. Source: https://arcopengovernance.org/for-agents"
+      "Profile claimed by @Syzygy-research in #11422 under the community profile-claim process.",
+      "Requested profile metadata in #11422: Category: Security Transport: streamable-http Auth: none (zero-auth for initialize and tools/list) Install confidence: low License: Apache-2.0 Verification: unknown",
+      "Metadata updated from issue #11424; project documentation: https://arcopengovernance.org/for-agents."
     ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Syzygy-research"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }
