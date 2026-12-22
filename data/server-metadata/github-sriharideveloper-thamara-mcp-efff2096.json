@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sriharideveloper-thamara-mcp-efff2096",
+  "source": {
+    "issue": 11438,
+    "projectUrl": "https://github.com/sriharideveloper/thamara-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @sriharideveloper in #11438 under the community profile-claim process.",
+      "Requested profile metadata in #11438: Category: Finance & Crypto Homepage: https://thamara.onrender.com/ Docs: https://thamara.onrender.com/docs Support: https://thamara.onrender.com/contact Security:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@sriharideveloper"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
