@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-atomiksage-net-admin-mcp-34f06bb0",
+  "source": {
+    "issue": 11504,
+    "projectUrl": "https://github.com/AtomikSage/net-admin-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "any MCP-compatible client (protocol 2024-11-05)"
+  ],
+  "license": "MIT - [x] I searched the repo for this project URL or name to avoid duplicates."
+}
