@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "arabyhost-com-en-guides-search-domain-with-ai-55b70ce1",
+  "source": {
+    "issue": 11789,
+    "projectUrl": "https://arabyhost.com/en/guides/search-domain-with-ai/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "ChatGPT",
+    "VS Code"
+  ],
+  "license": "Hosted service; client files are MIT"
+}
