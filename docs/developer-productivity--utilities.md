@@ -351,6 +351,7 @@ Servers enhancing developer workflows, integrating with IDEs, accessing document
 - [frozenlib/mcp-attr-example-cargo-metadata](https://github.com/frozenlib/mcp-attr-example-cargo-metadata): Provides metadata information for Cargo projects using the Model Context Protocol.
 - [matterai/mcp-devprompts](https://github.com/matterai/mcp-devprompts): Facilitates AI assistants in accessing and retrieving developer prompts from GitHub Gists using the Model Context Protocol.
 - [cameroncooke/XcodeBuildMCP](https://github.com/cameroncooke/XcodeBuildMCP): Facilitates AI-driven development workflows by enabling programmatic interaction with Xcode projects through a standardized MCP interface.
+- [iPhone Relay MCP](https://github.com/erenemrearik/iphone-relay-mcp): Build and debug iOS apps on a physical iPhone with Xcode on macOS, or analyze captured logs on Linux and macOS with `--logs-only`. Install: `npx -y iphone-relay-mcp`. Transport: stdio. License: MIT.
 - [jasondsmith72/UDC](https://github.com/jasondsmith72/UDC): Ultimate Desktop Commander provides unrestricted filesystem access and terminal command execution for Claude Desktop, leveraging MCP for comprehensive system management.
 - [ezyang/codemcp](https://github.com/ezyang/codemcp): Enhance Claude Desktop with codemcp to enable direct code editing and testing through AI-driven pair programming.
 - [setkyar/coding-tools](https://github.com/setkyar/coding-tools): A TypeScript-based MCP server offering secure filesystem and code manipulation utilities with Git integration.
