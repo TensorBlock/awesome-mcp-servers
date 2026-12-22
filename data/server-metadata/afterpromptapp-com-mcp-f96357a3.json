@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "afterpromptapp-com-mcp-f96357a3",
+  "source": {
+    "issue": 11571,
+    "projectUrl": "https://afterpromptapp.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://afterpromptapp.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "any MCP client with Streamable HTTP"
+  ],
+  "license": "Hosted service (not open source)"
+}
