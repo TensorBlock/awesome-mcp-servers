@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-apiserpent-apiserpent-mcp-24368641",
+  "source": {
+    "issue": 11633,
+    "projectUrl": "https://github.com/apiserpent/apiserpent-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.apiserpent.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
