@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ideagrasp-idea-grasp-marketplace-8ba8733f",
+  "source": {
+    "issue": 11646,
+    "projectUrl": "https://github.com/ideagrasp/idea-grasp-marketplace"
+  },
+  "links": {
+    "endpoint": "https://app.ideagrasp.io/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y mcp-remote https://app.ideagrasp.io/mcp"
+    ],
+    "env": [
+      "API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "Antigravity",
+    "VS Code",
+    "and any MCP client supporting remote Streamable HTTP with OAuth 2.1 or Bearer API keys"
+  ],
+  "license": "MIT"
+}
