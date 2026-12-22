@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-synthcue-synthcue-mcp-9ba8dbfc",
+  "source": {
+    "issue": 11580,
+    "projectUrl": "https://github.com/synthcue/synthcue-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.synthcue.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y synthcue-mcp@latest install claude-code"
+    ],
+    "env": [
+      "YOUR_SYNTHCUE_API_KEY",
+      "SYNTHCUE_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Codex CLI",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
