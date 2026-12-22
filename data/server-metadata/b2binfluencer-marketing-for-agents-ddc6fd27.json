@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "b2binfluencer-marketing-for-agents-ddc6fd27",
+  "source": {
+    "projectUrl": "https://b2binfluencer.marketing/for-agents/"
+  },
+  "links": {
+    "homepage": "https://b2binfluencer.marketing/",
+    "docs": "https://b2binfluencer.marketing/for-agents/",
+    "endpoint": "https://b2binfluencer.marketing/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public read-only server. No API key required."
+    ]
+  },
+  "tools": {
+    "count": 15,
+    "names": [
+      "lookup",
+      "search_creators",
+      "get_creator",
+      "search_brands",
+      "get_brand",
+      "search_publications",
+      "get_publication",
+      "list_topics",
+      "get_sponsorship_index",
+      "list_shortlists",
+      "get_shortlist",
+      "get_sponsorship_options",
+      "find_sponsor_prospects",
+      "find_creators_for_brand",
+      "get_sponsorship_prices"
+    ],
+    "source": "self_reported"
+  }
+}

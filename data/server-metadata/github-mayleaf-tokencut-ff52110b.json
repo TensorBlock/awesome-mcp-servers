@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mayleaf-tokencut-ff52110b",
+  "source": {
+    "issue": 11470,
+    "projectUrl": "https://github.com/mayleaf/tokencut"
+  },
+  "links": {
+    "endpoint": "https://tokencut.mayleaf.dev/api/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex CLI",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
