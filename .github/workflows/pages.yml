@@ -77,6 +77,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # README.md's history says when each entry was added
+          persist-credentials: false
 
       - uses: actions/setup-python@v7
         with:

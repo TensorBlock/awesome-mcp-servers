@@ -73,6 +73,9 @@ Ten workflows:
 - `scripts/validate.py` / `check_submission.py` / `check_new_links.py` / `staleness_report.py` -- the enforcement
 - `scripts/thank_contributors.py` -- the post-merge thank-you; `BADGE_URL` and `BADGE_MARKDOWN` live in `scripts/build_site.py` and both import them
 - `site/badge.svg` -- the "Listed in" badge, served from the Pages site
+- `skills/find-mcp-server/` -- the one skill this repo ships: `npx skills add Sagargupta16/awesome-mcp-servers` installs it, and its `scripts/find.py` searches the live `servers.json`. Renaming a `servers.json` field breaks installed copies, so add fields, never rename them
+- `site/banner.svg` -- README banner; `site/social.png` is a 1280x640 render of it, used as `og:image` (the repo's own Social preview setting takes the same file by hand; GitHub has no API for it)
+- `build_site.landing_pages()` -- one page per category and per language with 10 or more servers, for search engines; `panels()` draws `most-starred.svg` (one entry per repository, since a monorepo's servers share its stars) and `just-added.svg`, which README.md embeds from the live site
 - `scripts/star_check.py` -- the star ask and the star requirement. No contributor PR merges itself without its author's star (tidy.yml's whitespace-and-order PR, which carries only main's own content, is the one exception); the star never gets an entry past a failing required check, and a maintainer can merge any PR by hand
 - `tests/` -- pytest suite covering all three scripts, plus a guard that CONTRIBUTING's category table matches `SERVER_CATEGORIES`
 - `ruff.toml` -- pins the lint rule set so a local run and CI agree
@@ -97,6 +100,7 @@ Ten workflows:
 - GitHub serves renamed and transferred repos over a redirect, so a stale slug keeps working until someone claims the old name. `staleness_report.py` compares `nameWithOwner` to the listed slug to catch that.
 - `renovate.json` extends `Sagargupta16/shared-workflows`, which is `config:recommended` plus `automerge: true` on a monthly grouped PR. That covers the pinned GitHub Actions and, by default, `requirements-dev.txt`. The pip manager is switched off in `renovate.json` because it rewrites the pinned version without regenerating the `--hash=` block, which then fails `pip install --require-hashes`. Bumping `ruff` or `pytest` means editing `requirements-dev.in` and running the compile command in its header.
 - Server entries must be strict `| [Name](URL) | Description | Language |` rows: description under 80 chars, capitalized, no trailing period. Alphabetical order within a table is a note, not an error, so it never fails a pull request.
+- `build_site.add_dates()` reads README.md's git history, so a shallow clone gives wrong "Just added" dates; `pages.yml` sets `fetch-depth: 0`. An entry keeps the date of the first commit that added its URL, so a re-pad or a moved row is not new.
 - No git tag or GitHub release exists for any version heading in `CHANGELOG.md`. Treat them as documentation milestones until someone cuts real tags.
 
 ## Repo-specific rules

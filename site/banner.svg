@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-label="Awesome MCP Servers. Every server checked before it is listed: a real MCP implementation, an open licence or a live endpoint, a push in the last 180 days, and setup docs.">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .row { animation: row 8s cubic-bezier(.22,1,.36,1) infinite both; }
+    .tick { stroke-dasharray: 34; animation: tick 8s cubic-bezier(.22,1,.36,1) infinite both; }
+    .r2, .r2 .tick { animation-delay: .5s; }
+    .r3, .r3 .tick { animation-delay: 1s; }
+    .r4, .r4 .tick { animation-delay: 1.5s; }
+    .pass { animation: pass 8s cubic-bezier(.22,1,.36,1) infinite both; }
+    @keyframes row { 0% { opacity: .3; } 10%, 90% { opacity: 1; } 100% { opacity: .3; } }
+    @keyframes tick { 0%, 4% { stroke-dashoffset: 34; } 12%, 92% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 34; } }
+    @keyframes pass { 0%, 28% { opacity: .25; } 34%, 94% { opacity: 1; } 100% { opacity: .25; } }
+  </style>
+  <rect x="1" y="1" width="1278" height="438" rx="24" fill="#0a0b0d" stroke="#2a2e35" stroke-width="2"/>
+  <path d="M4 12l4-4 4 4-4 4zM12 12l4-4 4 4-4 4z" transform="translate(56 56) scale(2.6)" fill="none" stroke="#5eb1ff" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="64" y="206" fill="#eceef1" font-size="78" font-weight="700" letter-spacing="-3">Awesome</text>
+  <text x="64" y="288" fill="#eceef1" font-size="78" font-weight="700" letter-spacing="-3">MCP Servers</text>
+  <text x="66" y="352" fill="#9aa1ab" font-size="32">Every server checked before it is listed.</text>
+  <g transform="translate(748 52)">
+    <rect width="476" height="336" rx="18" fill="#111317" stroke="#2a2e35" stroke-width="2"/>
+    <g fill="#eceef1" font-size="28">
+      <g class="row"><path class="tick" d="M36 58l9 9 18-19" fill="none" stroke="#5eb1ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="88" y="67">Real MCP implementation</text></g>
+      <g class="row r2"><path class="tick" d="M36 114l9 9 18-19" fill="none" stroke="#5eb1ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="88" y="123">Licence, or live endpoint</text></g>
+      <g class="row r3"><path class="tick" d="M36 170l9 9 18-19" fill="none" stroke="#5eb1ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="88" y="179">Pushed within 180 days</text></g>
+      <g class="row r4"><path class="tick" d="M36 226l9 9 18-19" fill="none" stroke="#5eb1ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="88" y="235">Says how to set it up</text></g>
+    </g>
+    <g class="pass"><rect x="32" y="268" width="412" height="44" rx="10" fill="#5eb1ff"/><text class="mono" x="238" y="298" fill="#0a0b0d" font-size="24" font-weight="700" text-anchor="middle">listed</text></g>
+  </g>
+</svg>

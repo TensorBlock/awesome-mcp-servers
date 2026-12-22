@@ -19,6 +19,8 @@
 *, *::before, *::after { box-sizing: border-box; }
 /* clip, not hidden: the hero glow runs past the edges, and clip keeps sticky positioning working */
 html { -webkit-text-size-adjust: 100%; overflow-x: clip; }
+/* the hero glow is wider than the screen; clip on html alone still let phones widen the page to fit it */
+body { overflow-x: clip; }
 body {
   margin: 0;
   background: var(--bg);
@@ -38,7 +40,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round
   backdrop-filter: saturate(140%) blur(10px);
   border-bottom: 1px solid var(--line);
 }
-.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font: 500 14px var(--mono); letter-spacing: -0.01em; }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font: 500 14px var(--mono); letter-spacing: -0.01em; white-space: nowrap; }
 .brand svg { width: 22px; height: 22px; color: var(--accent); }
 .bar-links { display: flex; gap: 8px; align-items: center; }
 
@@ -71,7 +73,8 @@ h1 {
 }
 .lede { max-width: 60ch; margin: 24px 0 0; color: var(--muted); font-size: clamp(16px, 2vw, 18px); animation: rise 700ms 80ms var(--ease) both; }
 .stats {
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px;
+  /* one column per fact: a landing page has two or three of the four */
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 1px;
   margin: 40px 0 0; max-width: 720px;
   background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
   animation: rise 700ms 160ms var(--ease) both;
@@ -111,7 +114,7 @@ kbd { font: 500 12px var(--mono); color: var(--faint); border: 1px solid var(--l
 .tab[aria-selected="true"], .cat[aria-pressed="true"] { color: var(--bg); background: var(--text); border-color: var(--text); }
 .cat { min-height: 34px; font-size: 13px; }
 .count { font: 500 11px var(--mono); font-variant-numeric: tabular-nums; opacity: 0.6; }
-.cats[hidden] { display: none; }
+.cats[hidden], .select[hidden] { display: none; }
 
 .toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 20px 0 16px; }
 .shown { margin: 0 auto 0 0; font: 500 13px var(--mono); color: var(--faint); font-variant-numeric: tabular-nums; }
@@ -127,7 +130,9 @@ kbd { font: 500 12px var(--mono); color: var(--faint); border: 1px solid var(--l
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
 .card {
   position: relative; display: flex; flex-direction: column; gap: 6px;
-  min-height: 176px; padding: 18px 18px 16px;
+  /* min-width 0 lets the grid track shrink to the screen; a long source line
+     then ellipsizes instead of widening every card past a 375px screen */
+  min-width: 0; min-height: 176px; padding: 18px 18px 16px;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   text-decoration: none;
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.03) inset, 0 1px 2px rgba(0, 0, 0, 0.4);
@@ -148,6 +153,35 @@ kbd { font: 500 12px var(--mono); color: var(--faint); border: 1px solid var(--l
 .chip { font: 500 11px var(--mono); padding: 3px 8px; border-radius: 6px; color: var(--accent); background: rgba(94, 177, 255, 0.1); border: 1px solid rgba(94, 177, 255, 0.2); }
 .stat { display: inline-flex; align-items: center; gap: 5px; font: 400 12px var(--mono); color: var(--faint); font-variant-numeric: tabular-nums; }
 .stat svg { width: 13px; height: 13px; fill: currentColor; stroke: none; }
+
+/* Copy the finder command */
+.copy {
+  margin-left: auto; flex: none; min-height: 40px; padding: 0 14px; border-radius: 8px;
+  background: transparent; color: var(--text); border: 1px solid var(--line-strong);
+  font: 500 12px var(--sans); cursor: pointer;
+  transition: color 160ms var(--ease), border-color 160ms var(--ease), transform 160ms var(--ease);
+}
+.copy:hover { color: var(--accent); border-color: var(--accent); }
+.copy:active { transform: scale(0.97); }
+.copy.done { color: var(--accent); border-color: var(--accent); }
+.copy[hidden] { display: none; }
+
+/* The finder skill, in the hero */
+.finder-skill { max-width: 720px; margin-top: 32px; animation: rise 700ms 120ms var(--ease) both; }
+.finder-skill p { margin: 0; color: var(--text); font-size: 15px; }
+.finder-skill .snippet { display: flex; align-items: center; gap: 12px; font-size: 14px; }
+
+/* Links to the landing pages */
+.browse { padding: 0 0 64px; }
+.browse h2 { margin: 0 0 16px; font: 600 22px var(--sans); letter-spacing: -0.02em; }
+.browse-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.browse-links a {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px;
+  border: 1px solid var(--line); border-radius: 999px; color: var(--muted);
+  font: 500 14px var(--sans); text-decoration: none;
+  transition: color 160ms var(--ease), border-color 160ms var(--ease);
+}
+.browse-links a:hover { color: var(--text); border-color: var(--line-strong); }
 
 .empty { text-align: center; padding: 64px 16px; border: 1px dashed var(--line-strong); border-radius: var(--radius); color: var(--muted); }
 .empty[hidden] { display: none; }
@@ -196,10 +230,17 @@ kbd { font: 500 12px var(--mono); color: var(--faint); border: 1px solid var(--l
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
 @media (max-width: 640px) {
-  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  /* keep the Star button on phones, where most readers are; drop only its long label */
-  .star .wide { display: none; }
-  .search { top: 61px; }
+  .stats { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stats div:last-child:nth-child(odd) { grid-column: span 2; }
+  /* the one-line brand and both buttons fit a 360px screen */
+  .bar { gap: 8px; }
+  .brand { gap: 8px; font-size: 13px; }
+  .bar .pill, .bar .ghost { padding: 0 12px; }
+  /* 44px touch targets; the bar grows to 69px, so the sticky search sits below it */
+  .pill, .ghost, .tab, .cat, .select select, .copy, .browse-links a { min-height: 44px; }
+  /* keep both buttons on phones, where most readers are; drop only their long labels */
+  .bar .wide { display: none; }
+  .search { top: 69px; }
   kbd { display: none; }
   .grid { grid-template-columns: 1fr; }
   .toolbar { gap: 10px 14px; }

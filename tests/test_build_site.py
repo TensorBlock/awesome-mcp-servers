@@ -96,3 +96,79 @@ def test_the_real_readme_builds():
 
     assert len([i for i in items if i.tab == "servers"]) > 100
     assert {i.tab for i in items} >= {"servers", "frameworks", "clients"}
+
+
+def test_added_date_is_the_oldest_commit_that_added_the_row():
+    """Re-aligning a table re-adds every row, which does not make them new."""
+    log = (
+        "@2026-12-02\n@@ -1 +1 @@\n+| [New](https://github.com/n/n) | N | Go |\n"
+        "+| [Old](https://github.com/o/o)   | O | Go |\n"
+        "@2026-11-01\n+| [Old](https://github.com/o/o) | O | Go |\n"
+    )
+
+    added = build_site.parse_added(log)
+
+    assert added["https://github.com/o/o"][0] == "2026-11-01"
+    assert added["https://github.com/n/n"][0] == "2026-12-02"
+    assert added["https://github.com/n/n"][1] > added["https://github.com/o/o"][1]
+
+
+def test_landing_pages_cover_categories_and_only_large_languages(monkeypatch):
+    monkeypatch.setattr(build_site, "MIN_LANGUAGE_PAGE", 1)
+    every = {p.slug: [i.name for i in s] for p, s in build_site.landing_pages(_items())}
+    monkeypatch.setattr(build_site, "MIN_LANGUAGE_PAGE", 2)
+    large = {p.slug for p, _ in build_site.landing_pages(_items())}
+
+    assert every["data-databases-mcp-servers"] == ["Acme MCP", "Mono MCP"]
+    assert every["go-mcp-servers"] == ["Acme MCP"]
+    assert every["remote-mcp-servers"] == ["Evil <script>"]
+    assert "productivity-mcp-servers" not in every
+    assert large == {"data-databases-mcp-servers", "security-mcp-servers"}
+
+
+def test_landing_page_addresses_are_unique():
+    lines = (build_site.ROOT / "README.md").read_text(encoding="utf-8").splitlines(True)
+    slugs = [p.slug for p, _ in build_site.landing_pages(build_site.load_items(lines))]
+
+    assert len(slugs) == len(set(slugs)) > 20
+
+
+def test_a_landing_page_fills_every_placeholder_and_links_up_one_level():
+    template = (build_site.SITE_SRC / "index.html").read_text(encoding="utf-8")
+    landings = build_site.landing_pages(_items())
+    page, subset = landings[0]
+
+    html = build_site.render_page(
+        subset,
+        template,
+        datetime(2026, 12, 22, tzinfo=timezone.utc),
+        page,
+        build_site.render_browse(landings, "../"),
+    )
+
+    assert "{{" not in html and "{n}" not in html
+    assert 'href="../styles.css"' in html
+    assert f'rel="canonical" href="{build_site.SITE_URL}{page.slug}/"' in html
+    assert 'href="../security-mcp-servers/"' in html
+    assert "<dt>Clients</dt>" not in html  # a landing page lists none
+
+
+def test_most_starred_shows_one_entry_per_repository():
+    """Every server in a monorepo carries its stars and would fill the image."""
+    items = [
+        build_site.Item(f"S{n}", f"https://x.dev/{n}", "", "Go", "servers", "C", slug)
+        for n, slug in enumerate(["org/mono", "Org/Mono", "a/b", "", ""])
+    ]
+
+    kept = build_site.one_per_repository(items)
+
+    assert [i.name for i in kept] == ["S0", "S2", "S3", "S4"]
+
+
+def test_readme_images_escape_and_shorten_names():
+    svg = build_site.render_panel("Top", "1 & 2", [("<b>" + "x" * 60, "A & B", "1k")])
+
+    assert "<b>" not in svg
+    assert "&lt;b&gt;" in svg
+    assert "A &amp; B" in svg and "1 &amp; 2" in svg
+    assert "..." in svg

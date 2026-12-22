@@ -2,7 +2,22 @@
 
 > [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open protocol that lets AI applications such as Claude, ChatGPT, Cursor and Windsurf connect to local and remote tools and data through servers.
 
-**Browse it as a searchable site: [sagargupta.online/awesome-mcp-servers](https://sagargupta.online/awesome-mcp-servers/)**, with search, category and language filters, and live stars. It is rebuilt from this README every hour.
+[![Awesome MCP Servers: every server checked before it is listed](site/banner.svg)](#contents)
+
+**Let your agent search this list.** Install the [finder skill](skills/find-mcp-server/SKILL.md), then ask "is there an MCP server for Postgres?":
+
+```bash
+npx skills add Sagargupta16/awesome-mcp-servers
+```
+
+It works in Claude Code, Codex, Cursor and other agents that load skills, and asks before it sets anything up.
+
+**Or browse it yourself** at [sagargupta.online/awesome-mcp-servers](https://sagargupta.online/awesome-mcp-servers/), with search, category and language filters, and live stars. It is rebuilt from this README every hour, and so are these:
+
+<a href="https://sagargupta.online/awesome-mcp-servers/"><img src="https://sagargupta.online/awesome-mcp-servers/most-starred.svg" width="400" alt="The most-starred MCP servers on the list right now"></a>
+<a href="https://sagargupta.online/awesome-mcp-servers/?sort=added"><img src="https://sagargupta.online/awesome-mcp-servers/just-added.svg" width="400" alt="The newest MCP servers on the list"></a>
+
+**Built an MCP server?** [Adding it](#contributing) takes one form or one table row, and no minimum star count. Once it merges, it goes to the top of "Just added".
 
 **This list is curated, not exhaustive, and open to anyone.** Bigger MCP lists exist. The point of this one is that everything on it has been checked. Curated does not mean famous: your project needs no minimum star count or age, and submitting your own server is welcome. Every entry:
 

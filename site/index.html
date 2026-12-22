@@ -3,21 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Awesome MCP Servers: {{SERVER_COUNT}} checked Model Context Protocol servers</title>
-<meta name="description" content="A curated, CI-checked list of {{SERVER_COUNT}} Model Context Protocol servers across {{CATEGORY_COUNT}} categories, plus frameworks, clients and guides. Every entry is open source and actively maintained, or hosted with a live endpoint.">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="canonical" href="{{CANONICAL}}">
 <meta name="theme-color" content="#0a0b0d">
-<meta property="og:title" content="Awesome MCP Servers">
-<meta property="og:description" content="{{SERVER_COUNT}} checked MCP servers, searchable. Maintained, documented, verified by CI.">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{CANONICAL}}">
+<meta property="og:image" content="{{SITE_URL}}social.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ROOT}}favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="{{ROOT}}styles.css">
 </head>
 <body>
 <header class="bar">
-  <a class="brand" href="./" aria-label="Awesome MCP Servers home">
+  <a class="brand" href="{{ROOT}}" aria-label="Awesome MCP Servers home">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l4-4 4 4-4 4zM12 12l4-4 4 4-4 4z"/></svg>
     <span>awesome-mcp-servers</span>
   </a>
@@ -26,21 +30,20 @@
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5l1.9 4 4.4.5-3.3 3 .9 4.3L8 11.2 4.1 13.3 5 9 1.7 6l4.4-.5z"/></svg>
       <span>Star<span class="wide"> on GitHub</span></span>
     </a>
-    <a class="pill" href="{{SUBMIT_URL}}" target="_blank" rel="noopener">Add a server</a>
+    <a class="pill" href="{{SUBMIT_URL}}" target="_blank" rel="noopener" aria-label="Add a server"><span>Add<span class="wide"> a server</span></span></a>
   </nav>
 </header>
 
 <main>
   <section class="hero">
     <p class="eyebrow">Model Context Protocol</p>
-    <h1>MCP servers,<br>checked before they are listed.</h1>
-    <p class="lede">Every entry is open source and pushed to in the last 180 days, or a hosted server whose endpoint answers. All are documented well enough to run and verified by CI. Your project needs no minimum stars: new projects are welcome.</p>
-    <dl class="stats">
-      <div><dt>Servers</dt><dd>{{SERVER_COUNT}}</dd></div>
-      <div><dt>Categories</dt><dd>{{CATEGORY_COUNT}}</dd></div>
-      <div><dt>Clients</dt><dd>{{CLIENT_COUNT}}</dd></div>
-      <div><dt>Updated</dt><dd><time datetime="{{UPDATED_ISO}}">{{UPDATED}}</time></dd></div>
-    </dl>
+    <h1>{{H1}}</h1>
+    <p class="lede">{{LEDE}}</p>
+    <div class="finder-skill">
+      <p>Let your agent search this list. Install the finder skill, then ask it for a server that does the job.</p>
+      <pre class="snippet"><code>{{FINDER}}</code><button class="copy" type="button" hidden data-copy="{{FINDER}}" aria-label="Copy the command that installs the finder skill">Copy</button></pre>
+    </div>
+    <dl class="stats">{{STATS}}</dl>
   </section>
 
   <section class="finder" aria-label="Browse the list">
@@ -59,6 +62,7 @@
       <label class="select">Sort
         <select id="sort">
           <option value="stars">Most stars</option>
+          <option value="added">Just added</option>
           <option value="pushed">Recently updated</option>
           <option value="name">Name</option>
         </select>
@@ -73,6 +77,11 @@
     </div>
   </section>
 
+  <nav class="browse" aria-label="Browse by language and category">
+    <h2>Browse by language or category</h2>
+    <div class="browse-links">{{BROWSE}}</div>
+  </nav>
+
   <section class="submit">
     <h2>Built an MCP server?</h2>
     <p>Open a pull request that adds one row, or fill in the form. The checks verify the licence, recent activity and a real MCP implementation, and once you have starred the repository a passing pull request merges itself. It shows up here within the hour. Hosted servers are welcome too.</p>
@@ -83,7 +92,7 @@
     <div class="listed">
       <h3>Already listed? Show it.</h3>
       <p>Paste this into your README. It links back here, so people who find your server can find the rest of the list.</p>
-      <img src="badge.svg" alt="Listed in Awesome MCP Servers" width="206" height="20">
+      <img src="{{ROOT}}badge.svg" alt="Listed in Awesome MCP Servers" width="206" height="20">
       <pre class="snippet"><code>{{BADGE_MARKDOWN}}</code></pre>
       <p class="aside">If the list is useful to you, a <a href="{{REPO_URL}}" target="_blank" rel="noopener">star on GitHub</a> helps other people find it, and it is what lets your pull request merge itself.</p>
     </div>
@@ -91,10 +100,10 @@
 </main>
 
 <footer class="foot">
-  <p>Built from <a href="{{REPO_URL}}/blob/main/README.md">README.md</a> on every change and every hour. Stars and dates from the GitHub API. <a href="servers.json">servers.json</a></p>
+  <p>Built from <a href="{{REPO_URL}}/blob/main/README.md">README.md</a> on every change and every hour. Stars and dates from the GitHub API. <a href="{{ROOT}}servers.json">servers.json</a></p>
   <p>CC0 1.0. Maintained by <a href="https://github.com/Sagargupta16">Sagar Gupta</a> and contributors. A place on this list is a filter, not a security audit: read the source before you connect a server.</p>
   <p>Follow Sagar on <a href="https://github.com/Sagargupta16">GitHub</a> or <a href="https://www.linkedin.com/in/sagar-gupta-16-10/">LinkedIn</a>, or <a href="https://github.com/sponsors/Sagargupta16">sponsor the list</a>.</p>
 </footer>
-<script src="app.js" defer></script>
+<script src="{{ROOT}}app.js" defer></script>
 </body>
 </html>
