@@ -10,9 +10,7 @@
   },
   "install": {
     "commands": [],
-    "env": [
-      "YOUR_API_KEY"
-    ],
+    "env": [],
     "confidence": "low"
   },
   "transport": [
