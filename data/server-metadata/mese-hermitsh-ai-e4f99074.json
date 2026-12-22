@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mese-hermitsh-ai-e4f99074",
+  "source": {
+    "issue": 11542,
+    "projectUrl": "https://mese.hermitsh.ai/"
+  },
+  "links": {
+    "endpoint": "https://mese.hermitsh.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "as a custom connector. Other clients are untested."
+  ],
+  "license": "Proprietary, free to use"
+}
