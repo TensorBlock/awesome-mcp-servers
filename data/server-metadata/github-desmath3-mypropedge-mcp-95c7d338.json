@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-desmath3-mypropedge-mcp-95c7d338",
+  "source": {
+    "issue": 11481,
+    "projectUrl": "https://github.com/Desmath3/MyPropEdge-MCP"
+  },
+  "links": {
+    "endpoint": "https://edge.mypropguard.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth Public research tools also work without authentication. Private features support OAuth or Bearer API keys."
+    ]
+  },
+  "clients": [
+    "MCP clients that support Streamable HTTP remote servers"
+  ],
+  "license": "MIT for the public metadata repository. The hosted product source code is proprietary and is not included."
+}
