@@ -225,6 +225,7 @@ Browse the full directory in the category pages below, or use the [Registry API]
 | Version Control | 78 | [Browse](docs/version-control.md) |
 
 ## Star History
+- [Image to Excel](https://imagetoexcel.io/) - Browser-based AI OCR tool for converting screenshots, financial tables, and multi-page scanned PDFs into clean `.xlsx` and `.csv` spreadsheets.
 
 <a href="https://www.star-history.com/?repos=tensorblock%2Fawesome-mcp-servers&amp;type=date&amp;legend=bottom-right">
   <picture>
