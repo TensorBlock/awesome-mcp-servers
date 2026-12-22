@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sajel-om-docs-connect-ai-f8bbec60",
+  "source": {
+    "issue": 11660,
+    "projectUrl": "https://sajel.om/docs/connect-ai"
+  },
+  "links": {
+    "endpoint": "https://api.sajel.om/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "Proprietary (hosted service)"
+}
