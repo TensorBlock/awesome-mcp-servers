@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "quest-hermitsh-ai-7da6d084",
+  "source": {
+    "issue": 11543,
+    "projectUrl": "https://quest.hermitsh.ai/"
+  },
+  "links": {
+    "endpoint": "https://quest.hermitsh.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "as a custom connector. Other clients are untested."
+  ],
+  "license": "Proprietary, free to use"
+}
