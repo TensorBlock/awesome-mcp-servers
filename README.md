@@ -1631,6 +1631,7 @@ but not all of resources and prompts.
 - [Best MCP Servers](https://bestmcpservers.ai/) - A directory of all the best MCP servers.
 
 ---
+- [BestMCPServers.dev](https://bestmcpservers.dev/) - Searchable directory of Model Context Protocol (MCP) servers categorized by use case, setup requirements, and client compatibility.
 
 ## Contributing
 
