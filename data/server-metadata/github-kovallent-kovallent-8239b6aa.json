@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kovallent-kovallent-8239b6aa",
+  "source": {
+    "issue": 11800,
+    "projectUrl": "https://github.com/kovallent/kovallent"
+  },
+  "links": {
+    "docs": "https://github.com/kovallent/kovallent/blob/main/docs/mcp.md"
+  },
+  "install": {
+    "commands": [
+      "uvx kovallent mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 7,
+    "names": [
+      "audit",
+      "explain",
+      "contract_show",
+      "contract_check",
+      "frameworks",
+      "fix_preview",
+      "fix_apply"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "self_reported (maintainer-submitted from the project docs)",
+      "Metadata updated from issue #11800. Source: https://github.com/kovallent/kovallent/blob/main/docs/mcp.md (transport, clients, tool list, local-only / no account) https://github.com/kovallent/kovallent/blob/main/docs/migrating-from-kv-cli.md (uvx kovallent..."
+    ]
+  }
+}
