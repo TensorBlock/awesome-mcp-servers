@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "liftagent-app-connect-58317ba2",
+  "source": {
+    "issue": 11662,
+    "projectUrl": "https://liftagent.app/connect"
+  },
+  "links": {
+    "endpoint": "https://anyworkout.flavrapps.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Grok",
+    "Le Chat",
+    "Codex",
+    "Claude Code"
+  ],
+  "license": "Hosted commercial service, freemium (Flavr Web Dev Ltd, support@flavrapps.com)"
+}
