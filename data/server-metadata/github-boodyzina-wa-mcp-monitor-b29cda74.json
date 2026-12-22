@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-boodyzina-wa-mcp-monitor-b29cda74",
+  "source": {
+    "issue": 11537,
+    "projectUrl": "https://github.com/boodyzina/wa-mcp-monitor"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:18457/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "VS Code",
+    "Cursor",
+    "other Streamable HTTP clients (mcp-remote for stdio-only clients)"
+  ],
+  "license": "MPL-2.0"
+}

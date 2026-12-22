@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yanisyk-foxswarm-e7109eb2",
+  "source": {
+    "issue": 11598,
+    "projectUrl": "https://github.com/YanisYK/foxswarm"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @YanisYK in #11598 under the community profile-claim process.",
+      "Requested profile metadata in #11598: Category: Monitoring & Observability Transport: stdio Auth: none (local-first stdio MCP App server, zero API keys required) Install: `git clone https://github.com/YanisYK/foxswarm.git..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@YanisYK"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
