@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lavrox-ipwho-mcp-d9d59bdf",
+  "source": {
+    "issue": 11455,
+    "projectUrl": "https://github.com/lavrox/ipwho-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @lavrox (the GitHub organization that owns the repository) in #11455 under the community profile-claim process.",
+      "Requested profile metadata in #11455: - Name: IPWho.org IP Geolocation API MCP Server - Homepage: https://www.ipwho.org - Hosted server: https://mcp.ipwho.org/mcp (streamable HTTP; API key in the `X-API-Key` header) - Local server: `npx -y..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@lavrox (the GitHub organization that owns the repository)"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

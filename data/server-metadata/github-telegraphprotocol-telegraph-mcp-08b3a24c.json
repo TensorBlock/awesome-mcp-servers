@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npm: https://www.npmjs.com/package/@telegraphprotocol/telegraph-protocol-mcp"
+      "npx -y @telegraphprotocol/telegraph-protocol-mcp@latest"
     ],
     "env": [
       "TELEGRAPH_API_KEY"
