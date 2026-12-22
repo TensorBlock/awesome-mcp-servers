@@ -1,0 +1,71 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-baptoshi-silicon-floor-f8b0a01a",
+  "source": {
+    "projectUrl": "https://github.com/Baptoshi/silicon-floor"
+  },
+  "links": {
+    "repo": "https://github.com/Baptoshi/silicon-floor",
+    "docs": "https://siliconfloor.com/docs/mcp",
+    "homepage": "https://siliconfloor.com",
+    "endpoint": "https://siliconfloor.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http siliconfloor https://siliconfloor.com/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No API key, account or OAuth: the hosted endpoint answers initialize, tools/list and tools/call without credentials. One rate limit of 300 requests per minute per IP address covers the API and the MCP server."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "GitHub Copilot CLI",
+    "Gemini CLI",
+    "any MCP client supporting Streamable HTTP"
+  ],
+  "tools": {
+    "count": 19,
+    "names": [
+      "list_companies",
+      "get_company",
+      "compare_companies",
+      "screen_companies",
+      "get_ownership",
+      "get_filings",
+      "get_dividends",
+      "get_signals",
+      "get_news",
+      "what_changed",
+      "get_market_overview",
+      "get_market",
+      "get_holders",
+      "get_relationships",
+      "get_insider_trading",
+      "get_fund_flows",
+      "get_financials",
+      "get_figure_history",
+      "get_price_history"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT (plugin and skill repository); the MCP server itself is a hosted service.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Submitted by the maintainer. On 2026-12-22, initialize on https://siliconfloor.com/mcp returned server version 1.10.0 and tools/list returned the 19 read-only tools listed here."
+    ]
+  }
+}
