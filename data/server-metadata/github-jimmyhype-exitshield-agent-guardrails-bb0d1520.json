@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jimmyhype-exitshield-agent-guardrails-bb0d1520",
+  "source": {
+    "issue": 11612,
+    "projectUrl": "https://github.com/jimmyhype/exitshield-agent-guardrails"
+  },
+  "links": {
+    "endpoint": "https://exitshield-x402.hype-support.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "ElizaOS",
+    "Solana Agent Kit",
+    "Coinbase AgentKit"
+  ],
+  "license": "MIT"
+}
