@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-expert-witness-directory-df47df54",
+  "source": {
+    "issue": 11165,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-expert-witness-directory"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-expert-witness-directory"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}

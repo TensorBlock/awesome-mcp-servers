@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-natanmyers-apify-mcp-portfolio-2c4f10cd",
+  "source": {
+    "issue": 10690,
+    "projectUrl": "https://github.com/NatanMyers/apify-mcp-portfolio"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=nathanmyers/eudr-geojson-compliance-validator"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}

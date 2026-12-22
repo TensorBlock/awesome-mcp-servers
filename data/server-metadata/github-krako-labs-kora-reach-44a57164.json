@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-krako-labs-kora-reach-44a57164",
+  "source": {
+    "issue": 10725,
+    "projectUrl": "https://github.com/Krako-Labs/kora-reach"
+  },
+  "install": {
+    "commands": [
+      "npm run setup:work"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth The source docs also describe bearer authentication. Connection and device approval are documented at https://github.com/Krako-Labs/kora-reach/blob/ef498cbd15919064dc1fbdbb96916a686ba2ccb3/docs/CHATGPT_FIRST_MCP.md."
+    ]
+  },
+  "clients": [
+    "ChatGPT Work remote custom MCP is the documented preview route. The source docs also describe Claude custom remote connectors",
+    "this submission only claims the scoped local authenticated Chrome integration proof."
+  ],
+  "license": "Apache-2.0 (repository LICENSE; preview subpackage package.json currently declares MIT, so consult the source..."
+}

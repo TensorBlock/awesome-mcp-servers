@@ -6,7 +6,8 @@
     "projectUrl": "https://apify.com/apifmcpfactory/pdf-toolkit"
   },
   "links": {
-    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit"
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/pdf-toolkit",
+    "docs": "https://howthtechnologyfactory.pro/products/pdf-toolkit.html"
   },
   "transport": [
     "streamable-http"

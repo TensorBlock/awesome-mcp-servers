@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "fliclabs-mcpmails-mcp-7a3c9e12",
+  "source": {
+    "projectUrl": "https://github.com/FlicLabs/mcpmails-mcp"
+  },
+  "description": "Remote Streamable HTTP MCP server for sending real physical USPS mail (4x6/6x9 photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, bulk CSV, EDDM carrier routes) and managing custom-domain agent email fleets with Stripe Checkout or HTTP x402 Base USDC settlement.",
+  "category": "communication--messaging",
+  "links": {
+    "repo": "https://github.com/FlicLabs/mcpmails-mcp",
+    "docs": "https://mcpmails.com/docs",
+    "homepage": "https://mcpmails.com",
+    "endpoint": "https://mcpmails.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http mcpmails https://mcpmails.com/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api_key",
+    "notes": [
+      "Zero-auth for quotes, USPS EDDM route lookup, and $5 agent voucher dispatch; Bearer API key (or 1-click sandbox key at https://mcpmails.com/docs#mcp-sandbox) for full workspace operations."
+    ]
+  },
+  "tools": {
+    "count": 85,
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}

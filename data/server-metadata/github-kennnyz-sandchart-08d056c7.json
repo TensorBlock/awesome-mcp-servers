@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kennnyz-sandchart-08d056c7",
+  "source": {
+    "issue": 8579,
+    "projectUrl": "https://github.com/kennnyz/sandchart"
+  },
+  "install": {
+    "commands": [
+      "sandchart-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT OR Apache-2.0"
+}

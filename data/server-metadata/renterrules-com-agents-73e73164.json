@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "renterrules-com-agents-73e73164",
+  "source": {
+    "issue": 10753,
+    "projectUrl": "https://renterrules.com/agents"
+  },
+  "links": {
+    "endpoint": "https://renterrules.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client with remote Streamable HTTP support (e.g. Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI)"
+  ],
+  "license": "Hosted service (manifests MIT: https://github.com/angelocastellani/renterrules-mcp)"
+}

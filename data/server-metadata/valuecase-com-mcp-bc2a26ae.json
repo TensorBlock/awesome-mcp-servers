@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "valuecase-com-mcp-bc2a26ae",
+  "source": {
+    "issue": 8594,
+    "projectUrl": "https://www.valuecase.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.valuecase.com/mcp"
+  },
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "other MCP clients"
+  ],
+  "license": "Proprietary (hosted service)"
+}

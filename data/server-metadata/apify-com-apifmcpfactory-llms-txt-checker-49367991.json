@@ -6,7 +6,8 @@
     "projectUrl": "https://apify.com/apifmcpfactory/llms-txt-checker"
   },
   "links": {
-    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker"
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/llms-txt-checker",
+    "docs": "https://howthtechnologyfactory.pro/products/llms-txt-checker.html"
   },
   "transport": [
     "streamable-http"

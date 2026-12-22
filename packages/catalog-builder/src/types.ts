@@ -10,6 +10,7 @@ export interface CatalogSourceMetadata {
 
 export interface CatalogEntry {
   id: string;
+  previousIds?: string[];
   name: string;
   description: string;
   category: string;
@@ -47,6 +48,8 @@ export interface CatalogEntry {
   installReady: boolean;
   verifiedAt: string | null;
   health: {
+    handshake?: "verified" | "auth_required" | "unreachable";
+    httpStatus?: number;
     repoPublic: boolean | null;
     packageFound: boolean | null;
     endpointReachable: boolean | null;
@@ -68,6 +71,7 @@ export interface CatalogMetadataOverride {
   source?: {
     issue?: number;
     projectUrl?: string;
+    previousProjectUrls?: string[];
   };
   description?: string;
   category?: string;

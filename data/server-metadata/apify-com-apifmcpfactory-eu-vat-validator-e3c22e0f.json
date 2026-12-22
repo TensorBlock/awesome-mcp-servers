@@ -6,7 +6,8 @@
     "projectUrl": "https://apify.com/apifmcpfactory/eu-vat-validator"
   },
   "links": {
-    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator"
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/eu-vat-validator",
+    "docs": "https://howthtechnologyfactory.pro/products/eu-vat-validator.html"
   },
   "transport": [
     "streamable-http"

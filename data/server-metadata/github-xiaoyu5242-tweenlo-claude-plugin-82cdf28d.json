@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-xiaoyu5242-tweenlo-claude-plugin-82cdf28d",
+  "source": {
+    "issue": 10687,
+    "projectUrl": "https://github.com/xiaoyu5242/tweenlo-claude-plugin"
+  },
+  "links": {
+    "endpoint": "https://tweenlo.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (claude.ai",
+    "Claude Desktop",
+    "Claude Code)"
+  ],
+  "license": "Proprietary (hosted service)"
+}

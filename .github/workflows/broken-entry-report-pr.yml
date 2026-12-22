@@ -33,6 +33,12 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate latest catalog
+        run: npm run catalog:build
+
       - name: Resolve automation token
         id: automation-token
         uses: ./.github/actions/create-automation-token

@@ -188,8 +188,8 @@ test("builds claim profile comments with normalized profile links and claim step
 
   assert.match(comment, /tensorblock-mcp-issue-triage:v1:claim-profile/);
   assert.match(comment, /https:\/\/tensorblock\.co\/mcp\/servers\/github-owner-demo-12345678/);
-  assert.match(comment, /https:\/\/mcp-index\.tensorblock\.co\/v1\/servers\/github-owner-demo-12345678/);
-  assert.match(comment, /badge\.svg/);
+  assert.doesNotMatch(comment, /API profile:/);
+  assert.match(comment, /https:\/\/mcp-index\.tensorblock\.co\/v1\/servers\/github-owner-demo-12345678\/badge\.svg/);
   assert.match(comment, /Profile claim checklist:/);
   assert.match(comment, /Claiming is separate from TensorBlock verification/);
 });

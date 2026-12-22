@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gitlab-com-azmartone671-dchub-mcp-server-77abb9a3",
+  "source": {
+    "issue": 3484,
+    "projectUrl": "https://gitlab.com/azmartone671/dchub-mcp-server",
+    "previousProjectUrls": ["https://github.com/azmartone67/dchub-mcp-server"]
+  },
+  "links": {
+    "repo": "https://gitlab.com/azmartone671/dchub-mcp-server",
+    "endpoint": "https://dchub.cloud/mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @azmartone67 in #3484 under the community profile-claim process.",
+      "Requested profile metadata in #3484: Category: Data Analysis & Business Intelligence Transport: streamable-http Auth: api-key Install confidence: low License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@azmartone67"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

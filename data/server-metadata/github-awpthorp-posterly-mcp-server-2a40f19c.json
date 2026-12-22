@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-awpthorp-posterly-mcp-server-2a40f19c",
+  "source": {
+    "issue": 8785,
+    "projectUrl": "https://github.com/awpthorp/posterly-mcp-server"
+  },
+  "links": {
+    "endpoint": "https://www.poster.ly/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "POSTERLY_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "license": "MIT"
+}
