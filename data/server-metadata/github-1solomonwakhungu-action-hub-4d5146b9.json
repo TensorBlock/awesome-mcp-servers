@@ -1,0 +1,68 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-1solomonwakhungu-action-hub-4d5146b9",
+  "source": {
+    "projectUrl": "https://github.com/1solomonwakhungu/action-hub"
+  },
+  "description": "Local MCP server that puts one fixed, cache-stable action_hub tool in front of your MCP servers and SKILL.md skills, with offline hybrid BM25 + MiniLM semantic search, lazy downstream activation, and a shared local Unix socket daemon. Supports stdio (action-hub start), shared local daemon bridge (action-hub connect), and loopback Streamable HTTP (action-hub serve). Install a standalone binary from GitHub Releases or Homebrew, then wire your client with action-hub init --harness <client>.",
+  "category": "Developer Productivity & Utilities",
+  "links": {
+    "repo": "https://github.com/1solomonwakhungu/action-hub",
+    "docs": "https://action-hub.harlo.dev/",
+    "homepage": "https://action-hub.harlo.dev/"
+  },
+  "install": {
+    "commands": [
+      "action-hub start",
+      "action-hub connect"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No authentication is required for local stdio mode (action-hub start) or the local 0600 Unix socket daemon bridge (action-hub connect).",
+      "Loopback Streamable HTTP mode (action-hub serve) uses a bearer token.",
+      "Remote downstream MCP servers connected behind Action Hub support OAuth 2.0 PKCE."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "OpenCode",
+    "pi",
+    "Zed",
+    "Windsurf"
+  ],
+  "tools": {
+    "count": 1,
+    "names": [
+      "action_hub"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer profile claim and metadata update from repository owner @1solomonwakhungu.",
+      "Auto-install harness targets: Claude Code, Claude Desktop, Cursor, VS Code, Codex, OpenCode, pi. Manual configuration is documented for Zed and Windsurf.",
+      "Optional environment variables: ACTION_HUB_CONFIG (default ~/.config/action-hub/servers.json) and ACTION_HUB_SKILLS_DIR (default ~/.action-hub/skills). No required environment variables."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@1solomonwakhungu"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
