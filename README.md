@@ -583,6 +583,7 @@ An MCP server runs as a trusted extension of your assistant, with your files and
 | [Wassenger WhatsApp MCP](https://github.com/wassengerhq/whatsapp-mcp)                                                                            | Official WhatsApp Business API: messages, templates, chats, campaigns, inbox     | TypeScript        |
 | [Whappy](https://docs.whappy.ai/integrations/mcp)                                                                                                | Read WhatsApp and Instagram chats and contacts, build AI assistant campaigns     | Remote            |
 | [WhatsApp Data API](https://github.com/eduair94/whatsapp-mcp-server)                                                                             | Check if numbers are on WhatsApp, read public profiles, search business numbers  | Remote            |
+| [Winly MCP](https://github.com/getwinly/winly-mcp)                                                                                               | Run your Instagram and Facebook DMs from Claude, ChatGPT or any AI agent         | Remote            |
 | [Zulip MCP](https://github.com/zulip/zulipmcp)                                                                                                   | Official Zulip streams, messages and mentionable bot agents                      | Python            |
 
 ### File Systems & Storage
