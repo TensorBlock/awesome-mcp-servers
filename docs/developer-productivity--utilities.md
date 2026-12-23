@@ -983,3 +983,4 @@ Servers enhancing developer workflows, integrating with IDEs, accessing document
 - [FeuTex](https://feutex.com/developers/mcp/): Discover calculator schemas, run batches of test inputs and convert units over hosted MCP.
 - [Amano-Tooko/dsh-quest](https://github.com/Amano-Tooko/dsh-quest): Run local background jobs, track dispatch and execution IDs, orchestrate dependent tasks, and verify outputs against explicit acceptance criteria. Optional role permissions separate assignment, execution and review in Codex.
 - [UIstax](https://uistax.com): Give coding agents design rules, components and screens for React and Flutter. Run the local stdio server with `npx uistax mcp`. License: MIT.
+- [Loopthink](https://www.loopthink.ai/connect): Search and read IMAP mailboxes, query MySQL, MariaDB and Postgres in read-only transactions, and check Linux servers over SSH. Hosted gateway, write tools are off by default.
