@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alaa-eldeen-essam-hibr-7b84deb5",
+  "source": {
+    "issue": 11972,
+    "projectUrl": "https://github.com/Alaa-Eldeen-Essam/hibr"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Apache-2.0"
+}
