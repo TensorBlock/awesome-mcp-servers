@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ynteractive-com-content-ai-tools-submit-api-464f518d",
+  "source": {
+    "issue": 11975,
+    "projectUrl": "https://ynteractive.com/content/ai-tools/submit-api"
+  },
+  "links": {
+    "endpoint": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop / claude.ai custom connectors",
+    "Cursor",
+    "VS Code",
+    "other Streamable HTTP MCP clients"
+  ],
+  "license": "Hosted service (free to use; source not public)"
+}
