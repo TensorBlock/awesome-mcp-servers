@@ -645,7 +645,7 @@ function buildInstallMetadata(value) {
 }
 
 function parseInstallCommands(value) {
-  const backtickCommands = Array.from(value.matchAll(/`([^`]+)`/g))
+  const backtickCommands = Array.from(value.matchAll(/(?<!`)`([^`\r\n]+)`(?!`)/g))
     .map((match) => cleanMetadataLine(match[1]))
     .filter(isLikelyLaunchCommand);
 
@@ -723,11 +723,13 @@ function cleanMetadataLine(value) {
     .replace(/^[-*]\s+/, "")
     .replace(/^```[a-z]*|```$/gi, "")
     .replace(/^`+|`+$/g, "")
+    .replace(/^Install:\s*/i, "")
     .trim();
 }
 
 function isLikelyLaunchCommand(value) {
-  return /^(?:npx|uvx|npm|docker|node|python3?|[a-z0-9._-]*mcp)\b/i.test(value);
+  return !/^MCP\s+config\s*:/i.test(value) &&
+    /^(?:npx|uvx|npm|docker|node|python3?|[a-z0-9._-]*mcp)(?:\s|$)/i.test(value);
 }
 
 function stripUrlPunctuation(url) {
