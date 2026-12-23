@@ -450,6 +450,13 @@ test("builds sidecar endpoint, command, and transport from install text", () => 
   });
 });
 
+test("a fenced launch command wins over the MCP config heading between fences", () => {
+  const submission = parseAddServerIssue(issueBody);
+  submission.install = ["```", "Install: npx -y uistax mcp", "```", "MCP config:", "```json", "{}", "```"].join("\n");
+  const metadata = JSON.parse(buildMetadataSidecar({ issue: { number: 11614 }, submission }).content);
+  assert.deepEqual(metadata.install.commands, ["npx -y uistax mcp"]);
+});
+
 test("validates required fields and category", () => {
   const submission = parseAddServerIssue(issueBody);
   assert.deepEqual(validateSubmission(submission), []);
