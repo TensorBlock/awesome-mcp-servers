@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jacobcdsmith-scrappy-office-b706dcda",
+  "source": {
+    "issue": 11764,
+    "projectUrl": "https://github.com/Jacobcdsmith/scrappy-office"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Jacobcdsmith in #11764 under the community profile-claim process.",
+      "Requested profile metadata in #11764: Category: Knowledge Management & Memory Transport: streamable-http Auth: bearer (per-agent bearer token) Install confidence: low License: MIT Verification: unknown Corrected metadata: - Maintainer: Jacobcdsmith..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Jacobcdsmith"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
