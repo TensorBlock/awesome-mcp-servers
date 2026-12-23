@@ -6,6 +6,7 @@ import {
   extractAddedCatalogEntries,
   parseAddedMarkdownEntry,
   slugFromUrl,
+  sourceIssue,
 } from "./comment-merged-pr.mjs";
 
 test("extracts added docs catalog entries from pull request files", () => {
@@ -81,8 +82,8 @@ test("builds a concise merged PR follow-up with profile and repository links", (
 
   assert.match(comment, /tensorblock-mcp-merge-follow-up:v1/);
   assert.match(comment, /https:\/\/tensorblock\.co\/mcp\/servers\/github-cursortouch-windows-mcp-83a6332f/);
-  assert.match(comment, /Each profile includes install configs, a shareable badge, and options to claim or improve metadata\./);
-  assert.match(comment, /consider starring the repo/);
+  assert.match(comment, /free indexing/);
+  assert.match(comment, /star the repo/);
   assert.doesNotMatch(comment, /mcp-index\.tensorblock\.co/);
   assert.doesNotMatch(comment, /badge\.svg/);
   assert.doesNotMatch(comment, /claim-profile\.yml/);
@@ -91,4 +92,17 @@ test("builds a concise merged PR follow-up with profile and repository links", (
   assert.doesNotMatch(comment, /install-config\?client=/);
   assert.doesNotMatch(comment, /discord\.com\/invite/);
   assert.doesNotMatch(comment, /MCP author onboarding/);
+});
+
+test("only trusted same-repo intake PRs can target the source issue", () => {
+  const repo = "TensorBlock/awesome-mcp-servers";
+  const pr = { merged: true, base: { ref: "main" }, body: "Closes #42",
+    head: { ref: "mcp/add-server-issue-42", repo: { full_name: repo } },
+    user: { id: 295316864, login: "tensorblock-mcp-automation[bot]" } };
+  assert.equal(sourceIssue(pr, repo), 42);
+  assert.equal(sourceIssue({ ...pr, body: `https://github.com/${repo}/issues/42` }, repo), 42);
+  for (const change of [{ user: { id: 1 } }, { head: { ...pr.head, repo: null } },
+    { body: "Closes #420" }, { merged: false }]) {
+    assert.equal(sourceIssue({ ...pr, ...change }, repo), null);
+  }
 });
