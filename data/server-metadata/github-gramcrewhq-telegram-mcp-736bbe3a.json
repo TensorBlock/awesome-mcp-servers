@@ -7,8 +7,7 @@
   },
   "install": {
     "commands": [
-      "npm: npx -y @gramcrew/telegram-mcp",
-      "Docker: ghcr.io/gramcrewhq/telegram-mcp:v0.1.0"
+      "npx -y @gramcrew/telegram-mcp"
     ],
     "env": [],
     "confidence": "medium"
@@ -24,5 +23,8 @@
     "OpenClaw",
     "any stdio MCP client"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "transport": [
+    "stdio"
+  ]
 }
