@@ -238,6 +238,17 @@ test("accepts alternate source headings and bullet fields without misrouting Doc
   assert.equal(intro.serverName, "Demo");
 });
 
+test("recognizes Repository URL and an explicit Communication category before Docker details", () => {
+  const s = parseAddServerIssue("### MCP Server Name\nDemo\n### Repository URL\nhttps://github.com/owner/demo\n### Category\nCommunication\n### Description\nRead messages.\n### Details\nDocker image");
+  assert.deepEqual(validateSubmission(s), []);
+  assert.equal(s.serverName, "Demo");
+  assert.equal(s.category, "Communication & Messaging");
+  const fields = parseAddServerIssue("- **Auth:** Local session\n- **Supported Clients:** Claude, Cursor\n- **License:** MIT\n- **Docker:** other");
+  assert.equal(fields.auth, "Local session");
+  assert.equal(fields.clients, "Claude, Cursor");
+  assert.equal(fields.license, "MIT");
+});
+
 test("parses add-server issue form fields", () => {
   assert.deepEqual(parseAddServerIssue(issueBody), {
     serverName: "owner/example-mcp",
