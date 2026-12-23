@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "shrimp-hermitsh-ai-a5ce8eeb",
+  "source": {
+    "issue": 11544,
+    "projectUrl": "https://shrimp.hermitsh.ai/"
+  },
+  "links": {
+    "endpoint": "https://shrimp.hermitsh.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "as a custom connector. Other clients are untested."
+  ],
+  "license": "Proprietary, free to use"
+}
