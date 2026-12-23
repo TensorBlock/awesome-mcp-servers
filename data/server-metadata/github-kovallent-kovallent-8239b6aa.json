@@ -2,8 +2,24 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-kovallent-kovallent-8239b6aa",
   "source": {
-    "issue": 11800,
+    "issue": 11798,
     "projectUrl": "https://github.com/kovallent/kovallent"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @kovallent in #11798 under the community profile-claim process.",
+      "Requested profile metadata in #11798: Maintainer: @kovallent Docs: https://github.com/kovallent/kovallent/blob/main/docs/mcp.md Homepage: https://www.kovallent.com",
+      "self_reported (maintainer-submitted from the project docs)",
+      "Metadata updated from issue #11800. Source: https://github.com/kovallent/kovallent/blob/main/docs/mcp.md (transport, clients, tool list, local-only / no account) https://github.com/kovallent/kovallent/blob/main/docs/migrating-from-kv-cli.md (uvx kovallent..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@kovallent"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   },
   "links": {
     "docs": "https://github.com/kovallent/kovallent/blob/main/docs/mcp.md"
@@ -40,12 +56,5 @@
     ],
     "source": "self_reported"
   },
-  "license": "MIT",
-  "verification": {
-    "status": "self_reported",
-    "notes": [
-      "self_reported (maintainer-submitted from the project docs)",
-      "Metadata updated from issue #11800. Source: https://github.com/kovallent/kovallent/blob/main/docs/mcp.md (transport, clients, tool list, local-only / no account) https://github.com/kovallent/kovallent/blob/main/docs/migrating-from-kv-cli.md (uvx kovallent..."
-    ]
-  }
+  "license": "MIT"
 }
