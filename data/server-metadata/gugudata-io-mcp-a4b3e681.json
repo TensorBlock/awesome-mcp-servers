@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gugudata-io-mcp-a4b3e681",
+  "source": {
+    "issue": 11845,
+    "projectUrl": "https://gugudata.io/mcp/"
+  },
+  "links": {
+    "endpoint": "https://mcp.gugudata.io"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  }
+}
