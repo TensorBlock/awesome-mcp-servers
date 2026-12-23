@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tagshop-team-mcp-68ea0ec4",
+  "source": {
+    "issue": 11886,
+    "projectUrl": "https://github.com/Tagshop-Team/mcp"
+  },
+  "links": {
+    "endpoint": "https://tagshop.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Gemini CLI",
+    "VS Code",
+    "any MCP client"
+  ],
+  "license": "MIT"
+}
