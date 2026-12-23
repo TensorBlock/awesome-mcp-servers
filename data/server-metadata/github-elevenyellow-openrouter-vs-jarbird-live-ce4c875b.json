@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-elevenyellow-openrouter-vs-jarbird-live-ce4c875b",
+  "source": {
+    "issue": 11837,
+    "projectUrl": "https://github.com/elevenyellow/openrouter-vs-jarbird-live/tree/main/packages/openrouter-bill-diff"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Claude Code",
+    "Windsurf",
+    "Cline",
+    "OpenCode"
+  ],
+  "license": "MIT"
+}
