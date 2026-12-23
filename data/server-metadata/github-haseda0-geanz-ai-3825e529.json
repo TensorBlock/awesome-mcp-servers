@@ -9,10 +9,7 @@
     "commands": [
       "uvx --from git+https://github.com/haseda0/GEANZ-AI geanz-mcp"
     ],
-    "env": [
-      "GEANZ_MCP_AUTH_TOKEN",
-      "GEANZ_BRIDGE_URL"
-    ],
+    "env": [],
     "confidence": "medium"
   },
   "transport": [

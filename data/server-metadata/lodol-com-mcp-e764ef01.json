@@ -19,13 +19,13 @@
     ]
   },
   "clients": [
-    "any MCP client with remote Streamable HTTP and OAuth",
-    "including Claude (claude.ai",
+    "Claude",
     "Claude Desktop",
-    "Claude Code)",
+    "Claude Code",
     "ChatGPT",
     "Cursor",
-    "VS Code and Codex"
+    "VS Code",
+    "Codex"
   ],
   "tools": {
     "count": 60,
@@ -89,15 +89,11 @@
       "update_website",
       "update_workflow_settings",
       "validate_workflow",
-      "view_website",
-      "Maintainer: Lodol team",
-      "hello@lodol.com",
-      "The tool list needs a sign-in to read (tools/list answers 401 without one)",
-      "which is why the index couldn't see it."
+      "view_website"
     ],
     "source": "self_reported"
   },
-  "license": "Proprietary (hosted, closed source) Repository: none. Lodol has no public repository for the server, so please...",
+  "license": "Proprietary (hosted, closed source)",
   "verification": {
     "status": "self_reported",
     "notes": [
