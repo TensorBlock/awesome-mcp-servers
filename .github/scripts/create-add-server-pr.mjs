@@ -89,7 +89,7 @@ const ISSUE_FORM_FIELD_LABELS = [
 export function parseAddServerIssue(body, issue = {}) {
   const suggestedEntry = parseSuggestedMarkdownEntry(body);
   const projectUrl = normalizeUrlField(
-    firstIssueField(body, "Project URL", "Server URL", "Repository", "Repo", "Homepage", "Website") ||
+    firstIssueField(body, "Project URL", "Server URL", "Repository", "Repository / Source URL", "Repo", "Homepage", "Homepage / Docs URL", "Website") ||
       suggestedEntry.projectUrl,
   );
   const serverName = normalizeField(
@@ -103,8 +103,10 @@ export function parseAddServerIssue(body, issue = {}) {
     [issue.title, body].filter(Boolean).join("\n"),
   );
   const description = normalizeField(
-    firstIssueField(body, "What can an agent do with this server?", "Description", "What it is") ||
-      suggestedEntry.description,
+    firstIssueField(body, "What can an agent do with this server?", "Description", "Description & Tools", "What it is") ||
+      suggestedEntry.description ||
+      (/^\[Add MCP Server\]/i.test(issue.title ?? "") &&
+        body.match(/^(?:Hi maintainers!\s*)?Submitting (.+?\bMCP server\b[^\n]*?)(?=:\s*\n)/i)?.[1]) || "",
   );
   const install = normalizeField(
     firstIssueField(
@@ -114,6 +116,7 @@ export function parseAddServerIssue(body, issue = {}) {
       "Installation",
       "Connection instructions",
       "Remote MCP endpoint",
+      "Remote Endpoint URL",
       "MCP endpoint",
       "Endpoint",
       "Hosted endpoint",
@@ -256,11 +259,9 @@ export function buildPrBody({ issue, submission, docPath, entry, metadataSidecar
     "",
     ...formatSubmittedMetadata(submission),
     "",
-    "## Source issue",
-    issue.html_url ?? `#${issue.number}`,
-    "",
     "This is an automated draft PR. Maintainers should verify the project URL, category, metadata, and duplicate status before merging.",
-  ].join("\n");
+  ].join("\n").replace(/\b(close[sd]?|fix(?:es|ed)?|resolve[sd]?):?(?=\s+(?:[\w.-]+\/[\w.-]+)?#\d+|\s+https:\/\/github\.com\/)/gi, "[$1]") +
+    `\n\n## Source issue\nCloses #${issue.number}`;
 }
 
 export function buildMetadataSidecar({ issue, submission }) {
@@ -322,6 +323,7 @@ function extractIssueField(body, ...labels) {
 }
 
 function extractBoldField(body, label) {
+  body = body.replace(/^\s*[-*]\s+(?=\*\*)/gm, "");
   const pattern = new RegExp(
     `(?:^|\\n)\\s*\\*\\*${escapeRegex(label)}\\s*:?\\*\\*\\s*:?\\s*([^\\n]*)\\n?([\\s\\S]*?)(?=\\n\\s*(?:\\*\\*[^\\n*]+\\s*:?\\*\\*\\s*:?|#{2,3}\\s+)|$)`,
     "i",
@@ -431,6 +433,10 @@ function categoryFromText(value = "") {
 
   const aliasRules = [
     {
+      category: "Multimedia Processing",
+      patterns: [/\bmultimedia\b/i, /\bimage(?:\/video)? generation\b/i],
+    },
+    {
       category: "Finance & Crypto",
       patterns: [
         /\bfinance\b/i,
@@ -471,12 +477,10 @@ export function buildIssueComment({ issue, submission, pullRequest, duplicate, e
   if (errors?.length) {
     return [
       COMMENT_MARKER,
-      "I could not create a draft docs PR for this server submission yet.",
-      "",
-      "What needs attention:",
+      "This submission needs a review before indexing:",
       ...errors.map((error) => `- ${error}`),
       "",
-      "A maintainer can update this issue or edit the category manually, and the automation will try again when the issue is edited.",
+      "You can add details here. No separate PR is needed.",
     ].join("\n");
   }
 
@@ -500,27 +504,13 @@ export function buildIssueComment({ issue, submission, pullRequest, duplicate, e
       COMMENT_MARKER,
       `I generated a docs branch for \`${submission.serverName}\`, but could not open the draft PR automatically.`,
       "",
-      "GitHub Actions currently does not have permission to create pull requests for this repository or organization.",
-      "",
-      "Maintainer action:",
-      `- Open a draft PR from branch \`${pullRequest.branch}\`.`,
-      `- Compare link: ${pullRequest.compareUrl}`,
-      "- Or enable pull request creation for Actions and edit this issue to retry the automation.",
-      "",
-      `Source issue: #${issue.number}`,
+      `We'll review the [generated changes](${pullRequest.compareUrl}). No separate PR is needed.`,
     ].join("\n");
   }
 
   return [
     COMMENT_MARKER,
-    `I created or updated a draft docs PR for \`${submission.serverName}\`: ${pullRequest.html_url}`,
-    "",
-    "What happens next:",
-    "- Maintainers should verify the URL, category, description, and metadata.",
-    "- Once the PR lands, the catalog and profiles rebuild on the next deploy.",
-    "- The server will then become searchable from the hosted API and public MCP Index website.",
-    "",
-    `Source issue: #${issue.number}`,
+    `Thanks! Your listing is ready for review: ${pullRequest.html_url}. No separate PR is needed.`,
   ].join("\n");
 }
 
@@ -547,6 +537,8 @@ function normalizeUrlField(value) {
 
 function serverNameFromTitle(title, projectUrl) {
   const cleaned = title
+    .replace(/^\[add mcp server\]\s*:?\s*(.+?)\s+\u2014\s+.*$/i, "$1")
+    .replace(/^\[add mcp server\]\s*:?\s*/i, "")
     .replace(/^add\s+(?:mcp\s+)?server\s*:\s*/i, "")
     .replace(/^add\s+/i, "")
     .replace(/\s+(?:to|for|under)\s+.+$/i, "")
@@ -653,7 +645,7 @@ function buildInstallMetadata(value) {
 }
 
 function parseInstallCommands(value) {
-  const backtickCommands = Array.from(value.matchAll(/`([^`]+)`/g))
+  const backtickCommands = Array.from(value.matchAll(/(?<!`)`([^`\r\n]+)`(?!`)/g))
     .map((match) => cleanMetadataLine(match[1]))
     .filter(isLikelyLaunchCommand);
 
@@ -731,11 +723,13 @@ function cleanMetadataLine(value) {
     .replace(/^[-*]\s+/, "")
     .replace(/^```[a-z]*|```$/gi, "")
     .replace(/^`+|`+$/g, "")
+    .replace(/^Install:\s*/i, "")
     .trim();
 }
 
 function isLikelyLaunchCommand(value) {
-  return /^(?:npx|uvx|npm|docker|node|python3?|[a-z0-9._-]*mcp)\b/i.test(value);
+  return !/^MCP\s+config\s*:/i.test(value) &&
+    /^(?:npx|uvx|npm|docker|node|python3?|[a-z0-9._-]*mcp)(?:\s|$)/i.test(value);
 }
 
 function stripUrlPunctuation(url) {
@@ -812,15 +806,24 @@ async function main() {
   }
 
   const event = JSON.parse(fs.readFileSync(eventPath, "utf8"));
-  const issue = event.issue;
-  if (!issue) {
+  if (!event.issue) {
     console.log("No issue payload found; skipping.");
     return;
   }
 
-  const submission = parseAddServerIssue(issue.body ?? "", issue);
   const [owner, repo] = repository.split("/");
   const request = createGitHubRequest({ token, owner, repo });
+  const issue = await request(`/issues/${event.issue.number}`);
+  if (issue.state !== "open" || issue.pull_request) return;
+  const branch = `mcp/add-server-issue-${issue.number}`;
+  const prior = await request(`/pulls?head=${owner}:${branch}&state=all&per_page=1`);
+  if (prior.length && prior[0].state !== "open") return;
+  if (prior.length) {
+    const head = await request(`/commits/${prior[0].head.sha}`);
+    // Preserve maintainer corrections; the reviewer will reconcile edits.
+    if (!prior[0].draft || head.author?.login !== "github-actions[bot]") return;
+  }
+  const submission = parseAddServerIssue(issue.body ?? "", issue);
   const errors = validateSubmission(submission);
 
   if (errors.length > 0) {
@@ -841,7 +844,6 @@ async function main() {
   const docPath = docPathForCategory(submission.category);
   const entry = buildMarkdownEntry(submission);
   const metadataSidecar = buildMetadataSidecar({ issue, submission });
-  const branch = `mcp/add-server-issue-${issue.number}`;
   const title = `Add ${submission.serverName} MCP server`;
   const body = buildPrBody({ issue, submission, docPath, entry, metadataSidecar });
 
@@ -1051,9 +1053,10 @@ function formatGitHubError(error) {
 
 async function upsertIssueComment(request, issueNumber, body) {
   const comments = await request(`/issues/${issueNumber}/comments?per_page=100`);
-  const existing = comments.find((comment) => comment.body?.includes(COMMENT_MARKER));
+  const existing = comments.find((comment) => comment.user?.type === "Bot" && comment.body?.startsWith(COMMENT_MARKER));
 
   if (existing) {
+    if (existing.body === body) return;
     await request(`/issues/comments/${existing.id}`, {
       method: "PATCH",
       body: { body },

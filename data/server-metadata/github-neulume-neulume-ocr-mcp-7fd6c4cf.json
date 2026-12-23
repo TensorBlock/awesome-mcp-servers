@@ -6,11 +6,9 @@
     "projectUrl": "https://github.com/neulume/neulume-ocr-mcp"
   },
   "install": {
-    "commands": [
-      "uvx neulume-ocr-mcp\n# or: pip install neulume-ocr-mcp"
-    ],
+    "commands": [],
     "env": [],
-    "confidence": "medium"
+    "confidence": "low"
   },
   "transport": [
     "stdio"

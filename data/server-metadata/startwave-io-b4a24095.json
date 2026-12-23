@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "startwave-io-b4a24095",
+  "source": {
+    "issue": 11923,
+    "projectUrl": "https://startwave.io"
+  },
+  "links": {
+    "docs": "https://startwave.io/products/tools/",
+    "endpoint": "https://api.startwave.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 browser sign-in with PKCE S256, Startwave account required"
+    ]
+  }
+}
