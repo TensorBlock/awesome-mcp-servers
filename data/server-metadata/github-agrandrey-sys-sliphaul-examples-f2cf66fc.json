@@ -8,20 +8,13 @@
   "links": {
     "endpoint": "https://sliphaul.com/mcp"
   },
-  "install": {
-    "commands": [],
-    "env": [
-      "YOUR_SLIPHAUL_KEY"
-    ],
-    "confidence": "low"
-  },
   "transport": [
     "streamable-http"
   ],
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key (`initialize` and `tools/list` are open; `tools/call` needs a prepaid Bearer key) Suggested entry: `- [SlipHaul](https://github.com/agrandrey-sys/sliphaul-examples): Remote MCP server with 14 pay-per-call freight paperwork..."
+      "Discovery is unauthenticated; paid tool calls require a prepaid Bearer key."
     ]
   }
 }
