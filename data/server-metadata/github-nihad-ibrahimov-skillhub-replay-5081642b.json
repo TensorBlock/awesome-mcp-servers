@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nihad-ibrahimov-skillhub-replay-5081642b",
+  "source": {
+    "issue": 12013,
+    "projectUrl": "https://github.com/nihad-ibrahimov/skillhub-replay"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Tested with the MCP Python SDK ClientSession over stdio. [Integration test](https://github.com/nihad-ibrahimov/skillhub-replay/blob/v2.1.1/tests/test_interfaces.py#L17)."
+  ],
+  "license": "MIT"
+}
