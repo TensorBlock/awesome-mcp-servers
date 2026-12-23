@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tehprof-tehprof-dialogs-af0c6dee",
+  "source": {
+    "issue": 11749,
+    "projectUrl": "https://github.com/tehprof/tehprof-dialogs"
+  },
+  "links": {
+    "endpoint": "https://dialogs.tehprof.kz/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Gemini",
+    "VS Code (Copilot)",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "unknown"
+}
