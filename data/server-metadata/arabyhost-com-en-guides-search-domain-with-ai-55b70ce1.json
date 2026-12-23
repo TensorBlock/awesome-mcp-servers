@@ -20,5 +20,8 @@
     "ChatGPT",
     "VS Code"
   ],
-  "license": "Hosted service; client files are MIT"
+  "license": "Hosted service; client files are MIT",
+  "links": {
+    "endpoint": "https://panel.arabyhost.com/mcp/domains"
+  }
 }
