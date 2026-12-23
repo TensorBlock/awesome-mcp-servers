@@ -30,8 +30,7 @@
   "clients": [
     "Claude Desktop",
     "Cursor",
-    "Windsurf",
-    "and any MCP client supporting stdio or Streamable HTTP"
+    "Windsurf"
   ],
   "license": "MIT"
 }
