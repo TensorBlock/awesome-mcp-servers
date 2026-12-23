@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-skmdroid-uistax-free-d3f05ec0",
+  "id": "github-zsthimself-fatedial-bazi-mcp-5d4ab26c",
   "source": {
-    "issue": 11614,
-    "projectUrl": "https://github.com/skmdroid/uistax-free"
+    "issue": 11721,
+    "projectUrl": "https://github.com/zsthimself/fatedial-bazi-mcp"
   },
   "install": {
     "commands": [
-      "MCP config:"
+      "npx -y fatedial-bazi-mcp"
     ],
     "env": [],
     "confidence": "medium"
@@ -20,7 +20,11 @@
     "notes": []
   },
   "clients": [
-    "Claude Code (any client that runs stdio MCP servers should work)"
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Cline"
   ],
   "license": "MIT"
 }
