@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zhulianxing-139me-0c93091c",
+  "source": {
+    "issue": 11336,
+    "projectUrl": "https://github.com/zhulianxing/139me"
+  },
+  "install": {
+    "commands": [
+      "python3 -m v3.protocol --mcp"
+    ],
+    "env": [
+      "V3_HOME"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any MCP stdio client"
+  ],
+  "license": "MIT"
+}

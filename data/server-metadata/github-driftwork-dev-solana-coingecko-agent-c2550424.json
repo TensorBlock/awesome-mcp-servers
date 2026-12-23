@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-driftwork-dev-solana-coingecko-agent-c2550424",
+  "source": {
+    "issue": 9254,
+    "projectUrl": "https://github.com/driftwork-dev/solana-coingecko-agent"
+  },
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "```bash git clone https://github.com/driftwork-dev/solana-coingecko-agent.git cd solana-coingecko-agent && node mcp/server.mjs ```"
+    ]
+  }
+}

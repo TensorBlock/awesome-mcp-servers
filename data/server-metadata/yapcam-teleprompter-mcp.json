@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "yapcam-teleprompter-mcp",
+  "source": {
+    "projectUrl": "https://yapcam.cc/assistants"
+  },
+  "links": {
+    "repo": "https://github.com/founden-bot/yapcam-chatgpt-app",
+    "docs": "https://yapcam.cc/assistants",
+    "homepage": "https://yapcam.cc",
+    "endpoint": "https://yapcam.cc/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public remote MCP server with no API key or sign-in required."
+    ]
+  }
+}

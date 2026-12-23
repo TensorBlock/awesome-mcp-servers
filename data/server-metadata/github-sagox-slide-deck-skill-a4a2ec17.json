@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sagox-slide-deck-skill-a4a2ec17",
+  "source": {
+    "issue": 11080,
+    "projectUrl": "https://github.com/sagox/slide-deck-skill"
+  },
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "```json { \"mcpServers\": { \"slide-deck-skill\": { \"command\": \"slide-deck-skill\", \"args\": [\"mcp\"] } } } ```"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}

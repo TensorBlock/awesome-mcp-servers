@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-wiks-sq-europe-hiring-mcp-43b25111",
+  "source": {
+    "issue": 11689,
+    "projectUrl": "https://github.com/wiks-sq/europe-hiring-mcp"
+  },
+  "links": {
+    "endpoint": "https://hiring.marginnotes.me/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor (any client with streamable HTTP support)"
+  ],
+  "license": "MIT (docs and config; the server is hosted)"
+}

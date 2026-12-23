@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-walkover-mcp-ekamula-994fe819",
+  "source": {
+    "issue": 9093,
+    "projectUrl": "https://github.com/walkover-mcp/ekamula"
+  },
+  "links": {
+    "endpoint": "https://mcp.ekamula.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "any MCP client with Streamable HTTP + OAuth (e.g. Claude Code",
+    "Cline",
+    "Cursor",
+    "VS Code)"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "everpop-app-agents-382064b2",
+  "source": {
+    "projectUrl": "https://everpop.app/agents"
+  },
+  "links": {
+    "docs": "https://everpop.app/agents",
+    "homepage": "https://everpop.app/",
+    "endpoint": "https://everpop.app/api/mcp/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with OAuth 2.1 + PKCE in supported MCP clients or send an Authorization: Bearer epk_... API key created on the Everpop API page. Agent access comes with Pro and Scale plans."
+    ]
+  },
+  "tools": {
+    "count": 18,
+    "source": "self_reported"
+  },
+  "license": "Proprietary"
+}
