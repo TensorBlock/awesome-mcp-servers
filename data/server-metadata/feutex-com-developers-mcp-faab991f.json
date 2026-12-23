@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "feutex-com-developers-mcp-faab991f",
+  "source": {
+    "issue": 11829,
+    "projectUrl": "https://feutex.com/developers/mcp/"
+  },
+  "links": {
+    "endpoint": "https://feutex.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

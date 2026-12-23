@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-amano-tooko-cae-lanes-5388c77c",
+  "source": {
+    "issue": 11892,
+    "projectUrl": "https://github.com/Amano-Tooko/cae-lanes"
+  },
+  "install": {
+    "commands": [
+      "cae-lanes-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "DSH (DeepSeek Harness)",
+    "Codex"
+  ],
+  "license": "MIT"
+}
