@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lordamdal-davinci3d-716cb5f8",
+  "source": {
+    "issue": 11631,
+    "projectUrl": "https://github.com/lordamdal/davinci3d"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex"
+  ],
+  "license": "MIT (MCP server) + GPL-3.0-or-later (Blender add-on)"
+}
