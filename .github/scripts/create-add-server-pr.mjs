@@ -89,11 +89,11 @@ const ISSUE_FORM_FIELD_LABELS = [
 export function parseAddServerIssue(body, issue = {}) {
   const suggestedEntry = parseSuggestedMarkdownEntry(body);
   const projectUrl = normalizeUrlField(
-    firstIssueField(body, "Project URL", "Server URL", "Repository", "Repository / Source URL", "Repo", "Homepage", "Homepage / Docs URL", "Website") ||
+    firstIssueField(body, "Project URL", "Server URL", "Repository", "Repository URL", "Repository / Source URL", "Repo", "Homepage", "Homepage / Docs URL", "Website") ||
       suggestedEntry.projectUrl,
   );
   const serverName = normalizeField(
-    firstIssueField(body, "Server name", "Name") ||
+    firstIssueField(body, "Server name", "MCP Server Name", "Name") ||
       suggestedEntry.serverName ||
       serverNameFromTitle(issue.title ?? "", projectUrl) ||
       serverNameFromUrl(projectUrl),
@@ -325,7 +325,7 @@ function extractIssueField(body, ...labels) {
 function extractBoldField(body, label) {
   body = body.replace(/^\s*[-*]\s+(?=\*\*)/gm, "");
   const pattern = new RegExp(
-    `(?:^|\\n)\\s*\\*\\*${escapeRegex(label)}\\s*:?\\*\\*\\s*:?\\s*([^\\n]*)\\n?([\\s\\S]*?)(?=\\n\\s*(?:\\*\\*[^\\n*]+\\s*:?\\*\\*\\s*:?|#{2,3}\\s+)|$)`,
+    `(?:^|\\n)\\s*\\*\\*${escapeRegex(label)}\\s*:?\\*\\*[ \\t]*:?[ \\t]*([\\s\\S]*?)(?=\\n\\s*(?:\\*\\*[^\\n*]+\\s*:?\\*\\*\\s*:?|#{2,3}\\s+)|$)`,
     "i",
   );
   const match = body.match(pattern);
@@ -333,11 +333,7 @@ function extractBoldField(body, label) {
     return "";
   }
 
-  return [match[1], match[2]]
-    .map((value) => value.trim())
-    .filter(Boolean)
-    .join("\n")
-    .trim();
+  return match[1].trim().replace(/\n\s*\n(?=```)/, "\n");
 }
 
 function extractPlainField(body, label) {
@@ -432,6 +428,10 @@ function categoryFromText(value = "") {
   }
 
   const aliasRules = [
+    {
+      category: "Communication & Messaging",
+      patterns: [/^communication$/i],
+    },
     {
       category: "Multimedia Processing",
       patterns: [/\bmultimedia\b/i, /\bimage(?:\/video)? generation\b/i],
