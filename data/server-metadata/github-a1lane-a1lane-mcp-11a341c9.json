@@ -6,7 +6,7 @@
     "projectUrl": "https://github.com/a1lane/a1lane-mcp"
   },
   "links": {
-    "endpoint": "https://a1lane.ai/mcp"
+    "endpoint": "https://a1lane.ai/mcp/v1"
   },
   "transport": [
     "streamable-http"
