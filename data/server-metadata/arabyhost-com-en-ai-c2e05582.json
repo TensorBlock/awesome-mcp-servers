@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "arabyhost-com-en-ai-c2e05582",
+  "source": {
+    "issue": 11788,
+    "projectUrl": "https://arabyhost.com/en/ai/"
+  },
+  "links": {
+    "endpoint": "https://panel.arabyhost.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "ChatGPT",
+    "VS Code"
+  ],
+  "license": "Hosted service; client files and skills are MIT"
+}
