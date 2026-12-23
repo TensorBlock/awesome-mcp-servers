@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "socialgummy-com-mcp-b03e605b",
+  "source": {
+    "issue": 11755,
+    "projectUrl": "https://www.socialgummy.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://www.socialgummy.com/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SOCIALGUMMY_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Hosted Streamable HTTP: https://www.socialgummy.com/api/mcp (OAuth 2.1) Stdio: npx -y @socialgummy/mcp (env: SOCIALGUMMY_API_KEY) Source: https://github.com/Fogged1/socialgummy-mcp"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Windsurf",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}

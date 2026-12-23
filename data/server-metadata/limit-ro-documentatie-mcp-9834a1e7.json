@@ -11,5 +11,8 @@
   "auth": {
     "type": "none",
     "notes": []
+  },
+  "links": {
+    "endpoint": "https://www.limit.ro/mcp.php"
   }
 }
