@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "giddh-com-41ec5370",
+  "source": {
+    "issue": 11895,
+    "projectUrl": "https://giddh.com/"
+  },
+  "links": {
+    "endpoint": "https://mcp.giddh.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "any MCP client with Streamable HTTP + OAuth (e.g. Claude Code",
+    "Cline",
+    "Cursor",
+    "VS Code)"
+  ]
+}
