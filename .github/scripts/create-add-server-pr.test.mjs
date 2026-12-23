@@ -224,6 +224,20 @@ test("runs add-server workflow when server-submission label is added manually", 
   assert.match(workflow, /contains\(github\.event\.issue\.labels\.\*\.name, 'server-submission'\)/);
 });
 
+test("accepts alternate source headings and bullet fields without misrouting Docker mentions", () => {
+  const s = parseAddServerIssue("### Server Name\nDemo\n### Repository / Source URL\nhttps://example.com\n### Category\nMultimedia & Image/Video Generation\n### Description & Tools\nGenerate images using Docker.\n### Remote Endpoint URL\nhttps://example.com/mcp");
+  assert.deepEqual(validateSubmission(s), []);
+  assert.equal(s.category, "Multimedia Processing");
+  assert.equal(s.install, "https://example.com/mcp");
+  const b = parseAddServerIssue("- **Repository**: https://example.com\n- **Category**: Art & Culture / Image Generation\n- **Description**: Generate images.", { title: "[Add MCP Server] Demo" });
+  assert.equal(b.projectUrl, "https://example.com");
+  assert.equal(b.serverName, "Demo");
+  assert.deepEqual(validateSubmission(b), []);
+  const intro = parseAddServerIssue("Hi maintainers! Submitting a Node.js MCP server for images:\n\n- **Repository**: https://example.com\n- **Category**: Image Generation", { title: "[Add MCP Server] Demo \u2014 details" });
+  assert.equal(intro.description, "a Node.js MCP server for images");
+  assert.equal(intro.serverName, "Demo");
+});
+
 test("parses add-server issue form fields", () => {
   assert.deepEqual(parseAddServerIssue(issueBody), {
     serverName: "owner/example-mcp",
@@ -368,6 +382,9 @@ test("keeps install metadata in the draft PR body instead of the catalog entry",
   });
 
   assert.match(body, /## Submitted metadata/);
+  assert.match(body, /Closes #123$/);
+  const unsafe = buildPrBody({ issue: { number: 123 }, submission: { ...submission, serverName: "Fixes #999" }, entry });
+  assert.doesNotMatch(unsafe, /Fixes #999/);
   assert.match(body, /\*\*Install:\*\* npx -y example-mcp/);
   assert.match(body, /\*\*Transport:\*\* stdio/);
   assert.match(body, /\*\*Clients:\*\* Claude Desktop, Cursor/);
@@ -467,7 +484,7 @@ test("builds issue comment for generated PR", () => {
 
   assert.match(comment, /tensorblock-mcp-add-server-pr:v1/);
   assert.match(comment, /pull\/999/);
-  assert.match(comment, /hosted API and public MCP Index website/);
+  assert.match(comment, /No separate PR/);
 });
 
 test("builds issue comment when Actions cannot create a pull request", () => {
