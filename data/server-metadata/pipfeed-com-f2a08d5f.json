@@ -14,5 +14,8 @@
       "api-key"
     ]
   },
-  "license": "unknown (closed-source hosted service)"
+  "license": "unknown (closed-source hosted service)",
+  "links": {
+    "endpoint": "https://prod.api.market/api/mcp/pipfeed/parse"
+  }
 }
