@@ -6,6 +6,8 @@ on:
       - opened
       - edited
       - reopened
+  issue_comment:
+    types: [created, edited]
 
 permissions:
   contents: read
@@ -17,6 +19,10 @@ concurrency:
 
 jobs:
   triage:
+    if: >-
+      github.event.issue.state == 'open' && !github.event.issue.pull_request &&
+      (github.event_name == 'issues' ||
+       (github.event.comment.user.type == 'User' && github.event.comment.user.id == github.event.issue.user.id))
     name: Route community issue
     runs-on: ubuntu-latest
     steps:
@@ -36,7 +42,7 @@ jobs:
           app-private-key: ${{ secrets.MCP_AUTOMATION_APP_PRIVATE_KEY }}
           fallback-token: ${{ github.token }}
 
-      - name: Route issue and reply
+      - name: Route issue or flag author reply
         run: node .github/scripts/triage-issue.mjs
         env:
           GITHUB_TOKEN: ${{ steps.automation-token.outputs.token }}

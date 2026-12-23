@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "contentstudio-io-mcp-server-3a1c335c",
+  "source": {
+    "issue": 11991,
+    "projectUrl": "https://contentstudio.io/mcp-server"
+  },
+  "links": {
+    "endpoint": "https://mcp.contentstudio.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Cursor and other clients that support remote MCP"
+  ]
+}
