@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "redcopilot-certifiedkarma-com-reddit-mcp-22b1a3a6",
+  "source": {
+    "issue": 11810,
+    "projectUrl": "https://redcopilot.certifiedkarma.com/reddit-mcp/"
+  },
+  "links": {
+    "endpoint": "https://api.certifiedkarma.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "Proprietary (closed source hosted service; MCP tool calls need a paid plan)"
+}
