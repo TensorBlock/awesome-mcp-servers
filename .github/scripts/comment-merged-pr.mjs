@@ -62,21 +62,27 @@ export function parseAddedMarkdownEntry(line) {
   }
 }
 
+export function sourceIssue(pr, repository) {
+  if (!pr.merged || pr.base.ref !== "main" || pr.head.repo?.full_name !== repository) return null;
+  const match = /^mcp\/add-server-issue-([1-9]\d*)$/.exec(pr.head.ref);
+  if (!match || pr.user.id !== 295316864 || pr.user.login !== "tensorblock-mcp-automation[bot]") return null;
+  const source = match[1];
+  return pr.body?.split(/\r?\n/).some(line =>
+    line === `Closes #${source}` || line === `https://github.com/${repository}/issues/${source}`
+  ) ? Number(source) : null;
+}
+
 export function buildMergedPrComment({ pullRequest, entries }) {
   const visibleEntries = entries.slice(0, MAX_ENTRIES_IN_COMMENT);
   const omittedCount = Math.max(0, entries.length - visibleEntries.length);
 
   return [
     COMMENT_MARKER,
-    `Thanks for contributing to the TensorBlock MCP Index. PR #${pullRequest.number} has been merged into \`main\`.`,
-    "",
-    "Once the registry deploy completes, your server profile will be available here:",
+    `Thanks! #${pullRequest.number} is merged. Your MCP profile will be available after deployment:`,
     "",
     ...visibleEntries.map((entry) => `- [${entry.name}](${webProfileUrl(entry.id)})`),
     ...(omittedCount > 0 ? [`- _${omittedCount} additional profile${omittedCount === 1 ? "" : "s"} omitted_`, ""] : []),
-    "Each profile includes install configs, a shareable badge, and options to claim or improve metadata.",
-    "",
-    `If the MCP Index is useful, consider starring the repo: ${REPO_URL}`,
+    `TensorBlock provides free indexing, install configs, a hosted registry API and public profiles. Please [star the repo](${REPO_URL}) if helpful.`,
   ].join("\n");
 }
 
@@ -172,7 +178,8 @@ async function main() {
     entries,
   });
 
-  await upsertIssueComment(request, pullRequest.number, body);
+  const target = sourceIssue(pullRequest, repository) ?? pullRequest.number;
+  await upsertIssueComment(request, target, body);
   console.log(`Posted TensorBlock MCP Index follow-up for PR #${pullRequest.number}.`);
 }
 
@@ -204,10 +211,15 @@ function createGitHubRequest({ token, owner, repo }) {
 }
 
 async function upsertIssueComment(request, issueNumber, body) {
-  const comments = await request(`/issues/${issueNumber}/comments?per_page=100`);
-  const existing = comments.find((comment) => comment.body?.includes(COMMENT_MARKER));
+  let existing;
+  for (let page = 1; ; page++) {
+    const comments = await request(`/issues/${issueNumber}/comments?per_page=100&page=${page}`);
+    existing = comments.find(c => c.user?.type === "Bot" && c.body?.startsWith(COMMENT_MARKER));
+    if (existing || comments.length < 100) break;
+  }
 
   if (existing) {
+    if (existing.body === body) return;
     await request(`/issues/comments/${existing.id}`, {
       method: "PATCH",
       body: { body },

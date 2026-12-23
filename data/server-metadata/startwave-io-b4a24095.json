@@ -6,7 +6,8 @@
     "projectUrl": "https://startwave.io"
   },
   "links": {
-    "docs": "https://startwave.io/products/tools/"
+    "docs": "https://startwave.io/products/tools/",
+    "endpoint": "https://api.startwave.io/mcp"
   },
   "transport": [
     "streamable-http"
@@ -15,12 +16,6 @@
     "type": "oauth",
     "notes": [
       "OAuth 2.1 browser sign-in with PKCE S256, Startwave account required"
-    ]
-  },
-  "verification": {
-    "status": "self_reported",
-    "notes": [
-      "Metadata updated from issue #11923. Source: We maintain Startwave. The server requires a browser sign-in; an unauthenticated request answers 401 with a WWW-Authenticate header pointing at its protected-resource metadata, so please refresh the readiness..."
     ]
   }
 }
