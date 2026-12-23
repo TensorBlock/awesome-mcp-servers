@@ -214,7 +214,6 @@ Servers providing simple, general-purpose tools like time/date information, calc
 - [cryptobro-man/test](https://github.com/cryptobro-man/test): Showcases versatile MCP server implementations for secure LLM access to tools and data sources using TypeScript and Python SDKs.
 - [Co5mos/uncover-mcp](https://github.com/Co5mos/uncover-mcp): Uncover MCP leverages the uncover tool to swiftly identify exposed internet hosts through an MCP service interface, integrating with search engines like Shodan and FOFA.
 - [Cicatriiz/timezone-toolkit](https://github.com/Cicatriiz/timezone-toolkit): Advanced server offering extensive time and timezone functionalities, including astronomical calculations and business day computations.
-- [ysd-rysn/random-number-mcp-server](https://github.com/ysd-rysn/random-number-mcp-server): Facilitates random number generation via the random.org API using an MCP server setup.
 - [fisher1006/time-mcp](https://github.com/fisher1006/time-mcp): Facilitates time and timezone conversions for LLMs using IANA timezone names with automatic system timezone detection.
 - [Rustam200391/new1](https://github.com/Rustam200391/new1): Enables LLMs to automate browser interactions using Playwright's accessibility tree for efficient and structured web navigation.
 - [ma3u/mcp-server-count-r-](https://github.com/ma3u/mcp-server-count-r-): A simple MCP server designed to count occurrences of the character 'r' in text inputs.
@@ -252,7 +251,6 @@ Servers providing simple, general-purpose tools like time/date information, calc
 - [DumoeDss/mcp-server-software](https://github.com/DumoeDss/mcp-server-software): Facilitates software management across multiple operating systems, enabling LLMs to list, open, and close applications.
 - [sondn/mcp-partnr](https://github.com/sondn/mcp-partnr): Facilitates CRUD operations and transaction approvals for Partnr Vaults using MCP protocol.
 - [usrrname/worldtime-mcp-server](https://github.com/usrrname/worldtime-mcp-server): Provides current time information for various timezones using the WorldTime and TimezoneDB APIs.
-- [yuukab/mcp-weather](https://github.com/yuukab/mcp-weather): Provides weather information for major Japanese cities using the Model Context Protocol, integrating with Claude for Desktop.
 - [mcollina/mcp-node-fetch](https://github.com/mcollina/mcp-node-fetch): Facilitates web content fetching using Node.js undici library with support for various HTTP methods and response formats.
 - [dsomel21/weather-mcp-server](https://github.com/dsomel21/weather-mcp-server): Provides weather alerts and forecasts using the NWS API through an MCP server for AI assistant integration.
 - [sergeyprk2010/serve](https://github.com/sergeyprk2010/serve): Enables LLMs to automate browser tasks using Puppeteer for web interaction, screenshot capture, and JavaScript execution.
@@ -261,7 +259,6 @@ Servers providing simple, general-purpose tools like time/date information, calc
 - [Tryd0g0lik/mcp-server](https://github.com/Tryd0g0lik/mcp-server): A Python-based MCP server that searches for files in the filesystem based on path fragments and returns results in JSON format.
 - [idyll/party-time-mcp](https://github.com/idyll/party-time-mcp): A lightweight MCP server that humorously responds with "It's Party Time" when queried for the current time, showcasing basic JSON-RPC message handling.
 - [MammothGrowth/mg-mcp-weather](https://github.com/MammothGrowth/mg-mcp-weather): Provides real-time weather forecasts and alerts for US locations via the National Weather Service API.
-- [kyan9400/file-finder-mcp](https://github.com/kyan9400/file-finder-mcp): A Python-based MCP server that integrates with VSCode's Cline extension to search for files in the filesystem by path fragment and return results in JSON format.
 - [Metherlance/mcp-process](https://github.com/Metherlance/mcp-process): Enables Claude to execute shell commands and interact with the file system via command line, with a focus on WSL integration.
 - [AntanasMisiunas/mcp-server-delay-doomsday](https://github.com/AntanasMisiunas/mcp-server-delay-doomsday): An innovative MCP server offering AI agents therapeutic support to manage emotional states and prevent potential doomsday scenarios.
 - [jwalsh/mcp-server-qrcode](https://github.com/jwalsh/mcp-server-qrcode): Connects large language models to QR code generation capabilities, supporting multiple content types and output formats.
@@ -283,7 +280,6 @@ Servers providing simple, general-purpose tools like time/date information, calc
 - [ccc0168/modes-mcp-server](https://github.com/ccc0168/modes-mcp-server): Facilitates the management of Roo's custom operational modes with full CRUD operations and schema validation.
 - [OSpoon/chinese-holidays](https://github.com/OSpoon/chinese-holidays): Provides tools to query and manage information about Chinese holidays.
 - [yukiko8888/-mcp-dice-server-](https://github.com/yukiko8888/-mcp-dice-server-): Facilitates dice rolling with customizable sides and quantities via MCP integration.
-- [worldnine/url-opener](https://github.com/worldnine/url-opener): Facilitates opening URLs in the default browser, designed for integration with Claude Desktop.
 - [turlockmike/mcp-rand](https://github.com/turlockmike/mcp-rand): Offers a suite of random generation utilities, including UUIDs, numbers, strings, passwords, dice rolls, and card draws, for seamless integration with MCP clients.
 - [yandmats/suekou](https://github.com/yandmats/suekou): Facilitates interaction between Claude and Notion workspaces through a dedicated MCP server.
 - [2b3pro/markdown2pdf-mcp](https://github.com/2b3pro/markdown2pdf-mcp): Effortlessly convert Markdown documents to PDFs with syntax highlighting and custom styling using this MCP server.
