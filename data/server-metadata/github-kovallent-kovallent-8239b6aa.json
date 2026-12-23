@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kovallent-kovallent-8239b6aa",
+  "source": {
+    "issue": 11798,
+    "projectUrl": "https://github.com/kovallent/kovallent"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @kovallent in #11798 under the community profile-claim process.",
+      "Requested profile metadata in #11798: Maintainer: @kovallent Docs: https://github.com/kovallent/kovallent/blob/main/docs/mcp.md Homepage: https://www.kovallent.com"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@kovallent"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
