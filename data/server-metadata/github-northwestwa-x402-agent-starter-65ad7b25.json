@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-northwestwa-x402-agent-starter-65ad7b25",
+  "source": {
+    "issue": 11963,
+    "projectUrl": "https://github.com/Northwestwa/x402-agent-starter"
+  },
+  "links": {
+    "endpoint": "https://api.northwestwa.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop (via mcp-remote)",
+    "Cursor",
+    "other Streamable HTTP MCP clients"
+  ],
+  "license": "MIT"
+}
