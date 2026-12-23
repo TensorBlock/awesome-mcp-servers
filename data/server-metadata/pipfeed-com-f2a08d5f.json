@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "pipfeed-com-f2a08d5f",
+  "source": {
+    "issue": 11877,
+    "projectUrl": "https://pipfeed.com/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "license": "unknown (closed-source hosted service)"
+}
