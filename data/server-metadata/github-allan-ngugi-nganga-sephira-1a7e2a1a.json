@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-allan-ngugi-nganga-sephira-1a7e2a1a",
+  "source": {
+    "issue": 11769,
+    "projectUrl": "https://github.com/Allan-Ngugi-Nganga/sephira"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Allan-Ngugi-Nganga in #11769 under the community profile-claim process.",
+      "Requested profile metadata in #11769: Maintainer: @Allan-Ngugi-Nganga Website: https://ngugi.work/sephira/ Source: https://github.com/Allan-Ngugi-Nganga/sephira Support: https://github.com/Allan-Ngugi-Nganga/sephira/issues License: Apache-2.0 Transport:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Allan-Ngugi-Nganga"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
