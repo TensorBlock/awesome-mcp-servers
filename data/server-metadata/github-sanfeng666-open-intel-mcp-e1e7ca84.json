@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sanfeng666-open-intel-mcp-e1e7ca84",
+  "source": {
+    "issue": 11867,
+    "projectUrl": "https://github.com/sanfeng666/open-intel-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @sanfeng666 in #11867 under the community profile-claim process.",
+      "Requested profile metadata in #11867: Maintainer: @sanfeng666 Homepage: https://sanfeng666.github.io/open-intel-mcp/ Docs: https://sanfeng666.github.io/open-intel-mcp/#connect Transport: streamable-http Endpoint:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@sanfeng666"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
