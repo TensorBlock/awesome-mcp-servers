@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-neulume-neulume-ocr-mcp-7fd6c4cf",
+  "source": {
+    "issue": 11981,
+    "projectUrl": "https://github.com/neulume/neulume-ocr-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx neulume-ocr-mcp\n# or: pip install neulume-ocr-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "license": "No open-source license declared (public repository)"
+}
