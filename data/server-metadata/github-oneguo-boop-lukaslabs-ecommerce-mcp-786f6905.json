@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-oneguo-boop-lukaslabs-ecommerce-mcp-786f6905",
+  "source": {
+    "issue": 11814,
+    "projectUrl": "https://github.com/oneguo-boop/lukaslabs-ecommerce-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=lukaslabs/ecommerce-listing-compliance-auditor%2Clukaslabs/ai-shopping-geo-probe%2Clukaslabs/landedguard-3way-invoice-auditor%2Clukaslabs/claimshield-return-photo-forensics"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:oneguo-boop/lukaslabs-ecommerce-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "and any MCP client supporting stdio or Streamable HTTP"
+  ],
+  "license": "MIT"
+}
