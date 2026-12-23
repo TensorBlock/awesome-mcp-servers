@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vchernega-privacy-tor-onion-mcp-0cf119f0",
+  "source": {
+    "issue": 11792,
+    "projectUrl": "https://github.com/vchernega/privacy-tor-onion-mcp"
+  },
+  "links": {
+    "endpoint": "https://bestagent-ai.com/privacy-mcp/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Python example in the repository"
+  ],
+  "license": "unknown"
+}
