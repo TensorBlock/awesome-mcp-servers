@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aimar-tech-handoff-hub-8b5ef1f4",
+  "source": {
+    "issue": 12159,
+    "projectUrl": "https://github.com/aimar-tech/handoff-hub"
+  },
+  "links": {
+    "endpoint": "https://handoff.aimar.cc/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Codex",
+    "Cursor",
+    "Claude Code",
+    "VS Code Copilot",
+    "Antigravity"
+  ],
+  "license": "MIT (docs & examples); hosted backend is closed-source"
+}
