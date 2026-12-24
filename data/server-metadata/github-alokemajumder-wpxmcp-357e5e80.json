@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alokemajumder-wpxmcp-357e5e80",
+  "source": {
+    "issue": 12340,
+    "projectUrl": "https://github.com/alokemajumder/wpxmcp"
+  },
+  "install": {
+    "commands": [
+      "npm run deploy"
+    ],
+    "env": [
+      "WORDPRESS_URL",
+      "WORDPRESS_APP_PASSWORD"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "MCP Inspector",
+    "any stdio or Streamable HTTP client"
+  ],
+  "license": "MIT"
+}
