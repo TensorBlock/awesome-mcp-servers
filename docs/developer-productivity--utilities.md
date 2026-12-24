@@ -1,3 +1,4 @@
+- [x402 A2A Card Validator](https://x402-a2a-card-validator-production.up.railway.app): Grades Google A2A /.well-known/agent-card.json, Open Agentic Web /agent-manifest.json, and /.well-known/mcp.json with 0-100 interoperability scores and RFC 6902 patches over Streamable HTTP MCP and x402 v2 ($0.001 Base USDC). Endpoint: `https://x402-a2a-card-validator-production.up.railway.app/mcp`. Transport: streamable-http. Auth: none for MCP discovery, x402 Base USDC for metered HTTP routes. Official MCP Registry: `io.github.epistemedeus/x402-a2a-card-validator`. License: MIT.
 - [mcp-switchboard](https://github.com/oguzhan-yildirim/mcp-switchboard): One-click MCP server profiles, context-token budgets, dry-run diffs, atomic rollback backups, and cross-agent config sync. Install: `npx -y @oguzhan-yildirim/mcp-switchboard`. Transport: stdio. Auth: none. License: MIT.
 ## 🛠️ Developer Productivity & Utilities
 
