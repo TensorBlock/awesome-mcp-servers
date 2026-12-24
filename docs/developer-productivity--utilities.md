@@ -1,3 +1,4 @@
+- [x402 Schema Validator](https://x402-schema-validator-production.up.railway.app): OpenAPI 3.0/3.1, JSON Schema Draft 2020-12 payload, and MCP tool schema closure validator returning deterministic JSON pointer diagnostics over Streamable HTTP MCP and x402 v2 ($0.001 Base USDC pay-per-call). Tools: `validate_openapi_spec`, `validate_json_schema_payload`, `audit_mcp_tools_closure`. Endpoint: `https://x402-schema-validator-production.up.railway.app/mcp`. Transport: streamable-http. Auth: none for MCP discovery, x402 Base USDC for metered HTTP routes. Official MCP Registry: `io.github.epistemedeus/x402-schema-validator`. License: MIT.
 - [mcp-switchboard](https://github.com/oguzhan-yildirim/mcp-switchboard): One-click MCP server profiles, context-token budgets, dry-run diffs, atomic rollback backups, and cross-agent config sync. Install: `npx -y @oguzhan-yildirim/mcp-switchboard`. Transport: stdio. Auth: none. License: MIT.
 ## 🛠️ Developer Productivity & Utilities
 
