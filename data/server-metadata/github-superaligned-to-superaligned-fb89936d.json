@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-superaligned-to-superaligned-fb89936d",
+  "source": {
+    "issue": 12289,
+    "projectUrl": "https://github.com/superaligned-to/superaligned"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:8787/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP endpoint: `http://127.0.0.1:8787/mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode",
+    "OpenClaw",
+    "Hermes",
+    "Cline",
+    "Zed",
+    "Claude Desktop"
+  ],
+  "license": "MIT"
+}
