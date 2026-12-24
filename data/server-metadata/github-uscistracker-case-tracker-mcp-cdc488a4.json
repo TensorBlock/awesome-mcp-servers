@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-uscistracker-case-tracker-mcp-cdc488a4",
+  "source": {
+    "issue": 12353,
+    "projectUrl": "https://github.com/uscistracker/case-tracker-mcp"
+  },
+  "links": {
+    "endpoint": "https://uscistracker.co/mcp"
+  },
+  "install": {
+    "commands": [
+      "npm install uscistracker",
+      "npx uscistracker-cli"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor / Grok Build",
+    "VS Code",
+    "Gemini CLI",
+    "Grok"
+  ],
+  "license": "MIT"
+}
