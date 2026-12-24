@@ -1,3 +1,4 @@
+- [x402 GEO Auditor](https://x402-geo-auditor-production.up.railway.app): AI search GEO visibility auditor for robots.txt AI crawlers (GPTBot, ClaudeBot, PerplexityBot), /llms.txt, /sitemap.xml, JSON-LD, and OpenGraph with paste-ready fixes over Streamable HTTP MCP and x402 v2 ($0.001 Base USDC pay-per-call). Tools: `audit_geo_visibility`, `check_ai_robots_access`, `generate_geo_fixes`. Endpoint: `https://x402-geo-auditor-production.up.railway.app/mcp`. Transport: streamable-http. Auth: none for MCP discovery, x402 Base USDC for metered HTTP routes. Official MCP Registry: `io.github.epistemedeus/x402-geo-auditor`. License: MIT.
 - [mcp-switchboard](https://github.com/oguzhan-yildirim/mcp-switchboard): One-click MCP server profiles, context-token budgets, dry-run diffs, atomic rollback backups, and cross-agent config sync. Install: `npx -y @oguzhan-yildirim/mcp-switchboard`. Transport: stdio. Auth: none. License: MIT.
 ## 🛠️ Developer Productivity & Utilities
 
