@@ -72,6 +72,7 @@ $UNIFIED
 - [Mgomez-01/mcpoke-server](https://github.com/Mgomez-01/mcpoke-server): Connects to the Pokémon API to provide comprehensive Pokémon information for AI assistants like Claude.
 - [wai-imyen/tamagotchi-mcp-server](https://github.com/wai-imyen/tamagotchi-mcp-server): Simulates a Tamagotchi game using a simple MCP server implementation.
 - [ritza-co/racing-lap-counter-typescript](https://github.com/ritza-co/racing-lap-counter-typescript): A TypeScript SDK that provides a developer-friendly interface for managing racing drivers and their lap times, with MCP server capabilities for AI tool integration.
+- [SlotAudit](https://github.com/slotaudit/slotaudit-mcp): Look up figures on online slots, kept apart by kind: what studios state, what SlotAudit counted in their free demos, and the RTP licensed casinos state on their own pages. Read-only, stdio, no API key; every answer names its source page and date. Install: `npx -y github:slotaudit/slotaudit-mcp`. Docs and data: [slotaudit.com/data](https://slotaudit.com/data).
 - [freshlife001/mcp_poker](https://github.com/freshlife001/mcp_poker): Facilitates Texas Holdem poker games for MCP client agents using Node.js and TypeScript.
 - [r-huijts/firstcycling-mcp](https://github.com/r-huijts/firstcycling-mcp): Access comprehensive professional cycling data from FirstCycling, including rider performance, race results, and historical insights.
 - [Dokujaa/Godot-MCP](https://github.com/Dokujaa/Godot-MCP): Facilitates modular communication between external processes and the Godot engine using Claude integration.
