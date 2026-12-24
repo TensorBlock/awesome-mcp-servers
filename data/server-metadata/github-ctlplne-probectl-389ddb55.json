@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ctlplne-probectl-389ddb55",
+  "source": {
+    "issue": 12277,
+    "projectUrl": "https://github.com/ctlplne/probectl"
+  },
+  "description": "Query traffic flows and review the measurements behind network incidents on an existing self-hosted probectl deployment.",
+  "links": {
+    "docs": "https://github.com/ctlplne/probectl/blob/v0.7.10/docs/mcp.md"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Bearer token issued by probectl for a specific tenant and user. Use a read-scoped token for investigations. Environment: `PROBECTL_MCP_TOKEN`, `PROBECTL_DATABASE_URL` and the deployment's existing control process configuration."
+    ]
+  },
+  "tools": {
+    "names": [
+      "query_flows",
+      "get_incident",
+      "correlate_incident",
+      "incident_verdict",
+      "incident_impact",
+      "These are examples. The available tools depend on permissions. The executable is `probectl-control` with one argument",
+      "mcp-stdio`. Run it in a trusted environment with access to the existing deployment. A fresh shell with only the two variables above fails with the default session configuration",
+      "which also checks `PROBECTL_SESSION_HMAC_KEY`. Keep server secrets in the deployment's protected environment and out of shared client JSON and the public index."
+    ],
+    "source": "self_reported"
+  },
+  "license": "BUSL-1.1",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #12277. Source: I build probectl at ctlplne studio. I tested the v0.7.10 source build against a disposable PostgreSQL database with a read-scoped viewer token. Both `initialize` and `tools/list` succeeded with the deployment..."
+    ]
+  }
+}
