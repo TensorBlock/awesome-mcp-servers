@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "uistax-com-dff19d2e",
+  "source": {
+    "issue": 11614,
+    "projectUrl": "https://uistax.com"
+  },
+  "install": {
+    "commands": ["npx uistax mcp"],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": ["stdio"],
+  "auth": { "type": "none", "notes": [] },
+  "clients": ["Claude Code"],
+  "license": "MIT"
+}

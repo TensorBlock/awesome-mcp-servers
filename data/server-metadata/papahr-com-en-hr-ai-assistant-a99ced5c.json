@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "papahr-com-en-hr-ai-assistant-a99ced5c",
+  "source": {
+    "issue": 11903,
+    "projectUrl": "https://papahr.com/en/hr-ai-assistant"
+  },
+  "links": {
+    "endpoint": "https://papahr.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT (Developer mode)"
+  ],
+  "license": "Proprietary hosted service"
+}

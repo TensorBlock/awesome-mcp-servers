@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gramcrewhq-telegram-mcp-736bbe3a",
+  "source": {
+    "issue": 11821,
+    "projectUrl": "https://github.com/GramCrewHQ/telegram-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @gramcrew/telegram-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Codex",
+    "OpenClaw",
+    "any stdio MCP client"
+  ],
+  "license": "Apache-2.0",
+  "transport": [
+    "stdio"
+  ]
+}
