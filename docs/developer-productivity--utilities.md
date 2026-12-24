@@ -1,3 +1,4 @@
+- [x402 OpenAPI MCP Converter](https://x402-openapi-mcp-converter-production.up.railway.app): Converts OpenAPI 3.0/3.1 specifications into strict StoreGate-compliant MCP tool schemas with annotations and TypeScript SDK stubs over Streamable HTTP MCP and x402 v2 ($0.001 Base USDC). Endpoint: `https://x402-openapi-mcp-converter-production.up.railway.app/mcp`. Transport: streamable-http. Auth: none for MCP discovery, x402 Base USDC for metered HTTP routes. Official MCP Registry: `io.github.epistemedeus/x402-openapi-mcp-converter`. License: MIT.
 - [mcp-switchboard](https://github.com/oguzhan-yildirim/mcp-switchboard): One-click MCP server profiles, context-token budgets, dry-run diffs, atomic rollback backups, and cross-agent config sync. Install: `npx -y @oguzhan-yildirim/mcp-switchboard`. Transport: stdio. Auth: none. License: MIT.
 ## 🛠️ Developer Productivity & Utilities
 
