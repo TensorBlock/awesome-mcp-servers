@@ -1,10 +1,11 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-tashfeenahmed-freellmapi-f9d54d6e",
+  "id": "freellmapi-co-mcp-a56258c9",
   "source": {
-    "projectUrl": "https://github.com/tashfeenahmed/freellmapi"
+    "projectUrl": "https://freellmapi.co/mcp"
   },
   "links": {
+    "repo": "https://github.com/tashfeenahmed/freellmapi",
     "docs": "https://github.com/tashfeenahmed/freellmapi/blob/main/docs/en/clients/03-setup-mcp.md",
     "homepage": "https://freellmapi.co/mcp"
   },
