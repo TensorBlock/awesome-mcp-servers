@@ -1,3 +1,4 @@
+- [x402 URL Redirect Tracer](https://x402-url-redirect-tracer-production.up.railway.app): SSRF-safe hop-by-hop HTTPS redirect chain, latency, canonical tag, TLS certificate expiry, and HSTS tracer over Streamable HTTP MCP and x402 v2 ($0.001 Base USDC). Endpoint: `https://x402-url-redirect-tracer-production.up.railway.app/mcp`. Transport: streamable-http. Auth: none for MCP discovery, x402 Base USDC for metered HTTP routes. Official MCP Registry: `io.github.epistemedeus/x402-url-redirect-tracer`. License: MIT.
 - [mcp-switchboard](https://github.com/oguzhan-yildirim/mcp-switchboard): One-click MCP server profiles, context-token budgets, dry-run diffs, atomic rollback backups, and cross-agent config sync. Install: `npx -y @oguzhan-yildirim/mcp-switchboard`. Transport: stdio. Auth: none. License: MIT.
 ## 🛠️ Developer Productivity & Utilities
 
