@@ -14,7 +14,9 @@
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "The research tools need no sign-in. The optional watchlist and journal tools use OAuth."
+    ]
   },
   "clients": [
     "Claude",
