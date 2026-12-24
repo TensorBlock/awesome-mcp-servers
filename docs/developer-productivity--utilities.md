@@ -1,3 +1,4 @@
+- [x402 Cron Timezone Planner](https://x402-cron-tz-planner-production.up.railway.app): Parses 5-field cron expressions and macros, computes next N runs across all IANA timezones with DST anomaly detection, and detects schedule collisions over Streamable HTTP MCP and x402 v2 ($0.001 Base USDC). Endpoint: `https://x402-cron-tz-planner-production.up.railway.app/mcp`. Transport: streamable-http. Auth: none for MCP discovery, x402 Base USDC for metered HTTP routes. Official MCP Registry: `io.github.epistemedeus/x402-cron-tz-planner`. License: MIT.
 - [mcp-switchboard](https://github.com/oguzhan-yildirim/mcp-switchboard): One-click MCP server profiles, context-token budgets, dry-run diffs, atomic rollback backups, and cross-agent config sync. Install: `npx -y @oguzhan-yildirim/mcp-switchboard`. Transport: stdio. Auth: none. License: MIT.
 ## 🛠️ Developer Productivity & Utilities
 
