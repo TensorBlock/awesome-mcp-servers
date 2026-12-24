@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tashfeenahmed-freellmapi-f9d54d6e",
+  "source": {
+    "projectUrl": "https://github.com/tashfeenahmed/freellmapi"
+  },
+  "links": {
+    "docs": "https://github.com/tashfeenahmed/freellmapi/blob/main/docs/en/clients/03-setup-mcp.md",
+    "homepage": "https://freellmapi.co/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y freellmapi mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "You approve the link to your own router in the browser. FREELLMAPI_URL and FREELLMAPI_API_KEY are only needed for a router on another computer."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "VS Code",
+    "Cursor",
+    "Claude Desktop",
+    "Cline",
+    "Gemini CLI"
+  ],
+  "tools": {
+    "count": 12,
+    "names": [
+      "setup_status",
+      "install_router",
+      "link_router",
+      "suggest_providers",
+      "add_provider_key",
+      "test_router",
+      "connect_agent",
+      "premium_info",
+      "ask_freellmapi",
+      "list_models",
+      "quota_outlook",
+      "usage_summary"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}
