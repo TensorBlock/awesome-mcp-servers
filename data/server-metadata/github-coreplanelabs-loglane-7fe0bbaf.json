@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-coreplanelabs-loglane-7fe0bbaf",
+  "source": {
+    "issue": 12154,
+    "projectUrl": "https://github.com/coreplanelabs/loglane"
+  },
+  "links": {
+    "endpoint": "https://logs.example.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "OpenCode"
+  ],
+  "license": "MIT"
+}
