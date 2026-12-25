@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-canaone-ca-cityguide-mcp-f5e72b06",
+  "source": {
+    "issue": 12479,
+    "projectUrl": "https://github.com/canaone-ca/cityguide-mcp"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:8000/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT (custom MCP server)",
+    "Claude (custom connector)",
+    "Claude Code",
+    "MCP Inspector"
+  ],
+  "license": "MIT (code); example guides CC BY 4.0"
+}

@@ -247,6 +247,10 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
     return firstArg === "stdio-mcp";
   }
 
+  if (binaryName === "action-hub") {
+    return firstArg === "start" || firstArg === "connect";
+  }
+
   if (binaryName === "localcloud" || binaryName === "lc") {
     return firstArg === "mcp" && parts[2] !== "install";
   }

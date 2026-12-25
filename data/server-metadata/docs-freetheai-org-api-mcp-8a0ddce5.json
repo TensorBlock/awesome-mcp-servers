@@ -1,15 +1,14 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mayleaf-aiactkit-36ed1f95",
+  "id": "docs-freetheai-org-api-mcp-8a0ddce5",
   "source": {
-    "issue": 11472,
-    "projectUrl": "https://github.com/mayleaf/aiactkit"
+    "issue": 12456,
+    "projectUrl": "https://docs.freetheai.org/api/mcp"
   },
   "links": {
-    "endpoint": "https://aiactkit.mayleaf.dev/api/mcp"
+    "endpoint": "https://mcp.freetheai.org/public"
   },
   "transport": [
-    "stdio",
     "streamable-http"
   ],
   "auth": {
@@ -19,9 +18,10 @@
   "clients": [
     "Claude Code",
     "Claude Desktop",
+    "Codex",
     "Cursor",
-    "Codex CLI",
-    "VS Code"
+    "VS Code",
+    "Windsurf"
   ],
-  "license": "MIT"
+  "license": "unknown"
 }

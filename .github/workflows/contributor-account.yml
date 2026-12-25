@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: read
+  issues: read
 
 jobs:
   account:
@@ -29,5 +30,6 @@ jobs:
         run: node .github/scripts/provision-contributor.mjs
         env:
           MCP_ACCOUNTS_ENABLED: ${{ vars.MCP_ACCOUNTS_ENABLED }}
+          GITHUB_TOKEN: ${{ github.token }}
           MCP_ACCOUNT_PROVISIONING_URL: ${{ vars.MCP_ACCOUNT_PROVISIONING_URL }}
           MCP_ACCOUNT_PROVISIONING_SECRET: ${{ secrets.MCP_ACCOUNT_PROVISIONING_SECRET }}
