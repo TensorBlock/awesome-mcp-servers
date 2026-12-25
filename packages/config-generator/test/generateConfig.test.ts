@@ -60,14 +60,33 @@ const createEntry = (overrides: Partial<CatalogEntry> = {}): CatalogEntry => ({
 });
 
 describe("generateClientConfig", () => {
-  it.each(["action-hub start", "action-hub connect", "/usr/local/bin/action-hub start"])("recognizes %s as a stdio launch command", (command) => {
-    const [binary, subcommand] = command.split(" ");
-    const entry = createEntry({ install: { commands: [command], env: [], confidence: "high" } });
-    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command: binary, args: [subcommand] });
+  it("generates an Action Hub stdio launch from the actual catalog entry", () => {
+    const path = "docs/developer-productivity--utilities.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-1solomonwakhungu-action-hub-4d5146b9")!;
+    expect(entry.installReady).toBe(true);
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({ command: "action-hub", args: ["start"] });
+      expect(generated.confidence).toBe("high");
+    }
   });
 
-  it("does not treat action-hub harness installer commands as an MCP server launch command", () => {
-    const entry = createEntry({ install: { commands: ["action-hub harness cursor install --write"], env: [], confidence: "low" } });
+  it.each([
+    "action-hub start", "action-hub connect", "/usr/local/bin/action-hub start",
+    "action-hub start --config /etc/action-hub/servers.json",
+  ])("recognizes %s as a stdio launch command", (command) => {
+    const [binary, ...args] = command.split(" ");
+    const entry = createEntry({ install: { commands: [command], env: [], confidence: "high" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command: binary, args });
+  });
+
+  it.each([
+    "action-hub serve --port 6290", "action-hub init --harness cursor",
+    "action-hub harness cursor install --write", "action-hub daemon start",
+  ])("keeps %s out of the launch config", (command) => {
+    const entry = createEntry({ install: { commands: [command], env: [], confidence: "low" } });
     expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command: "<command>", args: ["<args>"] });
   });
 
