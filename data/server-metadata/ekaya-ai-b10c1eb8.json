@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ekaya-ai-b10c1eb8",
+  "source": {
+    "issue": 12068,
+    "projectUrl": "https://ekaya.ai"
+  },
+  "links": {
+    "endpoint": "https://mcp.ekaya.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "Proprietary hosted service"
+}

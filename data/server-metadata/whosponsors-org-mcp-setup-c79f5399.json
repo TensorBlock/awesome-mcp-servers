@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "whosponsors-org-mcp-setup-c79f5399",
+  "source": {
+    "issue": 12131,
+    "projectUrl": "https://whosponsors.org/mcp-setup"
+  },
+  "links": {
+    "endpoint": "https://whosponsors.org/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "Data: CC BY-NC-SA 4.0"
+}

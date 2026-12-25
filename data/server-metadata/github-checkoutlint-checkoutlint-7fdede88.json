@@ -1,15 +1,14 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mayleaf-aiactkit-36ed1f95",
+  "id": "github-checkoutlint-checkoutlint-7fdede88",
   "source": {
-    "issue": 11472,
-    "projectUrl": "https://github.com/mayleaf/aiactkit"
+    "issue": 12098,
+    "projectUrl": "https://github.com/checkoutlint/checkoutlint"
   },
   "links": {
-    "endpoint": "https://aiactkit.mayleaf.dev/api/mcp"
+    "endpoint": "https://checkoutlint.dev/api/v1/mcp"
   },
   "transport": [
-    "stdio",
     "streamable-http"
   ],
   "auth": {
@@ -18,10 +17,11 @@
   },
   "clients": [
     "Claude Code",
-    "Claude Desktop",
     "Cursor",
-    "Codex CLI",
-    "VS Code"
+    "VS Code",
+    "Windsurf",
+    "Gemini CLI",
+    "Codex"
   ],
   "license": "MIT"
 }
