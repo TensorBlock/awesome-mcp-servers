@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-botproxy-botproxy-mcp-5329e427",
+  "source": {
+    "issue": 12463,
+    "projectUrl": "https://github.com/botproxy/botproxy-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.botproxy.net/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude apps",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT (setup guide and examples); the hosted service is proprietary"
+}
