@@ -208,9 +208,10 @@ Browse the full directory in the category pages below, or use the [Registry API]
 | Finance & Crypto | 445 | [Browse](docs/finance--crypto.md) |
 | Frameworks | 245 | [Browse](docs/frameworks.md) |
 | Gaming | 108 | [Browse](docs/gaming.md) |
-| Hardware & IoT | 67 | [Browse](docs/hardware--iot.md) |
+| Hardware & IoT | 113 | [Browse](docs/hardware--iot.md) |
 | Healthcare & Life Sciences | 59 | [Browse](docs/healthcare--life-sciences.md) |
-| Infrastructure | 162 | [Browse](docs/infrastructure.md) |
+| Infrastructure | 166 | [Browse](docs/infrastructure.md) |
+| IT & Device Management | 3 | [Browse](docs/it--device-management.md) |
 | Knowledge Management & Memory | 572 | [Browse](docs/knowledge-management--memory.md) |
 | Location & Maps | 92 | [Browse](docs/location--maps.md) |
 | Marketing, Sales & CRM | 189 | [Browse](docs/marketing-sales--crm.md) |
