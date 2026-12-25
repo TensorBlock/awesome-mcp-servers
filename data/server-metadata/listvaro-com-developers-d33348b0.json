@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "listvaro-com-developers-d33348b0",
+  "source": {
+    "issue": 12441,
+    "projectUrl": "https://listvaro.com/developers"
+  },
+  "links": {
+    "endpoint": "https://listvaro.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public tools require no credentials. Live MX verification requires a Listvaro API key."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "Proprietary"
+}

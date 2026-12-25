@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ninecatlife-saaslister-mcp-f3fcb2c1",
+  "source": {
+    "issue": 12449,
+    "projectUrl": "https://github.com/ninecatlife/saaslister-mcp"
+  },
+  "links": {
+    "endpoint": "https://saaslister.co/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Hosted service, source not public"
+}
