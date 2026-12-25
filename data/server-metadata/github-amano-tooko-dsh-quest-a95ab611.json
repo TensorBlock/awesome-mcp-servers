@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-amano-tooko-dsh-quest-a95ab611",
+  "source": {
+    "issue": 11891,
+    "projectUrl": "https://github.com/Amano-Tooko/dsh-quest"
+  },
+  "install": {
+    "commands": [
+      "npx -y dsh-quest-service"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "DSH (DeepSeek Harness)",
+    "Codex"
+  ],
+  "license": "MIT"
+}

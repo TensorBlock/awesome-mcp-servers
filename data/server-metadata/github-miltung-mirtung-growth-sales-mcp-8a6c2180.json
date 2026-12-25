@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-miltung-mirtung-growth-sales-mcp-8a6c2180",
+  "source": {
+    "issue": 11619,
+    "projectUrl": "https://github.com/miltung/mirtung-growth-sales-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y mirtung-growth-sales-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "API key (`APIFY_TOKEN`)"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

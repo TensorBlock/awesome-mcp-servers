@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-wangrozen-refinkit-mcp-1ed0e8fc",
+  "source": {
+    "issue": 11414,
+    "projectUrl": "https://github.com/wangrozen/refinkit-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.refinkit.com/api/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Cursor",
+    "and any MCP client that supports remote Streamable HTTP servers with OAuth (stdio-only clients via mcp-remote)"
+  ],
+  "license": "MIT"
+}

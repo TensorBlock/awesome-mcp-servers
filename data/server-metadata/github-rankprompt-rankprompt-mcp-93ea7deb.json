@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-rankprompt-rankprompt-mcp-93ea7deb",
+  "source": {
+    "issue": 11859,
+    "projectUrl": "https://github.com/rankprompt/rankprompt-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.rankprompt.com/directory/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Grok Build",
+    "Gemini CLI"
+  ],
+  "license": "MIT (this repository; the hosted service is not open source)"
+}
