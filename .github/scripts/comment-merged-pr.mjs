@@ -3,6 +3,8 @@
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";
+import { isAutomationBot } from "./contribution.mjs";
+import { routeIssue } from "./triage-issue.mjs";
 
 const API_BASE = "https://api.github.com";
 const WEB_PROFILE_BASE_URL = "https://tensorblock.co/mcp/servers";
@@ -15,7 +17,7 @@ export function extractAddedCatalogEntries(files) {
 
   for (const file of files) {
     const sourcePath = file.filename ?? file.path;
-    if (!sourcePath?.startsWith("docs/") || !sourcePath.endsWith(".md") || !file.patch) {
+    if (!/^docs\/[^/]+\.md$/.test(sourcePath) || !file.patch) {
       continue;
     }
 
@@ -64,21 +66,38 @@ export function parseAddedMarkdownEntry(line) {
 
 export function sourceIssue(pr, repository) {
   if (!pr.merged || pr.base.ref !== "main" || pr.head.repo?.full_name !== repository) return null;
-  const match = /^mcp\/add-server-issue-([1-9]\d*)$/.exec(pr.head.ref);
-  if (!match || pr.user.id !== 295316864 || pr.user.login !== "tensorblock-mcp-automation[bot]") return null;
+  const bot = isAutomationBot(pr.user);
+  const intake = pr.user?.id === 6146503 && pr.user.login === "wilsonccccc";
+  const match = bot
+    ? /^mcp\/(?:add-server|claim-profile|improve-metadata)-issue-([1-9]\d*)$/.exec(pr.head.ref)
+    : intake && /^codex\/intake-issue-([1-9]\d*)$/.exec(pr.head.ref);
+  if (!match || !Number.isSafeInteger(Number(match[1]))) return null;
   const source = match[1];
   return pr.body?.split(/\r?\n/).some(line =>
-    line === `Closes #${source}` || line === `https://github.com/${repository}/issues/${source}`
+    line === `Closes #${source}` || (bot && line === `https://github.com/${repository}/issues/${source}`)
   ) ? Number(source) : null;
 }
 
-export function buildMergedPrComment({ pullRequest, entries }) {
+export function profileChanges(files) {
+  const entries = new Map(extractAddedCatalogEntries(files).map(entry => [entry.id, entry]));
+  for (const file of files) {
+    if (!["added", "modified", "renamed"].includes(file.status)) continue;
+    const id = /^data\/server-metadata\/([a-zA-Z0-9_.-]+)\.json$/.exec(file.filename)?.[1];
+    if (id && !entries.has(id)) entries.set(id, { id, name: "View profile" });
+  }
+  return [...entries.values()];
+}
+
+export function buildMergedPrComment({ pullRequest, entries, issueType }) {
   const visibleEntries = entries.slice(0, MAX_ENTRIES_IN_COMMENT);
   const omittedCount = Math.max(0, entries.length - visibleEntries.length);
+  const change = issueType === "claim-profile" ? "Your profile claim"
+    : issueType === "metadata" || entries.every(e => !e.sourcePath)
+      ? "Your metadata update" : "Your listing";
 
   return [
     COMMENT_MARKER,
-    `Thanks! #${pullRequest.number} is merged. Your MCP profile will be available after deployment:`,
+    `Thanks! ${change} was merged in #${pullRequest.number}. Changes will appear after deployment:`,
     "",
     ...visibleEntries.map((entry) => `- [${entry.name}](${webProfileUrl(entry.id)})`),
     ...(omittedCount > 0 ? [`- _${omittedCount} additional profile${omittedCount === 1 ? "" : "s"} omitted_`, ""] : []),
@@ -161,25 +180,32 @@ async function main() {
 
   const [owner, repo] = repository.split("/");
   const request = createGitHubRequest({ token, owner, repo });
+  await followUp(request, pullRequest, repository);
+}
+
+export async function followUp(request, pullRequest, repository) {
+  if (!pullRequest.merged || pullRequest.base.ref !== "main") return;
   const files = await request(`/pulls/${pullRequest.number}/files?per_page=100`);
-  const entries = extractAddedCatalogEntries(files);
+  const entries = profileChanges(files);
 
   if (!entries.length) {
-    console.log(`No added docs catalog entries found for PR #${pullRequest.number}; skipping.`);
+    console.log(`No profile changes found for PR #${pullRequest.number}; skipping.`);
     return;
   }
 
-  const body = buildMergedPrComment({
-    pullRequest: {
-      number: pullRequest.number,
-      title: pullRequest.title,
-      html_url: pullRequest.html_url,
-    },
-    entries,
-  });
-
-  const target = sourceIssue(pullRequest, repository) ?? pullRequest.number;
-  await upsertIssueComment(request, target, body);
+  const source = sourceIssue(pullRequest, repository);
+  let issue;
+  if (source) {
+    try {
+      issue = await request(`/issues/${source}`);
+      if (issue.pull_request) return;
+    } catch (error) {
+      if (error.status !== 404 && error.status !== 410) throw error;
+    }
+  }
+  const issueType = issue && routeIssue(issue)?.id;
+  const body = buildMergedPrComment({ pullRequest, entries, issueType });
+  await upsertIssueComment(request, issue ? source : pullRequest.number, body);
   console.log(`Posted TensorBlock MCP Index follow-up for PR #${pullRequest.number}.`);
 }
 
@@ -214,7 +240,7 @@ async function upsertIssueComment(request, issueNumber, body) {
   let existing;
   for (let page = 1; ; page++) {
     const comments = await request(`/issues/${issueNumber}/comments?per_page=100&page=${page}`);
-    existing = comments.find(c => c.user?.type === "Bot" && c.body?.startsWith(COMMENT_MARKER));
+    existing = comments.find(c => isAutomationBot(c.user) && c.body?.startsWith(COMMENT_MARKER));
     if (existing || comments.length < 100) break;
   }
 

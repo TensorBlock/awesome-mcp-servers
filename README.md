@@ -65,6 +65,8 @@ Choose the path that matches what you want to do.
 
 Issue forms are routed automatically. When you submit a server, metadata update, profile claim, client config request, or broken-entry report, the repo adds the right triage labels and posts the next steps so contributors and maintainers can keep the workflow moving. Server submissions with a clear category can generate draft docs PRs, structured metadata updates or profile claims can generate draft metadata PRs, clear client-config requests can generate draft spec PRs, and clear broken-entry reports can generate either direct cleanup PRs or draft investigation PRs depending on the report type.
 
+For new servers and metadata updates, you can opt into **Commit credit** on the issue form. This adds your GitHub username and ID-based noreply address to the generated commit as a co-author. Leaving it unchecked does not affect review. After a listing, claim, or metadata update merges, look for the public profile link on your original issue or direct PR.
+
 New server submissions also get intake status labels so the queue is easier to review at scale:
 
 - `needs-metadata` means required fields, a valid project URL, or category routing still need contributor/maintainer input.
