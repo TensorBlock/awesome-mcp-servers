@@ -155,6 +155,7 @@ Servers connecting to personal knowledge bases, flashcard apps, building/queryin
 - [okooo5km/memory-mcp-server-go](https://github.com/okooo5km/memory-mcp-server-go): Facilitates knowledge graph management for LLMs, enabling persistent memory across conversations.
 - [lkm1developer/google-docs-mcp-server](https://github.com/lkm1developer/google-docs-mcp-server): Facilitates seamless integration with Google Docs API, allowing AI assistants to manage documents through a robust MCP server.
 - [aliyun/mcp-server-esa](https://github.com/aliyun/mcp-server-esa): Facilitates communication between AI models and Edge Security Acceleration services using a standardized protocol.
+- [keeplink-mcp](https://github.com/libering/keeplink-mcp): Queue Wayback Machine captures in SQLite, check archive status and generate citations over stdio. Requires the local FastAPI service.
 - [keepondream/wordnet-mcp-server](https://github.com/keepondream/wordnet-mcp-server): A WordNet-based MCP server offering vocabulary query functions such as synonyms, antonyms, hypernyms, hyponyms, and definitions.
 - [Adityaakr/vara-mcp-updated](https://github.com/Adityaakr/vara-mcp-updated): Facilitates AI applications' interaction with the Vara Network by providing onchain tools for retrieving block and transaction details, checking account balances, and tracking transaction history.
 - [kbyk004/my-docs-mcp-server](https://github.com/kbyk004/my-docs-mcp-server): Indexes and searches Markdown files in a directory, enabling full-text search and file retrieval via the Model Context Protocol.
