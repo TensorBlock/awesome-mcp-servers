@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npm run deploy"
+      "node dist/index.js"
     ],
     "env": [
       "WORDPRESS_URL",
