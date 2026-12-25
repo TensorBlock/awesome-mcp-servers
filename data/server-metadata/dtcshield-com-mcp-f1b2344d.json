@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "dtcshield-com-mcp-f1b2344d",
+  "source": {
+    "issue": 12442,
+    "projectUrl": "https://dtcshield.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://dtcshield.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Anonymous free tier; optional API key for additional access."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "Proprietary"
+}

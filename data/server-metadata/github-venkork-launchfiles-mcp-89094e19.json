@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-venkork-launchfiles-mcp-89094e19",
+  "source": {
+    "issue": 12166,
+    "projectUrl": "https://github.com/venkork/launchfiles-mcp"
+  },
+  "links": {
+    "endpoint": "https://launchfiles.app/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Antigravity",
+    "any MCP Streamable HTTP client"
+  ],
+  "license": "MIT"
+}

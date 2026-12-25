@@ -16,6 +16,9 @@ inputs:
     default: ""
 
 outputs:
+  app-token-used:
+    description: Whether the TensorBlock automation App is acting on this job.
+    value: ${{ steps.app-token.outputs.token != '' }}
   token:
     description: Resolved automation token.
     value: ${{ steps.select-token.outputs.token }}
