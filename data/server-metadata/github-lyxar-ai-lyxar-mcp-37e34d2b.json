@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lyxar-ai-lyxar-mcp-37e34d2b",
+  "source": {
+    "issue": 12309,
+    "projectUrl": "https://github.com/Lyxar-AI/lyxar-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.lyxar.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ]
+}
