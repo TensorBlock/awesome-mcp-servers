@@ -25,5 +25,8 @@
     "Windsurf",
     "VS Code"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "transport": [
+    "stdio"
+  ]
 }
