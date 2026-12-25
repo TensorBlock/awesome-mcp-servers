@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "site-intel-apikeg-com-9e5de4c5",
+  "source": {
+    "projectUrl": "https://site-intel.apikeg.com"
+  },
+  "links": {
+    "repo": "https://github.com/doco-studios/apikeg-mcp",
+    "docs": "https://site-intel.apikeg.com/llms.txt",
+    "homepage": "https://site-intel.apikeg.com",
+    "endpoint": "https://site-intel.apikeg.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http apikeg-site-intel https://site-intel.apikeg.com/mcp --header \"Authorization: Bearer $APIKEG_API_KEY\""
+    ],
+    "env": [
+      "APIKEG_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Paid tools take an API key sent as Authorization: Bearer, an OAuth sign-in, or an x402 payment.",
+      "Listing tools and dry runs need no sign-in."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "detect_company_tech_stack",
+      "extract_website_contacts",
+      "audit_site_seo"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claim and metadata from the maintainer, DOCO LLC, which runs apikeg.com and the GitHub organization doco-studios: https://apikeg.com/about",
+      "The linked repository has setup files, agent skills and examples (MIT)."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@doco-studios"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
