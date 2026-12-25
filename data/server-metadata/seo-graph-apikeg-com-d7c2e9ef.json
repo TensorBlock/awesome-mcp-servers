@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "seo-graph-apikeg-com-d7c2e9ef",
+  "source": {
+    "projectUrl": "https://seo-graph.apikeg.com"
+  },
+  "links": {
+    "repo": "https://github.com/doco-studios/apikeg-mcp",
+    "docs": "https://seo-graph.apikeg.com/llms.txt",
+    "homepage": "https://seo-graph.apikeg.com",
+    "endpoint": "https://seo-graph.apikeg.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http apikeg-seo-graph https://seo-graph.apikeg.com/mcp --header \"Authorization: Bearer $APIKEG_API_KEY\""
+    ],
+    "env": [
+      "APIKEG_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Paid tools take an API key sent as Authorization: Bearer, an OAuth sign-in, or an x402 payment.",
+      "Listing tools and dry runs need no sign-in."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 5,
+    "names": [
+      "get_domain_authority",
+      "list_domain_backlinks",
+      "estimate_website_traffic",
+      "research_keyword_metrics",
+      "find_related_keywords"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claim and metadata from the maintainer, DOCO LLC, which runs apikeg.com and the GitHub organization doco-studios: https://apikeg.com/about",
+      "The linked repository has setup files, agent skills and examples (MIT)."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@doco-studios"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
