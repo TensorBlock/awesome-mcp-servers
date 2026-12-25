@@ -4,10 +4,61 @@ import test from "node:test";
 import {
   buildMergedPrComment,
   extractAddedCatalogEntries,
+  followUp,
   parseAddedMarkdownEntry,
   slugFromUrl,
   sourceIssue,
 } from "./comment-merged-pr.mjs";
+import { APP } from "./contribution.mjs";
+
+const repository = "TensorBlock/awesome-mcp-servers";
+const docs = { filename: "docs/search.md", patch: "+- [Search](https://example.org): Search MCP." };
+const sidecar = { filename: `data/server-metadata/${slugFromUrl("https://example.org")}.json`, status: "modified" };
+const agent = { login: "wilsonccccc", id: 6146503 };
+
+test("send one public profile to the original contribution thread, including on retry", async () => {
+  for (const [ref, user, files, title, expected, change] of [
+    ["mcp/add-server-issue-42", APP, [docs, sidecar], "Add MCP server: Search", 42, "listing"],
+    ["mcp/claim-profile-issue-42", APP, [sidecar], "Claim MCP profile: Search", 42, "profile claim"],
+    ["mcp/improve-metadata-issue-42", APP, [sidecar], "Improve metadata: Search", 42, "metadata update"],
+    ["codex/intake-issue-42", agent, [docs], "Add server: Search", 42, "listing"],
+    ["codex/intake-issue-42", agent, [sidecar], "Claim MCP profile: Search", 42, "profile claim"],
+    ["codex/intake-issue-42", APP, [docs], "", 77, "listing"],
+    ["mcp/claim-profile-issue-42", agent, [sidecar], "", 77, "metadata update"],
+    ["patch", { id: 123 }, [docs], "", 77, "listing"],
+  ]) {
+    const pr = { number: 77, user, merged: true, base: { ref: "main" }, body: "Closes #42",
+      head: { ref, repo: { full_name: repository } } };
+    const comments = [];
+    const request = async (path, options) => {
+      if (path === "/pulls/77/files?per_page=100") return files;
+      if (expected === 42 && path === "/issues/42") return { title };
+      if (path === `/issues/${expected}/comments?per_page=100&page=1`) return comments;
+      assert.equal(path, `/issues/${expected}/comments`);
+      assert.equal(options.method, "POST");
+      comments.push({ ...options.body, user: APP });
+    };
+    await followUp(request, pr, repository);
+    await followUp(request, pr, repository);
+    assert.equal(comments.length, 1);
+    assert.ok(comments[0].body.includes(change));
+    assert.equal(comments[0].body.split("/mcp/servers/").length, 2);
+    assert.match(comments[0].body, /star the repo/);
+  }
+});
+
+test("do not follow up on a removed profile or redirect to another PR", async () => {
+  const pr = { number: 77, merged: true, base: { ref: "main" }, user: agent, body: "Closes #42",
+    head: { ref: "codex/intake-issue-42", repo: { full_name: repository } } };
+  for (const status of ["removed", "modified"]) {
+    await followUp(async path => {
+      if (path === "/pulls/77/files?per_page=100") return [{ ...sidecar, status }];
+      assert.equal(status, "modified");
+      assert.equal(path, "/issues/42");
+      return { pull_request: {} };
+    }, pr, repository);
+  }
+});
 
 test("extracts added docs catalog entries from pull request files", () => {
   const entries = extractAddedCatalogEntries([

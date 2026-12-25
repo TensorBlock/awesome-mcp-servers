@@ -1,0 +1,43 @@
+import { extractField } from "./triage-issue.mjs";
+
+export const APP = { id: 295316864, login: "tensorblock-mcp-automation[bot]" };
+const ACTIONS = { id: 41898282, login: "github-actions[bot]" };
+
+export function isAutomationBot(user) {
+  return [APP, ACTIONS].some(bot => bot.id === user?.id && bot.login === user.login);
+}
+
+export function configureBot(run) {
+  const bot = process.env.MCP_APP_TOKEN_USED === "true" ? APP : ACTIONS;
+  run("git", ["config", "user.name", bot.login]);
+  run("git", ["config", "user.email", `${bot.id}+${bot.login}@users.noreply.github.com`]);
+}
+
+// Override checkout's GITHUB_TOKEN only for this push so refreshed drafts trigger CI.
+export function pushDraft(run, branch) {
+  const args = ["push", "--force-with-lease", "origin", `HEAD:${branch}`];
+  if (process.env.MCP_APP_TOKEN_USED !== "true") return run("git", args);
+  const header = "http.https://github.com/.extraheader";
+  const auth = Buffer.from(`x-access-token:${process.env.GITHUB_TOKEN}`).toString("base64");
+  process.env.MCP_PUSH_HEADER = `AUTHORIZATION: basic ${auth}`;
+  try {
+    run("git", ["-c", `${header}=`, `--config-env=${header}=MCP_PUSH_HEADER`, ...args]);
+  } finally {
+    delete process.env.MCP_PUSH_HEADER;
+  }
+}
+
+export function coauthor(issue) {
+  const { id, login, type } = issue.user ?? {};
+  if (type !== "User" || !Number.isSafeInteger(id) || id <= 0 || id === 10137 ||
+      !/^[a-z\d][a-z\d-]{0,38}$/i.test(login ?? "")) return "";
+  const credit = extractField(issue.body ?? "", "Commit credit");
+  if (!/^- \[[xX]\] Credit me as a co-author using my GitHub ID-based noreply address\.$/.test(credit)) return "";
+  return `Co-authored-by: ${login} <${id}+${login}@users.noreply.github.com>`;
+}
+
+export function commitMessage(title, issue) {
+  const trailer = coauthor(issue);
+  const subject = title.replace(/[\r\n]+/g, " ");
+  return trailer ? `${subject}\n\n${trailer}` : subject;
+}
