@@ -2,6 +2,7 @@
 
 Servers interacting with version control systems and platforms for repository management, issues, pull requests, etc.
 
+- [pantafive/gitika](https://github.com/pantafive/gitika): MCP server built into Gitika, a macOS menu bar app for GitHub and GitLab notifications. Claude Code and Codex sessions watch the GitHub pull requests and issues they work on and are woken by reviews, comments and failed checks. Agents can also list notifications and preview and edit the notification rules. Local stdio; the app registers it from Settings. Install with `brew install --cask pantafive/tap/gitika`. macOS 13.3 or later. MIT.
 - [rog0x/mcp-git-tools](https://github.com/rog0x/mcp-git-tools): Git MCP tools for repository logs, diffs, blame, branch statistics, and local version-control workflows. Install from the `@rog0x` npm package family. MIT.
 - [rog0x/mcp-github-tools](https://github.com/rog0x/mcp-github-tools): GitHub MCP tools for repository analytics, pull requests, issues, and project activity workflows. Install from the `@rog0x` npm package family. MIT.
 - [alvnavraii/MCPGithub](https://github.com/alvnavraii/MCPGithub): Facilitates efficient and secure GitHub repository management through MCP integration, offering comprehensive tools for repository, branch, and pull request operations.

@@ -8,20 +8,13 @@
   "links": {
     "endpoint": "https://api.botproxy.net/mcp"
   },
-  "install": {
-    "commands": [],
-    "env": [
-      "YOUR_API_KEY"
-    ],
-    "confidence": "low"
-  },
   "transport": [
     "streamable-http"
   ],
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "Set the X-Api-Key header in your client."
     ]
   },
   "clients": [

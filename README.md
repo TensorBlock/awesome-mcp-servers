@@ -67,6 +67,8 @@ Issue forms are routed automatically. When you submit a server, metadata update,
 
 When you submit a new server or metadata update by issue, the generated commit credits you as the author using your GitHub username and GitHub noreply address. The bot is the committer. After a listing, claim, or metadata update merges, look for the public profile link on your original issue or direct PR.
 
+Opening a PR, or having a PR generated from your server submission or metadata update, creates or reuses a free TensorBlock account using your GitHub user ID. No login is required to contribute, and this does not grant project ownership.
+
 New server submissions also get intake status labels so the queue is easier to review at scale:
 
 - `needs-metadata` means required fields, a valid project URL, or category routing still need contributor/maintainer input.
