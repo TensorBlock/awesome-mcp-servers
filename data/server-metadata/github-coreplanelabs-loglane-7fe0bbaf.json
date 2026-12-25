@@ -5,9 +5,7 @@
     "issue": 12154,
     "projectUrl": "https://github.com/coreplanelabs/loglane"
   },
-  "links": {
-    "endpoint": "https://logs.example.com/mcp"
-  },
+  "links": {},
   "transport": [
     "streamable-http"
   ],
