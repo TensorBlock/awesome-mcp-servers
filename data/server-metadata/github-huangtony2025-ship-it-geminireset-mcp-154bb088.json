@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-huangtony2025-ship-it-geminireset-mcp-154bb088",
+  "source": {
+    "issue": 12117,
+    "projectUrl": "https://github.com/huangtony2025-ship-it/geminireset-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.geminireset.net/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client that supports remote Streamable HTTP MCP servers",
+    "tested with raw JSON-RPC via curl (see repo README)."
+  ],
+  "license": "MIT (repo); data API free to reuse with attribution to geminireset.net"
+}

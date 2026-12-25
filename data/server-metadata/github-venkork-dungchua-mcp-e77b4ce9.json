@@ -1,15 +1,14 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mayleaf-aiactkit-36ed1f95",
+  "id": "github-venkork-dungchua-mcp-e77b4ce9",
   "source": {
-    "issue": 11472,
-    "projectUrl": "https://github.com/mayleaf/aiactkit"
+    "issue": 12165,
+    "projectUrl": "https://github.com/venkork/dungchua-mcp"
   },
   "links": {
-    "endpoint": "https://aiactkit.mayleaf.dev/api/mcp"
+    "endpoint": "https://dungchua.app/api/mcp"
   },
   "transport": [
-    "stdio",
     "streamable-http"
   ],
   "auth": {
@@ -17,11 +16,12 @@
     "notes": []
   },
   "clients": [
-    "Claude Code",
     "Claude Desktop",
     "Cursor",
-    "Codex CLI",
-    "VS Code"
+    "Codex",
+    "VS Code",
+    "Antigravity",
+    "any MCP Streamable HTTP client"
   ],
   "license": "MIT"
 }

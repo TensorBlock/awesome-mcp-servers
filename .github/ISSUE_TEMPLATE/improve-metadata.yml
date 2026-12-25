@@ -4,6 +4,9 @@ title: "Improve metadata: "
 labels:
   - metadata
 body:
+  - type: markdown
+    attributes:
+      value: The generated commit credits you as the author using your GitHub username and GitHub noreply address.
   - type: input
     id: profile-url
     attributes:
