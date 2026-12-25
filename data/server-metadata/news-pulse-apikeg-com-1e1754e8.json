@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "news-pulse-apikeg-com-1e1754e8",
+  "source": {
+    "projectUrl": "https://news-pulse.apikeg.com"
+  },
+  "links": {
+    "repo": "https://github.com/doco-studios/apikeg-mcp",
+    "docs": "https://news-pulse.apikeg.com/llms.txt",
+    "homepage": "https://news-pulse.apikeg.com",
+    "endpoint": "https://news-pulse.apikeg.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http apikeg-news-pulse https://news-pulse.apikeg.com/mcp --header \"Authorization: Bearer $APIKEG_API_KEY\""
+    ],
+    "env": [
+      "APIKEG_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Paid tools take an API key sent as Authorization: Bearer, an OAuth sign-in, or an x402 payment.",
+      "Listing tools and dry runs need no sign-in."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 1,
+    "names": [
+      "search_news_articles"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claim and metadata from the maintainer, DOCO LLC, which runs apikeg.com and the GitHub organization doco-studios: https://apikeg.com/about",
+      "The linked repository has setup files, agent skills and examples (MIT)."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@doco-studios"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
