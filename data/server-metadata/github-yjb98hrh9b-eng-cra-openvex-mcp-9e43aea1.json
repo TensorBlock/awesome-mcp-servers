@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yjb98hrh9b-eng-cra-openvex-mcp-9e43aea1",
+  "source": {
+    "issue": 12094,
+    "projectUrl": "https://github.com/yjb98hrh9b-eng/cra-openvex-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Codex"
+  ],
+  "license": "MIT"
+}

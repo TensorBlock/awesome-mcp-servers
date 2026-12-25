@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yusuf-yonturk-skytux-79469ac3",
+  "source": {
+    "issue": 12087,
+    "projectUrl": "https://github.com/Yusuf-Yonturk/skytux"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code"
+  ],
+  "license": "GPL-3.0-or-later"
+}
