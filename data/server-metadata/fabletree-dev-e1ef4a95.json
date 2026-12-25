@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "fabletree-dev-e1ef4a95",
+  "source": {
+    "issue": 12205,
+    "projectUrl": "https://fabletree.dev/"
+  },
+  "links": {
+    "endpoint": "https://fabletree.dev/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT (published plugin)",
+    "compatible Streamable HTTP OAuth clients"
+  ],
+  "license": "Proprietary hosted service"
+}
