@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-apenugon-pbr-rattle-11c6bb02",
+  "source": {
+    "issue": 12188,
+    "projectUrl": "https://github.com/apenugon/pbr-rattle"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "Claude Code",
+    "VS Code",
+    "Antigravity"
+  ],
+  "license": "Apache-2.0"
+}
