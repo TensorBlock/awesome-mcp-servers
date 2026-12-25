@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "static-run-connect-your-ai-0b333f71",
+  "source": {
+    "issue": 12171,
+    "projectUrl": "https://static.run/connect-your-ai"
+  },
+  "links": {
+    "endpoint": "https://mcp.static.run/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex",
+    "Grok Build",
+    "and other apps that support MCP over Streamable HTTP"
+  ]
+}
