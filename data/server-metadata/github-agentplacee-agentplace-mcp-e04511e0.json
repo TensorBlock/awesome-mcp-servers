@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-agentplacee-agentplace-mcp-e04511e0",
+  "source": {
+    "issue": 12428,
+    "projectUrl": "https://github.com/agentplacee/agentplace-mcp"
+  },
+  "install": {
+    "commands": [
+      "npm ci --ignore-scripts",
+      "node src/agent.mjs"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Node.js 22+ and network access. No API key or wallet needed for previews. git clone https://github.com/agentplacee/agentplace-mcp.git cd agentplace-mcp npm ci --ignore-scripts node src/agent.mjs Docs URL:..."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "GitHub Copilot CLI"
+  ],
+  "license": "unknown"
+}
