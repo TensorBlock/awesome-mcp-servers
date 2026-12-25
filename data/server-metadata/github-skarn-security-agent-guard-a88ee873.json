@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-skarn-security-agent-guard-a88ee873",
+  "source": {
+    "issue": 12113,
+    "projectUrl": "https://github.com/skarn-security/agent-guard"
+  },
+  "install": {
+    "commands": [
+      "skarn mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex CLI",
+    "Gemini CLI",
+    "VS Code",
+    "Grok Build"
+  ],
+  "license": "MIT (configuration repository); the skarn binary is proprietary"
+}

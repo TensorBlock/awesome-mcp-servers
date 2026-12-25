@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bhookflix-com-news-cb597035",
+  "source": {
+    "projectUrl": "https://www.bhookflix.com/news",
+    "previousProjectUrls": [
+      "https://www.bhookflix.com/table"
+    ]
+  },
+  "links": {
+    "endpoint": "https://www.bhookflix.com/mcp"
+  }
+}
