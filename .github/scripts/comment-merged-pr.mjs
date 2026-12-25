@@ -3,7 +3,7 @@
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";
-import { isAutomationBot } from "./contribution.mjs";
+import { intakeIssueNumber, isAutomationBot } from "./contribution.mjs";
 import { routeIssue } from "./triage-issue.mjs";
 
 const API_BASE = "https://api.github.com";
@@ -65,17 +65,7 @@ export function parseAddedMarkdownEntry(line) {
 }
 
 export function sourceIssue(pr, repository) {
-  if (!pr.merged || pr.base.ref !== "main" || pr.head.repo?.full_name !== repository) return null;
-  const bot = isAutomationBot(pr.user);
-  const intake = pr.user?.id === 6146503 && pr.user.login === "wilsonccccc";
-  const match = bot
-    ? /^mcp\/(?:add-server|claim-profile|improve-metadata)-issue-([1-9]\d*)$/.exec(pr.head.ref)
-    : intake && /^codex\/intake-issue-([1-9]\d*)$/.exec(pr.head.ref);
-  if (!match || !Number.isSafeInteger(Number(match[1]))) return null;
-  const source = match[1];
-  return pr.body?.split(/\r?\n/).some(line =>
-    line === `Closes #${source}` || (bot && line === `https://github.com/${repository}/issues/${source}`)
-  ) ? Number(source) : null;
+  return pr.merged ? intakeIssueNumber(pr, repository) : null;
 }
 
 export function profileChanges(files) {
