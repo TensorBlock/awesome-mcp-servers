@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "jobsfrontrunner-com-c50fde7b",
+  "source": {
+    "issue": 12594,
+    "projectUrl": "https://jobsfrontrunner.com"
+  },
+  "links": {
+    "endpoint": "https://jobsfrontrunner.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ]
+}
