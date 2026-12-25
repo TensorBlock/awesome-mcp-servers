@@ -50,7 +50,6 @@ Choose the path that matches what you want to do.
 - Add the TensorBlock MCP Index badge to your project README so users can jump from your repo to the indexed profile.
 
 **If you build MCP clients, agents, or developer tools:**
-- [chenzhiwei951/ai-agent-data-tools-mcp](https://github.com/chenzhiwei951/ai-agent-data-tools-mcp) - Official MCP Registry (`io.github.chenzhiwei951/ai-agent-data-tools`) 5-in-1 browserless data intelligence server for B2B domain & 40+ tech-stack enrichment, Hacker News hiring leads, GitHub maintainer discovery, sitemap/RSS changelog tracking, and PyPI/npm/Crates benchmarking.
 
 - Use the hosted API at [https://mcp-index.tensorblock.co](https://mcp-index.tensorblock.co) to search servers, fetch normalized profiles, list categories, or generate install-config previews.
 - Request another install target with the [client config issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=request-client-config.yml). Include the client name, expected config shape, example config, and official docs. Clear requests generate a draft client-config spec PR so maintainers can review the target before implementation.

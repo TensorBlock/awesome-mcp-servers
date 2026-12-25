@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "1planfix-ru-mcp-kotelkin-planfix-mcp-html-2a021033",
+  "source": {
+    "issue": 11983,
+    "projectUrl": "https://1planfix.ru/mcp/kotelkin-planfix-mcp.html"
+  },
+  "install": {
+    "commands": [
+      "planfix-mcp-server"
+    ],
+    "env": [
+      "PLANFIX_BASE_URL",
+      "PLANFIX_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Codex CLI (setup documented in the README)",
+    "other clients that support local stdio servers"
+  ],
+  "license": "MIT"
+}
