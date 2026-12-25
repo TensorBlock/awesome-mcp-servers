@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "loopthink-ai-connect-cb01ce75",
+  "source": {
+    "issue": 11919,
+    "projectUrl": "https://www.loopthink.ai/connect"
+  },
+  "links": {
+    "endpoint": "https://mcp.eu.loopthink.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "license": "Proprietary (hosted service)"
+}
