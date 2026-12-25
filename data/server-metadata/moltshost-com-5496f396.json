@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "moltshost-com-5496f396",
+  "source": {
+    "issue": 12565,
+    "projectUrl": "https://moltshost.com"
+  },
+  "links": {
+    "endpoint": "https://mcp.moltshost.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Remote endpoint: https://mcp.moltshost.com/mcp"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ]
+}

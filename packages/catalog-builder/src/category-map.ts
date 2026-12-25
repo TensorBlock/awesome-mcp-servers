@@ -18,6 +18,7 @@ export const CATEGORY_TO_DOCS_PATH: Record<string, string> = {
   "Hardware & IoT": "docs/hardware--iot.md",
   "Healthcare & Life Sciences": "docs/healthcare--life-sciences.md",
   Infrastructure: "docs/infrastructure.md",
+  "IT & Device Management": "docs/it--device-management.md",
   "Knowledge Management & Memory": "docs/knowledge-management--memory.md",
   "Location & Maps": "docs/location--maps.md",
   "Marketing, Sales & CRM": "docs/marketing-sales--crm.md",

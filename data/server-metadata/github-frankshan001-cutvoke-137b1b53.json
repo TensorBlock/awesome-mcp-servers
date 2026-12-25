@@ -5,6 +5,9 @@
     "issue": 5703,
     "projectUrl": "https://github.com/frankShan001/CutVoke"
   },
+  "links": {
+    "docs": "https://github.com/frankShan001/CutVoke/blob/main/docs/user/LOCAL_DELIVERY_MCP.md"
+  },
   "transport": [
     "stdio"
   ],

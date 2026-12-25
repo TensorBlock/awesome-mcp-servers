@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-libering-keeplink-mcp-2ffb62c3",
+  "source": {
+    "issue": 12390,
+    "projectUrl": "https://github.com/libering/keeplink-mcp"
+  },
+  "install": {
+    "commands": [
+      "python -m keeplink_mcp.mcp_server.main"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Start the local FastAPI service separately; it handles Internet Archive credentials."
+    ]
+  },
+  "clients": [
+    "Kiro",
+    "Cursor",
+    "Claude Desktop",
+    "OpenCode",
+    "Codex CLI (any stdio MCP client)"
+  ]
+}

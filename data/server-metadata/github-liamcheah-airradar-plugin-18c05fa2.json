@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-liamcheah-airradar-plugin-18c05fa2",
+  "source": {
+    "projectUrl": "https://github.com/liamcheah/airradar-plugin"
+  },
+  "links": {
+    "homepage": "https://airradar.pro",
+    "docs": "https://airradar.pro/mcp/public-data",
+    "endpoint": "https://airradar.pro/api/developer/mcp/public"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "The research tools need no sign-in. The optional watchlist and journal tools use OAuth."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code"
+  ],
+  "license": "Proprietary (hosted service); MIT for the plugin repository"
+}
