@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-matiasdelossantos-vigia-b23ad4bd",
+  "source": {
+    "issue": 12533,
+    "projectUrl": "https://github.com/MatiasDelosSantos/vigia"
+  },
+  "links": {
+    "endpoint": "https://vigia.coredls.cloud/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
