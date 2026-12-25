@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-shipfound-shipfound-dc2e2e31",
+  "source": {
+    "issue": 12257,
+    "projectUrl": "https://github.com/shipfound/shipfound"
+  },
+  "links": {
+    "endpoint": "https://api.shipfound.co/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SHIPFOUND_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex"
+  ]
+}
