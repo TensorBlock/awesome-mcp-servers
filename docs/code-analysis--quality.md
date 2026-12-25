@@ -2,6 +2,7 @@
 
 Servers focused on static analysis, linting, code metrics, security scanning, vulnerability checks, or code quality assessment.
 
+- [Dogflooded](https://github.com/AussieIce/Dogflooded): Zero-dependency local MCP server (Python 3.10+ stdlib) for surgical AST symbol/signature slicing, live SHA-256 session dedup, zero-target symbol edits with caller signature-drift warnings, connected-app output compression (Blender/Photoshop/Chrome), and AST answer grounding. Install: `uvx dogflooded`.
 - [skill-doctor](https://github.com/oguzhan-yildirim/skill-doctor): Diagnose conflicting AI agent rules, skill trigger collisions, dormant unused skills, broken references, and context token bloat. Install: `npx -y @oguzhan-yildirim/skill-doctor`. Transport: stdio. Auth: none. License: MIT.
 - [Wraith](https://github.com/Colton-Cogg-1999/WraithMCP): Checks translation placeholders, inline tags and plural forms before writing locale files. Install: `npm install -g https://github.com/Colton-Cogg-1999/WraithMCP/releases/download/v0.1.0-beta.3/wraith-mcp-0.1.0-beta.3.tgz`.
 - [qordjr2037-ctrl/codebase-onboarding-qa-mcp](https://github.com/qordjr2037-ctrl/codebase-onboarding-qa-mcp) - Offline MCP server for 30-60-90 engineering codebase onboarding plans, Slack architecture Q&A cards, CODEOWNERS routing, and PR doc-drift audits.
