@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zhangsan192-tgcn-033de9d7",
+  "source": {
+    "issue": 12107,
+    "projectUrl": "https://github.com/zhangsan192/tgcn"
+  },
+  "links": {
+    "endpoint": "https://tgcn.you/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf"
+  ]
+}
