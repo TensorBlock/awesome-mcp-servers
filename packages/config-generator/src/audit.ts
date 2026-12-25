@@ -2,12 +2,11 @@ import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { isDeepStrictEqual } from "node:util";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
-import { generateClientConfig } from "./generateConfig.js";
+import { CLIENTS, generateClientConfig } from "./generateConfig.js";
 
 const entries: CatalogEntry[] = JSON.parse(readFileSync("data/catalog.json", "utf8"));
 if (!entries.length) throw new Error("Cannot audit an empty catalog");
 
-const clients = ["claude", "cursor", "codex", "vscode"] as const;
 const toml: unknown[] = [];
 const counts = { json: 0, url: 0, toml: 0, unavailable: 0 };
 const handshakes = { verified: 0, auth_required: 0, unreachable: 0, unchecked: 0 };
@@ -19,7 +18,7 @@ for (const entry of entries) {
   const { id, transport } = entry;
   const legacySse = transport.includes("sse") && !transport.includes("streamable-http");
   let canonical: unknown;
-  for (const client of clients) {
+  for (const client of CLIENTS) {
     const fail = (reason: string) => {
       failures++;
       console.error(`Install audit: ${id} (${client}): ${reason}`);
@@ -83,7 +82,10 @@ for (const entry of entries) {
       if (format !== "url" || content !== target.url) fail("expected connector URL");
     } else {
       const type = remote ? (legacySse ? "sse" : "http") : "stdio";
-      const expected = client === "vscode" ? { type, ...target } : target;
+      const expected = client === "vscode" || client === "claude-code" ? { type, ...target }
+        : remote && client === "windsurf" ? { serverUrl: target.url }
+        : remote && client === "cline" ? { type: type === "http" ? "streamableHttp" : type, ...target }
+        : target;
       if (format !== "json" || !isDeepStrictEqual(JSON.parse(content), { mcpServers: { [id]: expected } })) {
         fail("native JSON does not match the selected server");
       }
@@ -99,7 +101,7 @@ for server_id, content, expected in json.load(sys.stdin):
         sys.exit(f"Codex TOML mismatch: {server_id}")
 `], { input: JSON.stringify(toml) });
 
-console.log(`${entries.length} entries, ${entries.length * clients.length} client checks`, counts);
+console.log(`${entries.length} entries, ${entries.length * CLIENTS.length} client checks`, counts);
 console.log(`${templates} templates; selected remote MCP handshakes:`, handshakes);
 console.log(`${review} manual review hints (non-blocking), ${failures} errors`);
 if (failures) process.exitCode = 1;
