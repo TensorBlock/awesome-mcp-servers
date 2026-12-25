@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "screenshotrex-com-product-mcp-guide-1059e014",
+  "source": {
+    "issue": 12499,
+    "projectUrl": "https://screenshotrex.com/product/mcp-guide"
+  },
+  "links": {
+    "endpoint": "https://screenshotrex.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "MCP clients supporting Streamable HTTP and OAuth or Bearer authentication"
+  ],
+  "license": "Proprietary hosted service"
+}
