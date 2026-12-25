@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-maxyotka-tendik-mcp-80b6aa9b",
+  "source": {
+    "issue": 12285,
+    "projectUrl": "https://github.com/maxyotka/tendik-mcp"
+  },
+  "links": {
+    "endpoint": "https://tendik.ru/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx --yes --package=https://codeload.github.com/maxyotka/tendik-mcp/tar.gz/v1.1.0 tendik-mcp"
+    ],
+    "env": [
+      "TENDIK_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
