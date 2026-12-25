@@ -8,6 +8,8 @@ body:
     attributes:
       value: |
         Thanks for helping improve the TensorBlock MCP Index. If you can edit the category markdown directly, a pull request is still the fastest path. Use this issue form when you want help choosing the category or shaping the entry.
+
+        The generated commit credits you as the author using your GitHub username and GitHub noreply address.
   - type: input
     id: server-name
     attributes:
@@ -108,11 +110,3 @@ body:
       options:
         - label: I searched the repo for this project URL or name to avoid duplicates.
           required: true
-  - type: checkboxes
-    id: commit-credit
-    attributes:
-      label: Commit credit
-      description: Optional. The public commit will permanently include your GitHub username and ID-based noreply address. Leave unchecked to submit without credit.
-      options:
-        - label: Credit me as a co-author using my GitHub ID-based noreply address.
-          required: false

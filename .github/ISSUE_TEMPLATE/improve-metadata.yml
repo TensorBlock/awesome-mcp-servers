@@ -4,6 +4,9 @@ title: "Improve metadata: "
 labels:
   - metadata
 body:
+  - type: markdown
+    attributes:
+      value: The generated commit credits you as the author using your GitHub username and GitHub noreply address.
   - type: input
     id: profile-url
     attributes:
@@ -57,11 +60,3 @@ body:
       description: Link docs, README sections, package pages, maintainer comments, or other references.
     validations:
       required: false
-  - type: checkboxes
-    id: commit-credit
-    attributes:
-      label: Commit credit
-      description: Optional. The public commit will permanently include your GitHub username and ID-based noreply address. Leave unchecked to submit without credit.
-      options:
-        - label: Credit me as a co-author using my GitHub ID-based noreply address.
-          required: false

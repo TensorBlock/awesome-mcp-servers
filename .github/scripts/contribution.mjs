@@ -27,17 +27,17 @@ export function pushDraft(run, branch) {
   }
 }
 
-export function coauthor(issue) {
+export function issueAuthor(issue) {
   const { id, login, type } = issue.user ?? {};
   if (type !== "User" || !Number.isSafeInteger(id) || id <= 0 || id === 10137 ||
       !/^[a-z\d][a-z\d-]{0,38}$/i.test(login ?? "")) return "";
+  // Honor submissions made under the old opt-in form when refreshing drafts.
   const credit = extractField(issue.body ?? "", "Commit credit");
-  if (!/^- \[[xX]\] Credit me as a co-author using my GitHub ID-based noreply address\.$/.test(credit)) return "";
-  return `Co-authored-by: ${login} <${id}+${login}@users.noreply.github.com>`;
+  if (credit && !/^- \[[xX]\] Credit me as a co-author using my GitHub ID-based noreply address\.$/.test(credit)) return "";
+  return `${login} <${id}+${login}@users.noreply.github.com>`;
 }
 
-export function commitMessage(title, issue) {
-  const trailer = coauthor(issue);
-  const subject = title.replace(/[\r\n]+/g, " ");
-  return trailer ? `${subject}\n\n${trailer}` : subject;
+export function submissionCommitArgs(title, issue) {
+  const author = issueAuthor(issue);
+  return ["commit", ...(author ? ["--author", author] : []), "-m", title.replace(/[\r\n]+/g, " ")];
 }
