@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sheet-sql-apikeg-com-5ef8aa23",
+  "source": {
+    "projectUrl": "https://sheet-sql.apikeg.com"
+  },
+  "links": {
+    "repo": "https://github.com/doco-studios/apikeg-mcp",
+    "docs": "https://sheet-sql.apikeg.com/llms.txt",
+    "homepage": "https://sheet-sql.apikeg.com",
+    "endpoint": "https://sheet-sql.apikeg.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http apikeg-sheet-sql https://sheet-sql.apikeg.com/mcp --header \"Authorization: Bearer $APIKEG_API_KEY\""
+    ],
+    "env": [
+      "APIKEG_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Paid tools take an API key sent as Authorization: Bearer, an OAuth sign-in, or an x402 payment.",
+      "Listing tools and dry runs need no sign-in."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 2,
+    "names": [
+      "query_tabular_data",
+      "build_xlsx_workbook"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claim and metadata from the maintainer, DOCO LLC, which runs apikeg.com and the GitHub organization doco-studios: https://apikeg.com/about",
+      "The linked repository has setup files, agent skills and examples (MIT)."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@doco-studios"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
