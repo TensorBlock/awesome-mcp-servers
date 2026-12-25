@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { commitMessage, configureBot, isAutomationBot, pushDraft } from "./contribution.mjs";
+import { configureBot, isAutomationBot, pushDraft, submissionCommitArgs } from "./contribution.mjs";
 import { CATEGORY_TO_DOCS_PATH } from "./create-add-server-pr.mjs";
 import { extractField, serverIdFromProfileReference } from "./triage-issue.mjs";
 
@@ -615,7 +615,7 @@ async function main() {
   const [prior] = await request(`/pulls?head=${owner}:${branch}&state=open&per_page=1`);
   if (prior) {
     const head = await request(`/commits/${prior.head.sha}`);
-    if (!prior.draft || !isAutomationBot(head.author)) return;
+    if (!prior.draft || !isAutomationBot(head.committer)) return;
   }
   const title = `Improve ${entry.name} MCP metadata`;
   const body = buildPrBody({ issue, submission, entry, sidecar });
@@ -632,7 +632,7 @@ async function main() {
     return;
   }
 
-  run("git", ["commit", "-m", commitMessage(title, issue)]);
+  run("git", submissionCommitArgs(title, issue));
   pushDraft(run, branch);
 
   let pullRequest;

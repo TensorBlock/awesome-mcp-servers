@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { commitMessage, configureBot, isAutomationBot, pushDraft } from "./contribution.mjs";
+import { configureBot, isAutomationBot, pushDraft, submissionCommitArgs } from "./contribution.mjs";
 import { slugFromUrl } from "./comment-merged-pr.mjs";
 import { extractField } from "./triage-issue.mjs";
 
@@ -823,7 +823,7 @@ async function main() {
   if (prior.length) {
     const head = await request(`/commits/${prior[0].head.sha}`);
     // Preserve maintainer corrections; the reviewer will reconcile edits.
-    if (!prior[0].draft || !isAutomationBot(head.author)) return;
+    if (!prior[0].draft || !isAutomationBot(head.committer)) return;
   }
   const submission = parseAddServerIssue(issue.body ?? "", issue);
   const errors = validateSubmission(submission);
@@ -862,7 +862,7 @@ async function main() {
     return;
   }
 
-  run("git", ["commit", "-m", commitMessage(title, issue)]);
+  run("git", submissionCommitArgs(title, issue));
   pushDraft(run, branch);
 
   let pullRequest;

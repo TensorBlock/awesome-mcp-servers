@@ -1,24 +1,30 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { APP, coauthor, commitMessage, configureBot, isAutomationBot, pushDraft } from "./contribution.mjs";
+import { APP, configureBot, isAutomationBot, pushDraft, submissionCommitArgs } from "./contribution.mjs";
 
 const user = { id: 123, login: "some-user", type: "User" };
-const body = "### Maintainer\n\n@someone-else\n\n### Commit credit\n\n- [x] Credit me as a co-author using my GitHub ID-based noreply address.";
+const body = "### Maintainer\n\n@someone-else";
+const legacy = body + "\n\n### Commit credit\n\n- [x] Credit me as a co-author using my GitHub ID-based noreply address.";
 
-test("both contribution forms allow optional commit credit for the issue author only", () => {
+test("both forms credit the issue author without a checkbox", () => {
   for (const form of ["add-mcp-server", "improve-metadata"]) {
     const yaml = readFileSync(new URL(`../ISSUE_TEMPLATE/${form}.yml`, import.meta.url), "utf8");
-    assert.ok(yaml.includes("label: Commit credit"));
-    assert.ok(yaml.includes(`label: ${body.split("[x] ")[1]}\n          required: false`));
+    assert.doesNotMatch(yaml, /commit-credit|Commit credit/);
+    assert.match(yaml, /credits you as the author/);
   }
-  assert.equal(commitMessage("Add\nServer", { user, body }),
-    "Add Server\n\nCo-authored-by: some-user <123+some-user@users.noreply.github.com>");
-  for (const text of ["", body.replace("[x]", "[ ]"), body.replace("Commit credit", "Notes")]) {
-    assert.equal(commitMessage("Add", { user, body: text }), "Add");
+  for (const text of [body, "Free-form submission", legacy]) {
+    assert.deepEqual(submissionCommitArgs("Add\nServer", { user, body: text }),
+      ["commit", "--author", "some-user <123+some-user@users.noreply.github.com>", "-m", "Add Server"]);
   }
+});
+
+test("legacy unchecked submissions, bots and invalid identities keep the default bot author", () => {
+  const fallback = ["commit", "-m", "Add"];
+  assert.deepEqual(submissionCommitArgs("Add", { user, body: legacy.replace("[x]", "[ ]") }), fallback);
+  assert.deepEqual(submissionCommitArgs("Add", { user: null, body }), fallback);
   for (const invalid of [{ type: "Bot" }, { id: 10137 }, { id: null }, { login: "a\nb" }]) {
-    assert.equal(coauthor({ user: { ...user, ...invalid }, body }), "");
+    assert.deepEqual(submissionCommitArgs("Add", { user: { ...user, ...invalid }, body }), fallback);
   }
 });
 
