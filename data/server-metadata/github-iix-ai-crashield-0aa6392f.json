@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-iix-ai-crashield-0aa6392f",
+  "source": {
+    "issue": 11901,
+    "projectUrl": "https://github.com/iix-ai/crashield"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "license": "MIT"
+}

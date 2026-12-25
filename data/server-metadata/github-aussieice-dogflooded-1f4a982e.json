@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aussieice-dogflooded-1f4a982e",
+  "source": {
+    "issue": 11862,
+    "projectUrl": "https://github.com/AussieIce/Dogflooded"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Antigravity",
+    "Claude Code",
+    "Claude Desktop",
+    "OpenAI Codex CLI",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
