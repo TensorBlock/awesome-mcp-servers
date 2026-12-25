@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "usecircles-app-en-whatsapp-mcp-97be1c2f",
+  "source": {
+    "issue": 12264,
+    "projectUrl": "https://usecircles.app/en/whatsapp-mcp?utm_source=tensorblock&utm_medium=list"
+  },
+  "links": {
+    "endpoint": "https://app.usecircles.app/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "Proprietary hosted service"
+}
