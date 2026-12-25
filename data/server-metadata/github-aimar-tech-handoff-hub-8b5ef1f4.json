@@ -8,13 +8,6 @@
   "links": {
     "endpoint": "https://handoff.aimar.cc/mcp"
   },
-  "install": {
-    "commands": [],
-    "env": [
-      "YOUR_TOKEN"
-    ],
-    "confidence": "low"
-  },
   "transport": [
     "streamable-http"
   ],
