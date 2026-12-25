@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yjb98hrh9b-eng-eu-customs-pid-mcp-a9589260",
+  "source": {
+    "issue": 12092,
+    "projectUrl": "https://github.com/yjb98hrh9b-eng/eu-customs-pid-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Codex"
+  ],
+  "license": "MIT"
+}
