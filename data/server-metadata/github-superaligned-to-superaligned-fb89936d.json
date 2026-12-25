@@ -6,14 +6,7 @@
     "projectUrl": "https://github.com/superaligned-to/superaligned"
   },
   "links": {
-    "endpoint": "http://127.0.0.1:8787/mcp"
-  },
-  "install": {
-    "commands": [
-      "MCP endpoint: `http://127.0.0.1:8787/mcp"
-    ],
-    "env": [],
-    "confidence": "medium"
+    "endpoint": "https://app.superaligned.to/mcp"
   },
   "transport": [
     "streamable-http"
@@ -21,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Hosted service uses OAuth and requires a paid plan. Local endpoint after setup: http://127.0.0.1:8787/mcp."
     ]
   },
   "clients": [
