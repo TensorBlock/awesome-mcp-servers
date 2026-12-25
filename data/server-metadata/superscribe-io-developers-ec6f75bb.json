@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "superscribe-io-developers-ec6f75bb",
+  "source": {
+    "issue": 12406,
+    "projectUrl": "https://superscribe.io/developers"
+  },
+  "links": {
+    "endpoint": "https://superscribe.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "Claude Desktop (through mcp-remote)"
+  ],
+  "license": "Proprietary hosted service; the setup guide and manifests are MIT"
+}
