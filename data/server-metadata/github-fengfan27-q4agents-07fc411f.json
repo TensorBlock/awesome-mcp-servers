@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-fengfan27-q4agents-07fc411f",
+  "source": {
+    "issue": 12488,
+    "projectUrl": "https://github.com/fengfan27/q4agents"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP Python SDK 2.3.0"
+  ],
+  "license": "No license declared in the repository"
+}
