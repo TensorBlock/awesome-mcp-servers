@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sa7cez-kasumi-x402-kit-17a7cb70",
+  "source": {
+    "issue": 12370,
+    "projectUrl": "https://github.com/Sa7cez/kasumi-x402-kit/tree/main/packages/kasumi-mcp"
+  },
+  "links": {
+    "endpoint": "https://kasumi-lab.duckdns.org/mcp"
+  },
+  "install": {
+    "commands": [
+      "node packages/kasumi-mcp/bin/kasumi-mcp.js"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Remote endpoint (Streamable HTTP, no sign-in): `https://kasumi-lab.duckdns.org/mcp` Claude Code: `claude mcp add --transport http kasumi-lab https://kasumi-lab.duckdns.org/mcp` Stdio proxy (zero npm dependencies, Node >= 18): `node..."
+    ]
+  }
+}

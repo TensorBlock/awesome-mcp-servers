@@ -8,6 +8,8 @@ body:
     attributes:
       value: |
         Thanks for helping improve the TensorBlock MCP Index. If you can edit the category markdown directly, a pull request is still the fastest path. Use this issue form when you want help choosing the category or shaping the entry.
+
+        The generated commit credits you as the author using your GitHub username and GitHub noreply address.
   - type: input
     id: server-name
     attributes:
