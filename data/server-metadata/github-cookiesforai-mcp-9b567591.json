@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cookiesforai-mcp-9b567591",
+  "source": {
+    "issue": 11418,
+    "projectUrl": "https://github.com/cookiesforai/mcp"
+  },
+  "links": {
+    "endpoint": "https://cookiesforai.app/api/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Codex CLI",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT (code), CC BY 4.0 (data)"
+}

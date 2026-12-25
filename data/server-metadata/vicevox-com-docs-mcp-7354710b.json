@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "vicevox-com-docs-mcp-7354710b",
+  "source": {
+    "issue": 11681,
+    "projectUrl": "https://vicevox.com/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.vicevox.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Gemini CLI",
+    "Windsurf"
+  ],
+  "license": "Proprietary (hosted service, paid plans from USD 29 a month, 7-day trial)"
+}
