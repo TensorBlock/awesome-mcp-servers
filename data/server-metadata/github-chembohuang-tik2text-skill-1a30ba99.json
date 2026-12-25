@@ -8,13 +8,6 @@
   "links": {
     "endpoint": "https://tik2text.com/mcp"
   },
-  "install": {
-    "commands": [
-      "npx skills add chembohuang/tik2text-skill"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "streamable-http"
   ],
