@@ -1,6 +1,6 @@
 # Claude Code, Windsurf, Cline, VS Code (Streamable HTTP remote MCP) client config support
 
-Status: requested
+Status: implemented. See [native client output](../index-api.md#native-client-output).
 Source issue: https://github.com/TensorBlock/awesome-mcp-servers/issues/11485
 
 ## Client Or Install Target
@@ -13,7 +13,7 @@ https://github.com/aeuphoraex/jinxai-nexus-mcp/wiki/MCP-2.0-Gateway-and-x402
 
 ## Requested Config Shape
 
-Illustrative only. Confirm each client's native format before implementation.
+Original request only. For a copyable client-specific configuration, use `nativeConfig.content` from the install-config response.
 
 ```json
 {
