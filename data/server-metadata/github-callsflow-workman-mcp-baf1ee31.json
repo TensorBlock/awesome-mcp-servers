@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-callsflow-workman-mcp-baf1ee31",
+  "source": {
+    "issue": 12207,
+    "projectUrl": "https://github.com/CallsFlow/workman-mcp"
+  },
+  "links": {
+    "endpoint": "https://workman.rent/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y workman-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "license": "MIT"
+}
