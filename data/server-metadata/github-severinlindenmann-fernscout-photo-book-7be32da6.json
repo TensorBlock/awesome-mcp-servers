@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-severinlindenmann-fernscout-photo-book-7be32da6",
+  "source": {
+    "issue": 12059,
+    "projectUrl": "https://github.com/severinlindenmann/fernscout-photo-book"
+  },
+  "links": {
+    "endpoint": "https://books.fernscout.ch/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}
