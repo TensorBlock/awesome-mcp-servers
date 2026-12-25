@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "hivemindos-app-superagent-api-42083a51",
+  "source": {
+    "issue": 12273,
+    "projectUrl": "https://hivemindos.app/superagent-api/"
+  },
+  "links": {
+    "endpoint": "https://api.hivemindos.app/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "HIVEMINDOS_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Proprietary (closed source hosted service). Connecting and keyword memory search are free; other actions use..."
+}
