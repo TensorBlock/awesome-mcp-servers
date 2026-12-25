@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tommac-adamant-113217bd",
+  "source": {
+    "issue": 11873,
+    "projectUrl": "https://github.com/tommac/adamant"
+  },
+  "links": {
+    "endpoint": "https://adamant.baifai.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cline",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}
