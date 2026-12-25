@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-halituzun-corehu-mcp-bb7bb926",
+  "source": {
+    "issue": 12345,
+    "projectUrl": "https://github.com/halituzun/corehu-mcp"
+  },
+  "links": {
+    "endpoint": "https://corehu.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public catalog is read-only. Account operations require OAuth at https://corehu.com/api/mcp/account."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT (public configuration repository)"
+}
