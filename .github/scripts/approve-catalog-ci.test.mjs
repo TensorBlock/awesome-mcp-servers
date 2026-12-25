@@ -29,26 +29,38 @@ test("requires the exact public fork, branch, SHA, repository, event and initial
 });
 
 const diff = ":100644 100644 " + base + " " + head + " M\tdocs/search.md\n";
-const line = "- [Service](https://example.org): A search server.\n";
-function proof({ change = diff, addition = line, workflow = "dff6379b42e6fe774477e4f1e2e9d9d06bcf0310",
-  parents = base + " " + head, contributorDiff = change } = {}) {
-  return inspect(pr, (cmd, ...args) => {
+const sidecar = ":000000 100644 " + "0".repeat(40) + " " + head + " A\tdata/server-metadata/example.json\n";
+function proof({ change = diff, workflow = "dff6379b42e6fe774477e4f1e2e9d9d06bcf0310",
+  parents = base + " " + head, contributorDiff = change, mismatched = false } = {}) {
+  let patches = 0;
+  return inspect({ ...pr, additions: 5, deletions: 1, changed_files: change.trim().split("\n").length }, (cmd, ...args) => {
     if (cmd === "fetch") return;
     if (cmd === "rev-parse") return args[0] === "FETCH_HEAD" ? merge : workflow;
     if (cmd === "show") return parents;
     if (cmd === "merge-base") return base;
     if (cmd === "diff-tree") return args.at(-1) === head ? contributorDiff : change;
-    if (cmd === "cat-file") return "# Search\n" + (args[1] === head ? addition : "");
+    if (cmd === "diff") {
+      const edit = mismatched && ++patches === 2 ? "unexpected" : "new";
+      return "diff\nindex\n--- a\n+++ b\n@@ -3 +3,3 @@\n-old\n+" + edit + "\n+\n+Use `cli <name>`\n";
+    }
     throw Error(cmd);
   });
 }
 
-test("both head and merge must add exactly one ordinary entry under the reviewed workflow", () => {
+test("multiline edits, examples, and new or updated metadata can run validation", () => {
   assert.ok(proof());
-  for (const options of [{ workflow: head }, { parents: base + " " + merge }, { contributorDiff: diff + diff },
-    { change: diff + diff }, { change: diff.replace("100644", "120000") },
+  assert.ok(proof({ change: sidecar }));
+  assert.ok(proof({ change: sidecar + diff }));
+  assert.ok(proof({ change: diff.replace("docs/search.md","data/server-metadata/example.json") }));
+});
+
+test("only matching regular catalog file changes under the reviewed workflow", () => {
+  for (const options of [{ mismatched: true }, { workflow: head }, { parents: base + " " + merge }, { contributorDiff: sidecar + diff },
+    { change: diff + diff.replace("docs/search.md", ".github/workflows/validate-registry.yml") },
+    { change: diff.replace("100644", "120000") },
     { change: diff.replace("100644", "100755") }, { change: diff.replace("docs/search.md", "package.json") },
-    { addition: line + line }, { addition: "<html>\n" }, { addition: line.replace("https:", "javascript:") }]) {
+    { change: sidecar.replace("100644", "120000") }, { change: diff.replace(" M\t", " D\t") },
+    { change: sidecar.replace("data/server-metadata/example.json", "docs/new.md") }, { change: "" }]) {
     assert.ok(!proof(options));
   }
 });

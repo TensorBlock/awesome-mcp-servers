@@ -30,33 +30,35 @@ export function matches(run, pr) {
     (!run.pull_requests?.length || (run.pull_requests.length === 1 && run.pull_requests[0].number === pr.number));
 }
 
-function singleEntry(before, after) {
-  const oldLines = before.split("\n");
-  const lines = after.split("\n");
-  if (lines.length !== oldLines.length + 1 || !after.endsWith("\n")) return false;
-  const index = lines.findIndex((line, i) => line !== oldLines[i]);
-  const entry = lines[index];
-  if (!entry || entry.length > 2048 || /[<>\p{Cc}\p{Cf}\uFFFD]/u.test(entry) ||
-      !/^- \[[^\[\]]+\]\(https:\/\/[^\s()]+\)(?::| -) \S/.test(entry)) return false;
-  lines.splice(index, 1);
-  return lines.join("\n") === before && entry;
-}
-
-function entry(base, tip, read) {
+// Approval runs read-only validation. Content quality and acceptance belong to review.
+function catalogChanges(base, tip, read) {
   if (read("rev-parse", tip + ":" + workflow).trim() !== reviewedBlob) return;
   const diff = read("diff-tree", "-r", "--no-renames", "--no-abbrev", base, tip);
-  const match = /^:100644 100644 ([a-f0-9]{40}) ([a-f0-9]{40}) M\t(docs\/[a-z0-9-]+\.md)\n$/.exec(diff);
-  if (!match) return;
-  const before = read("cat-file", "blob", match[1]);
-  const after = read("cat-file", "blob", match[2]);
-  const added = singleEntry(before, after);
-  return added && match[3] + ":" + added;
+  if (!diff) return;
+  const changes = [];
+  for (const row of diff.replace(/\n$/, "").split("\n")) {
+    const match = /^:(100644|000000) 100644 ([a-f0-9]{40}) ([a-f0-9]{40}) ([AM])\t(docs\/[a-z0-9-]+\.md|data\/server-metadata\/[a-zA-Z0-9_.-]+\.json)$/.exec(row);
+    if (!match) return;
+    const [, mode, before, after, status, path] = match;
+    if (status === "A") {
+      if (mode !== "000000" || path.startsWith("docs/")) return;
+      changes.push([path, status, after]);
+    } else {
+      if (mode !== "100644") return;
+      // main can advance; compare actual edits, not blob ids or line numbers.
+      const patch = read("diff", "--no-ext-diff", "--no-textconv", "--no-color", "-U0", before, after);
+      const edits = patch.split("\n").slice(4).filter(line => !line.startsWith("@@ "));
+      if (!edits.some(line => line.startsWith("+") || line.startsWith("-"))) return;
+      changes.push([path, status, edits]);
+    }
+  }
+  return JSON.stringify(changes);
 }
 
 // Inspect objects only. Never check out, import or run anything from a fork.
 export function inspect(pr, read = git) {
   const merge = pr.merge_commit_sha;
-  if (!pr.mergeable || pr.changed_files !== 1 || pr.additions !== 1 || pr.deletions !== 0 ||
+  if (!pr.mergeable ||
       !sha.test(merge) || !sha.test(pr.base.sha) || !Number.isSafeInteger(pr.number)) return false;
   read("fetch", "--quiet", "--no-tags", "origin", "refs/pull/" + pr.number + "/merge");
   if (read("rev-parse", "FETCH_HEAD").trim() !== merge) return false;
@@ -66,8 +68,8 @@ export function inspect(pr, read = git) {
   read("merge-base", "--is-ancestor", parents[0], "HEAD");
   const base = read("merge-base", "--all", parents[0], pr.head.sha).trim();
   if (!sha.test(base)) return false;
-  const added = entry(base, pr.head.sha, read);
-  return !!added && added === entry(parents[0], merge, read);
+  const changes = catalogChanges(base, pr.head.sha, read);
+  return !!changes && changes === catalogChanges(parents[0], merge, read);
 }
 
 export function approve(run, number, write, request = api, check = inspect) {
