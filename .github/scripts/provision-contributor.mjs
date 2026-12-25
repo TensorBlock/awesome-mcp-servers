@@ -2,6 +2,8 @@
 
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { intakeIssueNumber } from "./contribution.mjs";
+import { routeIssue } from "./triage-issue.mjs";
 
 const REPOSITORY = "TensorBlock/awesome-mcp-servers";
 const ENDPOINTS = new Set([
@@ -9,7 +11,7 @@ const ENDPOINTS = new Set([
   "https://staging-api.forge.tensorblock.co/v1/webhooks/mcp-index",
 ]);
 
-export async function provisionContributor({ enabled = false, event, endpoint, secret, fetcher = fetch }) {
+export async function provisionContributor({ enabled = false, event, endpoint, secret, githubToken, fetcher = fetch }) {
   if (!enabled) return { status: "disabled" };
   const pr = event?.pull_request;
   if (event?.action !== "opened" || event.repository?.full_name !== REPOSITORY
@@ -17,7 +19,33 @@ export async function provisionContributor({ enabled = false, event, endpoint, s
       || !Number.isSafeInteger(pr.number) || pr.number <= 0 || event.number !== pr.number) {
     throw new Error("Expected a PR-opened event for the MCP repository.");
   }
-  const author = pr.user;
+  let author = pr.user;
+  const ref = pr.head?.ref ?? "";
+  if (pr.head?.repo?.full_name === REPOSITORY && /^(?:mcp\/[^/]+-issue-|codex\/intake-issue-)/.test(ref)) {
+    const number = intakeIssueNumber(pr, REPOSITORY);
+    const skip = { pull_request: pr.number, status: "skipped_source" };
+    if (!number || ref.startsWith("mcp/claim-profile-issue-")) return skip;
+    // A source lookup failure must not trip the global account kill switch for direct PRs.
+    let issue;
+    try {
+      const response = await fetcher(`https://api.github.com/repos/${REPOSITORY}/issues/${number}`, {
+        headers: { Authorization: `Bearer ${githubToken}` },
+        redirect: "error",
+        signal: AbortSignal.timeout(10000),
+      });
+      if (response.status === 404 || response.status === 410) return skip;
+      if (!response.ok) throw new Error("Source lookup failed");
+      issue = await response.json();
+    } catch {
+      console.warn("::warning::Issue lookup unavailable; rerun this account job after recovery.");
+      return { pull_request: pr.number, status: "source_unavailable" };
+    }
+    if (issue?.number !== number || issue.pull_request || issue.repository_url !== `https://api.github.com/repos/${REPOSITORY}`) return skip;
+    const route = routeIssue(issue)?.id;
+    if (route && !["metadata", "server-submission"].includes(route)) return skip;
+    if (!route && ref.startsWith("codex/") && !/^\[Server Submission\]/i.test(issue.title ?? "")) return skip;
+    author = issue.user;
+  }
   if (author?.type !== "User" || author.id === 10137) {
     return { pull_request: pr.number, status: "skipped_non_human" };
   }
@@ -44,6 +72,7 @@ async function main() {
     enabled,
     event: enabled ? JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, "utf8")) : undefined,
     endpoint: process.env.MCP_ACCOUNT_PROVISIONING_URL,
+    githubToken: process.env.GITHUB_TOKEN,
     secret: process.env.MCP_ACCOUNT_PROVISIONING_SECRET,
   });
   console.log(JSON.stringify(result));
