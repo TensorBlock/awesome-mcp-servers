@@ -13,7 +13,9 @@
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "Anonymous free tier; optional API key for additional access."
+    ]
   },
   "clients": [
     "Claude Desktop",
@@ -22,5 +24,5 @@
     "VS Code",
     "Windsurf"
   ],
-  "license": "Proprietary (hosted remote MCP service; open-source MIT rule benchmark at..."
+  "license": "Proprietary"
 }
