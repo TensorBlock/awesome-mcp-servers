@@ -6,13 +6,14 @@
     "projectUrl": "https://github.com/Jord9211/floodcheck-mcp"
   },
   "links": {
+    "homepage": "https://floodcheck.us",
     "docs": "https://floodcheck.us/#developers"
   },
   "install": {
     "commands": [
       "npx -y @jordysupport/floodcheck-mcp"
     ],
-    "env": [],
+    "env": ["FLOODCHECK_API_KEY"],
     "confidence": "medium"
   },
   "transport": [
@@ -36,10 +37,10 @@
     "names": [
       "floodcheck_risk_summary",
       "floodcheck_batch_risk",
-      "floodcheck_flood_zone",
+      "floodcheck_zone",
       "floodcheck_storm_surge",
       "floodcheck_surge_depth",
-      "floodcheck_sources",
+      "floodcheck_by_address",
       "floodcheck_credits"
     ],
     "source": "self_reported"
