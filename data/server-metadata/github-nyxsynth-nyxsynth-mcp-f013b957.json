@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nyxsynth-nyxsynth-mcp-f013b957",
+  "source": {
+    "issue": 11967,
+    "projectUrl": "https://github.com/NyxSynth/nyxsynth-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Antigravity",
+    "LangGraph"
+  ],
+  "license": "MIT"
+}
