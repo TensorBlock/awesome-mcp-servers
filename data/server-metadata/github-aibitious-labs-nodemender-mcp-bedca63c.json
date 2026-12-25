@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aibitious-labs-nodemender-mcp-bedca63c",
+  "source": {
+    "issue": 12355,
+    "projectUrl": "https://github.com/Aibitious-Labs/nodemender-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.nodemender.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT"
+  ],
+  "license": "Apache-2.0 for the public documentation and example configuration. The hosted service has separate..."
+}
