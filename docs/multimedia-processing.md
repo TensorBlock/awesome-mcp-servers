@@ -194,6 +194,7 @@ Servers focused on generating or manipulating images, processing video, audio tr
 - [hammeiam/koroko-speech-mcp](https://github.com/hammeiam/koroko-speech-mcp): Provides high-quality text-to-speech capabilities using the Kokoro TTS model with customizable voice and speed options.
 - [JavaProgrammerLB/unsplash-mcp-server](https://github.com/JavaProgrammerLB/unsplash-mcp-server): Facilitates image searches on Unsplash using a Java-based MCP server.
 - [Tooflex/davinci-resolve-mcp](https://github.com/Tooflex/davinci-resolve-mcp): Facilitates AI-driven control over DaVinci Resolve Studio for advanced editing and media management.
+- [Nuco1231231321/cleanvideotext-mcp](https://github.com/Nuco1231231321/cleanvideotext-mcp): Inspect subtitles and extract keyframes locally with FFmpeg, or submit paid cloud jobs to remove burned-in subtitles, logos and moving watermarks.
 - [obre10off/spotify-mcp](https://github.com/obre10off/spotify-mcp): Control Spotify playback using natural language commands through an MCP client.
 - [ahujasid/ableton-mcp](https://github.com/ahujasid/ableton-mcp): Connects Ableton Live to Claude AI for interactive music production and session control via the Model Context Protocol.
 - [marcelmarais/spotify-mcp-server](https://github.com/marcelmarais/spotify-mcp-server): A lightweight server enabling AI assistants to control Spotify playback and manage playlists.
