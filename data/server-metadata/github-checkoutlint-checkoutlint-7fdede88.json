@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-checkoutlint-checkoutlint-7fdede88",
+  "source": {
+    "issue": 12098,
+    "projectUrl": "https://github.com/checkoutlint/checkoutlint"
+  },
+  "links": {
+    "endpoint": "https://checkoutlint.dev/api/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Gemini CLI",
+    "Codex"
+  ],
+  "license": "MIT"
+}
