@@ -869,3 +869,5 @@ Servers integrating with CRM platforms, marketing analytics, customer data platf
 
 - [Xiangpai Lighting B2B Factory MCP](https://www.xiangpailighting.com/api/mcp): Official hosted Streamable HTTP server for searching the lighting catalog, checking product specifications, calculating fixture sizing, and submitting custom quote requests.
 - [Nowmic Lighting MCP](https://www.nowmic.com/api/mcp): Official hosted Streamable HTTP server for searching the lighting catalog, checking product specifications, and calculating fixture sizing.
+
+- [Kisvana Atelier MCP](https://kisvana.com/api/mcp): Official Shopify hosted Streamable HTTP Remote MCP server for bespoke Chinese birth chart (BaZi) & untreated Five Elements natural gemstone bracelets, store policies, and FAQs.
