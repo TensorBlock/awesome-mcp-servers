@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-drnicom-quiero-licitar-conector-2e59e414",
+  "source": {
+    "issue": 11743,
+    "projectUrl": "https://github.com/DrNicoM/quiero-licitar-conector"
+  },
+  "links": {
+    "endpoint": "https://quierolicitar.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "MIT (repository files)"
+}

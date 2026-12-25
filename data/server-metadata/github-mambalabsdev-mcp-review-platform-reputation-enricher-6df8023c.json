@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-review-platform-reputation-enricher-6df8023c",
+  "source": {
+    "issue": 10939,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-review-platform-reputation-enricher"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-review-platform-reputation-enricher"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}

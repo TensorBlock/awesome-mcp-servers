@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "pelesim-com-mcp-744e90cd",
+  "source": {
+    "issue": 11092,
+    "projectUrl": "https://pelesim.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.pelesim.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "ChatGPT",
+    "VS Code"
+  ],
+  "license": "Proprietary (hosted service, free to connect)"
+}

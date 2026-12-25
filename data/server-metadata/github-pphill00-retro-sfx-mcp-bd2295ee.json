@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pphill00-retro-sfx-mcp-bd2295ee",
+  "source": {
+    "issue": 11710,
+    "projectUrl": "https://github.com/pphill00/retro-sfx-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code (tested on Windows)"
+  ],
+  "license": "MIT"
+}
