@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "cleanmail-dev-mcp-html-78ca46ad",
+  "source": {
+    "projectUrl": "https://cleanmail.dev/mcp.html"
+  },
+  "links": {
+    "homepage": "https://cleanmail.dev",
+    "docs": "https://cleanmail.dev/docs.html",
+    "endpoint": "https://cleanmail.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Add the endpoint as a remote MCP server and send a CleanMail API key with each tool call. The key is accepted in the X-API-Key header, in an Authorization: Bearer <key> header, or in the api_key query parameter.",
+      "The initialize and tools/list methods are public and need no key; tools/call is refused without one."
+    ]
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "CLEANMAIL_API_KEY"
+    ],
+    "confidence": "high"
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Any MCP client that speaks Streamable HTTP"
+  ],
+  "tools": {
+    "count": 2,
+    "names": [
+      "verify_email",
+      "check_domain"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Proprietary (hosted service)",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "initialize and tools/list answered HTTP 200 without credentials and returned exactly the two tools listed above. tools/call answered HTTP 401 without an API key, as intended. A paid tool call was not exercised as part of this check."
+    ]
+  }
+}
