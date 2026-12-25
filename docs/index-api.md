@@ -56,7 +56,7 @@ GET /v1/servers/recent?limit=
 GET /v1/servers/updated?limit=
 GET /v1/servers/{id}
 GET /v1/servers/{id}/badge.svg
-GET /v1/servers/{id}/install-config?client=claude-desktop|cursor|codex|vscode
+GET /v1/servers/{id}/install-config?client=claude-desktop|claude-code|cursor|codex|vscode|windsurf|cline
 GET /v1/servers/{id}/install-config?client=codex&format=toml
 ```
 
@@ -172,6 +172,9 @@ copy use `nativeConfig.content`. If absent, read `notes` instead of copying a pl
 | Client | Native destination |
 | --- | --- |
 | Claude Desktop | Local: `claude_desktop_config.json`. Remote: HTTPS URL for [Connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp), not a JSON file. |
+| [Claude Code](https://code.claude.com/docs/en/mcp) | Project `.mcp.json`; Streamable HTTP uses `type: "http"` and `url` |
+| [Windsurf](https://docs.devin.ai/windsurf/plugins/cascade/mcp) | Open `mcp_config.json` from Cascade; remote servers use `serverUrl` |
+| [Cline](https://docs.cline.bot/mcp/mcp-overview) | `cline_mcp_settings.json`; Streamable HTTP uses `type: "streamableHttp"` and `url` |
 | Cursor | `.cursor/mcp.json` |
 | VS Code | [Copilot user config](https://code.visualstudio.com/docs/agents/reference/mcp-configuration) in `~/.copilot/mcp-config.json`, not the legacy editor file |
 | Codex | `config.toml` for stdio or Streamable HTTP |

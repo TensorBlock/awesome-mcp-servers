@@ -8,7 +8,8 @@
   "install": {
     "commands": [
       "npm install -g webpilot-cli",
-      "npx playwright@1.66.1 install chromium --only-shell"
+      "npx playwright@1.66.1 install chromium --only-shell",
+      "npm exec --package=webpilot-cli -- wpilot --mcp --compact"
     ],
     "env": [],
     "confidence": "medium"
@@ -17,7 +18,7 @@
     "stdio"
   ],
   "auth": {
-    "type": "api-key",
+    "type": "none",
     "notes": [
       "No API key for local use. Websites may require their own login."
     ]
