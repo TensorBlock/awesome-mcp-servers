@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gravelhost-com-ai-connector-27f5b2a8",
+  "source": {
+    "issue": 11740,
+    "projectUrl": "https://gravelhost.com/ai-connector"
+  },
+  "links": {
+    "endpoint": "https://mcp.gravelhost.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Cursor",
+    "Codex",
+    "Perplexity"
+  ],
+  "license": "Proprietary hosted service. The Cursor and Grok Build client plugin is MIT licensed."
+}

@@ -1,27 +1,30 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-0xtrou-cozy-ui-7d1bde6d",
+  "id": "github-zsthimself-fatedial-bazi-mcp-5d4ab26c",
   "source": {
-    "issue": 8209,
-    "projectUrl": "https://github.com/0xtrou/cozy-ui"
+    "issue": 11721,
+    "projectUrl": "https://github.com/zsthimself/fatedial-bazi-mcp"
   },
   "install": {
     "commands": [
-      "npx -y @0xtrou/cozy-ui-mcp"
+      "npx -y fatedial-bazi-mcp"
     ],
     "env": [],
     "confidence": "medium"
   },
+  "transport": [
+    "stdio"
+  ],
   "auth": {
     "type": "none",
     "notes": []
   },
   "clients": [
-    "Claude Code",
     "Claude Desktop",
     "Cursor",
     "VS Code",
-    "mcpfs"
+    "Windsurf",
+    "Cline"
   ],
   "license": "MIT"
 }
