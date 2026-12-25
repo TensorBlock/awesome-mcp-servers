@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-luckysolanki902-webpilot-df42ac4e",
+  "source": {
+    "issue": 12527,
+    "projectUrl": "https://github.com/luckysolanki902/webpilot"
+  },
+  "install": {
+    "commands": [
+      "npm install -g webpilot-cli",
+      "npx playwright@1.66.1 install chromium --only-shell"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "No API key for local use. Websites may require their own login."
+    ]
+  },
+  "clients": [
+    "MCP clients with local stdio support"
+  ],
+  "license": "MIT"
+}
