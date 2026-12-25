@@ -12,9 +12,9 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "oauth",
+    "type": "none",
     "notes": [
-      "oauth"
+      "Public catalog is read-only. Account operations require OAuth at https://corehu.com/api/mcp/account."
     ]
   },
   "clients": [
