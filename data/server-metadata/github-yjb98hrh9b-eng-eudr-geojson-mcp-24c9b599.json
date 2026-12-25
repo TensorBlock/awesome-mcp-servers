@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yjb98hrh9b-eng-eudr-geojson-mcp-24c9b599",
+  "source": {
+    "issue": 12093,
+    "projectUrl": "https://github.com/yjb98hrh9b-eng/eudr-geojson-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Codex"
+  ],
+  "license": "MIT"
+}
