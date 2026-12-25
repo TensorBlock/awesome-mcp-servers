@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "imario-ai-docs-agent-setup-mcp-439a379b",
+  "source": {
+    "issue": 12271,
+    "projectUrl": "https://imario.ai/docs/agent-setup/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.imario.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude.ai",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "Apache-2.0"
+}
