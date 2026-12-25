@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-traqx-factory-uk-environment-checks-mcp-0ee071a0",
+  "source": {
+    "issue": 12200,
+    "projectUrl": "https://github.com/traqx-factory/uk-environment-checks-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y https://github.com/traqx-factory/uk-environment-checks-mcp/releases/download/v1.0.0/uk-environment-checks-mcp-1.0.0.tgz"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Tested with Claude Code and MCP Inspector on Linux"
+  ],
+  "license": "MIT"
+}
