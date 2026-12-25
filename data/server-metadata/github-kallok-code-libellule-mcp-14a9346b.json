@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kallok-code-libellule-mcp-14a9346b",
+  "source": {
+    "issue": 12423,
+    "projectUrl": "https://github.com/kallok-code/libellule-mcp"
+  },
+  "links": {
+    "endpoint": "https://kalloktherok1994-libellule-mcp.hf.space/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "any MCP client with Streamable HTTP support"
+  ],
+  "license": "MIT"
+}
