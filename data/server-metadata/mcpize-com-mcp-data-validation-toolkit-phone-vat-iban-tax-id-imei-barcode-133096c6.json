@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mcpize-com-mcp-data-validation-toolkit-phone-vat-iban-tax-id-imei-barcode-133096c6",
+  "source": {
+    "issue": 11959,
+    "projectUrl": "https://mcpize.com/mcp/data-validation-toolkit-phone-vat-iban-tax-id-imei-barcode"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude.ai",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}

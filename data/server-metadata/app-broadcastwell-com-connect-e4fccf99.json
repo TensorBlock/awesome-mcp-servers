@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "app-broadcastwell-com-connect-e4fccf99",
+  "source": {
+    "issue": 11773,
+    "projectUrl": "https://app.broadcastwell.com/connect"
+  },
+  "links": {
+    "endpoint": "https://app.broadcastwell.com/mcp/public"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ]
+}

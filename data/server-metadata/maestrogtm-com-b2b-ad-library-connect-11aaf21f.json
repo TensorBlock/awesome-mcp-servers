@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "maestrogtm-com-b2b-ad-library-connect-11aaf21f",
+  "source": {
+    "issue": 11350,
+    "projectUrl": "https://maestrogtm.com/b2b-ad-library/connect/"
+  },
+  "links": {
+    "endpoint": "https://library.maestrogtm.com/mcp",
+    "docs": "https://library.maestrogtm.com/agent-guide.md",
+    "homepage": "https://maestrogtm.com/b2b-ad-library/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public ad search needs no key. Saving to boards and tracking brands require a personal key sent as a bearer token."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "Proprietary hosted service",
+  "tools": {
+    "count": 36,
+    "names": [
+      "aggregate_ads",
+      "build_reference_pack",
+      "compare_brands",
+      "find_examples",
+      "find_inspiration",
+      "find_similar",
+      "get_ad",
+      "get_advertiser",
+      "get_board",
+      "get_brand_brief",
+      "get_brand_playbook",
+      "get_collection",
+      "get_family",
+      "get_landing_page",
+      "get_status",
+      "get_taxonomy",
+      "get_tracked_ads",
+      "get_video_breakdown",
+      "list_advertisers",
+      "list_brand_playbooks",
+      "list_collections",
+      "list_landing_pages",
+      "list_my_boards",
+      "list_templates",
+      "list_tracked_brands",
+      "match_campaign",
+      "remix_ad",
+      "research_brand",
+      "save_to_board",
+      "search_ads",
+      "search_transcripts",
+      "similar_brands",
+      "track_brand",
+      "view_creative",
+      "visual_search",
+      "whats_new"
+    ],
+    "source": "self_reported"
+  }
+}
