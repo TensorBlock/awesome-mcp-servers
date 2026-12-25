@@ -45,4 +45,3 @@ jobs:
         run: node .github/scripts/create-client-config-request-pr.mjs
         env:
           GITHUB_TOKEN: ${{ steps.automation-token.outputs.token }}
-          MCP_APP_TOKEN_USED: ${{ steps.automation-token.outputs.app-token-used }}

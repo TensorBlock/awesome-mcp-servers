@@ -6,7 +6,7 @@
     "projectUrl": "https://martllm.com/docs/mcp?ref=agent:awesome-mcp-servers"
   },
   "links": {
-    "repo": "https://github.com/al-global-tech/martllm",
+    "repo": "https://github.com/AL-Global-Org/martllm-claude-plugin",
     "docs": "https://martllm.com/docs/mcp",
     "endpoint": "https://api.martllm.com/mcp"
   },
@@ -27,5 +27,21 @@
     "Cursor",
     "Codex"
   ],
-  "license": "Proprietary (hosted service); setup configs and plugins: https://github.com/al-global-tech/martllm"
+  "license": "Proprietary (hosted service); setup configs and plugins: https://github.com/al-global-tech/martllm",
+  "description": "Marketplace of paid image, video, music and speech models over MCP. A quote call returns the hard maximum cost of the next request and generation runs inside that ceiling. 1,443 models; keyless browse and quote.",
+  "category": "AI & LLM Integration",
+  "tools": {
+    "count": 63,
+    "names": [
+      "get_model",
+      "list_models",
+      "quote",
+      "generate_image",
+      "edit_image",
+      "make_speech",
+      "start_music",
+      "balance"
+    ],
+    "source": "verified"
+  }
 }

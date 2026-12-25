@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "code": "duplicate_url",
+    "message": "Duplicate URL also appears at docs/data-analysis--business-intelligence.md:426",
+    "entryId": "github-younkyum-appcanto-mcp-41858d9c",
+    "sourcePath": "docs/data-analysis--business-intelligence.md",
+    "line": 444
+  },
+  {
+    "code": "duplicate_url",
+    "message": "Duplicate URL also appears at docs/healthcare--life-sciences.md:86",
+    "entryId": "github-whimbrelresearch-whimbrel-mcp-23b85724",
+    "sourcePath": "docs/healthcare--life-sciences.md",
+    "line": 87
+  },
+  {
+    "code": "duplicate_url",
+    "message": "Duplicate URL also appears at docs/marketing-sales--crm.md:688",
+    "entryId": "referralmeter-com-d75e8062",
+    "sourcePath": "docs/marketing-sales--crm.md",
+    "line": 691
+  },
+  {
+    "code": "duplicate_url",
+    "message": "Duplicate URL also appears at docs/marketing-sales--crm.md:769",
+    "entryId": "github-bibarud-pitchseal-f5ad0953",
+    "sourcePath": "docs/marketing-sales--crm.md",
+    "line": 770
+  },
+  {
+    "code": "duplicate_url",
+    "message": "Duplicate URL also appears at docs/security.md:397",
+    "entryId": "github-ausbizstack-ausbizstack-github-io-3aea221a",
+    "sourcePath": "docs/security.md",
+    "line": 400
+  }
+]
