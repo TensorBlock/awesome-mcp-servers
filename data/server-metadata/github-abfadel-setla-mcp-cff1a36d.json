@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-abfadel-setla-mcp-cff1a36d",
+  "source": {
+    "projectUrl": "https://github.com/abfadel/setla-mcp"
+  },
+  "links": {
+    "homepage": "https://setla.ai",
+    "docs": "https://setla.ai/docs/mcp",
+    "endpoint": "https://api.setla.ai/v1/mcp/discovery"
+  },
+  "transport": ["streamable-http"],
+  "auth": {
+    "type": "none",
+    "notes": ["The public discovery endpoint requires no key."]
+  },
+  "tools": {
+    "count": 1,
+    "names": ["get_verification_capabilities"],
+    "source": "self_reported"
+  }
+}
