@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nuco1231231321-cleanvideotext-mcp-5224caf6",
+  "source": {
+    "issue": 12372,
+    "projectUrl": "https://github.com/Nuco1231231321/cleanvideotext-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:Nuco1231231321/cleanvideotext-mcp"
+    ],
+    "env": [
+      "CLEANVIDEOTEXT_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
