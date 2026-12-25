@@ -15,5 +15,8 @@
   "clients": [
     "MCP Python SDK 2.3.0"
   ],
-  "license": "No license declared in the repository"
+  "license": "No license declared in the repository",
+  "links": {
+    "endpoint": "https://q4agents.com/mcp/regression-tests"
+  }
 }
