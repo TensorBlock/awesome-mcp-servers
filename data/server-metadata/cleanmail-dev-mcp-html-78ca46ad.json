@@ -43,15 +43,9 @@
   },
   "license": "Proprietary (hosted service)",
   "verification": {
-    "status": "partial",
+    "status": "self_reported",
     "notes": [
       "initialize and tools/list answered HTTP 200 without credentials and returned exactly the two tools listed above. tools/call answered HTTP 401 without an API key, as intended. A paid tool call was not exercised as part of this check."
     ]
-  },
-  "community": {
-    "maintainedBy": [
-      "@skyradical"
-    ],
-    "claimed": true
   }
 }
