@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sequico-server-noonien-bec1b41c",
+  "source": {
+    "issue": 12072,
+    "projectUrl": "https://github.com/sequico/server-noonien"
+  },
+  "install": {
+    "commands": [
+      "npx -y server-noonien"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "OpenCode",
+    "Cline",
+    "any MCP stdio client"
+  ],
+  "license": "MPL-2.0"
+}
