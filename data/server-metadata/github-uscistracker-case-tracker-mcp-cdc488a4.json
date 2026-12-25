@@ -8,14 +8,6 @@
   "links": {
     "endpoint": "https://uscistracker.co/mcp"
   },
-  "install": {
-    "commands": [
-      "npm install uscistracker",
-      "npx uscistracker-cli"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "streamable-http"
   ],
