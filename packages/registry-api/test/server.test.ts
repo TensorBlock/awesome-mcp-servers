@@ -366,6 +366,13 @@ describe("registry API server", () => {
     }
   });
 
+  it.each(["claude-code", "windsurf", "cline"])("serves native JSON for %s", async client => {
+    const baseUrl = await startServer();
+    const response = await fetch(`${baseUrl}/v1/servers/postgres-mcp/install-config?client=${client}`);
+    expect(response.status).toBe(200);
+    expect(await response.json()).toMatchObject({ client, nativeConfig: { format: "json" } });
+  });
+
   it("serves Codex TOML for a direct-copy request while default JSON stays available", async () => {
     const baseUrl = await startServer();
     const url = `${baseUrl}/v1/servers/postgres-mcp/install-config?client=codex`;
