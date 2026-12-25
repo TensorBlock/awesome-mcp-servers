@@ -7,6 +7,20 @@ export function isAutomationBot(user) {
   return [APP, ACTIONS].some(bot => bot.id === user?.id && bot.login === user.login);
 }
 
+export function intakeIssueNumber(pr, repository) {
+  if (pr.base.ref !== "main" || pr.head.repo?.full_name !== repository) return null;
+  const bot = isAutomationBot(pr.user);
+  const intake = pr.user?.id === 6146503 && pr.user.login === "wilsonccccc";
+  const match = bot
+    ? /^mcp\/(?:add-server|claim-profile|improve-metadata)-issue-([1-9]\d*)$/.exec(pr.head.ref)
+    : intake && /^codex\/intake-issue-([1-9]\d*)$/.exec(pr.head.ref);
+  if (!match || !Number.isSafeInteger(Number(match[1]))) return null;
+  const source = match[1];
+  return pr.body?.split(/\r?\n/).some(line =>
+    line === `Closes #${source}` || (bot && line === `https://github.com/${repository}/issues/${source}`)
+  ) ? Number(source) : null;
+}
+
 export function configureBot(run) {
   const bot = process.env.MCP_APP_TOKEN_USED === "true" ? APP : ACTIONS;
   run("git", ["config", "user.name", bot.login]);
