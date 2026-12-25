@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-srinivasan-78-repo2graph-49fe75cd",
+  "source": {
+    "issue": 12061,
+    "projectUrl": "https://github.com/Srinivasan-78/repo2graph"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Srinivasan-78 in #12061 under the community profile-claim process.",
+      "Requested profile metadata in #12061: Category: Code Analysis & Quality Transport: unknown Auth: unknown Install confidence: medium License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Srinivasan-78"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
