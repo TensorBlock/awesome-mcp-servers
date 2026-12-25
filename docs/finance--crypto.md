@@ -431,6 +431,7 @@ Servers dealing with financial data, stock markets, cryptocurrency exchanges/dat
 - [blake365/options-chain](https://github.com/blake365/options-chain): Facilitates AI-driven access to Tradier's options chain and historical prices via Claude Desktop.
 - [notorious-d-e-v/solana-mcp-explorer](https://github.com/notorious-d-e-v/solana-mcp-explorer): Navigate and explore MCP Servers within the Solana ecosystem effortlessly.
 - [alextianyushi/mcp-demo](https://github.com/alextianyushi/mcp-demo): Facilitates the extraction and analysis of Solidity contracts from GitHub repositories using Claude Desktop.
+- [x402 Token Verdict](https://token.samedaydesk.com): Summarizes token liquidity and risk signals on Base, Ethereum, and Solana. Streamable HTTP endpoint: `https://token.samedaydesk.com/mcp`. Metered calls cost 0.001 USDC on Base via x402. Official MCP Registry: `io.github.epistemedeus/x402-token-verdict`.
 - [dimitrov-d/solana-limit-order-mcp](https://github.com/dimitrov-d/solana-limit-order-mcp): Facilitates AI-driven limit order management on Solana using Jupiter, enhancing AI model interactions with blockchain systems.
 - [nearai/near-mcp](https://github.com/nearai/near-mcp): Facilitates secure interaction with NEAR blockchain accounts and functionalities for AI models using the Model Context Protocol.
 - [jagreehal/mcp-payment-example](https://github.com/jagreehal/mcp-payment-example): A robust payment system leveraging MCP for seamless AI integration and interactive development, featuring multi-currency support and advanced fraud detection.
