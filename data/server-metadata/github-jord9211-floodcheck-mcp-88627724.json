@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jord9211-floodcheck-mcp-88627724",
+  "source": {
+    "issue": 12415,
+    "projectUrl": "https://github.com/Jord9211/floodcheck-mcp"
+  },
+  "links": {
+    "homepage": "https://floodcheck.us",
+    "docs": "https://floodcheck.us/#developers"
+  },
+  "install": {
+    "commands": [
+      "npx -y @jordysupport/floodcheck-mcp"
+    ],
+    "env": ["FLOODCHECK_API_KEY"],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key, requires FLOODCHECK_API_KEY (25 free trial credits at https://floodcheck.us/#developers; /v1/sources requires no key)"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Codex"
+  ],
+  "tools": {
+    "count": 7,
+    "names": [
+      "floodcheck_risk_summary",
+      "floodcheck_batch_risk",
+      "floodcheck_zone",
+      "floodcheck_storm_surge",
+      "floodcheck_surge_depth",
+      "floodcheck_by_address",
+      "floodcheck_credits"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Official MCP Registry io.github.Jord9211/floodcheck-mcp@3.0.1 (active), npm @jordysupport/floodcheck-mcp@3.0.1",
+      "Metadata updated from issue #12415. Source: - Official MCP Registry: https://registry.modelcontextprotocol.io/v0/servers?search=floodcheck - npm package: https://www.npmjs.com/package/@jordysupport/floodcheck-mcp - Website & developer docs:..."
+    ]
+  }
+}
