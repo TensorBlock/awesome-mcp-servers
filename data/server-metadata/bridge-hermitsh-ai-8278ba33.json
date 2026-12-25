@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bridge-hermitsh-ai-8278ba33",
+  "source": {
+    "issue": 12584,
+    "projectUrl": "https://bridge.hermitsh.ai/?via=tensorblock"
+  },
+  "links": {
+    "endpoint": "https://bridge.hermitsh.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude. Other clients are untested."
+  ],
+  "license": "MIT"
+}
