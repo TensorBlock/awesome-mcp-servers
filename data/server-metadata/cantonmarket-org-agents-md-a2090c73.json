@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "cantonmarket-org-agents-md-a2090c73",
+  "source": {
+    "issue": 12350,
+    "projectUrl": "https://www.cantonmarket.org/agents.md"
+  },
+  "links": {
+    "endpoint": "https://mcp.cantonmarket.org/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "license": "Hosted service (no public source repo); free self-service agent tokens, rate-limited."
+}
