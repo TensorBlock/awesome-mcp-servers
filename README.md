@@ -53,7 +53,7 @@ Choose the path that matches what you want to do.
 
 - Use the hosted API at [https://mcp-index.tensorblock.co](https://mcp-index.tensorblock.co) to search servers, fetch normalized profiles, list categories, or generate install-config previews.
 - Request another install target with the [client config issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=request-client-config.yml). Include the client name, expected config shape, example config, and official docs. Clear requests generate a draft client-config spec PR so maintainers can review the target before implementation.
-- Help improve the config generator for Claude Desktop, Cursor, Codex, VS Code, and future clients.
+- Help improve the config generator for Claude Desktop, Claude Code, Cursor, Codex, VS Code, Windsurf, and Cline.
 
 **If you want to improve the index itself:**
 
@@ -123,7 +123,7 @@ For programmatic search, profiles and install configs, [create a free Registry A
 - `GET /v1/servers/updated?limit=12` - list recently updated entries using git-derived catalog timestamps.
 - `GET /v1/servers/{id}` - fetch the normalized profile for one MCP server.
 - `GET /v1/servers/{id}/badge.svg` - render a TensorBlock MCP Index badge for project READMEs.
-- `GET /v1/servers/{id}/install-config?client=claude-desktop` - generate an MCP client config for Claude Desktop, Cursor, Codex, or VS Code.
+- `GET /v1/servers/{id}/install-config?client=claude-desktop` - generate a [native client config](docs/index-api.md#native-client-output).
 - `https://tensorblock.co/mcp/servers/{id}` - share a public website profile for an indexed server.
 
 What the API supports today:
@@ -133,7 +133,7 @@ What the API supports today:
 - Browse recently added and recently updated servers.
 - Browse all categories with entry counts.
 - Fetch a normalized server profile by stable server id.
-- Generate install-config previews for Claude Desktop, Cursor, Codex, and VS Code.
+- Generate install-config previews for Claude Desktop, Claude Code, Cursor, Codex, VS Code, Windsurf, and Cline.
 
 We want this registry to support more MCP clients and installation formats over time. If you want another client, package manager, transport, auth flow, or metadata field supported, please open an issue or PR with the expected config shape and examples.
 

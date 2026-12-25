@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { generateClientConfig } from "../src/generateConfig.js";
+import { CLIENTS, generateClientConfig } from "../src/generateConfig.js";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
 import { readFileSync } from "node:fs";
 import { buildCatalogFromMarkdown } from "../../catalog-builder/src/buildCatalog.js";
@@ -405,12 +405,28 @@ describe("native install targets", () => {
   const local = createEntry({ install: { commands: ["npx demo-mcp"], env: ["API_KEY"], confidence: "medium" } });
   const remote = createEntry({ links: { ...local.links, endpoint: "https://example.org/mcp" }, transport: ["streamable-http"] });
 
-  it.each(["claude", "cursor", "vscode"] as const)("renders %s local JSON without changing the API object", client => {
+  it.each(["claude", "cursor", "vscode", "claude-code", "windsurf", "cline"] as const)("renders %s local JSON without changing the API object", client => {
     const output = generateClientConfig(local, client);
     const target = { command: "npx", args: ["demo-mcp"], env: { API_KEY: "<API_KEY>" } };
     expect(output.config.mcpServers[local.id]).toEqual(target);
     expect(JSON.parse(output.nativeConfig!.content).mcpServers[local.id]).toEqual(
-      client === "vscode" ? { type: "stdio", ...target } : target);
+      client === "vscode" || client === "claude-code" ? { type: "stdio", ...target } : target);
+  });
+
+  it.each(["streamable-http", "sse"] as const)("preserves %s transport in client files", transport => {
+    const url = "https://mcp.dubwarz.live/MCP";
+    const entry = { ...remote, links: { ...remote.links, endpoint: url }, transport: [transport] };
+    const sse = transport === "sse";
+    for (const [client, filename, target] of [
+      ["claude-code", ".mcp.json", { type: sse ? "sse" : "http", url }],
+      ["windsurf", "mcp_config.json", { serverUrl: url }],
+      ["cline", "cline_mcp_settings.json", { type: sse ? "sse" : "streamableHttp", url }],
+    ] as const) {
+      const output = generateClientConfig(entry, client);
+      expect(output.config.mcpServers[entry.id]).toEqual({ url });
+      expect(output.nativeConfig).toMatchObject({ filename, format: "json" });
+      expect(JSON.parse(output.nativeConfig!.content)).toEqual({ mcpServers: { [entry.id]: target } });
+    }
   });
 
   it("distinguishes Claude connector URLs from desktop JSON and local-only endpoints", () => {
@@ -431,7 +447,7 @@ describe("native install targets", () => {
     }
   });
 
-  it.each(["claude", "cursor", "codex", "vscode"] as const)("omits placeholder output for %s", client => {
+  it.each(CLIENTS)("omits placeholder output for %s", client => {
     expect(generateClientConfig(createEntry(), client).nativeConfig).toBeUndefined();
   });
 });
