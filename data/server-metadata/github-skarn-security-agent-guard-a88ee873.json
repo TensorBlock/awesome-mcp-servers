@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "mcp"
+      "skarn mcp"
     ],
     "env": [],
     "confidence": "medium"
@@ -23,8 +23,8 @@
     "Claude Code",
     "Codex CLI",
     "Gemini CLI",
-    "Grok Build (formerly Cursor)",
-    "VS Code"
+    "VS Code",
+    "Grok Build"
   ],
   "license": "MIT (configuration repository); the skarn binary is proprietary"
 }
