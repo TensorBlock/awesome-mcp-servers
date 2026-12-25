@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "docs-freetheai-org-api-mcp-8a0ddce5",
+  "source": {
+    "issue": 12456,
+    "projectUrl": "https://docs.freetheai.org/api/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.freetheai.org/public"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "unknown"
+}
