@@ -235,5 +235,3 @@ Browse the full directory in the category pages below, or use the [Registry API]
     <img alt="TensorBlock Awesome MCP Servers star history" src="https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;legend=bottom-right" />
   </picture>
 </a>
-- [Xiangpai Lighting B2B Factory MCP](https://www.xiangpailighting.com/api/mcp) - Official remote Streamable HTTP MCP server for Zhongshan Xiangpai Lighting B2B factory (Spanish alabaster & brass hotel lighting catalog, 110-240V/ETL/CE/SAA specs, sizing calculator & OEM RFQ).
-- [Nowmic Lighting MCP](https://www.nowmic.com/api/mcp) - Official remote Streamable HTTP MCP server for Nowmic Lighting (Spanish alabaster & brass fixtures, US 120V/EU 230V compliance & sloped-ceiling downrod calculator).
