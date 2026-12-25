@@ -25,6 +25,7 @@ Servers providing web search capabilities or interfacing with specialized search
 
 - [Shortlist SaaS](https://shortlistsaas.com/mcp-server): Agents can rank SaaS listings by fit to a stated need, search listings, retrieve a listing, and list categories. Remote Streamable HTTP, no authentication. https://shortlistsaas.com/mcp
 
+- [morvs-ai/morvs-plugins](https://github.com/morvs-ai/morvs-plugins): Query US public records for any company, agency or registry: SEC filings, FDA recalls, OFAC sanctions, SAM exclusions, HHS-OIG exclusions, DOJ and CFPB enforcement, federal contracts, lobbying, FINRA, federal courts, and 50 curated accountability registers (drone registry, California data broker register, forced-labor register, PFAS drinking-water...
 - [Job Opportunities API (JOA)](https://github.com/lucagiftzek/joa-mcp): Remote Streamable HTTP MCP server (`https://api.jobopportunitiesapi.org/mcp`) for searching live job postings collected from employers' own career sites, with company hiring trends and a change feed. Free plan; the coverage tool needs no key.
 
 
@@ -753,4 +754,4 @@ Servers providing web search capabilities or interfacing with specialized search
 - [CancelYourSaas/leadcut-mcp](https://github.com/CancelYourSaas/leadcut-mcp): Find local businesses by type and city in open map data, read their websites, and save a CSV with emails, phone numbers and the page each email came from. Emails are never guessed. Free and MIT, runs on your own computer.
 - [The Jobs API](https://thejobsapi.com/docs/mcp): Search job postings by title and location, read a posting by ID, and compare active openings by region or hiring system. Streamable HTTP at `https://api.thejobsapi.com/mcp` with a bearer API key.
 - [qordjr2037-ctrl/site-search-audit-mcp](https://github.com/qordjr2037-ctrl/b2b-free-tools/tree/main/mcp-site-search-audit) 📇 🏠 - Offline site & docs search zero-result query auditor, Elasticsearch/SearchOne synonym generator, and sitemap readiness MCP server ([Free Web Tool](https://qordjr2037-ctrl.github.io/b2b-free-tools/site-search-zero-result-auditor/?utm_source=awesome-mcp-tensorblock)).
-- [morvs-ai/morvs-plugins](https://github.com/morvs-ai/morvs-plugins): Query US public records for any company, agency or registry: SEC filings, FDA recalls, OFAC sanctions, SAM exclusions, HHS-OIG exclusions, DOJ and CFPB enforcement, federal contracts, lobbying, FINRA, federal courts, and 50 curated accountability registers (drone registry, California data broker register, forced-labor register, PFAS drinking-water...
+- [zhangsan192/tgcn](https://github.com/zhangsan192/tgcn): Search Chinese-language Telegram channels, groups, and bots indexed by @tgcn (18+ content excluded by default) using the search_telegram tool.
