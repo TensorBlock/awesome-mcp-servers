@@ -7,19 +7,18 @@
   },
   "install": {
     "commands": [
-      "Python 3.10+ (pip install -e \".[dev]\" / Docker Compose)"
+      "python -m keeplink_mcp.mcp_server.main"
     ],
     "env": [],
     "confidence": "medium"
   },
   "transport": [
-    "stdio",
-    "streamable-http"
+    "stdio"
   ],
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "Start the local FastAPI service separately; it handles Internet Archive credentials."
     ]
   },
   "clients": [
