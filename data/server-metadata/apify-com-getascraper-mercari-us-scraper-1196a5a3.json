@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-getascraper-mercari-us-scraper-1196a5a3",
+  "source": {
+    "projectUrl": "https://apify.com/getascraper/mercari-us-scraper"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com?tools=getascraper/mercari-us-scraper,getascraper/mercari-sold-comps-scraper,getascraper/mercari-seller-scraper,getascraper/mercari-japan-scraper,getascraper/shopgoodwill-scraper,getascraper/whatnot-scraper,getascraper/tutti-ch-scraper,getascraper/ricardo-ch-scraper,getascraper/buyee-scraper,getascraper/hibid-scraper"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Apify OAuth or an Apify API token as a Bearer header."
+    ]
+  }
+}
