@@ -67,6 +67,8 @@ Issue forms are routed automatically. When you submit a server, metadata update,
 
 When you submit a new server or metadata update by issue, the generated commit credits you as the author using your GitHub username and GitHub noreply address. The bot is the committer. After a listing, claim, or metadata update merges, look for the public profile link on your original issue or direct PR.
 
+Opening a PR, or having a PR generated from your server submission or metadata update, creates or reuses a free TensorBlock account using your GitHub user ID. No login is required to contribute, and this does not grant project ownership.
+
 New server submissions also get intake status labels so the queue is easier to review at scale:
 
 - `needs-metadata` means required fields, a valid project URL, or category routing still need contributor/maintainer input.
@@ -206,9 +208,10 @@ Browse the full directory in the category pages below, or use the [Registry API]
 | Finance & Crypto | 445 | [Browse](docs/finance--crypto.md) |
 | Frameworks | 245 | [Browse](docs/frameworks.md) |
 | Gaming | 108 | [Browse](docs/gaming.md) |
-| Hardware & IoT | 67 | [Browse](docs/hardware--iot.md) |
+| Hardware & IoT | 113 | [Browse](docs/hardware--iot.md) |
 | Healthcare & Life Sciences | 59 | [Browse](docs/healthcare--life-sciences.md) |
-| Infrastructure | 162 | [Browse](docs/infrastructure.md) |
+| Infrastructure | 166 | [Browse](docs/infrastructure.md) |
+| IT & Device Management | 3 | [Browse](docs/it--device-management.md) |
 | Knowledge Management & Memory | 572 | [Browse](docs/knowledge-management--memory.md) |
 | Location & Maps | 92 | [Browse](docs/location--maps.md) |
 | Marketing, Sales & CRM | 189 | [Browse](docs/marketing-sales--crm.md) |
