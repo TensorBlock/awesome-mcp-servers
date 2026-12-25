@@ -30,10 +30,15 @@ export async function provisionContributor({ enabled = false, event, endpoint, s
     try {
       const response = await fetcher(`https://api.github.com/repos/${REPOSITORY}/issues/${number}`, {
         headers: { Authorization: `Bearer ${githubToken}` },
-        redirect: "error",
+        redirect: "manual",
         signal: AbortSignal.timeout(10000),
       });
-      if (response.status === 404 || response.status === 410) return skip;
+      if ([301, 302, 404, 410].includes(response.status)) return skip;
+      if (response.status === 401 || (response.status === 403 &&
+          response.headers?.get("x-ratelimit-remaining") !== "0" && !response.headers?.has("retry-after"))) {
+        console.warn("::warning::Contributor lookup denied. Check Issues read access before rerunning.");
+        return { pull_request: pr.number, status: "source_access_denied" };
+      }
       if (!response.ok) throw new Error("Source lookup failed");
       issue = await response.json();
     } catch {

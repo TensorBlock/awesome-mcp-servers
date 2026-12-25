@@ -75,7 +75,7 @@ test("trusted drafts and fallback PRs use the live issue author, never the autom
       } });
     assert.equal(result.status, "processed");
     assert.deepEqual(calls, [
-      [source.repository_url + "/issues/25", "Bearer github-only", undefined, "error"],
+      [source.repository_url + "/issues/25", "Bearer github-only", undefined, "manual"],
       [endpoint, "Bearer " + secret, JSON.stringify({ github_user_id: 456, pull_request: 42 }), "error"],
     ]);
   }
@@ -105,15 +105,17 @@ test("a fork cannot redirect credit and an untrusted automation branch cannot pr
 test("unavailable or ineligible sources never send the maintainer ID to Forge", async () => {
   for (const row of [{number: 1}, {pull_request: {}}, {repository_url: "elsewhere"},
     {title: "Claim MCP profile: Test"}, {user: {type: "Bot"}}, {user: {type: "User", id: 10137}},
-    {status: 404}, {status: 503}]) {
+    {status: 301}, {status: 403}, {status: 404}, {status: 503}, {offline: true}]) {
     const calls = [];
     const result = await provisionContributor({ enabled: true, event: intake("codex/intake-issue-25"), endpoint, secret,
       fetcher: async url => {
         calls.push(url);
+        if (row.offline) throw new Error("offline");
         return { ok: !row.status, status: row.status, json: async () => ({...source,...row}) };
       } });
     assert.deepEqual(calls, [source.repository_url + "/issues/25"]);
-    assert.equal(result.status === "source_unavailable", row.status === 503);
+    assert.equal(result.status === "source_unavailable", row.status === 503 || !!row.offline);
+    assert.equal(result.status === "source_access_denied", row.status === 403);
   }
 });
 
