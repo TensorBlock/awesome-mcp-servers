@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-libering-keeplink-mcp-2ffb62c3",
+  "source": {
+    "issue": 12390,
+    "projectUrl": "https://github.com/libering/keeplink-mcp"
+  },
+  "install": {
+    "commands": [
+      "Python 3.10+ (pip install -e \".[dev]\" / Docker Compose)"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Kiro",
+    "Cursor",
+    "Claude Desktop",
+    "OpenCode",
+    "Codex CLI (any stdio MCP client)"
+  ]
+}
