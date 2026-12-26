@@ -2,15 +2,21 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-lamg-chen-omnidoc-mcp-77cddebb",
   "source": {
-    "issue": 12736,
+    "issue": 12744,
     "projectUrl": "https://github.com/lamg-Chen/omnidoc-mcp"
+  },
+  "links": {
+    "homepage": "https://omnidoc.top/",
+    "docs": "https://docs.omnidoc.top/en/"
   },
   "transport": [
     "stdio"
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "No API key is required for the local stdio server. Translation, web publishing and signature requests require a signed-in OmniDoc account."
+    ]
   },
   "clients": [
     "Claude Desktop",
@@ -21,5 +27,62 @@
     "Kiro",
     "any stdio MCP client"
   ],
-  "license": "Free desktop binary (docs repo only; proprietary app)"
+  "tools": {
+    "count": 44,
+    "names": [
+      "omnidoc_create_udoc",
+      "omnidoc_edit_udoc",
+      "omnidoc_export_udoc",
+      "omnidoc_templates",
+      "omnidoc_get_udoc_schema",
+      "omnidoc_render_udoc",
+      "omnidoc_check_udoc",
+      "omnidoc_validate_document",
+      "omnidoc_edit_docx",
+      "omnidoc_import_docx",
+      "omnidoc_read_document",
+      "omnidoc_extract_document",
+      "omnidoc_edit_pdf",
+      "omnidoc_convert_pdf",
+      "omnidoc_pdf_to_html",
+      "omnidoc_create_pptx",
+      "omnidoc_edit_pptx",
+      "omnidoc_read_pptx",
+      "omnidoc_render_pptx",
+      "omnidoc_export_pptx",
+      "omnidoc_edit_sheet",
+      "omnidoc_read_sheet",
+      "omnidoc_render_sheet",
+      "omnidoc_export_sheet",
+      "omnidoc_translate_file",
+      "omnidoc_translate_text",
+      "omnidoc_translation_status",
+      "omnidoc_translation_records",
+      "omnidoc_publish_file",
+      "omnidoc_request_signatures",
+      "omnidoc_zotero_search",
+      "omnidoc_zotero_open",
+      "omnidoc_zotero_add_item",
+      "omnidoc_zotero_add_note",
+      "omnidoc_zotero_tag",
+      "omnidoc_zotero_attach_file",
+      "omnidoc_find_paper_pdf",
+      "omnidoc_open_in_editor",
+      "omnidoc_client_command",
+      "omnidoc_file_tools",
+      "omnidoc_account_status",
+      "omnidoc_account_files",
+      "omnidoc_account_download",
+      "omnidoc_help"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Free desktop binary (docs repo only; proprietary app)",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Publisher documentation confirms the metadata; the proprietary app was not run. Source: https://github.com/lamg-Chen/omnidoc-mcp#readme",
+      "Install the desktop app from https://download.omnidoc.top/ and use its AI interface page to connect. For manual Windows setup, point the client at OmniDocAI.exe in the installed folder and pass --mcp. See https://download.omnidoc.top/ai-interface/OmniDoc-AI-Interface."
+    ]
+  }
 }
