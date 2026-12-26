@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "iptorch-com-free-patent-search-connector-8dcabebb",
+  "source": {
+    "issue": 12728,
+    "projectUrl": "https://iptorch.com/free-patent-search-connector"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "and other clients that take a remote server"
+  ],
+  "license": "Proprietary hosted service"
+}
