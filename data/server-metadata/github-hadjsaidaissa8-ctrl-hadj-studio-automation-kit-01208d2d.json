@@ -5,13 +5,6 @@
     "issue": 12808,
     "projectUrl": "https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit"
   },
-  "transport": [
-    "streamable-http"
-  ],
-  "auth": {
-    "type": "none",
-    "notes": []
-  },
   "clients": [
     "Claude Desktop",
     "Cursor",
