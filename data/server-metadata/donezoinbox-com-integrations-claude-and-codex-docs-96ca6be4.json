@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "donezoinbox-com-integrations-claude-and-codex-docs-96ca6be4",
+  "source": {
+    "issue": 12790,
+    "projectUrl": "https://donezoinbox.com/integrations/claude-and-codex/docs/"
+  },
+  "links": {
+    "endpoint": "https://donezoinbox.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP Registry ID: `com.donezoinbox/inbox"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "Hosted proprietary service"
+}
