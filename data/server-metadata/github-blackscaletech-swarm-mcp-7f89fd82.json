@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-blackscaletech-swarm-mcp-7f89fd82",
+  "source": {
+    "issue": 12793,
+    "projectUrl": "https://github.com/blackscaletech/swarm-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.swarm.services/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude"
+  ],
+  "license": "Apache-2.0 (MCP server repository)"
+}
