@@ -7,10 +7,10 @@
   },
   "install": {
     "commands": [
-      "npx -y rea-agents@latest setup"
+      "npx -y rea-agents@latest mcp"
     ],
     "env": [],
-    "confidence": "medium"
+    "confidence": "high"
   },
   "transport": [
     "stdio"
@@ -27,5 +27,8 @@
     "Windsurf",
     "Claude Code"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "links": {
+    "docs": "https://github.com/morluto/rea/blob/main/server.json"
+  }
 }

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "outpriced-app-agents-02ec4cc0",
+  "source": {
+    "issue": 10653,
+    "projectUrl": "https://www.outpriced.app/agents/?src=tensorblock"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Ibanez1998 in #10653 under the community profile-claim process.",
+      "Requested profile metadata in #10653: Category: Marketing, Sales & CRM Transport: streamable-http Auth: bearer (`Authorization: Bearer <key>` for `tools/call`; unauthenticated `initialize` and `tools/list`) Endpoint: https://app.outpriced.app/mcp Docs..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Ibanez1998"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "spritefuse-com-mcp-cd246b40",
+  "source": {
+    "issue": 3804,
+    "projectUrl": "https://spritefuse.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "license": "Proprietary hosted service; public documentation and MCP endpoint.",
+  "verification": {
+    "status": "failing",
+    "notes": [
+      "The provider removed the MCP page (410) and the endpoint returns 404."
+    ]
+  }
+}

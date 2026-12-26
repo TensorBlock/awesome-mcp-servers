@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sololemonx-com-en-mcp-guide-4ae13405",
+  "source": {
+    "issue": 8162,
+    "projectUrl": "https://sololemonx.com/en/mcp-guide"
+  },
+  "links": {
+    "endpoint": "https://sololemonx.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex and standard Streamable HTTP MCP clients"
+  ]
+}

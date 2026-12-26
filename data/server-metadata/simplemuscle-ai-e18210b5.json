@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "simplemuscle-ai-e18210b5",
+  "source": {
+    "projectUrl": "https://simplemuscle.ai/"
+  },
+  "links": {
+    "homepage": "https://simplemuscle.ai/",
+    "docs": "https://simplemuscle.ai/connect/claude",
+    "endpoint": "https://api.simplemuscle.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Simple Muscle account authorization is required to access or modify workout data."
+    ]
+  }
+}

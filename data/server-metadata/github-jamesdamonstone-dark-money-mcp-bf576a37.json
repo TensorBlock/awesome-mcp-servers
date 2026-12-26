@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jamesdamonstone-dark-money-mcp-bf576a37",
+  "source": {
+    "issue": 9044,
+    "projectUrl": "https://github.com/jamesdamonstone/dark-money-mcp"
+  },
+  "install": {
+    "commands": [
+      "npm package: dark-money-mcp@1.1.2",
+      "npx -y dark-money-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}

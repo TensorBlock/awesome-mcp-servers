@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { configureBot, isAutomationBot, pushDraft, submissionCommitArgs } from "./contribution.mjs";
 import { CATEGORY_TO_DOCS_PATH } from "./create-add-server-pr.mjs";
 import { extractField, serverIdFromProfileReference } from "./triage-issue.mjs";
 
@@ -151,7 +152,7 @@ export function buildImproveMetadataSidecar({ issue, submission, entry, existing
 }
 
 export function findCatalogEntry(catalog, serverId) {
-  return catalog.find((entry) => entry.id === serverId) ?? null;
+  return catalog.find((entry) => entry.id === serverId || entry.previousIds?.includes(serverId)) ?? null;
 }
 
 export function buildIssueComment({ issue, submission, pullRequest, errors }) {
@@ -583,14 +584,15 @@ async function main() {
   }
 
   const event = JSON.parse(fs.readFileSync(eventPath, "utf8"));
-  const issue = event.issue;
-  if (!issue) {
+  if (!event.issue) {
     console.log("No issue payload found; skipping.");
     return;
   }
 
   const [owner, repo] = repository.split("/");
   const request = createGitHubRequest({ token, owner, repo });
+  const issue = await request(`/issues/${event.issue.number}`);
+  if (issue.state !== "open" || issue.pull_request) return;
   const submission = parseImproveMetadataIssue(issue.body ?? "");
   const catalog = JSON.parse(fs.readFileSync("data/catalog.json", "utf8"));
   const entry = findCatalogEntry(catalog, submission.serverId);
@@ -610,11 +612,15 @@ async function main() {
     existingMetadata,
   });
   const branch = `mcp/improve-metadata-issue-${issue.number}`;
+  const [prior] = await request(`/pulls?head=${owner}:${branch}&state=open&per_page=1`);
+  if (prior) {
+    const head = await request(`/commits/${prior.head.sha}`);
+    if (!prior.draft || !isAutomationBot(head.committer)) return;
+  }
   const title = `Improve ${entry.name} MCP metadata`;
   const body = buildPrBody({ issue, submission, entry, sidecar });
 
-  run("git", ["config", "user.name", "github-actions[bot]"]);
-  run("git", ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"]);
+  configureBot(run);
   run("git", ["fetch", "origin", DEFAULT_BASE_BRANCH]);
   run("git", ["checkout", "-B", branch, `origin/${DEFAULT_BASE_BRANCH}`]);
 
@@ -626,8 +632,8 @@ async function main() {
     return;
   }
 
-  run("git", ["commit", "-m", title]);
-  run("git", ["push", "--force-with-lease", "origin", `HEAD:${branch}`]);
+  run("git", submissionCommitArgs(title, issue));
+  pushDraft(run, branch);
 
   let pullRequest;
   try {
@@ -752,7 +758,7 @@ function formatGitHubError(error) {
 
 async function upsertIssueComment(request, issueNumber, body) {
   const comments = await request(`/issues/${issueNumber}/comments?per_page=100`);
-  const existing = comments.find((comment) => comment.body?.includes(COMMENT_MARKER));
+  const existing = comments.find((comment) => isAutomationBot(comment.user) && comment.body?.startsWith(COMMENT_MARKER));
 
   if (existing) {
     await request(`/issues/comments/${existing.id}`, {

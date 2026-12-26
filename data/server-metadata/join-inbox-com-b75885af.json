@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "join-inbox-com-b75885af",
+  "source": {
+    "issue": 8291,
+    "projectUrl": "https://join-inbox.com"
+  },
+  "links": {
+    "endpoint": "https://join-inbox.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with dynamic client registration, or a personal Bearer key from account settings. Free sign-up by email."
+    ]
+  },
+  "clients": [
+    "Claude (claude.ai",
+    "Desktop",
+    "Code)",
+    "Cursor",
+    "ChatGPT and Codex (via plugin)",
+    "any MCP client with OAuth"
+  ],
+  "license": "Proprietary hosted service"
+}

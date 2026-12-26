@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "foliodrop-app-ai-7ce9e31f",
+  "source": {
+    "issue": 9047,
+    "projectUrl": "https://foliodrop.app/ai"
+  },
+  "links": {
+    "endpoint": "https://foliodrop.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "Codex",
+    "ChatGPT",
+    "VS Code",
+    "DeepSeek"
+  ],
+  "license": "Hosted SaaS (Free tier available)"
+}

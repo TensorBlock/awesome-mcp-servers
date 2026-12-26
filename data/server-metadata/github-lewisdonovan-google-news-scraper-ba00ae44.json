@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lewisdonovan-google-news-scraper-ba00ae44",
+  "source": {
+    "issue": 12525,
+    "projectUrl": "https://github.com/lewisdonovan/google-news-scraper/tree/master/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y google-news-scraper-mcp"
+    ],
+    "env": [
+      "GOOGLE_NEWS_THIRD_PARTY_APIKEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

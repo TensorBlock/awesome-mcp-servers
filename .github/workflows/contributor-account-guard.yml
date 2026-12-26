@@ -1,0 +1,29 @@
+name: MCP Contributor Account Guard
+
+on:
+  workflow_run:
+    workflows: [MCP Contributor Account]
+    types: [completed]
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  stop-on-failure:
+    if: >-
+      github.repository == 'TensorBlock/awesome-mcp-servers' &&
+      vars.MCP_ACCOUNTS_ENABLED == 'true' &&
+      github.event.workflow_run.conclusion != 'success' &&
+      github.event.workflow_run.conclusion != 'skipped'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Stop new account provisioning
+        run: node .github/scripts/stop-failed-contributor-account.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}

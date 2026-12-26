@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-team-windsock-windsock-mcp-ff097c33",
+  "source": {
+    "issue": 7877,
+    "projectUrl": "https://github.com/team-windsock/windsock-mcp"
+  },
+  "links": {
+    "endpoint": "https://windsock.ai/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "WINDSOCK_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Claude Code"
+  ],
+  "license": "MIT"
+}

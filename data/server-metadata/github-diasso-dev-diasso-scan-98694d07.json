@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-diasso-dev-diasso-scan-98694d07",
+  "source": {
+    "issue": 11669,
+    "projectUrl": "https://github.com/diasso-dev/diasso-scan"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop (MCPB)",
+    "Cursor",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}

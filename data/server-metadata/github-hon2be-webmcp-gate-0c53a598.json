@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-hon2be-webmcp-gate-0c53a598",
+  "source": {
+    "issue": 7480,
+    "projectUrl": "https://github.com/hon2be/webmcp-gate"
+  },
+  "install": {
+    "commands": [
+      "npx -y @webmcp-gate/server",
+      "npx -y @webmcp-gate/server install claude",
+      "npm i @webmcp-gate/client"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}

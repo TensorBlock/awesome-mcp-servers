@@ -13,10 +13,9 @@
   },
   "install": {
     "commands": [
-      "npx --prefer-online -y @contextstream/mcp-server@latest setup"
+      "npx --prefer-online -y @contextstream/mcp-server@latest"
     ],
     "env": [
-      "CONTEXTSTREAM_API_URL",
       "CONTEXTSTREAM_API_KEY"
     ],
     "confidence": "medium"
@@ -29,7 +28,7 @@
     "type": "api-key",
     "notes": [
       "Hosted Streamable HTTP requests use the X-ContextStream-API-Key header from the ContextStream dashboard.",
-      "Local setup stores CONTEXTSTREAM_API_KEY for the stdio package."
+      "The stdio server reads CONTEXTSTREAM_API_KEY. CONTEXTSTREAM_API_URL is optional and defaults to https://api.contextstream.io."
     ]
   },
   "clients": [

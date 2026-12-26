@@ -6,11 +6,10 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
 import {
+  CLIENTS,
   generateClientConfig,
   type ClientName,
 } from "../../config-generator/src/generateConfig.js";
-
-const CLIENTS = ["claude", "cursor", "codex", "vscode"] as const;
 
 export const searchServers = (
   catalog: CatalogEntry[],
@@ -39,7 +38,7 @@ export const searchServers = (
 export const getServerProfile = (
   catalog: CatalogEntry[],
   serverId: string
-): CatalogEntry | undefined => catalog.find((entry) => entry.id === serverId);
+): CatalogEntry | undefined => catalog.find((entry) => entry.id === serverId || entry.previousIds?.includes(serverId));
 
 export const catalogPath = (): string =>
   resolve(dirname(fileURLToPath(import.meta.url)), "../../../data/catalog.json");

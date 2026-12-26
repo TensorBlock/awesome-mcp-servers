@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-xlsv777-7maps-3ef9da6b",
+  "source": {
+    "issue": 7855,
+    "projectUrl": "https://github.com/XLSV777/7maps"
+  },
+  "links": {
+    "endpoint": "https://7it.co.il/7maps/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

@@ -6,7 +6,9 @@ import type {
   ParsedMarkdownEntry,
 } from "./types.js";
 import { CATEGORY_TO_DOCS_PATH } from "./category-map.js";
+import { findLaunchCommand, isInstallTemplate } from "../../config-generator/src/generateConfig.js";
 import { parseMarkdownEntries, slugFromUrl } from "./parseMarkdown.js";
+import { applyRemoteProbe, type RemoteProbeResult } from "./remoteProbe.js";
 
 export interface CatalogBuildResult {
   entries: CatalogEntry[];
@@ -29,6 +31,7 @@ export function buildCatalogFromMarkdown(
   docsByPath: Map<string, string>,
   metadataById: Map<string, CatalogMetadataOverride> = new Map(),
   sourceMetadataByLocation: Map<string, CatalogSourceMetadata> = new Map(),
+  remoteProbeById: ReadonlyMap<string, RemoteProbeResult> = new Map(),
 ): CatalogBuildResult {
   const readmeEntries = parseMarkdownEntries(readmeMarkdown, "README.md");
   const docsEntries = parseDocsEntries(docsByPath);
@@ -59,6 +62,7 @@ export function buildCatalogFromMarkdown(
       readmeEntriesByUrl.has(docsEntry.normalizedUrl),
       metadataById.get(id),
       sourceMetadataByLocation.get(locationKey(docsEntry.entry)),
+      remoteProbeById.get(id),
     ));
   }
 
@@ -89,9 +93,30 @@ export function buildCatalogFromMarkdown(
       true,
       metadataById.get(id),
       sourceMetadataByLocation.get(locationKey(readmeEntry)),
+      remoteProbeById.get(id),
     ));
   }
 
+  // Resolve all moves directly to live profiles; a retired ID must have exactly one owner.
+  const live = new Map(entries.map(entry => [entry.id, entry]));
+  const retired = new Set<string>();
+  for (const [id, metadata] of metadataById) {
+    const urls = metadata.source?.previousProjectUrls;
+    if (urls === undefined) continue;
+    const target = live.get(id);
+    // Some callers build one category with the full set of sidecars.
+    if (!target) continue;
+    if (!Array.isArray(urls) || !urls.length) throw new Error(`Invalid profile migration: ${id}`);
+    target.previousIds = urls.map(url => {
+      if (typeof url !== "string" || !/^https?:\/\//.test(url)) throw new Error(`Invalid previous project URL for ${id}`);
+      const oldId = slugFromUrl(url);
+      if (live.has(oldId) || retired.has(oldId) || metadataById.has(oldId)) {
+        throw new Error(`Conflicting profile migration: ${oldId} -> ${id}. Move the old metadata and retire the old listing.`);
+      }
+      retired.add(oldId);
+      return oldId;
+    });
+  }
   return { entries, errors };
 }
 
@@ -173,6 +198,7 @@ function toCatalogEntry(
   featuredInReadme: boolean,
   metadata: CatalogMetadataOverride | undefined,
   sourceMetadata: CatalogSourceMetadata | undefined,
+  remoteProbe: RemoteProbeResult | undefined,
 ): CatalogEntry {
   const repo = isGithubUrl(entry.url) ? entry.url : null;
   const installCommands = extractInstallCommands(entry.description);
@@ -230,7 +256,24 @@ function toCatalogEntry(
     },
   };
 
-  return withDerivedSignals(applyMetadataOverride(catalogEntry, metadata));
+  const merged = applyMetadataOverride(catalogEntry, metadata);
+  if (!metadata?.links?.endpoint && merged.links.endpoint &&
+      (merged.links.endpoint === metadata?.links?.docs || merged.links.endpoint === metadata?.links?.homepage)) {
+    merged.links.endpoint = null;
+  }
+  // A stdio project's documentation often ends in /mcp too. Respect explicit sidecar endpoints.
+  const endpoint = merged.links.endpoint;
+  if (endpoint && !metadata?.links?.endpoint && merged.transport.join() === "stdio") {
+    const index = entry.description.indexOf(endpoint);
+    const label = index < 0 ? "" : entry.description.slice(0, index);
+    if (/^https:\/\/mcp\.apify\.com\/?\?(actors|tools)=/.test(endpoint) || /hosted(?: endpoint(?: at)?)?[: ]+\x60?$/i.test(label)) {
+      merged.transport.push("streamable-http");
+    } else if (merged.links.docs === endpoint || /(?:docs:\s*|\[(?:docs|mcp reference|setup guide)\]\()$/i.test(label)) {
+      merged.links.docs ??= endpoint;
+      merged.links.endpoint = null;
+    }
+  }
+  return withDerivedSignals(applyRemoteProbe(merged, remoteProbe));
 }
 
 function locationKey(entry: ParsedMarkdownEntry): string {
@@ -251,13 +294,14 @@ function applyMetadataOverride(
     category: nonEmptyString(metadata.category) ?? entry.category,
     links: {
       ...entry.links,
+      ...(metadata.links?.repo ? { repo: metadata.links.repo } : {}),
       ...(metadata.links?.docs ? { docs: metadata.links.docs } : {}),
       ...(metadata.links?.homepage ? { homepage: metadata.links.homepage } : {}),
       ...(metadata.links?.endpoint ? { endpoint: metadata.links.endpoint } : {}),
     },
     install: {
       commands: nonEmptyArray(metadata.install?.commands) ?? entry.install.commands,
-      env: nonEmptyArray(metadata.install?.env) ?? entry.install.env,
+      env: metadata.install?.env ?? entry.install.env,
       confidence: metadata.install?.confidence ?? entry.install.confidence,
     },
     transport: nonEmptyArray(metadata.transport) ?? entry.transport,
@@ -301,7 +345,10 @@ function withDerivedSignals(entry: CatalogEntry): CatalogEntry {
 }
 
 function isInstallReady(entry: CatalogEntry): boolean {
-  const hasInstallTarget = entry.install.commands.length > 0 || Boolean(entry.links.endpoint);
+  const launch = findLaunchCommand(entry);
+  if (isInstallTemplate(launch, entry.links.endpoint)) return false;
+  if (!launch && entry.health.handshake === "unreachable") return false;
+  const hasInstallTarget = Boolean(entry.links.endpoint || launch);
   const hasKnownTransport = entry.transport.some((transport) => transport !== "unknown");
 
   return hasInstallTarget && hasKnownTransport && entry.install.confidence !== "low";
@@ -312,7 +359,7 @@ function verifiedAt(entry: CatalogEntry): string | null {
     return null;
   }
 
-  return entry.health.lastCheckedAt ?? entry.source.lastUpdatedAt ?? null;
+  return entry.verifiedAt ?? entry.source.lastUpdatedAt ?? null;
 }
 
 function nonEmptyArray<T extends string>(value: T[] | undefined): T[] | null {
@@ -418,6 +465,10 @@ function looksLikeRemoteEndpoint(url: string): boolean {
     const parsed = new URL(url);
     const hostname = parsed.hostname.toLowerCase().replace(/^www\./, "");
     const pathname = parsed.pathname.toLowerCase().replace(/\/+$/, "");
+
+    // Directory listings are not MCP endpoints, even when their path begins with /mcp/.
+    if (hostname === "glama.ai" && pathname.startsWith("/mcp/servers/")) return false;
+    if (hostname === "mcp.zovo.one" && !pathname) return false;
 
     return (
       hostname.startsWith("mcp.") ||

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ricardolopezreyero-noticias-agentes-9f13ec57",
+  "source": {
+    "issue": 12362,
+    "projectUrl": "https://github.com/ricardolopezreyero/noticias-agentes"
+  },
+  "links": {
+    "endpoint": "https://noticias.capitaltorreon.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "any client with streamable HTTP"
+  ],
+  "license": "MIT"
+}

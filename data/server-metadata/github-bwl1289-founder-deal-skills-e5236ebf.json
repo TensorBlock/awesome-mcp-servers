@@ -1,0 +1,75 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bwl1289-founder-deal-skills-e5236ebf",
+  "source": {
+    "issue": 8611,
+    "projectUrl": "https://github.com/BwL1289/founder-deal-skills"
+  },
+  "description": "Startup equity math in exact fractions, with 21 read-only tools: the option-pool shuffle, SAFEs and notes converting in a priced round, dilution, vesting, exit waterfalls, a cap-table tie-out, term sheets side by side, acquisition LOI proceeds, option grants against the valuation in effect, founder splits, runway and board seats after a round. Each result lists its assumptions and a command that prints the same result with each line's formula. Runs locally; started with --output-dir DIR it adds equity_workbook, which writes an Excel workbook into DIR.",
+  "links": {
+    "docs": "https://github.com/BwL1289/founder-deal-skills/blob/main/equity_calculator/README.md#mcp-server",
+    "homepage": "https://bwl1289.github.io/founder-deal-skills/"
+  },
+  "install": {
+    "commands": [
+      "uvx --python 3.12 equity_calculator@latest mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "tools": {
+    "count": 21,
+    "names": [
+      "equity_investor",
+      "equity_employee",
+      "equity_pool",
+      "equity_round",
+      "equity_dilution",
+      "equity_vesting",
+      "equity_waterfall",
+      "equity_deal_check",
+      "equity_runway_plan",
+      "equity_metrics_check",
+      "equity_market_sizing",
+      "equity_instrument_compare",
+      "equity_pool_plan",
+      "equity_raise_pipeline",
+      "equity_cap_table_check",
+      "equity_dilution_paths",
+      "equity_term_sheet_compare",
+      "equity_founder_split",
+      "equity_acquisition_proceeds",
+      "equity_option_grant_check",
+      "equity_board_check"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer check on 2026-12-18: `uvx --python 3.12 equity_calculator@latest mcp` (equity-calculator 0.8.3 from PyPI) completed MCP initialize and tools/list over stdio and listed these 21 tools, each annotated read-only, idempotent and closed-world.",
+      "Needs Python 3.12 or later and needs no environment variables, account or API key. Started with --output-dir DIR, the server adds a 22nd tool, equity_workbook, which writes a new .xlsx file inside DIR; without it the server writes nothing. The same server is also installed by `pip install equity_calculator` as the command equity_calculator_mcp, and by the project's Claude Code plugin.",
+      "Profile claimed by @BwL1289 in #10910 under the community profile-claim process."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@BwL1289"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

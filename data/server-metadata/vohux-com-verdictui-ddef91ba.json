@@ -1,0 +1,88 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "vohux-com-verdictui-ddef91ba",
+  "source": {
+    "issue": 8283,
+    "projectUrl": "https://vohux.com/verdictui"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #8283. Source: - Official MCP Registry (`com.vohux/verdictui`): https://registry.modelcontextprotocol.io/?q=com.vohux/verdictui - Public plugin repo & `server.json` (30 tools): https://github.com/vohux-dev/verdictui-plugin -..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@medlars"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "description": "Deterministic UI verification engine and 30-tool native stdio MCP server (`verdictui mcp` / `npx -y github:vohux-dev/verdictui-plugin`) for SwiftUI, AppKit, live macOS Accessibility + Apple Vision OCR, and isolated Chrome web sessions. Evaluates 12 geometric & WCAG 2.1 rules in 0.12 ms without stealing focus, returning PASS (0), FAIL (1), or UNAVAILABLE (2). 15-day free trial; Developer US$12/mo or US$99/yr (3 Macs + unlimited 24h CI leases).",
+  "links": {
+    "docs": "https://docs.vohux.com/verdictui/getting-started/mcp-and-cli"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:vohux-dev/verdictui-plugin"
+    ],
+    "env": [
+      "VERDICTUI_LICENSE_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key (VERDICTUI_LICENSE_KEY for CI or local `verdictui licence activate`, 15-day free trial)"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Codex"
+  ],
+  "tools": {
+    "count": 30,
+    "names": [
+      "list_scenarios",
+      "render",
+      "verify",
+      "focus",
+      "actions",
+      "act",
+      "sweep",
+      "judge_web",
+      "judge_appkit",
+      "visualize",
+      "baseline_diff",
+      "live_query",
+      "live_inspect",
+      "live_verify",
+      "live_act",
+      "live_capture",
+      "live_vision_inspect",
+      "live_vision_act",
+      "live_script",
+      "web_list",
+      "web_open",
+      "web_render",
+      "web_verify",
+      "web_act",
+      "web_upload",
+      "web_download",
+      "web_eval",
+      "web_capture",
+      "web_handoff",
+      "web_close"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Commercial (Vohux Inc.)"
+}

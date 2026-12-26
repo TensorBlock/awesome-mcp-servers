@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bacoi-server-zerolabel-geo-mcp-a486dd0f",
+  "source": {
+    "issue": 9137,
+    "projectUrl": "https://github.com/BACOI-Server/zerolabel-geo-mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "Zed",
+    "Continue",
+    "VS Code MCP"
+  ],
+  "license": "MIT"
+}

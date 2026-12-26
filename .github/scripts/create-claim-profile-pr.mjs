@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { configureBot } from "./contribution.mjs";
 import { extractField, serverIdFromProfileReference } from "./triage-issue.mjs";
 
 const API_BASE = "https://api.github.com";
@@ -102,7 +103,7 @@ export function buildClaimMetadataSidecar({ issue, submission, entry, existingMe
 }
 
 export function findCatalogEntry(catalog, serverId) {
-  return catalog.find((entry) => entry.id === serverId) ?? null;
+  return catalog.find((entry) => entry.id === serverId || entry.previousIds?.includes(serverId)) ?? null;
 }
 
 export function buildIssueComment({ issue, submission, pullRequest, errors }) {
@@ -323,8 +324,7 @@ async function main() {
   const title = `Claim ${entry.name} MCP profile`;
   const body = buildPrBody({ issue, submission, entry, sidecar });
 
-  run("git", ["config", "user.name", "github-actions[bot]"]);
-  run("git", ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"]);
+  configureBot(run);
   run("git", ["fetch", "origin", DEFAULT_BASE_BRANCH]);
   run("git", ["checkout", "-B", branch, `origin/${DEFAULT_BASE_BRANCH}`]);
 

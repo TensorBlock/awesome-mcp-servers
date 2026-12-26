@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-geezoria-flstudiomcp-ca97da1d",
+  "source": {
+    "projectUrl": "https://github.com/geezoria/FLStudioMCP"
+  },
+  "links": {
+    "docs": "https://github.com/geezoria/FLStudioMCP#other-clients--manual-config"
+  },
+  "install": {
+    "commands": [
+      "uvx flmcp-studio"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

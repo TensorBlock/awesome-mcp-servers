@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pilot-protocol-pilot-mcp-12f87b64",
+  "source": {
+    "projectUrl": "https://github.com/pilot-protocol/pilot-mcp"
+  },
+  "links": {
+    "docs": "https://github.com/pilot-protocol/pilot-mcp#install--one-command-for-everything"
+  },
+  "install": {
+    "commands": [
+      "npx -y pilotprotocol-mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "contextwindows-ai-api-docs-9604feb9",
+  "source": {
+    "issue": 8050,
+    "projectUrl": "https://www.contextwindows.ai/api-docs#mcp"
+  },
+  "links": {
+    "endpoint": "https://www.contextwindows.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with dynamic client registration. Sign-up is public; tool calls need a paid Context Windows plan."
+    ]
+  },
+  "clients": [
+    "Claude.ai",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "and any MCP client that supports remote servers with OAuth."
+  ],
+  "license": "Unknown / proprietary (hosted service, closed source)"
+}

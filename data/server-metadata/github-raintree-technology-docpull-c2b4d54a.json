@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-raintree-technology-docpull-c2b4d54a",
+  "source": {
+    "projectUrl": "https://github.com/raintree-technology/docpull"
+  },
+  "links": {
+    "docs": "https://github.com/raintree-technology/docpull#mcp-setup"
+  },
+  "install": {
+    "commands": ["uvx --from 'docpull[mcp]' docpull mcp --toolset core"],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": ["stdio"],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

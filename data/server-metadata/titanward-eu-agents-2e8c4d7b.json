@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "titanward-eu-agents-2e8c4d7b",
+  "source": {
+    "issue": 11264,
+    "projectUrl": "https://titanward.eu/agents"
+  },
+  "links": {
+    "endpoint": "https://titanward.eu/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "OpenAI Connectors"
+  ]
+}

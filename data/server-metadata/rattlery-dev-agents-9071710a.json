@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "rattlery-dev-agents-9071710a",
+  "source": {
+    "issue": 12592,
+    "projectUrl": "https://rattlery.dev/agents"
+  },
+  "links": {
+    "endpoint": "https://api.rattlery.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "opencode",
+    "VS Code",
+    "Zed"
+  ]
+}

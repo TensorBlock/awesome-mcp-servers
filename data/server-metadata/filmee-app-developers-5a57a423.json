@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "filmee-app-developers-5a57a423",
+  "source": {
+    "issue": 8494,
+    "projectUrl": "https://filmee.app/developers?ref=tensorblock"
+  },
+  "links": {
+    "endpoint": "https://filmee.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (web/desktop/mobile custom connectors)",
+    "Claude Code",
+    "Cursor",
+    "and other clients that support remote streamable-http servers with OAuth."
+  ],
+  "license": "Hosted service (server code is not published). Free accounts get 200 credits/month; paid plans from $19/month...."
+}

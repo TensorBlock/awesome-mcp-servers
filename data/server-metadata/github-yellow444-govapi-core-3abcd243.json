@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yellow444-govapi-core-3abcd243",
+  "source": {
+    "issue": 7446,
+    "projectUrl": "https://github.com/yellow444/govapi-core"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex (tested with local stdio)."
+  ],
+  "license": "Apache-2.0"
+}

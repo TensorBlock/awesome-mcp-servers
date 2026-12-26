@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lazarus426666-toolshield-audit-33010ae8",
+  "source": {
+    "issue": 10972,
+    "projectUrl": "https://github.com/lazarus426666/toolshield-audit"
+  },
+  "links": {
+    "endpoint": "https://app.toolshield-audit.workers.dev/mcp",
+    "homepage": "https://app.toolshield-audit.workers.dev",
+    "docs": "https://app.toolshield-audit.workers.dev/llms.txt"
+  },
+  "install": {
+    "commands": [
+      "npx -y toolshield-audit --mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Free scanners need no authentication; pro_deep_audit optionally uses a purchased API key."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "any MCP client that supports Streamable HTTP"
+  ],
+  "license": "MIT",
+  "tools": {
+    "count": 7,
+    "names": [
+      "audit_mcp_tools",
+      "audit_agent_rules",
+      "audit_github_actions",
+      "audit_github_repo",
+      "audit_dockerfile",
+      "pro_deep_audit",
+      "get_pro_checkout_link"
+    ],
+    "source": "self_reported"
+  }
+}

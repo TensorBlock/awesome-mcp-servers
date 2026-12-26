@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jacobpmiller-whatsdownnow-mcp-6b601dcd",
+  "source": {
+    "issue": 8095,
+    "projectUrl": "https://github.com/jacobpmiller/whatsdownnow-mcp"
+  },
+  "links": {
+    "endpoint": "https://whatsdownnow.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Cursor",
+    "Claude Desktop",
+    "Claude Code",
+    "VS Code"
+  ],
+  "license": "MIT (listing repo)"
+}

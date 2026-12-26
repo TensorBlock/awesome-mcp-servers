@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jdnoc-justusecurl-mcp-6853f49e",
+  "source": {
+    "issue": 9180,
+    "projectUrl": "https://github.com/jdnoc/justusecurl-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.justusecurl.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @justusecurl/mcp"
+    ],
+    "env": [
+      "JUSTUSECURL_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Codex",
+    "any Streamable HTTP or stdio MCP client"
+  ],
+  "license": "MIT"
+}

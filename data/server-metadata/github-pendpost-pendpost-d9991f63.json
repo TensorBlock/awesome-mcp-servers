@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pendpost-pendpost-d9991f63",
+  "source": {
+    "issue": 7448,
+    "projectUrl": "https://github.com/pendpost/pendpost"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:8090/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}

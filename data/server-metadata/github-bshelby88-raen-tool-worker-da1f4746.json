@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bshelby88-raen-tool-worker-da1f4746",
+  "source": {
+    "issue": 12375,
+    "projectUrl": "https://github.com/bshelby88/raen-tool-worker"
+  },
+  "links": {
+    "endpoint": "https://serverless-worker-red.vercel.app/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client supporting streamable HTTP (Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "etc.)"
+  ],
+  "license": "MIT"
+}

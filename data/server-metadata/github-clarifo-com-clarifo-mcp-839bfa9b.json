@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-clarifo-com-clarifo-mcp-839bfa9b",
+  "source": {
+    "issue": 7470,
+    "projectUrl": "https://github.com/clarifo-com/clarifo-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.clarifo.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "any OAuth-capable MCP client"
+  ],
+  "license": "MIT (repo docs and plugin); the hosted service is proprietary and its server source is not published."
+}

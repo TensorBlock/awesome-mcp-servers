@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-toprakahmetaydogmus-tzeroalgorithm-bcabf281",
+  "source": {
+    "issue": 7314,
+    "projectUrl": "https://github.com/toprakahmetaydogmus/TZeroAlgorithm"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @toprakahmetaydogmus in #7314 under the community profile-claim process.",
+      "Requested profile metadata in #7314: Category: Code Analysis & Quality Transport: stdio Auth: unknown Install confidence: medium License: unknown Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@toprakahmetaydogmus"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

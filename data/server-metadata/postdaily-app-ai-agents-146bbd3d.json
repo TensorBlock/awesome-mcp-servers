@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "postdaily-app-ai-agents-146bbd3d",
+  "source": {
+    "issue": 8628,
+    "projectUrl": "https://www.postdaily.app/ai-agents"
+  },
+  "links": {
+    "endpoint": "https://mcp.postdaily.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (claude.ai",
+    "Claude Desktop",
+    "Claude Code)",
+    "ChatGPT",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Proprietary (hosted service)"
+}

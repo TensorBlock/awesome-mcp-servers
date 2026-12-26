@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "docs-trychert-com-claude-code-1605602b",
+  "source": {
+    "issue": 8154,
+    "projectUrl": "https://docs.trychert.com/claude-code"
+  },
+  "links": {
+    "endpoint": "https://app.chert.dev/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code"
+  ]
+}
