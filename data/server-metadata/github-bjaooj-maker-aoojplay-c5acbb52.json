@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bjaooj-maker-aoojplay-c5acbb52",
+  "source": {
+    "issue": 12623,
+    "projectUrl": "https://github.com/bjaooj-maker/aoojplay"
+  },
+  "install": {
+    "commands": [
+      "node /absolute/path/to/mcp.mjs --auto"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "clients": [
+    "MCP hosts supporting local stdio with Node.js 22+"
+  ],
+  "license": "Unspecified for the MCP kit. MIT-0 applies only to the separate SKILL.md file."
+}
