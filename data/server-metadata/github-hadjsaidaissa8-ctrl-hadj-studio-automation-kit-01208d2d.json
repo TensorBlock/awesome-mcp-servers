@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-hadjsaidaissa8-ctrl-hadj-studio-automation-kit-01208d2d",
+  "source": {
+    "issue": 12808,
+    "projectUrl": "https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "n8n AI Agents"
+  ],
+  "license": "MIT"
+}
