@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "getmargem-com-guides-margem-cli-and-mcp-server-33437e22",
+  "source": {
+    "issue": 12602,
+    "projectUrl": "https://getmargem.com/guides/margem-cli-and-mcp-server/"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Claude Desktop"
+  ],
+  "license": "Proprietary (14-day free trial, then $19 one-time purchase; no subscription)"
+}

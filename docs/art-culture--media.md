@@ -2,6 +2,9 @@
 
 Servers interacting with APIs for museums, media databases, image/video hosting, or creative content platforms.
 
+
+- [DramaForge MCP (dramaforge-mcp/dramaforge-mcp)](https://github.com/dramaforge-mcp/dramaforge-mcp): AI short-drama production line for Claude, ChatGPT and Cursor — 11 tools for genre beat sheets, shot-by-shot storyboards, character-consistency kits, platform video prompts (Kling, Seedance, Veo, Runway, Sora), SRT subtitles and series plans. Transport: Remote Streamable HTTP (https://mcp.getdramaforge.com/mcp/<license-key>, free 100-credit key with no signup) and local stdio (Python). Docs URL: https://getdramaforge.com
+
 - [ReelCue (bmz404/ReelCue)](https://github.com/bmz404/ReelCue): 100% local frame-locked video scoring & multitrack audio mixing MCP server (`http://127.0.0.1:8765/mcp` via `npx reelcue-bridge`) using real commercial-safe & CC0 studio instrument samples to render clean native stems, with dialogue ducking, 6-dial DSP mixing, and lossless FFmpeg export. Works with Claude Code, Cursor, Codex, Antigravity & Gemini CLI. Docs: https://reelcue.cashcash.dev/mcp-video-scoring.
 
 - [MyHandReading Palmistry MCP (io.github.myhandreading/palmistry-mcp)](https://github.com/myhandreading/palmistry-mcp): Zero-compute, zero-upload Palmistry (Chiromancy) MCP server & Agent Skills for hand shape classification (Earth/Fire/Air-Metal/Water/Wood), major & minor palm lines analysis, all 7 mounts & rare marks lookup, and two-person compatibility (`classify_hand_shape`, `analyze_palm_lines`, `lookup_palm_feature`, `palm_compatibility`). Remote Streamable HTTP endpoint: `https://mcp.myhandreading.com/mcp` (no auth required); local stdio install: `npx -y @myhandreading/palmistry-mcp`. License: MIT. Website: https://myhandreading.com/ai-palm-reading-scanner/.
