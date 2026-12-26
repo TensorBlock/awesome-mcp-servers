@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-blureshot-oshaverify-mcp-bb49df85",
+  "source": {
+    "issue": 12722,
+    "projectUrl": "https://github.com/blureshot/oshaverify-mcp"
+  },
+  "links": {
+    "endpoint": "https://oshaverify.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}
