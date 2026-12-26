@@ -9,7 +9,6 @@
     "endpoint": "https://api.trackcourier.io/mcp"
   },
   "transport": [
-    "stdio",
     "streamable-http"
   ],
   "auth": {
