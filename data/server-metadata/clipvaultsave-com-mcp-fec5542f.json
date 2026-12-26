@@ -5,7 +5,7 @@
     "issue": 9882,
     "projectUrl": "https://clipvaultsave.com/mcp"
   },
-  "description": "Resolve public video links from 33 platforms into direct media URLs via MCP. Free tier: no login needed, 20 successful resolves/day per IP.",
+  "description": "Resolve public video links from 43 platforms into direct media URLs via MCP. Free tier: no login needed, 20 successful resolves/day per IP.",
   "links": {
     "homepage": "https://clipvaultsave.com/mcp",
     "docs": "https://clipvaultsave.com/api",
@@ -43,7 +43,8 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Maintainer profile claimed by @clipvaultsave in #9882; this claim is separate from independent TensorBlock verification."
+      "Maintainer profile claimed by @clipvaultsave in #9882; this claim is separate from independent TensorBlock verification.",
+      "Metadata updated from issue #12724. Source: https://clipvaultsave.com/api"
     ]
   }
 }
