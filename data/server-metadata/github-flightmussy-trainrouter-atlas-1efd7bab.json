@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-flightmussy-trainrouter-atlas-1efd7bab",
+  "source": {
+    "issue": 12733,
+    "projectUrl": "https://github.com/Flightmussy/trainrouter-atlas"
+  },
+  "links": {
+    "endpoint": "https://worldtrainmap.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npm install && npm start",
+      "node mcp/server.mjs --stdio"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor and other Streamable HTTP or stdio MCP clients"
+  ],
+  "license": "MIT for the code; the data is CC BY 4.0 (facts) and ODbL 1.0 (route lines)"
+}
