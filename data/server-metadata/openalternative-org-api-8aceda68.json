@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "openalternative-org-api-8aceda68",
+  "source": {
+    "issue": 12629,
+    "projectUrl": "https://openalternative.org/api/#mcp"
+  },
+  "links": {
+    "endpoint": "https://openalternative.org/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Claude Desktop"
+  ],
+  "license": "CC-BY-4.0"
+}
