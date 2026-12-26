@@ -6,13 +6,10 @@
     "projectUrl": "https://github.com/logiover/logiover-mcp-server"
   },
   "install": {
-    "commands": [
-      "npx -y github:logiover/logiover-mcp-server"
-    ],
     "env": [
       "RAPIDAPI_KEY"
     ],
-    "confidence": "medium"
+    "confidence": "low"
   },
   "transport": [
     "stdio"
