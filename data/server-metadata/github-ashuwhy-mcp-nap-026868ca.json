@@ -32,7 +32,16 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #12756. Source: Checked on 26 Dec 2026 with mcp-nap 0.5.1: the command starts and lists 25 tools. They are Playwright's, mcp-nap adds none of its own. https://github.com/ashuwhy/mcp-nap#any-other-client"
+      "Metadata updated from issue #12756. Source: Checked on 26 Dec 2026 with mcp-nap 0.5.1: the command starts and lists 25 tools. They are Playwright's, mcp-nap adds none of its own. https://github.com/ashuwhy/mcp-nap#any-other-client",
+      "Profile claimed by @ashuwhy in #12810 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #12810: I own the GitHub repository ashuwhy/mcp-nap, and this issue is filed from that account."
     ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@ashuwhy"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }
