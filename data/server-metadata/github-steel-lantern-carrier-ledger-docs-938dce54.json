@@ -5,12 +5,27 @@
     "projectUrl": "https://github.com/steel-lantern/carrier-ledger-docs",
     "previousProjectUrls": [
       "https://github.com/equinoxaifinance-rgb/carrier-ledger-docs"
-    ]
+    ],
+    "issue": 12664
   },
   "links": {
     "endpoint": "https://carrierledger.steellantern.com/mcp"
   },
   "transport": [
     "streamable-http"
-  ]
+  ],
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @equinoxaifinance-rgb in #12664 under the community profile-claim process.",
+      "Requested profile metadata in #12664: Name: Carrier Ledger, by Steel Lantern Website: https://carrierledger.steellantern.com Server: https://carrierledger.steellantern.com/mcp (streamable-http, no sign-in) What it does: Check a U.S. trucking company or..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@equinoxaifinance-rgb"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
