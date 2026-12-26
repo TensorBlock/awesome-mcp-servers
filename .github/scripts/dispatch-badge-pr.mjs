@@ -2,7 +2,7 @@
 
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { extractAddedCatalogEntries, parseAddedMarkdownEntry } from './comment-merged-pr.mjs';
+import { extractAddedCatalogEntries, mergedFiles, parseAddedMarkdownEntry } from './comment-merged-pr.mjs';
 
 export const REPOSITORY = 'TensorBlock/awesome-mcp-servers';
 const API = `https://api.github.com/repos/${REPOSITORY}`;
@@ -70,9 +70,14 @@ export async function dispatchBadgePrs({ event, eventName, ref, request, send })
       if (!pr.merged || pr.base?.ref !== 'main' || pr.base?.repo?.full_name !== REPOSITORY) {
         throw new Error(`PR #${number} is not merged into catalog main.`);
       }
-      const entries = newCatalogEntries(await list(request, `/pulls/${number}/files`));
+      const entries = newCatalogEntries(await mergedFiles(request, pr));
       if (!entries.length) {
         results.push({ pull_request: number, status: 'skipped_no_new_entries' });
+        continue;
+      }
+      if (!entries.some(entry => /^https:\/\/github\.com\//i.test(entry.url) ||
+        /(?:\[(?:GitHub|Repository)\]\(|\bRepository:\s+)https:\/\/github\.com\//i.test(entry.description))) {
+        results.push({ pull_request: number, status: 'skipped_no_github_source' });
         continue;
       }
       await send(number);
@@ -107,7 +112,7 @@ export async function sendBadgeTask(number, webhook, fetcher = fetch) {
     // The URL contains a credential; do not print fetch errors or response bodies.
     throw new Error('Badge agent dispatch was not confirmed. Check Lagrange before rerunning.');
   }
-  if (!response.ok) throw new Error(`Badge agent dispatch failed (HTTP ${response.status}).`);
+  if (!response.ok) throw new Error(`Badge agent dispatch failed (HTTP ${response.status}). Check Lagrange for catalog PR #${number} before rerunning.`);
 }
 
 async function main() {

@@ -15,8 +15,8 @@ function fixture(overrides = {}) {
   const request = async path => {
     calls.push(path);
     if (path.includes('/compare/')) return { commits: [{ sha }], total_commits: 1 };
+    if (path.startsWith(`/commits/${sha}?`)) return { files: overrides.files ?? files };
     if (path.includes('/commits/')) return overrides.associated ?? [pr];
-    if (path.includes('/files')) return overrides.files ?? files;
     if (path === '/pulls/123') return overrides.pr ?? pr;
     throw new Error(`Unexpected path ${path}`);
   };
@@ -27,6 +27,15 @@ test('dispatches a merged new catalog entry using only its PR number', async () 
   const f = fixture();
   assert.deepEqual(await dispatchBadgePrs({ ...f, event, eventName: 'push', ref: event.ref }), [{ pull_request: 123, status: 'dispatched' }]);
   assert.deepEqual(f.sent, [123]);
+});
+
+test('only dispatch hosted listings with an explicit repository, not documentation alone', async () => {
+  for (const [suffix, expected] of [['', []], ['Docs: https://github.com/org/docs', []],
+    ['[GitHub](https://github.com/org/server)', [123]], ['Repository: https://github.com/org/server.', [123]]]) {
+    const f = fixture({ files: [{ filename: 'docs/search.md', patch: '+- [X](https://example.org): MCP. ' + suffix }] });
+    await dispatchBadgePrs({ ...f, event, eventName: 'push', ref: event.ref });
+    assert.deepEqual(f.sent, expected);
+  }
 });
 
 test('does not dispatch direct pushes or unrelated/unmerged associated PRs', async () => {
@@ -73,10 +82,10 @@ test('deduplicates associated PRs and paginates commits and changed files', asyn
       ? { commits: Array.from({ length: 100 }, (_, i) => ({ sha: String(i).padStart(40, '0') })), total_commits: 101 }
       : { commits: [{ sha }], total_commits: 101 };
     if (path.startsWith(`/commits/${sha}/`)) return [pr, pr];
+    if (path.startsWith(`/commits/${sha}?`)) return { files: path.endsWith('page=1')
+      ? Array.from({ length: 100 }, (_, i) => ({ filename: `other/${i}.txt` })) : files };
     if (path.startsWith('/commits/')) return [];
     if (path === '/pulls/123') return pr;
-    if (path.includes('/files')) return path.endsWith('page=1')
-      ? Array.from({ length: 100 }, (_, i) => ({ filename: `other/${i}.txt` })) : files;
     throw new Error(path);
   };
   await dispatchBadgePrs({ event, eventName: 'push', ref: event.ref, request, send: async n => sent.push(n) });

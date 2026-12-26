@@ -113,6 +113,26 @@ test("builds a claimed profile metadata sidecar while preserving existing metada
   });
 });
 
+test("claim fields update display without changing connectivity or verification", () => {
+  const submission = parseClaimProfileIssue(issueBody.replace("Maintainer proof", "Optional maintainer proof"));
+  assert.ok(submission.proof);
+  submission.requestedMetadata = [
+    "Name: Carrier Ledger", "Website: https://ledger.example", "Server: http://bad.example",
+    "Docs: https://user:pass@bad.example", "What it does: Checks records.",
+    "Verification: verified", "Install: run me", "Endpoint: https://bad.example",
+  ].join("\n");
+  const { content } = buildClaimMetadataSidecar({
+    issue: { number: 761 }, submission, entry: catalogEntry,
+    existingMetadata: { links: { endpoint: "https://ledger.example/mcp" } },
+  });
+  const data = JSON.parse(content);
+  assert.equal(data.name, "Carrier Ledger");
+  assert.equal(data.description, "Checks records.");
+  assert.deepEqual(data.links, { homepage: "https://ledger.example", endpoint: "https://ledger.example/mcp" });
+  assert.equal(data.verification.status, "self_reported");
+  assert.equal(data.install, undefined);
+});
+
 test("finds catalog entries and builds actionable comments", () => {
   const entry = findCatalogEntry([catalogEntry], catalogEntry.id);
   assert.equal(entry, catalogEntry);

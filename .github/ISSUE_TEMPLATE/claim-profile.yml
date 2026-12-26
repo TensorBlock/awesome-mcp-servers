@@ -44,6 +44,6 @@ body:
     id: metadata
     attributes:
       label: Metadata you want displayed
-      description: Optional maintainer, docs, support, install, auth, or verification details for the indexed profile.
+      description: "Optional. Use one field per line: Name, Website, Docs URL, Description (for example, Website: https://example.org). Use Improve metadata for install or connection changes."
     validations:
       required: false

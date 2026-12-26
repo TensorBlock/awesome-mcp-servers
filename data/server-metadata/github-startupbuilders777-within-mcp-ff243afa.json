@@ -1,6 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-startupbuilders777-within-mcp-ff243afa",
+  "links": {
+    "docs": "https://shopwithin.co/agents"
+  },
   "source": {
     "issue": 6774,
     "projectUrl": "https://github.com/startupbuilders777/within-mcp"

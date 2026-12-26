@@ -8,7 +8,10 @@
     ],
     "issue": 12664
   },
+  "name": "Carrier Ledger, by Steel Lantern",
+  "description": "Check a U.S. trucking company or freight broker against FMCSA public records before you book or pay them.",
   "links": {
+    "homepage": "https://carrierledger.steellantern.com",
     "endpoint": "https://carrierledger.steellantern.com/mcp"
   },
   "transport": [

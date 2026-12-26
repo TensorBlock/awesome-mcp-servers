@@ -6,6 +6,7 @@ import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { configureBot } from "./contribution.mjs";
 import { extractField, serverIdFromProfileReference } from "./triage-issue.mjs";
+import { claimDisplayFields } from "./create-improve-metadata-pr.mjs";
 
 const API_BASE = "https://api.github.com";
 const COMMENT_MARKER = "<!-- tensorblock-mcp-claim-profile-pr:v1 -->";
@@ -20,7 +21,7 @@ export function parseClaimProfileIssue(body) {
     serverId: serverIdFromProfileReference(profileReference),
     projectUrl: normalizeField(extractField(body, "Project URL")),
     maintainer: normalizeMaintainer(normalizeField(extractField(body, "Maintainer handle"))),
-    proof: normalizeField(extractField(body, "Maintainer proof")),
+    proof: normalizeField(extractField(body, "Optional maintainer proof") || extractField(body, "Maintainer proof")),
     requestedMetadata: normalizeField(extractField(body, "Metadata you want displayed")),
   };
 }
@@ -32,7 +33,7 @@ export function validateClaimSubmission(submission, entry, existingMetadata) {
     errors.push("A valid TensorBlock profile URL or server id is required.");
   }
 
-  if (!entry) {
+  if (submission.serverId && !entry) {
     errors.push(`Indexed profile not found for server id "${submission.serverId || submission.profileReference}".`);
   }
 
@@ -68,9 +69,12 @@ export function buildClaimMetadataSidecar({ issue, submission, entry, existingMe
     projectUrl: existingMetadata.source?.projectUrl ?? submission.projectUrl ?? entry.links.primary,
   };
 
+  const display = claimDisplayFields(submission.requestedMetadata ?? "");
   const metadata = {
     "$schema": existingMetadata.$schema ?? DEFAULT_SCHEMA,
     ...existingMetadata,
+    ...display,
+    ...(display.links ? { links: { ...existingMetadata.links, ...display.links } } : {}),
     id: entry.id,
     source,
     verification: {
@@ -115,7 +119,15 @@ export function buildIssueComment({ issue, submission, pullRequest, errors }) {
       "What needs attention:",
       ...errors.map((error) => `- ${error}`),
       "",
-      "Update this issue with the corrected profile id, matching project URL, and maintainer handle. Optional proof links can still be added as supporting context. The automation will try again when the issue is edited.",
+      "Edit this issue instead of opening another. Replace the examples with your profile, matching project URL and handle. Proof is optional.",
+      "```md",
+      "### TensorBlock profile URL or server id",
+      "https://www.tensorblock.co/mcp/servers/YOUR-SERVER-ID",
+      "### Project URL",
+      "https://github.com/OWNER/REPO",
+      "### Maintainer handle",
+      "@YOUR-HANDLE",
+      "```",
     ].join("\n");
   }
 
