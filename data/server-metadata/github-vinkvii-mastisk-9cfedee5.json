@@ -10,8 +10,10 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "bearer",
+    "notes": [
+      "Required for the HTTP bridge; local stdio does not require a token."
+    ]
   },
   "clients": [
     "Claude Desktop",
