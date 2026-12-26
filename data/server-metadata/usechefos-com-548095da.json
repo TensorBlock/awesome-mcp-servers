@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "usechefos-com-548095da",
+  "source": {
+    "issue": 12868,
+    "projectUrl": "https://usechefos.com"
+  },
+  "links": {
+    "endpoint": "https://mcp.chefos.us/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (web",
+    "desktop",
+    "mobile) and Claude Code"
+  ],
+  "license": "Proprietary hosted service"
+}
