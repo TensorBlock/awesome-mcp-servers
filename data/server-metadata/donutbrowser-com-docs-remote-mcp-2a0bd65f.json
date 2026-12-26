@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "donutbrowser-com-docs-remote-mcp-2a0bd65f",
+  "source": {
+    "issue": 12706,
+    "projectUrl": "https://donutbrowser.com/docs/remote-mcp/"
+  },
+  "links": {
+    "endpoint": "https://api.donutbrowser.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "any client that reads mcpServers JSON"
+  ],
+  "license": "AGPL-3.0 (remote MCP is on the paid plans, from $29 a month; the browser is free)"
+}
