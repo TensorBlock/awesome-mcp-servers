@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "cargoscope-io-ai-apps-13d764f3",
+  "source": {
+    "issue": 12739,
+    "projectUrl": "https://cargoscope.io/ai-apps"
+  },
+  "links": {
+    "endpoint": "https://mcp.cargoscope.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Gemini"
+  ],
+  "license": "Proprietary hosted service"
+}
