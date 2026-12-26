@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-workblock100-whoop-mcp-d1c2d35b",
+  "source": {
+    "issue": 12872,
+    "projectUrl": "https://github.com/workblock100/whoop-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx mcp-whoop demo",
+      "uvx mcp-whoop auth",
+      "whoop-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Claude Desktop (documented)"
+  ],
+  "license": "MIT"
+}
