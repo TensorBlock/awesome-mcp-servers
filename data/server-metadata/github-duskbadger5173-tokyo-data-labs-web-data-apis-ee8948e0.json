@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-duskbadger5173-tokyo-data-labs-web-data-apis-ee8948e0",
+  "source": {
+    "issue": 12678,
+    "projectUrl": "https://github.com/duskbadger5173/tokyo-data-labs-web-data-apis"
+  },
+  "links": {
+    "endpoint": "https://tokyo-data-labs-api.bailongya080.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "n8n and other Streamable HTTP MCP clients"
+  ]
+}
