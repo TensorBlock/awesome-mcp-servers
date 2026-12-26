@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-hilling-cybersec-safecli-018a1bc9",
+  "source": {
+    "projectUrl": "https://github.com/hilling-cybersec/safecli"
+  },
+  "description": "Check public DNS, HTTPS and website journeys after a deploy. See the observation time and the next owner action. Public checks need no key. Private monitoring requires scoped OAuth.",
+  "links": {
+    "docs": "https://safecli.org/docs/agents",
+    "homepage": "https://safecli.org/",
+    "endpoint": "https://safecli.org/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http safecli https://safecli.org/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public checks need no credentials. Private monitoring requires a verified hostname, an eligible plan and scoped OAuth consent."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Gemini CLI"
+  ],
+  "tools": {
+    "count": 10,
+    "names": [
+      "review_domain",
+      "check_website",
+      "search_deadlines",
+      "get_deadline",
+      "search_docs",
+      "get_pricing",
+      "list_tasks",
+      "get_task",
+      "get_monitoring_status",
+      "broker_portfolio_triage"
+    ],
+    "source": "self_reported"
+  }
+}
