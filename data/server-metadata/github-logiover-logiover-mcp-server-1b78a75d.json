@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-logiover-logiover-mcp-server-1b78a75d",
+  "source": {
+    "issue": 12763,
+    "projectUrl": "https://github.com/logiover/logiover-mcp-server"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:logiover/logiover-mcp-server"
+    ],
+    "env": [
+      "RAPIDAPI_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Claude Code"
+  ],
+  "license": "MIT"
+}
