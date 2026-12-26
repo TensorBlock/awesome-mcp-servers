@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "eleMusic Create (com.elemusiclabs/mcp)",
+  "description": "Compose editable multitrack MIDI and synchronized WAV stems, plan original songs or albums and estimate credits before a paid job. Sign in with an adult Create account using OAuth with PKCE. Hosted audio renders use credits.",
+  "links": {
+    "homepage": "https://elemusiclabs.com/mcp/",
+    "docs": "https://create.elemusiclabs.com/mcp-setup"
+  },
+  "id": "github-elemusiclabs-elemusic-studio-mcp-0604bd2a",
+  "source": {
+    "issue": 12815,
+    "projectUrl": "https://github.com/eleMusicLabs/elemusic-studio-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @joshuaat3rdspace in #12815 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #12815: I administer the eleMusicLabs connector repository. The public maintainer record is https://github.com/eleMusicLabs/elemusic-studio-mcp/blob/main/glama.json and I submitted the listing in #12792.",
+      "Requested profile metadata in #12815: Name: eleMusic Create (com.elemusiclabs/mcp) Website: https://elemusiclabs.com/mcp/ Docs URL: https://create.elemusiclabs.com/mcp-setup Description: Compose editable multitrack MIDI and synchronized WAV stems, plan..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@joshuaat3rdspace"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
