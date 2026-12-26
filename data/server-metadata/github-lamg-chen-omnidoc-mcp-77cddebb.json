@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lamg-chen-omnidoc-mcp-77cddebb",
+  "source": {
+    "issue": 12736,
+    "projectUrl": "https://github.com/lamg-Chen/omnidoc-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Trae",
+    "Qoder",
+    "WorkBuddy",
+    "Kiro",
+    "any stdio MCP client"
+  ],
+  "license": "Free desktop binary (docs repo only; proprietary app)"
+}
