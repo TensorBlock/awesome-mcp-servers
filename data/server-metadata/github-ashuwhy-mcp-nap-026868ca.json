@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ashuwhy-mcp-nap-026868ca",
+  "source": {
+    "issue": 12756,
+    "projectUrl": "https://github.com/ashuwhy/mcp-nap"
+  },
+  "description": "Local MCP proxy that starts stdio servers on demand and stops them when idle. The install command here is an example with the Playwright server. For another server, change the name and put its own command after the two dashes. The normal install is `uvx mcp-nap setup`, run in a terminal: it finds your Claude Code, Cursor and VS Code servers and asks before it changes anything.",
+  "links": {
+    "docs": "https://github.com/ashuwhy/mcp-nap#readme"
+  },
+  "install": {
+    "commands": [
+      "uvx mcp-nap playwright --idle 0 -- npx -y @playwright/mcp@latest"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #12756. Source: Checked on 26 Dec 2026 with mcp-nap 0.5.1: the command starts and lists 25 tools. They are Playwright's, mcp-nap adds none of its own. https://github.com/ashuwhy/mcp-nap#any-other-client"
+    ]
+  }
+}
