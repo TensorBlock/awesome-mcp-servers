@@ -2,7 +2,8 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "cleanmail-dev-mcp-html-78ca46ad",
   "source": {
-    "projectUrl": "https://cleanmail.dev/mcp.html"
+    "projectUrl": "https://cleanmail.dev/mcp.html",
+    "issue": 12817
   },
   "links": {
     "homepage": "https://cleanmail.dev",
@@ -45,7 +46,18 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "initialize and tools/list answered HTTP 200 without credentials and returned exactly the two tools listed above. tools/call answered HTTP 401 without an API key, as intended. A paid tool call was not exercised as part of this check."
+      "initialize and tools/list answered HTTP 200 without credentials and returned exactly the two tools listed above. tools/call answered HTTP 401 without an API key, as intended. A paid tool call was not exercised as part of this check.",
+      "Profile claimed by @skyradical in #12817 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #12817: I am the owner of the CleanMail MCP server and of the GitHub account that submitted the listing PR (#12156), which was merged into this repository on 2026-12-25. - Submission PR:...",
+      "Requested profile metadata in #12817: Name: CleanMail Website: https://cleanmail.dev Docs URL: https://cleanmail.dev/docs.html"
     ]
+  },
+  "name": "CleanMail",
+  "community": {
+    "maintainedBy": [
+      "@skyradical"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }
