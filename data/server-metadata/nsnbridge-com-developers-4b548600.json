@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "nsnbridge-com-developers-4b548600",
+  "source": {
+    "issue": 12606,
+    "projectUrl": "https://nsnbridge.com/developers"
+  },
+  "links": {
+    "endpoint": "https://nsnbridge.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "Cline"
+  ],
+  "license": "Proprietary (Free unauthenticated sandbox + 14-day no-card API trial)"
+}
