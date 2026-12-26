@@ -2,10 +2,10 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "clipvaultsave-com-mcp-fec5542f",
   "source": {
-    "issue": 12724,
+    "issue": 9882,
     "projectUrl": "https://clipvaultsave.com/mcp"
   },
-  "description": "Server: ClipVault MCP Server Server id: clipvaultsave-com-mcp-fec5542f Current metadata gaps: - License: Expose the project license. Current value: unknown Metadata to update: - Install command: - Transport: - Auth: - Docs: - Verification:",
+  "description": "Resolve public video links from 43 platforms into direct media URLs via MCP. Free tier: no login needed, 20 successful resolves/day per IP.",
   "links": {
     "homepage": "https://clipvaultsave.com/mcp",
     "docs": "https://clipvaultsave.com/api",
