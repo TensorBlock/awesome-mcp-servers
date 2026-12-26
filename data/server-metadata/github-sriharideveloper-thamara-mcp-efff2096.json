@@ -1,6 +1,10 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-sriharideveloper-thamara-mcp-efff2096",
+  "links": {
+    "homepage": "https://thamara.onrender.com/",
+    "docs": "https://thamara.onrender.com/docs"
+  },
   "source": {
     "issue": 11438,
     "projectUrl": "https://github.com/sriharideveloper/thamara-mcp"

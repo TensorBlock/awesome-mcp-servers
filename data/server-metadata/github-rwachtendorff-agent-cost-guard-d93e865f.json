@@ -1,6 +1,10 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-rwachtendorff-agent-cost-guard-d93e865f",
+  "links": {
+    "homepage": "https://rwachtendorff.github.io/agent-cost-guard/",
+    "docs": "https://rwachtendorff.github.io/agent-cost-guard/"
+  },
   "source": {
     "issue": 7985,
     "projectUrl": "https://github.com/rwachtendorff/agent-cost-guard"

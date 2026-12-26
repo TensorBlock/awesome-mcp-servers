@@ -1,6 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "outpriced-app-agents-02ec4cc0",
+  "links": {
+    "docs": "https://www.outpriced.app/agents/"
+  },
   "source": {
     "issue": 10653,
     "projectUrl": "https://www.outpriced.app/agents/?src=tensorblock"

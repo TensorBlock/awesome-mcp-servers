@@ -1,6 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-leet-publishing-inc-mediascribe-core-b1d7352e",
+  "links": {
+    "docs": "https://mediascribe-site-production.up.railway.app"
+  },
   "source": {
     "issue": 10601,
     "projectUrl": "https://github.com/Leet-Publishing-Inc/mediascribe-core"

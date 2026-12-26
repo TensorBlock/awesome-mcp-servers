@@ -1,6 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-allan-ngugi-nganga-sephira-1a7e2a1a",
+  "links": {
+    "homepage": "https://ngugi.work/sephira/"
+  },
   "source": {
     "issue": 11769,
     "projectUrl": "https://github.com/Allan-Ngugi-Nganga/sephira"

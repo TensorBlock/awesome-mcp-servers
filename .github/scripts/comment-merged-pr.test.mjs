@@ -5,6 +5,7 @@ import {
   buildMergedPrComment,
   extractAddedCatalogEntries,
   followUp,
+  mergedFiles,
   parseAddedMarkdownEntry,
   slugFromUrl,
   sourceIssue,
@@ -12,6 +13,24 @@ import {
 import { APP } from "./contribution.mjs";
 
 const repository = "TensorBlock/awesome-mcp-servers";
+const merge_commit_sha = "b".repeat(40);
+const mergePath = `/commits/${merge_commit_sha}?per_page=100&page=1`;
+
+test("multi-commit rebase keeps entries before the last commit", async () => {
+  const files = await mergedFiles(async path => {
+    if (path === mergePath) return { parents: [{}], files: [] };
+    assert.equal(path, "/pulls/77/files?per_page=100&page=1");
+    return [docs];
+  }, { number: 77, commits: 2, merge_commit_sha });
+  assert.deepEqual(files, [docs]);
+});
+
+test("a spec-only merge never advertises profiles from the PR branch", async () => {
+  await followUp(async path => {
+    assert.equal(path, mergePath);
+    return { files: [{ filename: "docs/client-config-requests/clients.md", status: "added" }] };
+  }, { number: 11486, merged: true, base: { ref: "main" }, merge_commit_sha }, repository);
+});
 const docs = { filename: "docs/search.md", patch: "+- [Search](https://example.org): Search MCP." };
 const sidecar = { filename: `data/server-metadata/${slugFromUrl("https://example.org")}.json`, status: "modified" };
 const agent = { login: "wilsonccccc", id: 6146503 };
@@ -27,11 +46,11 @@ test("send one public profile to the original contribution thread, including on 
     ["mcp/claim-profile-issue-42", agent, [sidecar], "", 77, "metadata update"],
     ["patch", { id: 123 }, [docs], "", 77, "listing"],
   ]) {
-    const pr = { number: 77, user, merged: true, base: { ref: "main" }, body: "Closes #42",
+    const pr = { number: 77, user, merged: true, merge_commit_sha, base: { ref: "main" }, body: "Closes #42",
       head: { ref, repo: { full_name: repository } } };
     const comments = [];
     const request = async (path, options) => {
-      if (path === "/pulls/77/files?per_page=100") return files;
+      if (path === mergePath) return { files };
       if (expected === 42 && path === "/issues/42") return { title };
       if (path === `/issues/${expected}/comments?per_page=100&page=1`) return comments;
       assert.equal(path, `/issues/${expected}/comments`);
@@ -48,11 +67,11 @@ test("send one public profile to the original contribution thread, including on 
 });
 
 test("do not follow up on a removed profile or redirect to another PR", async () => {
-  const pr = { number: 77, merged: true, base: { ref: "main" }, user: agent, body: "Closes #42",
+  const pr = { number: 77, merged: true, merge_commit_sha, base: { ref: "main" }, user: agent, body: "Closes #42",
     head: { ref: "codex/intake-issue-42", repo: { full_name: repository } } };
   for (const status of ["removed", "modified"]) {
     await followUp(async path => {
-      if (path === "/pulls/77/files?per_page=100") return [{ ...sidecar, status }];
+      if (path === mergePath) return { files: [{ ...sidecar, status }] };
       assert.equal(status, "modified");
       assert.equal(path, "/issues/42");
       return { pull_request: {} };

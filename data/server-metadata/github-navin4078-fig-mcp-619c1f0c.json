@@ -1,6 +1,10 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-navin4078-fig-mcp-619c1f0c",
+  "links": {
+    "homepage": "https://fig.email",
+    "docs": "https://fig.email/docs"
+  },
   "source": {
     "issue": 7305,
     "projectUrl": "https://github.com/navin4078/fig-mcp"

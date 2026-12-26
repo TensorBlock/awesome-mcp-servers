@@ -1,6 +1,7 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-jacobcdsmith-scrappy-office-b706dcda",
+  "description": "Pixel office simulated on a Fire TV Stick where agents have bodies, positions, balances, lockers, and a priced memory wall; remembering costs tokens, forgetting is free.",
   "source": {
     "issue": 11764,
     "projectUrl": "https://github.com/Jacobcdsmith/scrappy-office"

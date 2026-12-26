@@ -290,6 +290,7 @@ function applyMetadataOverride(
 
   return {
     ...entry,
+    name: nonEmptyString(metadata.name) ?? entry.name,
     description: nonEmptyString(metadata.description) ?? entry.description,
     category: nonEmptyString(metadata.category) ?? entry.category,
     links: {
