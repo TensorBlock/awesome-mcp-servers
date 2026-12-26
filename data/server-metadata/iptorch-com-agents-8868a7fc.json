@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "iptorch-com-agents-8868a7fc",
+  "source": {
+    "issue": 12648,
+    "projectUrl": "https://iptorch.com/agents"
+  },
+  "links": {
+    "endpoint": "https://iptorch.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "Proprietary hosted service"
+}
