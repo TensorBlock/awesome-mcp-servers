@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-paraphern-rugsnare-917c6e8b",
+  "source": {
+    "issue": 12685,
+    "projectUrl": "https://github.com/Paraphern/rugsnare"
+  },
+  "install": {
+    "commands": [
+      "npx -y rugsnare@1.8.0 mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP clients that can launch a local stdio server"
+  ],
+  "license": "Apache-2.0"
+}
