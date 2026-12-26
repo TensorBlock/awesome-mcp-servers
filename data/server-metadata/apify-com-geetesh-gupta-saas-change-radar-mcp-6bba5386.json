@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-geetesh-gupta-saas-change-radar-mcp-6bba5386",
+  "source": {
+    "issue": 12801,
+    "projectUrl": "https://apify.com/geetesh-gupta/saas-change-radar-mcp"
+  },
+  "links": {
+    "endpoint": "https://geetesh-gupta--saas-change-radar-mcp.apify.actor/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "n8n",
+    "LangGraph"
+  ],
+  "license": "Proprietary (Hosted Apify Standby pay-per-event; free tier includes $5/mo Apify credits)"
+}
