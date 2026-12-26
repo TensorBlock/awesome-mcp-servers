@@ -1,7 +1,10 @@
+
 ## 🎨 Art, Culture & Media
 
 Servers interacting with APIs for museums, media databases, image/video hosting, or creative content platforms.
 
+
+- [OpenNeux (openneux/openneux-cursor-plugin)](https://github.com/openneux/openneux-cursor-plugin): Hosted remote MCP server for searching 5,179 UI components (126 free), 86 templates, 426 illustration packs and 79,532 icons, with code fetching under a free account allowance (2 free unlocks/day). Transport: Streamable HTTP (`https://mcp.openneux.tech/mcp`). Auth: open search, API key for code fetching. Website: https://openneux.tech
 
 - [DramaForge MCP (dramaforge-mcp/dramaforge-mcp)](https://github.com/dramaforge-mcp/dramaforge-mcp): AI short-drama production line for Claude, ChatGPT and Cursor — 11 tools for genre beat sheets, shot-by-shot storyboards, character-consistency kits, platform video prompts (Kling, Seedance, Veo, Runway, Sora), SRT subtitles and series plans. Transport: Remote Streamable HTTP (https://mcp.getdramaforge.com/mcp/<license-key>, free 100-credit key with no signup) and local stdio (Python). Docs URL: https://getdramaforge.com
 
