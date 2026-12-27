@@ -23,7 +23,9 @@
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "The local stdio MCP connection needs no separate authentication. Gemini Web features require a signed-in Gemini session."
+    ]
   },
   "clients": [
     "Claude Desktop",
@@ -54,7 +56,17 @@
   "verification": {
     "status": "self_reported",
     "notes": [
+      "Profile claimed by @zamallrock in #13119 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13119: I am the repository owner of https://github.com/zamallrock/zragy and verified maintainer listed in glama.json (https://glama.ai/mcp/servers/zamallrock/zragy). Official documentation: https://zamallrock.github.io/zragy/.",
+      "Requested profile metadata in #13119: Name: ZRagy Website: https://zamallrock.github.io/zragy/ Docs URL: https://zamallrock.github.io/zragy/ Description: Clean-room Pure Rust (std-only) MCP server and Antigravity plugin connecting your separate Gemini...",
       "Metadata updated from issue #13120. Source: Repository: https://github.com/zamallrock/zragy MCP tool definitions (9 stdio tools): https://github.com/zamallrock/zragy/blob/main/src/mcp.rs Dockerfile / binary entrypoint (`zragy-mcp`):..."
     ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@zamallrock"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }
