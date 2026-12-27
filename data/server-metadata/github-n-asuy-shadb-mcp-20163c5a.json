@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-n-asuy-shadb-mcp-20163c5a",
+  "source": {
+    "issue": 13100,
+    "projectUrl": "https://github.com/n-asuy/shadb-mcp"
+  },
+  "links": {
+    "endpoint": "https://shadb.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SHADB_API_KEY",
+      "YOUR_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}
