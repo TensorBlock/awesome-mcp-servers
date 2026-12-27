@@ -8,7 +8,93 @@
     ]
   },
   "links": {
+    "repo": "https://github.com/blotato/blotato-mcp",
     "docs": "https://help.blotato.com/start-with-an-ai-agent/mcp/setup",
+    "homepage": "https://www.blotato.com",
     "endpoint": "https://mcp.blotato.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http blotato https://mcp.blotato.com/mcp",
+      "codex mcp add Blotato --url https://mcp.blotato.com/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with OAuth when the client connects, or send a Blotato API key in the blotato-api-key header.",
+      "API keys are at https://my.blotato.com/settings/api. A paid Blotato plan is required."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Hermes",
+    "OpenClaw",
+    "Replit",
+    "Kiro",
+    "Lindy",
+    "Devin",
+    "Perplexity"
+  ],
+  "tools": {
+    "count": 36,
+    "names": [
+      "blotato_get_user",
+      "blotato_list_accounts",
+      "blotato_list_pinterest_boards",
+      "blotato_create_automation",
+      "blotato_list_automations",
+      "blotato_list_automation_runs",
+      "blotato_list_automation_logs",
+      "blotato_get_automation_analytics",
+      "blotato_update_automation",
+      "blotato_update_automation_trigger",
+      "blotato_delete_automation",
+      "blotato_list_comments",
+      "blotato_get_comment",
+      "blotato_post_comment",
+      "blotato_get_credits",
+      "blotato_upload_media",
+      "blotato_create_presigned_upload_url",
+      "blotato_list_conversations",
+      "blotato_get_conversation",
+      "blotato_list_messages",
+      "blotato_get_message",
+      "blotato_send_message",
+      "blotato_create_post",
+      "blotato_get_post_status",
+      "blotato_list_posts",
+      "blotato_list_schedules",
+      "blotato_get_schedule",
+      "blotato_update_schedule",
+      "blotato_delete_schedule",
+      "blotato_create_source",
+      "blotato_get_source_status",
+      "blotato_list_design_templates",
+      "blotato_create_design",
+      "blotato_get_design_status",
+      "blotato_list_top_posts",
+      "blotato_get_post_analytics"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT (public blotato-mcp repository; the hosted server is a paid service)",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Tool names match tools/list on https://mcp.blotato.com/mcp on 2026-12-27.",
+      "Listed in the official MCP Registry as com.blotato/mcp."
+    ]
   }
 }
