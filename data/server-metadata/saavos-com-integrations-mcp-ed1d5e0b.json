@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "saavos-com-integrations-mcp-ed1d5e0b",
+  "source": {
+    "issue": 13165,
+    "projectUrl": "https://saavos.com/integrations/mcp"
+  },
+  "links": {
+    "endpoint": "https://saavos.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "unknown"
+}
