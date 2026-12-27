@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-denysovkos-migraine-club-d13536e9",
+  "source": {
+    "issue": 11602,
+    "projectUrl": "https://github.com/denysovkos/migraine.club"
+  },
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth"
+    ]
+  }
+}

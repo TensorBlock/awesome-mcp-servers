@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-chembohuang-tik2text-skill-1a30ba99",
+  "source": {
+    "issue": 12138,
+    "projectUrl": "https://github.com/chembohuang/tik2text-skill"
+  },
+  "links": {
+    "endpoint": "https://tik2text.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "Claude Code",
+    "VS Code",
+    "Doubao Desktop",
+    "MCP Inspector"
+  ],
+  "license": "MIT"
+}

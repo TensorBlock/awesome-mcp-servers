@@ -1,3 +1,4 @@
+import { hasFreshRemoteVerification } from "../../catalog-builder/src/remoteProbe.js";
 import type { CatalogEntry, AuthType, Transport } from "../../catalog-builder/src/types.js";
 import { webProfileUrl } from "./webProfile.js";
 
@@ -119,6 +120,9 @@ export const findServer = (
     return exactMatch;
   }
 
+  const migrated = catalog.find((entry) => entry.previousIds?.includes(requestedKey));
+  if (migrated) return migrated;
+
   const aliasMatches = catalog.filter((entry) => serverLookupKeys(entry).has(requestedKey));
 
   return aliasMatches.length === 1 ? aliasMatches[0] : null;
@@ -202,7 +206,8 @@ const scoreEntry = (entry: CatalogEntry, terms: string[]): number => {
     return nextScore;
   }, 0);
 
-  return score + matchedTerms * 10 + (matchedTerms === terms.length ? 100 : 0);
+  const verifiedBonus = score > 0 && hasFreshRemoteVerification(entry) ? 20 : 0;
+  return score + matchedTerms * 10 + (matchedTerms === terms.length ? 100 : 0) + verifiedBonus;
 };
 
 const sortScoredEntries = (left: ScoredEntry, right: ScoredEntry): number =>

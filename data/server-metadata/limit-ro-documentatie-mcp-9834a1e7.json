@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "limit-ro-documentatie-mcp-9834a1e7",
+  "source": {
+    "issue": 11833,
+    "projectUrl": "https://www.limit.ro/documentatie/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "links": {
+    "endpoint": "https://www.limit.ro/mcp.php"
+  }
+}

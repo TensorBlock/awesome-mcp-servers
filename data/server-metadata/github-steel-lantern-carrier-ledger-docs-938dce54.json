@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-steel-lantern-carrier-ledger-docs-938dce54",
+  "source": {
+    "projectUrl": "https://github.com/steel-lantern/carrier-ledger-docs",
+    "previousProjectUrls": [
+      "https://github.com/equinoxaifinance-rgb/carrier-ledger-docs"
+    ],
+    "issue": 12664
+  },
+  "name": "Carrier Ledger, by Steel Lantern",
+  "description": "Check a U.S. trucking company or freight broker against FMCSA public records before you book or pay them.",
+  "links": {
+    "homepage": "https://carrierledger.steellantern.com",
+    "endpoint": "https://carrierledger.steellantern.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @equinoxaifinance-rgb in #12664 under the community profile-claim process.",
+      "Requested profile metadata in #12664: Name: Carrier Ledger, by Steel Lantern Website: https://carrierledger.steellantern.com Server: https://carrierledger.steellantern.com/mcp (streamable-http, no sign-in) What it does: Check a U.S. trucking company or..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@equinoxaifinance-rgb"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-agrandrey-sys-sliphaul-examples-f2cf66fc",
+  "source": {
+    "issue": 11807,
+    "projectUrl": "https://github.com/agrandrey-sys/sliphaul-examples"
+  },
+  "links": {
+    "endpoint": "https://sliphaul.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Discovery is unauthenticated; paid tool calls require a prepaid Bearer key."
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-designdetails-io-design-details-skill-ab03d3b3",
+  "source": {
+    "issue": 10920,
+    "projectUrl": "https://github.com/designdetails-io/design-details-skill"
+  },
+  "links": {
+    "endpoint": "https://designdetails.io/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "Hosted service; the companion skill in the repository is MIT"
+}

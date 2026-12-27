@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-xuehua-s-droidxray-dda6ea04",
+  "source": {
+    "projectUrl": "https://github.com/XueHua-s/DroidXRay"
+  },
+  "links": {
+    "repo": "https://github.com/XueHua-s/DroidXRay",
+    "docs": "https://github.com/XueHua-s/DroidXRay#30-second-quickstart",
+    "homepage": "https://www.npmjs.com/package/droidxray-mcp-bridge"
+  },
+  "install": {
+    "commands": [
+      "npx -y droidxray-mcp-bridge --url http://127.0.0.1:18080/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Loopback 127.0.0.1 over adb forward requires no API key; optional random Bearer token when allowLanAccess is enabled."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Codex CLI",
+    "Claude Desktop",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 14,
+    "names": [
+      "app_get_overview",
+      "network_list_recent",
+      "network_get_detail",
+      "network_upsert_mock_rule",
+      "network_remove_mock_rules",
+      "db_inspect_schema",
+      "db_execute_query",
+      "db_execute_mutation",
+      "kv_list_stores_and_keys",
+      "kv_mutate_entry",
+      "fs_list_or_read",
+      "fs_write_or_delete",
+      "ui_dump_hierarchy",
+      "logs_query_recent"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mcpize-com-mcp-ai-document-tools-pdf-office-html-to-markdown-rag-chunking-5880f66d",
+  "source": {
+    "issue": 11954,
+    "projectUrl": "https://mcpize.com/mcp/ai-document-tools-pdf-office-html-to-markdown-rag-chunking"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude.ai",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}

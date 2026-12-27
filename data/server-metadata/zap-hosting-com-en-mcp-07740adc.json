@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "zap-hosting-com-en-mcp-07740adc",
+  "source": {
+    "issue": 11908,
+    "projectUrl": "https://zap-hosting.com/en/mcp"
+  },
+  "links": {
+    "endpoint": "https://zap-hosting.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Gemini CLI",
+    "VS Code",
+    "Windsurf",
+    "OpenCode"
+  ],
+  "license": "Proprietary hosted service"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-founden-bot-app-store-screenshots-1acc6d92",
+  "source": {
+    "issue": 12507,
+    "projectUrl": "https://github.com/founden-bot/app-store-screenshots"
+  },
+  "install": {
+    "commands": [
+      "npx -y app-store-screenshots mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Codex"
+  ],
+  "license": "SEE LICENSE IN LICENSE.md"
+}

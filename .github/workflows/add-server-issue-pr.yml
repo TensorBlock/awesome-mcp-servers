@@ -21,10 +21,13 @@ jobs:
   draft-pr:
     name: Draft docs PR from server submission
     if: >-
+      github.event.issue.state == 'open' &&
+      (github.event.action != 'labeled' || github.event.label.name == 'server-submission') &&
       (
         !contains(github.event.issue.labels.*.name, 'metadata') &&
         (
           contains(github.event.issue.labels.*.name, 'server-submission') ||
+          startsWith(github.event.issue.title, '[Add MCP Server]') ||
           startsWith(github.event.issue.title, 'Add MCP server:') ||
           startsWith(github.event.issue.title, 'Add server:') ||
           (
@@ -64,3 +67,4 @@ jobs:
         run: node .github/scripts/create-add-server-pr.mjs
         env:
           GITHUB_TOKEN: ${{ steps.automation-token.outputs.token }}
+          MCP_APP_TOKEN_USED: ${{ steps.automation-token.outputs.app-token-used }}

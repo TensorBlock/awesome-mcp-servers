@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dodamyofficial-page2sheet-mcp-efcf9889",
+  "source": {
+    "issue": 11245,
+    "projectUrl": "https://github.com/dodamyofficial/page2sheet-mcp"
+  },
+  "links": {
+    "endpoint": "https://page2sheet-mcp.dodamy-official.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (web & desktop)",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Cline",
+    "Zed"
+  ],
+  "license": "MIT"
+}

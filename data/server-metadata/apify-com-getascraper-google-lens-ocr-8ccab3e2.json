@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-getascraper-google-lens-ocr-8ccab3e2",
+  "source": {
+    "projectUrl": "https://apify.com/getascraper/google-lens-ocr"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com?tools=getascraper/google-lens-ocr,getascraper/google-lens-visual-search,getascraper/yandex-reverse-image-scraper"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Apify OAuth or an Apify API token as a Bearer header."
+    ]
+  }
+}

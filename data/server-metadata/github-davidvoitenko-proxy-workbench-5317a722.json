@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-davidvoitenko-proxy-workbench-5317a722",
+  "source": {
+    "issue": 12294,
+    "projectUrl": "https://github.com/DavidVoitenko/proxy-workbench"
+  },
+  "description": "Local stdio MCP server for Proxy Workbench, which finds free HTTP/SOCKS proxies and checks them against your site. Agents read pool, gateway and job status; starting a check needs explicit permission, with per-agent request budgets.",
+  "links": {
+    "docs": "https://github.com/DavidVoitenko/proxy-workbench/blob/main/docs/automation/mcp-status.md"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "license": "AGPL-3.0-only",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #12294. Source: The license changed from MIT to AGPL-3.0-only with version 4.1: https://github.com/DavidVoitenko/proxy-workbench/blob/main/LICENSE The entry in docs/browser-automation--web-scraping.md still ends with \"MIT.\" I..."
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sinsickworks-crowstamp-38aaf783",
+  "source": {
+    "projectUrl": "https://github.com/sinsickworks/crowstamp",
+    "previousProjectUrls": [
+      "https://github.com/sinsickworks/raven-mcp"
+    ]
+  }
+}

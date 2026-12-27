@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-goozz-ui-goozz-ui-5a1b7993",
+  "source": {
+    "issue": 8209,
+    "projectUrl": "https://github.com/goozz-ui/goozz-ui",
+    "previousProjectUrls": [
+      "https://github.com/0xtrou/cozy-ui"
+    ]
+  },
+  "install": {
+    "commands": [
+      "npx -y @goozz-ui/mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "mcpfs"
+  ],
+  "license": "MIT",
+  "transport": [
+    "stdio"
+  ],
+  "links": {
+    "docs": "https://www.goozz.io/docs/mcp/"
+  }
+}

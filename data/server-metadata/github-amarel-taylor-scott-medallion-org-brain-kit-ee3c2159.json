@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-amarel-taylor-scott-medallion-org-brain-kit-ee3c2159",
+  "source": {
+    "issue": 11123,
+    "projectUrl": "https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit/tree/main/plugins/teleion-org-brain"
+  },
+  "links": {
+    "endpoint": "https://app.teleionlabs.com/mcp/v1"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 at /mcp/v1; the separate /mcp endpoint provides public read-only access without authentication."
+    ]
+  }
+}

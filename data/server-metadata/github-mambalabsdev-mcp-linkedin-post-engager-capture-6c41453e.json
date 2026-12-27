@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-linkedin-post-engager-capture-6c41453e",
+  "source": {
+    "issue": 10648,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-linkedin-post-engager-capture"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-linkedin-post-engager-capture"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}

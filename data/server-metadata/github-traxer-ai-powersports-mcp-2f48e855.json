@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-traxer-ai-powersports-mcp-2f48e855",
+  "source": {
+    "issue": 11199,
+    "projectUrl": "https://github.com/Traxer-AI/powersports-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.traxer.ai/api/public/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any Streamable HTTP / stdio MCP client"
+  ],
+  "license": "MIT"
+}
