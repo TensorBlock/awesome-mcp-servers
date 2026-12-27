@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alephgrid-alephgrid-46671884",
+  "source": {
+    "issue": 13036,
+    "projectUrl": "https://github.com/alephgrid/alephgrid"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:7878/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx alephgrid",
+      "uvx alephgrid"
+    ],
+    "env": [
+      "YOUR_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "MCP Inspector"
+  ],
+  "license": "Apache-2.0"
+}
