@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "8thguard-com-verify-5e2d2794",
+  "source": {
+    "issue": 11586,
+    "projectUrl": "https://8thguard.com/verify#agent-receipts",
+    "previousProjectUrls": [
+      "https://github.com/aunatron/8thguard-open"
+    ]
+  }
+}

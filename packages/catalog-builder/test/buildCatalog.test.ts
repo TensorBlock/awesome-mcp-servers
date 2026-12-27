@@ -344,6 +344,7 @@ describe("buildCatalogFromMarkdown", () => {
       [
         id,
         {
+          name: "Structured display name",
           description: "Structured sidecar description.",
           category: "Monitoring & Observability",
           links: {
@@ -380,6 +381,7 @@ describe("buildCatalogFromMarkdown", () => {
     ]));
     const entry = result.entries[0];
 
+    expect(entry?.name).toBe("Structured display name");
     expect(entry?.description).toBe("Structured sidecar description.");
     expect(entry?.category).toBe("Monitoring & Observability");
     expect(entry?.links.docs).toBe("https://docs.example.com/plain-mcp");

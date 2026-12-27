@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-morvs-ai-morvs-plugins-b0fd1fa0",
+  "source": {
+    "issue": 12162,
+    "projectUrl": "https://github.com/morvs-ai/morvs-plugins"
+  },
+  "links": {
+    "endpoint": "https://api.morvs.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "claude.ai",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

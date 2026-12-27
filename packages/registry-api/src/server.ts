@@ -4,6 +4,7 @@ import { isIP } from "node:net";
 import { resolve } from "node:path";
 import type { CatalogEntry, AuthType, Transport } from "../../catalog-builder/src/types.js";
 import {
+  CLIENTS,
   generateClientConfig,
   type ClientName,
 } from "../../config-generator/src/generateConfig.js";
@@ -20,15 +21,6 @@ import { canonicalWebProfileUrl, webProfileTemplate } from "./webProfile.js";
 import { renderBadgeSvg, renderMissingServerBadgeSvg } from "./badge.js";
 import { hashRegistryKey, loadUsageObservation, type UsageObservation, type UsageRoute } from "./usageObservation.js";
 import { loadWebsiteAccess, type WebsiteAccess } from "./websiteAccess.js";
-
-const CLIENT_ALIASES: Record<string, ClientName> = {
-  "claude": "claude",
-  "claude-desktop": "claude",
-  "cursor": "cursor",
-  "codex": "codex",
-  "vscode": "vscode",
-  "vs-code": "vscode",
-};
 
 const TRANSPORTS = new Set<Transport>(["stdio", "streamable-http", "sse", "unknown"]);
 const AUTH_TYPES = new Set<AuthType>(["none", "api-key", "oauth", "bearer", "unknown"]);
@@ -440,7 +432,7 @@ const handleInstallConfig = async (
   const client = normalizeClientName(url.searchParams.get("client") ?? "claude-desktop");
 
   if (!client) {
-    sendError(response, 400, "Unsupported client. Use claude-desktop, cursor, codex, or vscode.");
+    sendError(response, 400, "Unsupported client. Use claude-desktop, claude-code, cursor, codex, vscode, windsurf, or cline.");
     return;
   }
 
@@ -486,8 +478,12 @@ const handleBadge = (
   sendSvg(response, 200, renderBadgeSvg(entry));
 };
 
-const normalizeClientName = (client: string): ClientName | null =>
-  CLIENT_ALIASES[client.toLowerCase()] ?? null;
+const normalizeClientName = (client: string): ClientName | null => {
+  const name = client.toLowerCase();
+  if (name === "claude-desktop") return "claude";
+  if (name === "vs-code") return "vscode";
+  return CLIENTS.find(candidate => candidate === name) ?? null;
+};
 
 const optionalTransport = (transport: string | null): Transport | undefined | Error => {
   if (!transport) {

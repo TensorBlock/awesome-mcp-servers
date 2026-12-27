@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-thirdwatch-dev-thirdwatch-mcp-server-c8e48d5b",
+  "source": {
+    "issue": 11271,
+    "projectUrl": "https://github.com/thirdwatch-dev/thirdwatch-mcp-server"
+  },
+  "links": {
+    "endpoint": "https://mcp.thirdwatch.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}

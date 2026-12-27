@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "hasos-com-br-en-ai-agent-whatsapp-calls-21b72e22",
+  "source": {
+    "issue": 11803,
+    "projectUrl": "https://hasos.com.br/en/ai-agent-whatsapp-calls"
+  },
+  "links": {
+    "endpoint": "https://api.hasos.com.br/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop (via mcp-remote)",
+    "Cursor",
+    "OpenClaw"
+  ],
+  "license": "Proprietary (hosted service)"
+}

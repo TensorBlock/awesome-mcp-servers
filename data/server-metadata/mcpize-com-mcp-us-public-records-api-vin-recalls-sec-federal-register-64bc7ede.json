@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mcpize-com-mcp-us-public-records-api-vin-recalls-sec-federal-register-64bc7ede",
+  "source": {
+    "issue": 11961,
+    "projectUrl": "https://mcpize.com/mcp/us-public-records-api-vin-recalls-sec-federal-register"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude.ai",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP client"
+  ],
+  "license": "Proprietary (hosted service)"
+}

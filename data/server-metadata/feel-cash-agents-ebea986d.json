@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "feel-cash-agents-ebea986d",
+  "source": {
+    "issue": 11678,
+    "projectUrl": "https://feel.cash/agents"
+  },
+  "links": {
+    "endpoint": "https://api.feel.cash/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "unknown"
+}

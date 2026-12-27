@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yunuswalsh-dev-telegram-pro-mcp-7c086d49",
+  "source": {
+    "issue": 12055,
+    "projectUrl": "https://github.com/yunuswalsh-dev/telegram-pro-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Local Telegram MTProto session (`TELEGRAM_API_ID`, `TELEGRAM_API_HASH`, QR / phone login or `TELEGRAM_SESSION_STRING`)"
+    ]
+  },
+  "clients": [
+    "Antigravity",
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

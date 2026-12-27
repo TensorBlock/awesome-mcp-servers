@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "birchseek-com-docs-mcp-7bd81a70",
+  "source": {
+    "issue": 11293,
+    "projectUrl": "https://birchseek.com/docs/mcp/"
+  },
+  "links": {
+    "endpoint": "https://api.birchseek.com/v1/mcp"
+  },
+  "transport": [
+    "sse",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Gemini CLI",
+    "Windsurf"
+  ],
+  "license": "Proprietary (hosted service, paid plans from $79 a month)"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kgy7247-x402-router-mcp-bf0cebf6",
+  "source": {
+    "issue": 11215,
+    "projectUrl": "https://github.com/kgy7247/x402-router-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y x402-router-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Cline",
+    "Continue",
+    "VS Code",
+    "any MCP stdio client"
+  ],
+  "license": "MIT"
+}

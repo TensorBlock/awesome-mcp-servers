@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-geetesh-gupta-supply-chain-risk-mcp-af140954",
+  "source": {
+    "issue": 12799,
+    "projectUrl": "https://apify.com/geetesh-gupta/supply-chain-risk-mcp"
+  },
+  "links": {
+    "endpoint": "https://geetesh-gupta--supply-chain-risk-mcp.apify.actor/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "n8n",
+    "LangGraph"
+  ],
+  "license": "Proprietary (Hosted Apify Standby pay-per-event; free tier includes $5/mo Apify credits)"
+}
