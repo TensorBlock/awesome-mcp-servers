@@ -5,13 +5,6 @@
     "issue": 13135,
     "projectUrl": "https://github.com/netizensnoopy/weblens"
   },
-  "install": {
-    "commands": [
-      "python3 -m venv .venv && source .venv/bin/activate"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "stdio"
   ],
