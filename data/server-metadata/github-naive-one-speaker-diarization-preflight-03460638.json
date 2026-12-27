@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-naive-one-speaker-diarization-preflight-03460638",
+  "source": {
+    "issue": 12698,
+    "projectUrl": "https://github.com/naive-one/speaker-diarization-preflight"
+  },
+  "transport": [
+    "stdio"
+  ]
+}
