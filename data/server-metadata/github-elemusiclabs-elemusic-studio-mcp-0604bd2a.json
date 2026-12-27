@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "name": "eleMusic Create (com.elemusiclabs/mcp)",
-  "description": "Compose editable multitrack MIDI and synchronized WAV stems, plan original songs or albums and estimate credits before a paid job. Sign in with an adult Create account using OAuth with PKCE. Hosted audio renders use credits.",
+  "description": "Create original songs and albums with vocals or instrumentals. Arrange your own sheet music, make instrumental covers of verified U.S. public-domain works, and export editable MIDI and synchronized WAV stems. Sign in with an adult Create account using OAuth with PKCE. Review the quote before approving paid audio generation with Studio Credits.",
   "links": {
     "homepage": "https://elemusiclabs.com/mcp/",
     "docs": "https://create.elemusiclabs.com/mcp-setup"
