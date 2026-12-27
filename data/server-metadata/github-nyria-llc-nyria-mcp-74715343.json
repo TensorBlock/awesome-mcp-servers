@@ -1,6 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-nyria-llc-nyria-mcp-74715343",
+  "links": {
+    "docs": "https://docs.nyria.io/alerts/mcp"
+  },
   "source": {
     "issue": 5938,
     "projectUrl": "https://github.com/Nyria-LLC/nyria-mcp"

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-enigma-1111-gift-catalog-4aadab89",
+  "source": {
+    "issue": 12822,
+    "projectUrl": "https://github.com/enigma-1111/gift-catalog"
+  },
+  "links": {
+    "endpoint": "https://finegoods.io/api/mcp/"
+  },
+  "install": {
+    "commands": [
+      "npx -y @finegoods/mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Cursor",
+    "Claude Desktop",
+    "VS Code",
+    "Gemini CLI",
+    "other MCP clients"
+  ],
+  "license": "MIT"
+}

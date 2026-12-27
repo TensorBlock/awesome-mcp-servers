@@ -73,6 +73,7 @@ export interface CatalogMetadataOverride {
     projectUrl?: string;
     previousProjectUrls?: string[];
   };
+  name?: string;
   description?: string;
   category?: string;
   links?: Partial<Pick<CatalogEntry["links"], "repo" | "docs" | "homepage" | "endpoint">>;

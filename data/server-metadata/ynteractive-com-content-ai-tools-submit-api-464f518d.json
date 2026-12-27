@@ -6,7 +6,8 @@
     "projectUrl": "https://ynteractive.com/content/ai-tools/submit-api"
   },
   "links": {
-    "endpoint": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp"
+    "endpoint": "https://jlofvdsritonrhigsqjf.supabase.co/functions/v1/mcp",
+    "repo": "https://github.com/rbreen983/stepthrough-mcp"
   },
   "transport": [
     "streamable-http"
@@ -22,5 +23,5 @@
     "VS Code",
     "other Streamable HTTP MCP clients"
   ],
-  "license": "Hosted service (free to use; source not public)"
+  "license": "MIT (public MCP implementation)"
 }

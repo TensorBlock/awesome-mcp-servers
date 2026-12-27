@@ -1,6 +1,10 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-sanfeng666-open-intel-mcp-e1e7ca84",
+  "links": {
+    "homepage": "https://sanfeng666.github.io/open-intel-mcp/",
+    "docs": "https://sanfeng666.github.io/open-intel-mcp/#connect"
+  },
   "source": {
     "issue": 11867,
     "projectUrl": "https://github.com/sanfeng666/open-intel-mcp"
