@@ -7,9 +7,7 @@
   },
   "install": {
     "commands": [
-      "uvx mcp-whoop demo",
-      "uvx mcp-whoop auth",
-      "whoop-mcp"
+      "uvx mcp-whoop"
     ],
     "env": [],
     "confidence": "medium"
