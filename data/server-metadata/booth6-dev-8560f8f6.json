@@ -21,7 +21,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "bearer"
+      "API key or OAuth depending on the client."
     ]
   },
   "clients": [
