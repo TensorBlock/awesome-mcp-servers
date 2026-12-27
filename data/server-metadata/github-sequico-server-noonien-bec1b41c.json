@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-sequico-server-noonien-bec1b41c",
   "source": {
-    "issue": 12072,
+    "issue": 12824,
     "projectUrl": "https://github.com/sequico/server-noonien"
   },
   "install": {
@@ -28,5 +28,34 @@
     "Cline",
     "any MCP stdio client"
   ],
-  "license": "MPL-2.0"
+  "license": "MPL-2.0",
+  "name": "server-noonien",
+  "description": "Shared agent memory with safe transactions: a serverless, conflict-free drop-in for the MCP memory knowledge graph across your machines, with scopes, attachments, history and provenance, better retrieval, transactional writes, verified deletion, stronger security and one JSON settings file.",
+  "links": {
+    "docs": "https://github.com/sequico/server-noonien/tree/main/docs"
+  },
+  "tools": {
+    "count": 12,
+    "names": [
+      "create_entities",
+      "create_relations",
+      "add_observations",
+      "delete_entities",
+      "delete_observations",
+      "delete_relations",
+      "read_graph",
+      "search_nodes",
+      "open_nodes",
+      "noonien_find",
+      "noonien_edit",
+      "noonien_decide"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #12824. Node.js 24+ (baseline Node 26). Source: https://github.com/sequico/server-noonien/blob/main/README.md https://github.com/sequico/server-noonien/blob/main/docs/whats-new-2.0.md https://registry.npmjs.org/server-noonien/latest"
+    ]
+  }
 }
