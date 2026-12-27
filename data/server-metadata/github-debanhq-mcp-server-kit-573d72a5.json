@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-debanhq-mcp-server-kit-573d72a5",
+  "source": {
+    "projectUrl": "https://github.com/debanhq/mcp-server-kit",
+    "previousProjectUrls": [
+      "https://github.com/mvoties/mcp-server-kit"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-oneguo-boop-lukaslabs-vibe-security-mcp-0c812912",
+  "source": {
+    "issue": 12006,
+    "projectUrl": "https://github.com/oneguo-boop/lukaslabs-vibe-security-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=lukaslabs/vibe-security-rls-auditor"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:oneguo-boop/lukaslabs-vibe-security-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "n8n",
+    "and any MCP client supporting stdio or Streamable HTTP"
+  ],
+  "license": "MIT"
+}

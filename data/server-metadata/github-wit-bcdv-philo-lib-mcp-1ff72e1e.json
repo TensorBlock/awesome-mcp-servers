@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-wit-bcdv-philo-lib-mcp-1ff72e1e",
+  "source": {
+    "issue": 12554,
+    "projectUrl": "https://github.com/wit-bcdv/philo-lib-mcp"
+  },
+  "links": {
+    "endpoint": "https://philo-lib.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Antigravity",
+    "ChatGPT",
+    "and other Streamable HTTP MCP clients"
+  ],
+  "license": "MIT"
+}

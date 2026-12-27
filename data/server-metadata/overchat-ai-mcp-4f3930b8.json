@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "overchat-ai-mcp-4f3930b8",
+  "source": {
+    "issue": 12618,
+    "projectUrl": "https://overchat.ai/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.overchat.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Grok Build (formerly Cursor)"
+  ]
+}

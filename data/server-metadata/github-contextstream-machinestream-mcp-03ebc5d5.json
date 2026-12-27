@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-contextstream-machinestream-mcp-03ebc5d5",
+  "source": {
+    "issue": 12850,
+    "projectUrl": "https://github.com/contextstream/machinestream-mcp"
+  },
+  "install": {
+    "commands": [
+      "machinestream-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Gemini CLI",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}

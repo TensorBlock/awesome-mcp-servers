@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "returnolio-com-docs-features-mcp-b27b3d22",
+  "source": {
+    "issue": 12317,
+    "projectUrl": "https://returnolio.com/docs/features/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.returnolio.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Grok"
+  ]
+}

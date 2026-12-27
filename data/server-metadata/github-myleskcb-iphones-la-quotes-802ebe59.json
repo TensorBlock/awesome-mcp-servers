@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-myleskcb-iphones-la-quotes-802ebe59",
+  "source": {
+    "issue": 11753,
+    "projectUrl": "https://github.com/myleskcb/iphones-la-quotes"
+  },
+  "links": {
+    "endpoint": "https://iphones.la/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (custom connector)",
+    "Gemini CLI",
+    "MCP Inspector"
+  ],
+  "license": "Proprietary hosted service"
+}

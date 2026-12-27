@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kampanyabak-com-7265523c",
+  "source": {
+    "issue": 11073,
+    "projectUrl": "https://kampanyabak.com/"
+  },
+  "links": {
+    "endpoint": "https://kampanyabak.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex"
+  ],
+  "license": "unknown"
+}

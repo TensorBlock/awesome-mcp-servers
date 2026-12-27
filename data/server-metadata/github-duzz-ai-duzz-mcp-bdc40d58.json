@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-duzz-ai-duzz-mcp-bdc40d58",
+  "source": {
+    "issue": 11653,
+    "projectUrl": "https://github.com/duzz-ai/duzz-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.duzz.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 + PKCE S256 (RFC 9728 + RFC 8414, CIMD & DCR supported, zero API keys in chat, self-serve $0 free tier with no card)"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Cursor",
+    "OpenAI Codex CLI",
+    "ChatGPT",
+    "Antigravity",
+    "Gemini CLI",
+    "VS Code Copilot"
+  ],
+  "license": "MIT"
+}

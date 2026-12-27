@@ -31,5 +31,19 @@
     "Codex",
     "Gemini CLI"
   ],
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @MrAdex77 in #11168 under the community profile-claim process.",
+      "Requested profile metadata in #11168: Category: Marketing, Sales & CRM Transport: streamable-http Auth: bearer Install confidence: low License: AGPL-3.0 Verification: partial"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@MrAdex77"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }

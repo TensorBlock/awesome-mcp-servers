@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "docs-wafer-ai-serverless-coding-agents-e7c8442b",
+  "source": {
+    "issue": 12202,
+    "projectUrl": "https://docs.wafer.ai/serverless/coding-agents"
+  },
+  "links": {
+    "endpoint": "https://docs.wafer.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI"
+  ]
+}

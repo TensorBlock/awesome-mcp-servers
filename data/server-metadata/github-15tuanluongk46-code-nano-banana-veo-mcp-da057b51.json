@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-15tuanluongk46-code-nano-banana-veo-mcp-da057b51",
+  "source": {
+    "issue": 11900,
+    "projectUrl": "https://github.com/15tuanluongk46-code/nano-banana-veo-mcp"
+  },
+  "links": {
+    "endpoint": "https://x402.ai-x402-hub.workers.dev/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Optional (`Open` discovery + optional `APIFY_TOKEN` for Free Trial & card billing, or `X402_EVM_PRIVATE_KEY` / `Payment-Signature` for Base Mainnet USDC x402 micropayments)"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "Cline",
+    "VS Code",
+    "Windsurf",
+    "Roo Code"
+  ],
+  "license": "MIT"
+}

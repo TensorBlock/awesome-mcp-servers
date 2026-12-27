@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { configureBot } from "./contribution.mjs";
 import { extractField, serverIdFromProfileReference } from "./triage-issue.mjs";
 
 const API_BASE = "https://api.github.com";
@@ -611,8 +612,7 @@ async function main() {
     : null;
   const branch = cleanupGroup?.branch ?? `mcp/broken-entry-issue-${issue.number}`;
 
-  run("git", ["config", "user.name", "github-actions[bot]"]);
-  run("git", ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"]);
+  configureBot(run);
   run("git", ["fetch", "origin", DEFAULT_BASE_BRANCH]);
   run("git", ["checkout", "-B", branch, `origin/${DEFAULT_BASE_BRANCH}`]);
 

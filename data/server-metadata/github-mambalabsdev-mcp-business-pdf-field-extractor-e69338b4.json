@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-business-pdf-field-extractor-e69338b4",
+  "source": {
+    "issue": 12535,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-business-pdf-field-extractor"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-business-pdf-field-extractor"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}

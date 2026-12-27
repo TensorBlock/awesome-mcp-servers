@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "automatepage-com-docs-ai-assistant-0fc28f39",
+  "source": {
+    "issue": 12019,
+    "projectUrl": "https://automatepage.com/docs/ai-assistant"
+  },
+  "links": {
+    "endpoint": "https://automatepage.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "Proprietary (hosted commercial service)"
+}

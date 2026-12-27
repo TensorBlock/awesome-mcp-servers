@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-founden-bot-longevity-blood-test-prices-1574c5cf",
+  "source": {
+    "issue": 10861,
+    "projectUrl": "https://github.com/founden-bot/longevity-blood-test-prices"
+  },
+  "links": {
+    "endpoint": "https://longevityfrontier.co/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "mcp.json"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Zero-auth remote Streamable HTTP MCP server (v2.12.0, 25 tools): - Endpoint: `https://longevityfrontier.co/api/mcp` - Read-only Claude connector (7 tools): `https://longevityfrontier.co/api/mcp/claude` - Official MCP Registry:..."
+    ]
+  }
+}
