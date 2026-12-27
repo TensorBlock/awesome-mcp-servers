@@ -2,13 +2,13 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-outsmall-gpsr-mcp-03cbb2ad",
   "source": {
-    "issue": 10568,
+    "issue": 13014,
     "projectUrl": "https://github.com/outsmall/gpsr-mcp"
   },
   "install": {
     "commands": [
-      "npx -y gpsr-mcp@0.3.3",
-      "npx -y gpsr-mcp@0.3.3 --demo"
+      "npx -y gpsr-mcp@0.3.6",
+      "npx -y gpsr-mcp@0.3.6 --demo"
     ],
     "env": [],
     "confidence": "medium"
@@ -20,5 +20,11 @@
     "type": "none",
     "notes": []
   },
-  "license": "MIT"
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13014. Source: https://www.npmjs.com/package/gpsr-mcp/v/0.3.6 https://github.com/outsmall/gpsr-mcp https://github.com/TensorBlock/awesome-mcp-servers/blob/main/data/server-metadata/github-outsmall-gpsr-mcp-03cbb2ad.json The 0.3.6..."
+    ]
+  }
 }
