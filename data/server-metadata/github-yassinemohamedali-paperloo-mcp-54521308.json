@@ -13,7 +13,7 @@
   },
   "install": {
     "commands": [
-      "claude mcp add --transport http --header \"X-API-Key: <your X-API-Key>\" paperloo https://paperloo.vercel.app/api/mcp"
+      "claude mcp add --transport http --header \"X-API-Key: YOUR_API_KEY\" paperloo https://paperloo.vercel.app/api/mcp"
     ],
     "env": [
       "X-API-Key"
