@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-naive-one-true-solar-time-bazi-audit-e6896626",
+  "source": {
+    "issue": 12695,
+    "projectUrl": "https://github.com/naive-one/true-solar-time-bazi-audit"
+  },
+  "transport": [
+    "stdio"
+  ]
+}

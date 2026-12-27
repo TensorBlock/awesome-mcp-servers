@@ -1,6 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-yanisyk-foxswarm-e7109eb2",
+  "links": {
+    "docs": "https://github.com/YanisYK/foxswarm/blob/main/docs/ARCHITECTURE.md"
+  },
   "source": {
     "issue": 11598,
     "projectUrl": "https://github.com/YanisYK/foxswarm"
