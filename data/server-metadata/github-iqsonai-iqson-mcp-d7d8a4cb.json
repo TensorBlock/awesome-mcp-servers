@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-iqsonai-iqson-mcp-d7d8a4cb",
+  "source": {
+    "issue": 12517,
+    "projectUrl": "https://github.com/iqsonai/iqson-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y iqson-mcp"
+    ],
+    "env": [
+      "IQSON_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Zed"
+  ],
+  "license": "MIT"
+}

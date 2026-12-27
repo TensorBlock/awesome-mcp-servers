@@ -53,7 +53,7 @@ Choose the path that matches what you want to do.
 
 - Use the hosted API at [https://mcp-index.tensorblock.co](https://mcp-index.tensorblock.co) to search servers, fetch normalized profiles, list categories, or generate install-config previews.
 - Request another install target with the [client config issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=request-client-config.yml). Include the client name, expected config shape, example config, and official docs. Clear requests generate a draft client-config spec PR so maintainers can review the target before implementation.
-- Help improve the config generator for Claude Desktop, Cursor, Codex, VS Code, and future clients.
+- Help improve the config generator for Claude Desktop, Claude Code, Cursor, Codex, VS Code, Windsurf, and Cline.
 
 **If you want to improve the index itself:**
 
@@ -64,6 +64,10 @@ Choose the path that matches what you want to do.
 - Join the [TensorBlock Discord](https://discord.com/invite/Ej5NmeHFf2) to discuss roadmap work before opening a larger PR.
 
 Issue forms are routed automatically. When you submit a server, metadata update, profile claim, client config request, or broken-entry report, the repo adds the right triage labels and posts the next steps so contributors and maintainers can keep the workflow moving. Server submissions with a clear category can generate draft docs PRs, structured metadata updates or profile claims can generate draft metadata PRs, clear client-config requests can generate draft spec PRs, and clear broken-entry reports can generate either direct cleanup PRs or draft investigation PRs depending on the report type.
+
+When you submit a new server or metadata update by issue, the generated commit credits you as the author using your GitHub username and GitHub noreply address. The bot is the committer. After a listing, claim, or metadata update merges, look for the public profile link on your original issue or direct PR.
+
+Opening a PR, or having a PR generated from your server submission or metadata update, creates or reuses a free TensorBlock account using your GitHub user ID. No login is required to contribute, and this does not grant project ownership.
 
 New server submissions also get intake status labels so the queue is easier to review at scale:
 
@@ -119,7 +123,7 @@ For programmatic search, profiles and install configs, [create a free Registry A
 - `GET /v1/servers/updated?limit=12` - list recently updated entries using git-derived catalog timestamps.
 - `GET /v1/servers/{id}` - fetch the normalized profile for one MCP server.
 - `GET /v1/servers/{id}/badge.svg` - render a TensorBlock MCP Index badge for project READMEs.
-- `GET /v1/servers/{id}/install-config?client=claude-desktop` - generate an MCP client config for Claude Desktop, Cursor, Codex, or VS Code.
+- `GET /v1/servers/{id}/install-config?client=claude-desktop` - generate a [native client config](docs/index-api.md#native-client-output).
 - `https://tensorblock.co/mcp/servers/{id}` - share a public website profile for an indexed server.
 
 What the API supports today:
@@ -129,7 +133,7 @@ What the API supports today:
 - Browse recently added and recently updated servers.
 - Browse all categories with entry counts.
 - Fetch a normalized server profile by stable server id.
-- Generate install-config previews for Claude Desktop, Cursor, Codex, and VS Code.
+- Generate install-config previews for Claude Desktop, Claude Code, Cursor, Codex, VS Code, Windsurf, and Cline.
 
 We want this registry to support more MCP clients and installation formats over time. If you want another client, package manager, transport, auth flow, or metadata field supported, please open an issue or PR with the expected config shape and examples.
 
@@ -204,9 +208,10 @@ Browse the full directory in the category pages below, or use the [Registry API]
 | Finance & Crypto | 445 | [Browse](docs/finance--crypto.md) |
 | Frameworks | 245 | [Browse](docs/frameworks.md) |
 | Gaming | 108 | [Browse](docs/gaming.md) |
-| Hardware & IoT | 67 | [Browse](docs/hardware--iot.md) |
+| Hardware & IoT | 113 | [Browse](docs/hardware--iot.md) |
 | Healthcare & Life Sciences | 59 | [Browse](docs/healthcare--life-sciences.md) |
-| Infrastructure | 162 | [Browse](docs/infrastructure.md) |
+| Infrastructure | 166 | [Browse](docs/infrastructure.md) |
+| IT & Device Management | 3 | [Browse](docs/it--device-management.md) |
 | Knowledge Management & Memory | 572 | [Browse](docs/knowledge-management--memory.md) |
 | Location & Maps | 92 | [Browse](docs/location--maps.md) |
 | Marketing, Sales & CRM | 189 | [Browse](docs/marketing-sales--crm.md) |

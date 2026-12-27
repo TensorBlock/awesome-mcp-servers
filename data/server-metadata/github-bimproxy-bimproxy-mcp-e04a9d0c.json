@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bimproxy-bimproxy-mcp-e04a9d0c",
+  "source": {
+    "issue": 10767,
+    "projectUrl": "https://github.com/bimproxy/bimproxy-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code"
+  ],
+  "license": "Apache-2.0"
+}

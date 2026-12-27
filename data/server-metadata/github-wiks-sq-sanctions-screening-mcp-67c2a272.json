@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-wiks-sq-sanctions-screening-mcp-67c2a272",
+  "source": {
+    "issue": 11588,
+    "projectUrl": "https://github.com/wiks-sq/sanctions-screening-mcp"
+  },
+  "links": {
+    "endpoint": "https://wikssq--sanctions-screening-mcp.apify.actor/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Apify API token (Bearer); pay per name screened ($0.005), Apify free credit applies"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Cline (any client with streamable HTTP + headers)"
+  ],
+  "license": "MIT"
+}

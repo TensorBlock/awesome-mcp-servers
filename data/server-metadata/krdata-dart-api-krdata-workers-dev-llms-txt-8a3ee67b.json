@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "krdata-dart-api-krdata-workers-dev-llms-txt-8a3ee67b",
+  "source": {
+    "issue": 11127,
+    "projectUrl": "https://krdata-dart-api.krdata.workers.dev/llms.txt"
+  },
+  "links": {
+    "endpoint": "https://krdata-dart-api.krdata.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}

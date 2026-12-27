@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-clip2md-clip2md-skill-ec50d64a",
+  "source": {
+    "issue": 12425,
+    "projectUrl": "https://github.com/clip2md/clip2md-skill"
+  },
+  "links": {
+    "endpoint": "https://api.clip2md.cn/api/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "LobeHub",
+    "WorkBuddy",
+    "OpenClaw"
+  ],
+  "license": "MIT-0"
+}

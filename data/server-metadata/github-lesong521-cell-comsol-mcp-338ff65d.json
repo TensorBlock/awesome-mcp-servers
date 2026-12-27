@@ -14,10 +14,12 @@
     "env": [],
     "confidence": "medium"
   },
+  "transport": ["stdio", "streamable-http"],
   "auth": {
-    "type": "bearer",
+    "type": "none",
     "notes": [
-      "bearer"
+      "Local Mock over stdio requires no MCP token and returns synthetic data.",
+      "The client-server session requires a licensed COMSOL workstation. Remote Streamable HTTP requires a bearer token."
     ]
   },
   "clients": [

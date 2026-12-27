@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tony-sha-pressplot-5a6a3ac9",
+  "source": {
+    "projectUrl": "https://github.com/tony-sha/pressplot"
+  },
+  "links": {
+    "repo": "https://github.com/tony-sha/pressplot",
+    "homepage": "https://tony-sha.github.io/pressplot/",
+    "docs": "https://github.com/tony-sha/pressplot#readme"
+  },
+  "install": {
+    "commands": [
+      "npx -y pressplot mcp"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No API key or external network calls required; file writes are disabled by default unless --output-dir is configured."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Codex CLI",
+    "Cursor",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 6,
+    "names": [
+      "pressplot_render",
+      "pressplot_from_data",
+      "pressplot_critique",
+      "pressplot_recommend",
+      "pressplot_themes",
+      "pressplot_examples"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}

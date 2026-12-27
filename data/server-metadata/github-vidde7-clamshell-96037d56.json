@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vidde7-clamshell-96037d56",
+  "source": {
+    "issue": 11104,
+    "projectUrl": "https://github.com/vidde7/clamshell"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer-token"
+    ]
+  },
+  "clients": [
+    "Gemini CLI",
+    "Antigravity",
+    "Claude Desktop",
+    "and any MCP client supporting stdio or Streamable HTTP"
+  ],
+  "license": "MIT"
+}

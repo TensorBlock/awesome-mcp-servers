@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "spriteai-io-agents-12e15312",
+  "source": {
+    "issue": 12976,
+    "projectUrl": "https://spriteai.io/agents"
+  },
+  "links": {
+    "endpoint": "https://spriteai.io/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth (API-key connection also documented)"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Hosted service; the official companion skill is MIT. The hosted backend is not distributed.",
+  "description": "Quote, create and export 2D game character art, directional animations, sprite sheets and tilesets. The hosted server exposes 33 documented tools. Cost estimates and public schema are available before generation.",
+  "tools": {
+    "count": 33,
+    "names": [],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #12976. Source: Please update the existing [SpriteAI MCP Server entry](https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/multimedia-processing.md#L623) from 32 to 33 tools. The [public..."
+    ]
+  }
+}

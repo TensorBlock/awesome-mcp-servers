@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dead-ender-memlantern-f4725257",
+  "source": {
+    "issue": 12957,
+    "projectUrl": "https://github.com/Dead-ender/memlantern"
+  },
+  "install": {
+    "commands": [
+      "npx -y memlantern"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop"
+  ],
+  "license": "MIT"
+}

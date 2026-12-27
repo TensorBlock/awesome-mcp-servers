@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sldgtr-video2skill-40ffb814",
+  "source": {
+    "issue": 12446,
+    "projectUrl": "https://github.com/sldgtr/video2skill"
+  },
+  "install": {
+    "commands": [
+      "node bin/video2skill-mcp.mjs"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex",
+    "Claude Code",
+    "Cursor",
+    "Gemini CLI",
+    "Windsurf",
+    "OpenCode (setup targets)"
+  ],
+  "license": "MIT"
+}

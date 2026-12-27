@@ -5,6 +5,18 @@
     "issue": 8612,
     "projectUrl": "https://github.com/eugo-inc/pairbench"
   },
+  "description": "Benchmark two container images, Python environments or commands on your own machine and learn whether one is really faster or slower or the difference is noise: paired, alternating A/B runs, a measured noise floor and an exact p-value per case. It can also analyse other tools' results, such as hyperfine's. By default the server launches nothing and writes a file only where a call names one; started with --allow-run it can start, follow and cancel runs, which launch commands on the machine.",
+  "links": {
+    "docs": "https://eugo.io/docs/pairbench/latest/reference/tool-server/",
+    "homepage": "https://eugo.io/docs/pairbench/latest/"
+  },
+  "install": {
+    "commands": [
+      "uvx --python 3.12 --from \"pairbench[mcp]\" pairbench mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
   "transport": [
     "stdio"
   ],
@@ -13,9 +25,40 @@
     "notes": []
   },
   "clients": [
-    "Any client that starts a stdio MCP server from a settings file (Claude Code",
+    "Claude Code",
     "Claude Desktop",
-    "Cursor)"
+    "Cursor"
   ],
-  "license": "Apache-2.0"
+  "tools": {
+    "count": 10,
+    "names": [
+      "doctor",
+      "plan",
+      "run_status",
+      "results",
+      "diagnostics",
+      "compare",
+      "explain",
+      "fill",
+      "selftest",
+      "schema"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer check on 2026-12-18: `uvx --python 3.12 --from \"pairbench[mcp]\" pairbench mcp` (pairbench 0.6.0 from PyPI) completed MCP initialize and tools/list over stdio and listed these 10 tools. Started with --allow-run, the server lists 12, adding run_start and run_cancel, which launch commands on the machine.",
+      "pairbench needs Python 3.11 or later and the mcp extra (the command pins 3.12). It needs no environment variables, account or API key; its optional variables are documented at https://eugo.io/docs/pairbench/latest/reference/environment/. run_status follows runs started by run_start, so it is useful only with --allow-run. compare and fill write files only when a call names an output path.",
+      "Profile claimed by @eugo-inc in #10911 under the community profile-claim process."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@eugo-inc"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }

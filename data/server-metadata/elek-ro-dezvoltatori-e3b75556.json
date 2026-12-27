@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "elek-ro-dezvoltatori-e3b75556",
+  "source": {
+    "issue": 11832,
+    "projectUrl": "https://www.elek.ro/dezvoltatori/"
+  },
+  "links": {
+    "endpoint": "https://www.elek.ro/api/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

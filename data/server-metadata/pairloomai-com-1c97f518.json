@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "pairloomai-com-1c97f518",
+  "source": {
+    "issue": 12074,
+    "projectUrl": "https://pairloomai.com"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "Proprietary (closed source). First handoff free with no card, then paid from $8.99/month with a 3-month minimum."
+}

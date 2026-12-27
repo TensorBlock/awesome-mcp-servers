@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "hooktrack-app-docs-agents-7ba86ed0",
+  "source": {
+    "issue": 11747,
+    "projectUrl": "https://hooktrack.app/docs/agents"
+  },
+  "links": {
+    "endpoint": "https://hooktrack.app/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "unknown (hosted service)"
+}

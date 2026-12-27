@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "seedreel-app-mcp-e3d064a6",
+  "source": {
+    "issue": 12315,
+    "projectUrl": "https://seedreel.app/mcp"
+  },
+  "links": {
+    "endpoint": "https://seedreel.app/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude"
+  ],
+  "license": "Proprietary (hosted service)"
+}

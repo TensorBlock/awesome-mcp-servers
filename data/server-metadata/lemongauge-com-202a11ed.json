@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "lemongauge-com-202a11ed",
+  "source": {
+    "projectUrl": "https://lemongauge.com",
+    "previousProjectUrls": [
+      "https://github.com/datagoosedev/lemongauge-docs"
+    ]
+  },
+  "links": {
+    "docs": "https://lemongauge.com/methodology/"
+  }
+}

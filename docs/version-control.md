@@ -2,6 +2,7 @@
 
 Servers interacting with version control systems and platforms for repository management, issues, pull requests, etc.
 
+- [pantafive/gitika](https://github.com/pantafive/gitika): MCP server built into Gitika, a macOS menu bar app for GitHub and GitLab notifications. Claude Code and Codex sessions watch the GitHub pull requests and issues they work on and are woken by reviews, comments and failed checks. Agents can also list notifications and preview and edit the notification rules. Local stdio; the app registers it from Settings. Install with `brew install --cask pantafive/tap/gitika`. macOS 13.3 or later. MIT.
 - [rog0x/mcp-git-tools](https://github.com/rog0x/mcp-git-tools): Git MCP tools for repository logs, diffs, blame, branch statistics, and local version-control workflows. Install from the `@rog0x` npm package family. MIT.
 - [rog0x/mcp-github-tools](https://github.com/rog0x/mcp-github-tools): GitHub MCP tools for repository analytics, pull requests, issues, and project activity workflows. Install from the `@rog0x` npm package family. MIT.
 - [alvnavraii/MCPGithub](https://github.com/alvnavraii/MCPGithub): Facilitates efficient and secure GitHub repository management through MCP integration, offering comprehensive tools for repository, branch, and pull request operations.
@@ -32,7 +33,6 @@ Servers interacting with version control systems and platforms for repository ma
 - [kwanLeeFrmVi/mcp-git](https://github.com/kwanLeeFrmVi/mcp-git): Facilitates Git repository interaction and automation through a Model Context Protocol server, enabling operations like reading, searching, and manipulating repositories via Large Language Models.
 - [wty0512/git-mcp-server](https://github.com/wty0512/git-mcp-server): Facilitates AI-driven Git repository management by exposing Git operations as MCP resources and tools, ensuring secure and standardized interactions.
 - [piyushgIITian/github-enterprice-mcp](https://github.com/piyushgIITian/github-enterprice-mcp): Facilitates seamless integration with GitHub Enterprise APIs for efficient file operations, repository management, and advanced search capabilities.
-- [ZephyrDeng/gitlab-mcp-server](https://github.com/ZephyrDeng/gitlab-mcp-server): A robust GitLab integration server built on the MCP framework, enabling secure RESTful API access to GitLab resources for large language models like Claude.
 - [ttekun/bitbucket-cloud-mcp-server](https://github.com/ttekun/bitbucket-cloud-mcp-server): Facilitates read-only interactions with Bitbucket Cloud Pull Requests via the Model Context Protocol.
 - [Everforth/github-cli-mcp-server](https://github.com/Everforth/github-cli-mcp-server): Facilitates secure GraphQL access to GitHub using a customizable Docker-based MCP server.
 - [minimind-org/github-mcp-server](https://github.com/minimind-org/github-mcp-server): Facilitates GitHub operations such as file management, repository creation, and advanced search through the GitHub API.

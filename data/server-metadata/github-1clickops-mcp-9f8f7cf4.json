@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-1clickops-mcp-9f8f7cf4",
+  "source": {
+    "issue": 12127,
+    "projectUrl": "https://github.com/1clickops/mcp"
+  },
+  "links": {
+    "endpoint": "https://www.1clickops.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Gemini CLI",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "unknown"
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lxmjdh001-spdown-b2cae04c",
+  "source": {
+    "issue": 10771,
+    "projectUrl": "https://github.com/lxmjdh001/SPDown"
+  },
+  "links": {
+    "endpoint": "https://spdown.com/api/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "No license declared"
+}

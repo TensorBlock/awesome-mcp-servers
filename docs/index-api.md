@@ -8,6 +8,19 @@ Hosted API:
 https://mcp-index.tensorblock.co
 ```
 
+## Repository moves
+
+For a repository rename, transfer or host change, update the category link and
+move the metadata file to the new ID in the same PR. Preserve its claim and
+maintainers, set `id` and `source.projectUrl` to the new values, and append the
+exact old listing URL to `source.previousProjectUrls` (create the sidecar if
+needed). Keep all earlier URLs there too. Link the original project's migration
+notice and, for a claimed profile, the maintainer's request or approval.
+
+The catalog exposes those retired IDs as `previousIds` on the single current
+profile. Existing profile, badge and install-config links resolve to that
+profile. A migration does not itself confer verification.
+
 ## Endpoints
 
 Create a free key at [MCP API Keys](https://www.tensorblock.co/mcp/api-keys)
@@ -43,7 +56,7 @@ GET /v1/servers/recent?limit=
 GET /v1/servers/updated?limit=
 GET /v1/servers/{id}
 GET /v1/servers/{id}/badge.svg
-GET /v1/servers/{id}/install-config?client=claude-desktop|cursor|codex|vscode
+GET /v1/servers/{id}/install-config?client=claude-desktop|claude-code|cursor|codex|vscode|windsurf|cline
 GET /v1/servers/{id}/install-config?client=codex&format=toml
 ```
 
@@ -159,6 +172,9 @@ copy use `nativeConfig.content`. If absent, read `notes` instead of copying a pl
 | Client | Native destination |
 | --- | --- |
 | Claude Desktop | Local: `claude_desktop_config.json`. Remote: HTTPS URL for [Connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp), not a JSON file. |
+| [Claude Code](https://code.claude.com/docs/en/mcp) | Project `.mcp.json`; Streamable HTTP uses `type: "http"` and `url` |
+| [Windsurf](https://docs.devin.ai/windsurf/plugins/cascade/mcp) | Open `mcp_config.json` from Cascade; remote servers use `serverUrl` |
+| [Cline](https://docs.cline.bot/mcp/mcp-overview) | `cline_mcp_settings.json`; Streamable HTTP uses `type: "streamableHttp"` and `url` |
 | Cursor | `.cursor/mcp.json` |
 | VS Code | [Copilot user config](https://code.visualstudio.com/docs/agents/reference/mcp-configuration) in `~/.copilot/mcp-config.json`, not the legacy editor file |
 | Codex | `config.toml` for stdio or Streamable HTTP |

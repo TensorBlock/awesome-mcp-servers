@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-steel-lantern-fluxproof-agent-card-766e6c7c",
+  "source": {
+    "projectUrl": "https://github.com/steel-lantern/fluxproof-agent-card",
+    "previousProjectUrls": [
+      "https://github.com/equinoxaifinance-rgb/fluxproof-agent-card"
+    ]
+  },
+  "links": {
+    "endpoint": "https://fluxproof.steellantern.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ]
+}
