@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-joblumi-career-mcp-93d73a58",
+  "source": {
+    "issue": 7812,
+    "projectUrl": "https://github.com/Joblumi/career-mcp"
+  },
+  "links": {
+    "endpoint": "https://joblumi.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "mcp.json"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (web",
+    "desktop",
+    "mobile)",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "any client via mcp-remote"
+  ],
+  "license": "Docs and configs MIT; hosted server proprietary. Listed in the official MCP Registry as `com.joblumi/career-mcp`."
+}

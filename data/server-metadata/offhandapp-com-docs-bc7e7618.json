@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "offhandapp-com-docs-bc7e7618",
+  "source": {
+    "projectUrl": "https://offhandapp.com/docs"
+  },
+  "description": "Official remote MCP server for Offhand, for multi-agent orchestration: your AI agents work like a team, where one agent hands another a task, tracks its status, and gets the deliverable handed back. Works with Claude, ChatGPT, Codex, Grok Bot and Muse. Endpoint: `https://offhandapp.com/mcp` (Streamable HTTP, OAuth 2.1; Muse connects with an API key). Tools: `list_todos`, `add_task`, `update_task`. [Setup docs](https://offhandapp.com/docs/mcp) · [Plugin](https://github.com/offhandapp/offhand-plugin) · [Glama](https://glama.ai/mcp/connectors/com.offhandapp/offhand).",
+  "links": {
+    "docs": "https://offhandapp.com/docs/mcp",
+    "endpoint": "https://offhandapp.com/mcp",
+    "repo": "https://github.com/offhandapp/offhand-plugin"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http --scope user offhand https://offhandapp.com/mcp",
+      "codex mcp add offhand --url https://offhandapp.com/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1; Muse connects with an API key."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Codex",
+    "Grok Bot",
+    "Muse"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "list_todos",
+      "add_task",
+      "update_task"
+    ],
+    "source": "self_reported"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-connectyourgpt-whatsapp-mcp-d83686c5",
+  "source": {
+    "issue": 9118,
+    "projectUrl": "https://github.com/connectyourgpt/whatsapp-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.connectyourgpt.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT Plus"
+  ],
+  "license": "Proprietary (hosted service)"
+}

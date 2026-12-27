@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mylore-ai-for-agents-aec8145f",
+  "source": {
+    "issue": 7538,
+    "projectUrl": "https://mylore.ai/for-agents/"
+  },
+  "links": {
+    "endpoint": "https://mylore.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Antigravity IDE",
+    "Codex",
+    "any Streamable HTTP MCP client."
+  ],
+  "license": "MIT"
+}

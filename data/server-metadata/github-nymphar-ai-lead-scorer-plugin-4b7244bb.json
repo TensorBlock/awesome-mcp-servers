@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nymphar-ai-lead-scorer-plugin-4b7244bb",
+  "source": {
+    "issue": 9151,
+    "projectUrl": "https://github.com/nymphar-ai/lead-scorer-plugin"
+  },
+  "links": {
+    "endpoint": "https://mcp.lead-scorer.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex. The repository also includes a Gemini CLI extension."
+  ],
+  "license": "Proprietary hosted service. Public plugin repository."
+}

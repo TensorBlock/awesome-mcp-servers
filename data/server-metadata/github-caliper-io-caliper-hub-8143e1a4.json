@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-caliper-io-caliper-hub-8143e1a4",
+  "source": {
+    "issue": 11325,
+    "projectUrl": "https://github.com/caliper-io/caliper-hub"
+  },
+  "links": {
+    "endpoint": "https://caliper-hub.caliper-io.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

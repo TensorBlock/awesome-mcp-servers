@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "perfectmemory-ai-mcp-132c8e19",
+  "source": {
+    "issue": 8662,
+    "projectUrl": "https://www.perfectmemory.ai/mcp"
+  },
+  "links": {
+    "endpoint": "https://proxy.perfectmemory.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "ChatGPT",
+    "Cursor",
+    "Grok",
+    "any MCP client that supports remote OAuth servers"
+  ],
+  "license": "Proprietary"
+}

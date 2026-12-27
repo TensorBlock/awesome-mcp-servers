@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-finquest-kr-finquest-mcp-6e23ce3e",
+  "source": {
+    "issue": 8955,
+    "projectUrl": "https://github.com/finquest-kr/finquest-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.finquest.space/public/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (web",
+    "desktop",
+    "Claude Code)",
+    "ChatGPT developer mode connectors"
+  ],
+  "license": "Hosted service; the repository holds docs and tool specs only"
+}

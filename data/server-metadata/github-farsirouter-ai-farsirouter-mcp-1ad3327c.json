@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-farsirouter-ai-farsirouter-mcp-1ad3327c",
+  "source": {
+    "issue": 8824,
+    "projectUrl": "https://github.com/farsirouter-ai/farsirouter-mcp"
+  },
+  "links": {
+    "endpoint": "https://farsirouter.ir/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "FARSIROUTER_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pathprobe-dev-pathprobe-mcp-77371ac7",
+  "source": {
+    "issue": 11267,
+    "projectUrl": "https://github.com/pathprobe-dev/pathprobe-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Cline"
+  ],
+  "license": "Commercial / proprietary (Free tier; 72-hour free Pro trial; standalone PathProbe Pro $9.99 USD one-time for 1..."
+}

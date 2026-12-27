@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-finquest-kr-us-stock-mcp-91b0dc0a",
+  "source": {
+    "issue": 11592,
+    "projectUrl": "https://github.com/finquest-kr/us-stock-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.finquest.space/public/us/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (web",
+    "desktop",
+    "Claude Code)"
+  ],
+  "license": "Hosted service; the repository holds docs and tool specs only"
+}

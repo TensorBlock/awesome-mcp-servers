@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-steadylinedata-web-data-tools-ef4a5f98",
+  "source": {
+    "issue": 9055,
+    "projectUrl": "https://github.com/steadylinedata/web-data-tools"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com?tools=steadyline/ats-jobs-feed"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

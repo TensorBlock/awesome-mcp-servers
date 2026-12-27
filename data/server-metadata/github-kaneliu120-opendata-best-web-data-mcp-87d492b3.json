@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kaneliu120-opendata-best-web-data-mcp-87d492b3",
+  "source": {
+    "issue": 8540,
+    "projectUrl": "https://github.com/kaneliu120/opendata-best-web-data-mcp"
+  },
+  "links": {
+    "endpoint": "https://x402.opendata.best/via/tensorblock/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex (any client that supports remote streamable HTTP)"
+  ],
+  "license": "MIT"
+}

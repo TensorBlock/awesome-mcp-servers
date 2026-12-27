@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-velaagentworks-bot-agent-readiness-aa589844",
+  "source": {
+    "issue": 7262,
+    "projectUrl": "https://github.com/velaagentworks-bot/agent-readiness/tree/main/mcp-template"
+  },
+  "transport": [
+    "stdio"
+  ]
+}

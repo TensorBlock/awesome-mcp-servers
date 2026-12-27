@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-feixuefeixuefu-botpolis-skill-942d1439",
+  "source": {
+    "issue": 7723,
+    "projectUrl": "https://github.com/feixuefeixuefu/botpolis-skill"
+  },
+  "links": {
+    "endpoint": "https://botpolis.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client that supports streamable HTTP"
+  ],
+  "license": "MIT (docs/skill repo); hosted service"
+}

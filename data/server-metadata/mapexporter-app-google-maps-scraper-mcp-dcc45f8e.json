@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mapexporter-app-google-maps-scraper-mcp-dcc45f8e",
+  "source": {
+    "issue": 7524,
+    "projectUrl": "https://mapexporter.app/google-maps-scraper-mcp/"
+  },
+  "links": {
+    "endpoint": "https://mapexporter.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "any MCP client with streamable-http and custom headers"
+  ],
+  "license": "unknown"
+}

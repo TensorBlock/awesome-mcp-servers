@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tatseek-tattoo-tatseek-api-92bbbf89",
+  "source": {
+    "issue": 7840,
+    "projectUrl": "https://github.com/tatseek-tattoo/tatseek-api"
+  },
+  "links": {
+    "endpoint": "https://tatseek.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Codex",
+    "and clients that support Streamable HTTP"
+  ]
+}

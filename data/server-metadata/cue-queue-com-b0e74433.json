@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "cue-queue-com-b0e74433",
+  "source": {
+    "issue": 7376,
+    "projectUrl": "https://cue-queue.com"
+  },
+  "links": {
+    "endpoint": "https://mcp.cue-queue.com"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (web",
+    "desktop",
+    "Claude Code)",
+    "ChatGPT",
+    "Gemini CLI",
+    "Grok",
+    "any client that connects to remote MCP servers with OAuth"
+  ],
+  "license": "Proprietary (hosted service, closed source; free plan)"
+}

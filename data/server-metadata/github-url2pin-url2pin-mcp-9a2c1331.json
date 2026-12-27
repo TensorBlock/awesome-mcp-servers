@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-url2pin-url2pin-mcp-9a2c1331",
+  "source": {
+    "issue": 11491,
+    "projectUrl": "https://github.com/url2pin/url2pin-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.url2pin.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "URL2PIN_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude.ai",
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "any MCP client"
+  ],
+  "license": "MIT"
+}

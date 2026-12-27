@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yungsnat-grievousgreps-cb7f4ca8",
+  "source": {
+    "issue": 8367,
+    "projectUrl": "https://github.com/yungSNAT/GrievousGreps"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Cursor",
+    "Gemini CLI",
+    "Kiro",
+    "Grok",
+    "OpenCode",
+    "Codex",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}

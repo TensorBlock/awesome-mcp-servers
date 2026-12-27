@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "contentstudio-io-mcp-server-3a1c335c",
+  "source": {
+    "issue": 11991,
+    "projectUrl": "https://contentstudio.io/mcp-server"
+  },
+  "links": {
+    "endpoint": "https://mcp.contentstudio.io/mcp",
+    "homepage": "https://contentstudio.io",
+    "docs": "https://contentstudio.io/mcp-server"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Cursor and other clients that support remote MCP"
+  ],
+  "name": "ContentStudio",
+  "description": "Schedule and publish social media posts, with approvals, inbox, analytics, and AI images and videos.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Ghulam-Jaffar in #12840 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #12840: Server: ContentStudio Server id: contentstudio-io-mcp-server-3a1c335c - Official repo: https://github.com/contentstudioio/contentstudio-agent - Preferred maintainer handle: @Ghulam-Jaffar - Notes: I work at...",
+      "Requested profile metadata in #12840: Name: ContentStudio Website: https://contentstudio.io Docs URL: https://contentstudio.io/mcp-server Description: Schedule and publish social media posts, with approvals, inbox, analytics, and AI images and videos."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Ghulam-Jaffar"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

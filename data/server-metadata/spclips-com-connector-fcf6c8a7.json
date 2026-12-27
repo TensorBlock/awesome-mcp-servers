@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "spclips-com-connector-fcf6c8a7",
+  "source": {
+    "issue": 7572,
+    "projectUrl": "https://spclips.com/connector"
+  },
+  "links": {
+    "endpoint": "https://spclips.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary (hosted service)"
+}

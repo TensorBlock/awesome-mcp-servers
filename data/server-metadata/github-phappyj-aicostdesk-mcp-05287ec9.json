@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-phappyj-aicostdesk-mcp-05287ec9",
+  "source": {
+    "issue": 8673,
+    "projectUrl": "https://github.com/phappyj/aicostdesk-mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Cline",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

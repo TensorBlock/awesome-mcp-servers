@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-corytron-arr-remote-mcp-5ea6ddff",
+  "source": {
+    "issue": 9779,
+    "projectUrl": "https://github.com/corytron/arr-remote-mcp",
+    "previousProjectUrls": [
+      "https://github.com/corytron/sonarr-remote-mcp"
+    ]
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "claude.ai custom connectors",
+    "Claude scheduled tasks",
+    "Claude Code"
+  ],
+  "license": "Apache-2.0"
+}

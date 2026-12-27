@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-inchwormz-iter0-mcp-23bd5572",
+  "source": {
+    "issue": 3364,
+    "projectUrl": "https://github.com/inchwormz/website-builder-mcp"
+  },
+  "links": {
+    "endpoint": "https://iter0.com/api/mcp",
+    "docs": "https://iter0.com/developers",
+    "repo": "https://github.com/inchwormz/website-builder-mcp",
+    "homepage": "https://iter0.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 or API key; paid steps run immediately with optional quoteOnly: true"
+    ]
+  },
+  "clients": [
+    "compatible Streamable HTTP MCP clients"
+  ],
+  "license": "MIT (connection docs in this repo); iter0 is a hosted service"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-derrors-iphone-control-384dbc07",
+  "source": {
+    "issue": 8048,
+    "projectUrl": "https://github.com/Derrors/iphone-control"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code (with official plugin `/plugin install iphone-control --marketplace Derrors/iphone-control`)",
+    "Codex",
+    "Claude Desktop",
+    "Cursor",
+    "and any stdio or HTTP MCP client"
+  ],
+  "license": "MIT"
+}

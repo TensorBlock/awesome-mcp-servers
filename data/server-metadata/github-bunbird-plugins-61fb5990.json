@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bunbird-plugins-61fb5990",
+  "source": {
+    "issue": 8749,
+    "projectUrl": "https://github.com/bunbird/plugins"
+  },
+  "links": {
+    "endpoint": "https://mcp.bunbird.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (web",
+    "desktop",
+    "Claude Code)",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Grok"
+  ],
+  "license": "MIT"
+}

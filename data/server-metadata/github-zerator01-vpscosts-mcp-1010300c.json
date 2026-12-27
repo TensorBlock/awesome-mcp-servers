@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zerator01-vpscosts-mcp-1010300c",
+  "source": {
+    "projectUrl": "https://github.com/zerator01/vpscosts-mcp"
+  },
+  "links": {
+    "homepage": "https://vpscosts.com",
+    "docs": "https://vpscosts.com/methodology/"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:zerator01/vpscosts-mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Read-only public catalog; no API key or login required."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "tools": {
+    "count": 4,
+    "names": [
+      "search_vps_plans",
+      "compare_vps_providers",
+      "audit_vps_bill",
+      "list_renewal_traps"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}

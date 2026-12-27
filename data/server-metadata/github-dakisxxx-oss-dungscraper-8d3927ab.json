@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dakisxxx-oss-dungscraper-8d3927ab",
+  "source": {
+    "issue": 8258,
+    "projectUrl": "https://github.com/dakisxxx-oss/DungScraper"
+  },
+  "install": {
+    "commands": [
+      "MCP config: command `dungscraper`, args `[\"mcp\"]",
+      "Docker image: ghcr.io/dakisxxx-oss/dungscraper"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-citedby-eu-citedby-mcp-4fd8cafb",
+  "source": {
+    "issue": 7598,
+    "projectUrl": "https://github.com/citedby-eu/citedby-mcp"
+  },
+  "links": {
+    "endpoint": "https://citedby.eu/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "MIT"
+}

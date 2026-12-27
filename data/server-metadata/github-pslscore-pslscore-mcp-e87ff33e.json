@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pslscore-pslscore-mcp-e87ff33e",
+  "source": {
+    "issue": 12279,
+    "projectUrl": "https://github.com/pslscore/pslscore-mcp"
+  },
+  "links": {
+    "endpoint": "https://pslscore.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}

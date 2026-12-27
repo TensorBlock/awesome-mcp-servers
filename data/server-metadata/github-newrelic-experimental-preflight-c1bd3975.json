@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-newrelic-experimental-preflight-c1bd3975",
+  "source": {
+    "projectUrl": "https://github.com/newrelic-experimental/preflight"
+  },
+  "links": {
+    "docs": "https://github.com/newrelic-experimental/preflight#quick-start"
+  },
+  "install": {
+    "commands": [
+      "npx -y @newrelic/preflight --stdio"
+    ],
+    "env": [],
+    "confidence": "high"
+  }
+}

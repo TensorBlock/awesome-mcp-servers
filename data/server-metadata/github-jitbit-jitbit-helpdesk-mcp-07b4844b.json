@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jitbit-jitbit-helpdesk-mcp-07b4844b",
+  "source": {
+    "issue": 7738,
+    "projectUrl": "https://github.com/jitbit/jitbit-helpdesk-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y jitbit-helpdesk-mcp"
+    ],
+    "env": [
+      "JITBIT_URL",
+      "JITBIT_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "any MCP client"
+  ],
+  "license": "MIT"
+}

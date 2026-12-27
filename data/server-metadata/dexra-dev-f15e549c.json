@@ -1,0 +1,83 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "dexra-dev-f15e549c",
+  "source": {
+    "issue": 6647,
+    "projectUrl": "https://dexra.dev"
+  },
+  "description": "Read-only Solana risk checks for launches, linked holders, wallets, pools, Orca LP positions, perp venues and planned swaps, with verdicts, reasons and evidence. Analytical tools require a registered account and API key; only service_stats and score_performance are public without an account.",
+  "category": "Finance & Crypto",
+  "links": {
+    "docs": "https://dexra.dev/docs/mcp",
+    "homepage": "https://dexra.dev",
+    "endpoint": "https://api.dexra.dev/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @dexra-dev/mcp install --key <DEXRA_API_KEY>"
+    ],
+    "env": [
+      "DEXRA_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Analytical tools require a registered account and API key as Authorization: Bearer <DEXRA_API_KEY> or X-Api-Key. Obtain a key at https://dexra.dev/app/keys. Only service_stats and score_performance are public; describe_address requires account authorization despite costing zero credits.",
+      "Registered-account x402 payments retain account authorization; anonymous payments do not grant analysis access. The local stdio bridge reads DEXRA_API_KEY."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Windsurf",
+    "Gemini CLI",
+    "Zed",
+    "Cline",
+    "OpenCode",
+    "GitHub Copilot CLI",
+    "Any MCP client supporting Streamable HTTP"
+  ],
+  "tools": {
+    "count": 13,
+    "names": [
+      "describe_address",
+      "service_stats",
+      "score_performance",
+      "new_launches",
+      "new_launches_batch",
+      "token_deep_check",
+      "token_holders_delta",
+      "wallet_check",
+      "lp_position_check",
+      "pool_health",
+      "clmm_range_stats",
+      "market_snapshot",
+      "swap_preflight"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT for client bridge and configurations; hosted service.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @oblivisheee, owner of the dexra-dev GitHub organization and the @dexra-dev npm scope, in #4129.",
+      "Self-reported on 2026-11-23: unauthenticated initialize and tools/list enumerate 13 tools, including lp_position_check. Discovery does not authorize analytical tool calls. Source: https://api.dexra.dev/.well-known/mcp/server-card.json and issue #6647."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@oblivisheee"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "disdettalampo-com-agents-b960c7c0",
+  "source": {
+    "issue": 11002,
+    "projectUrl": "https://disdettalampo.com/agents"
+  },
+  "links": {
+    "endpoint": "https://disdettalampo.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client with remote Streamable HTTP support (e.g. Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI)"
+  ],
+  "license": "Hosted service (manifests MIT: https://github.com/angelocastellani/disdettalampo-mcp)"
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jimmyhype-renderbox-mcp-templates-05236cf3",
+  "source": {
+    "issue": 11513,
+    "projectUrl": "https://github.com/jimmyhype/renderbox-mcp-templates"
+  },
+  "links": {
+    "endpoint": "https://renderbox-x402.hype-support.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}

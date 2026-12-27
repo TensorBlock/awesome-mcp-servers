@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-komakeule57-maker-frugal-memory-a07a6cb2",
+  "source": {
+    "issue": 8780,
+    "projectUrl": "https://github.com/komakeule57-maker/frugal-memory"
+  },
+  "install": {
+    "commands": [
+      "uvx frugal-memory"
+    ],
+    "env": [
+      "MEMORY_FC_URL"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}

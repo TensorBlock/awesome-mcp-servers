@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "revenuescout-ai-product-agents-2dff9726",
+  "source": {
+    "issue": 7557,
+    "projectUrl": "https://revenuescout.ai/product/agents"
+  },
+  "links": {
+    "endpoint": "https://revenuescout.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Codex CLI",
+    "Codex desktop",
+    "Claude Code",
+    "Claude Desktop"
+  ]
+}

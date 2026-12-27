@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-shareefsakk2-shellleap-d9dec910",
+  "source": {
+    "issue": 10667,
+    "projectUrl": "https://github.com/shareefsakk2/shellleap"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "A token for each agent. ShellLeap creates it when you pair an agent, and the setup command passes it to the bridge as an environment variable. There is no OAuth, and nothing listens on the network."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "other stdio MCP clients"
+  ],
+  "license": "GPL-3.0-or-later"
+}

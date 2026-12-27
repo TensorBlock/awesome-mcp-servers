@@ -1,28 +1,17 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/masthead-dark.svg">
+  <img src="assets/readme/masthead-light.svg" alt="TensorBlock MCP Index" width="850">
+</picture>
+
 # Awesome MCP Servers ![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
-[![Website](https://img.shields.io/badge/Website-tensorblock.co-blue?logo=google-chrome&logoColor=white)](https://tensorblock.co)
-[![Twitter](https://img.shields.io/twitter/follow/tensorblock_aoi?style=social)](https://twitter.com/tensorblock_aoi)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Us-5865F2?logo=discord&logoColor=white)](https://discord.gg/yefvtqDd2w)
-[![🤗 Hugging Face](https://img.shields.io/badge/HuggingFace-TensorBlock-yellow?logo=huggingface&logoColor=white)](https://huggingface.co/tensorblock)
-[![Telegram](https://img.shields.io/badge/Telegram-Group-blue?logo=telegram)](https://t.me/TensorBlock)
+TensorBlock MCP Index is a community-curated directory of Model Context Protocol (MCP) servers with project profiles, install-config previews, and a public API.
 
-<div style="text-align: left; margin: 20px 0;">
-    <a href="https://discord.com/invite/Ej5NmeHFf2" style="display: inline-block; padding: 10px 20px; background-color: #5865F2; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
-        Join the TensorBlock Discord
-    </a>
-</div>
-<div style="text-align: left; margin: 20px 0;">
-    <a href="https://github.com/TensorBlock/forge" style="display: inline-block; padding: 10px 20px; background-color: #24292e; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
-        Explore Forge, our open-source middleware for AI model provider management
-    </a>
-</div>
-TensorBlock MCP Index turns this community-curated MCP server directory into a hosted, searchable registry for agents and applications. Contributors add servers in markdown; TensorBlock normalizes the entries, generates structured profiles and install-config previews, and serves the index through a free public API.
+**[Browse MCP servers](https://www.tensorblock.co/mcp)** · **[Add your server](#add-or-improve-an-entry)** · **[API](#hosted-mcp-index-api)** · [Browse by category](#browse-by-category)
 
-**MCP Index website:** [https://www.tensorblock.co/mcp](https://www.tensorblock.co/mcp)
+[![LagrangeCloud: Run your MCP-powered agent](assets/readme/lagrange.svg)](https://lgr.tensorblock.co/)
 
-**Hosted API:** [https://mcp-index.tensorblock.co](https://mcp-index.tensorblock.co)
-
-**Community cleanup queue:** [Help verify and improve indexed MCP servers](docs/community-cleanup-queue.md)
+Built by TensorBlock; runs our review and badge agents. [Try with $5 credit (MCP50)](https://lgr.tensorblock.co/console/?coupon=MCP50) · [Setup guide](https://github.com/TensorBlock/lagrange-plugins)
 
 ## MCP Maintainer Quick Start
 
@@ -31,12 +20,14 @@ If you maintain an MCP server, the index can give your project a public profile,
 1. Add your server in the best `docs/*.md` category, or use the [Add MCP server issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=add-mcp-server.yml).
 2. Include install, transport, auth, supported clients, docs, license, endpoint, and tool details when you have them.
 3. After merge, the follow-up comment gives you the public profile URL, API profile URL, install-config links, and badge markdown.
-4. Add the TensorBlock MCP Index badge to your project README so users can jump back to the indexed profile.
+4. For newly accepted GitHub projects, our agent proposes a README badge PR in the project's source repository. You decide whether to merge it. You can also add the badge manually; it links users to your indexed profile. No signup or profile claim is required.
 5. Claim your profile or send metadata fixes through the [claim profile](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=claim-profile.yml) and [metadata improvement](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=improve-metadata.yml) forms. Valid profile claims and structured metadata updates generate draft metadata PRs; once reviewed, merged, and deployed, the public profile shows maintainer claim status plus install, auth, docs, license, tool, and verification metadata when available. Claim status is separate from TensorBlock verification.
+
+**Community:** [Discord](https://discord.gg/yefvtqDd2w) · [X / Twitter](https://twitter.com/tensorblock_aoi) · [Hugging Face](https://huggingface.co/tensorblock) · [Telegram](https://t.me/TensorBlock)
 
 ## Coverage
 
-This repo currently indexes **7,747 unique MCP server links** from the category docs. The README stays lightweight while the full directory lives in `docs/*.md`, `data/catalog.json`, and the registry MCP server.
+Browse the [MCP Index](https://www.tensorblock.co/mcp) or explore the full directory in the category files under `docs/*.md`.
 
 ## Community Cleanup Queue
 
@@ -62,7 +53,7 @@ Choose the path that matches what you want to do.
 
 - Use the hosted API at [https://mcp-index.tensorblock.co](https://mcp-index.tensorblock.co) to search servers, fetch normalized profiles, list categories, or generate install-config previews.
 - Request another install target with the [client config issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=request-client-config.yml). Include the client name, expected config shape, example config, and official docs. Clear requests generate a draft client-config spec PR so maintainers can review the target before implementation.
-- Help improve the config generator for Claude Desktop, Cursor, Codex, VS Code, and future clients.
+- Help improve the config generator for Claude Desktop, Claude Code, Cursor, Codex, VS Code, Windsurf, and Cline.
 
 **If you want to improve the index itself:**
 
@@ -73,6 +64,10 @@ Choose the path that matches what you want to do.
 - Join the [TensorBlock Discord](https://discord.com/invite/Ej5NmeHFf2) to discuss roadmap work before opening a larger PR.
 
 Issue forms are routed automatically. When you submit a server, metadata update, profile claim, client config request, or broken-entry report, the repo adds the right triage labels and posts the next steps so contributors and maintainers can keep the workflow moving. Server submissions with a clear category can generate draft docs PRs, structured metadata updates or profile claims can generate draft metadata PRs, clear client-config requests can generate draft spec PRs, and clear broken-entry reports can generate either direct cleanup PRs or draft investigation PRs depending on the report type.
+
+When you submit a new server or metadata update by issue, the generated commit credits you as the author using your GitHub username and GitHub noreply address. The bot is the committer. After a listing, claim, or metadata update merges, look for the public profile link on your original issue or direct PR.
+
+Opening a PR, or having a PR generated from your server submission or metadata update, creates or reuses a free TensorBlock account using your GitHub user ID. No login is required to contribute, and this does not grant project ownership.
 
 New server submissions also get intake status labels so the queue is easier to review at scale:
 
@@ -118,6 +113,8 @@ https://mcp-index.tensorblock.co
 
 Useful endpoints:
 
+For programmatic search, profiles and install configs, [create a free Registry API Key](https://www.tensorblock.co/mcp/api-keys) with GitHub sign-in and send `Authorization: Bearer <your-key>`. These data endpoints require a key once mandatory authentication is enabled. Website browsing, badges and GitHub contributions remain public and free. See the [API guide](docs/index-api.md) for examples.
+
 - `GET /` - discover available endpoints and current catalog size.
 - `GET /v1/categories` - list categories with entry counts and source docs.
 - `GET /v1/servers?query=postgres&limit=5` - search servers by name, description, category, or URL.
@@ -126,7 +123,7 @@ Useful endpoints:
 - `GET /v1/servers/updated?limit=12` - list recently updated entries using git-derived catalog timestamps.
 - `GET /v1/servers/{id}` - fetch the normalized profile for one MCP server.
 - `GET /v1/servers/{id}/badge.svg` - render a TensorBlock MCP Index badge for project READMEs.
-- `GET /v1/servers/{id}/install-config?client=claude-desktop` - generate an MCP client config for Claude Desktop, Cursor, Codex, or VS Code.
+- `GET /v1/servers/{id}/install-config?client=claude-desktop` - generate a [native client config](docs/index-api.md#native-client-output).
 - `https://tensorblock.co/mcp/servers/{id}` - share a public website profile for an indexed server.
 
 What the API supports today:
@@ -136,7 +133,7 @@ What the API supports today:
 - Browse recently added and recently updated servers.
 - Browse all categories with entry counts.
 - Fetch a normalized server profile by stable server id.
-- Generate install-config previews for Claude Desktop, Cursor, Codex, and VS Code.
+- Generate install-config previews for Claude Desktop, Claude Code, Cursor, Codex, VS Code, Windsurf, and Cline.
 
 We want this registry to support more MCP clients and installation formats over time. If you want another client, package manager, transport, auth flow, or metadata field supported, please open an issue or PR with the expected config shape and examples.
 
@@ -151,7 +148,7 @@ How entries become index data:
 5. `npm run profiles:build` generates `data/profiles/*.json` for stable per-server profiles.
 6. The deploy workflow publishes the refreshed catalog to the hosted API after changes land on `main`.
 
-For local development:
+For local development, run `npm ci` and `npm run catalog:build` before running tests or starting a server. The generated catalog is not committed.
 
 - `npm run registry:mcp` starts a local registry MCP server with `search_servers`, `get_server_profile`, and `get_install_config` tools.
 - `npm run registry:api:dev` starts a local HTTP API for search, category browsing, profiles, and install configs. See [TensorBlock MCP Index API](docs/index-api.md).
@@ -191,7 +188,7 @@ npm run build
 
 ## Browse by Category
 
-The README is now a lightweight entry point. Browse the full directory in the category pages below, or use `data/catalog.json` and the registry MCP server for agent-native search.
+Browse the full directory in the category pages below, or use the [Registry API](docs/index-api.md) for agent-native search.
 
 | Category | Listed entries | Full list |
 | --- | ---: | --- |
@@ -211,9 +208,10 @@ The README is now a lightweight entry point. Browse the full directory in the ca
 | Finance & Crypto | 445 | [Browse](docs/finance--crypto.md) |
 | Frameworks | 245 | [Browse](docs/frameworks.md) |
 | Gaming | 108 | [Browse](docs/gaming.md) |
-| Hardware & IoT | 67 | [Browse](docs/hardware--iot.md) |
+| Hardware & IoT | 113 | [Browse](docs/hardware--iot.md) |
 | Healthcare & Life Sciences | 59 | [Browse](docs/healthcare--life-sciences.md) |
-| Infrastructure | 162 | [Browse](docs/infrastructure.md) |
+| Infrastructure | 166 | [Browse](docs/infrastructure.md) |
+| IT & Device Management | 3 | [Browse](docs/it--device-management.md) |
 | Knowledge Management & Memory | 572 | [Browse](docs/knowledge-management--memory.md) |
 | Location & Maps | 92 | [Browse](docs/location--maps.md) |
 | Marketing, Sales & CRM | 189 | [Browse](docs/marketing-sales--crm.md) |
@@ -230,3 +228,13 @@ The README is now a lightweight entry point. Browse the full directory in the ca
 | Travel & Transportation | 51 | [Browse](docs/travel--transportation.md) |
 | Utilities & Helpers | 357 | [Browse](docs/utilities--helpers.md) |
 | Version Control | 78 | [Browse](docs/version-control.md) |
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=tensorblock%2Fawesome-mcp-servers&amp;type=date&amp;legend=bottom-right">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;theme=dark&amp;legend=bottom-right" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;legend=bottom-right" />
+    <img alt="TensorBlock Awesome MCP Servers star history" src="https://api.star-history.com/chart?repos=tensorblock/awesome-mcp-servers&amp;type=date&amp;legend=bottom-right" />
+  </picture>
+</a>

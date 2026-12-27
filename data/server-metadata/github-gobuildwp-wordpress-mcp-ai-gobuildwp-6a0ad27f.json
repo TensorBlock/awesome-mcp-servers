@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gobuildwp-wordpress-mcp-ai-gobuildwp-6a0ad27f",
+  "source": {
+    "issue": 7770,
+    "projectUrl": "https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "GPL-2.0"
+}

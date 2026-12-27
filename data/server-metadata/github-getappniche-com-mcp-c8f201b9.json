@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-getappniche-com-mcp-c8f201b9",
+  "source": {
+    "issue": 8776,
+    "projectUrl": "https://github.com/getappniche-com/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.getappniche.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @getappniche/mcp"
+    ],
+    "env": [
+      "GETAPPNICHE_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Claude Desktop",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}

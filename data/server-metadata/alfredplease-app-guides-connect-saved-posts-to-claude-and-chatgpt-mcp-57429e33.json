@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "alfredplease-app-guides-connect-saved-posts-to-claude-and-chatgpt-mcp-57429e33",
+  "source": {
+    "issue": 9218,
+    "projectUrl": "https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp"
+  },
+  "links": {
+    "endpoint": "https://beaming-stoat-552.convex.site/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Proprietary (hosted service)"
+}

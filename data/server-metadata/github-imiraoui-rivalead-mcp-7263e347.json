@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-imiraoui-rivalead-mcp-7263e347",
+  "source": {
+    "issue": 7776,
+    "projectUrl": "https://github.com/imiraoui/rivalead-mcp"
+  },
+  "links": {
+    "endpoint": "https://rivalead.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Add the Streamable HTTP endpoint `https://rivalead.com/mcp`. Create a workspace token in Rivalead settings under **AI assistants (MCP)** and supply it in the Authorization header using the Bearer scheme. The user can choose read-only..."
+    ]
+  },
+  "clients": [
+    "The setup guide includes Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex and Gemini CLI. Production protocol tests returned 16 tools and four prompts with a read-only token. The workspace overview",
+    "competitor list and change feed succeeded. Account required. MCP access is available on all plans."
+  ],
+  "license": "Proprietary hosted service. The linked repository contains public connection files and documentation."
+}

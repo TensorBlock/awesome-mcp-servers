@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "x402-audit-api-mud-decimal-451-workers-dev-skill-md-9c9575fc",
+  "source": {
+    "issue": 9090,
+    "projectUrl": "https://x402-audit-api.mud-decimal-451.workers.dev/skill.md"
+  },
+  "links": {
+    "endpoint": "https://x402-mcp-bridge.mud-decimal-451.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client supporting Streamable HTTP (e.g. Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code)"
+  ],
+  "license": "unknown (hosted service; no public source repository)"
+}

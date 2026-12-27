@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-apifmcpfactory-bankofamerica-jobs-api-f2a949ba",
+  "source": {
+    "projectUrl": "https://apify.com/apifmcpfactory/bankofamerica-jobs-api"
+  },
+  "links": {
+    "homepage": "https://apify.com/apifmcpfactory/bankofamerica-jobs-api",
+    "docs": "https://howthtechnologyfactory.pro/products/bankofamerica-jobs-api.html",
+    "endpoint": "https://mcp.apify.com?tools=apifmcpfactory/bankofamerica-jobs-api"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Add the URL as a remote MCP server and sign in with your own Apify account. Actor execution may be charged."
+    ]
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "apifmcpfactory--bankofamerica-jobs-api"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "Authenticated initialize and tools/list succeeded. Actor execution was outside this check."
+    ]
+  }
+}

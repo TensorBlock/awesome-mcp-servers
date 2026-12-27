@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-wearableevents-skills-dad87fe9",
+  "source": {
+    "issue": 9247,
+    "projectUrl": "https://github.com/wearableevents/skills"
+  },
+  "links": {
+    "endpoint": "https://wearableevents.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "and any client that connects to a Streamable HTTP endpoint"
+  ],
+  "license": "MIT"
+}

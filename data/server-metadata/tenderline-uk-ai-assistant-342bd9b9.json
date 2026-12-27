@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tenderline-uk-ai-assistant-342bd9b9",
+  "source": {
+    "issue": 12002,
+    "projectUrl": "https://tenderline.uk/ai-assistant"
+  },
+  "links": {
+    "endpoint": "https://mcp.tenderline.uk/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code (GitHub Copilot)"
+  ],
+  "license": "Proprietary hosted service"
+}

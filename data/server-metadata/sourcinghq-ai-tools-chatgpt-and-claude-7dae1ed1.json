@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sourcinghq-ai-tools-chatgpt-and-claude-7dae1ed1",
+  "source": {
+    "issue": 9202,
+    "projectUrl": "https://sourcinghq.ai/tools/chatgpt-and-claude"
+  },
+  "links": {
+    "endpoint": "https://sourcinghq.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude"
+  ],
+  "license": "Proprietary (hosted service)"
+}

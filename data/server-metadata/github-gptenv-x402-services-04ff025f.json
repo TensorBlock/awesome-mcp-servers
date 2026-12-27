@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gptenv-x402-services-04ff025f",
+  "source": {
+    "issue": 7554,
+    "projectUrl": "https://github.com/gptenv/x402-services"
+  },
+  "links": {
+    "endpoint": "https://gptenv-x402-catalog.defcronyke.workers.dev/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP URL: https://gptenv-x402-catalog.defcronyke.workers.dev/mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Streamable HTTP MCP clients"
+  ],
+  "license": "unknown"
+}

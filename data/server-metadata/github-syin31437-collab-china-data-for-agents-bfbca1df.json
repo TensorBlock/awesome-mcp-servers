@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-syin31437-collab-china-data-for-agents-bfbca1df",
+  "source": {
+    "issue": 8124,
+    "projectUrl": "https://github.com/syin31437-collab/china-data-for-agents"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com?tools=alexsyin/weibo-scraper,alexsyin/guba-scraper,alexsyin/china-trending-topics,alexsyin/china-app-rankings"
+  },
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with Apify OAuth or supply an Apify API token as a Bearer token. Actor runs are billed through Apify."
+    ]
+  },
+  "transport": [
+    "streamable-http"
+  ]
+}

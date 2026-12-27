@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-travelkitdev-mcp-8aa9e1f1",
+  "source": {
+    "issue": 12474,
+    "projectUrl": "https://github.com/travelkitdev/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.travelkit.dev/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @travelkit/catalog",
+      "npx -y @travelkit/airports-mcp",
+      "npx -y @travelkit/codes-mcp",
+      "npx -y @travelkit/passenger-rights-mcp",
+      "npx -y @travelkit/itinerary-mcp",
+      "npx -y @travelkit/skills-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}

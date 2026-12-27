@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jeremy665-theseoagent-mcp-38a07406",
+  "source": {
+    "issue": 9039,
+    "projectUrl": "https://github.com/jeremy665/theseoagent-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @jeremy665 in #9039 under the community profile-claim process."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@jeremy665"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

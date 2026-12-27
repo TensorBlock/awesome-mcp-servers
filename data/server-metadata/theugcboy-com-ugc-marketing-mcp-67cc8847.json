@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "theugcboy-com-ugc-marketing-mcp-67cc8847",
+  "source": {
+    "issue": 11628,
+    "projectUrl": "https://theugcboy.com/ugc-marketing-mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP clients that support remote Streamable HTTP. Verified with direct protocol requests",
+    "no claim of testing every editor."
+  ],
+  "license": "Unknown (publicly hosted service)."
+}

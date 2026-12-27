@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jin-dalrae-cadinal-terminal-mcp-592b0179",
+  "source": {
+    "issue": 11727,
+    "projectUrl": "https://github.com/jin-dalrae/cadinal-terminal-mcp"
+  },
+  "links": {
+    "endpoint": "https://cadinal.win/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "CADINAL_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  }
+}
