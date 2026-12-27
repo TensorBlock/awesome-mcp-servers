@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dream77r-endurance-hunters-3e68b1f6",
+  "source": {
+    "issue": 13005,
+    "projectUrl": "https://github.com/dream77r/endurance-hunters"
+  },
+  "links": {
+    "endpoint": "https://endurance-hunters.org/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Setup examples for Codex",
+    "OpenCode",
+    "Cursor and BB. End-to-end OAuth has not been verified for every client."
+  ],
+  "license": "AGPL-3.0-only"
+}
