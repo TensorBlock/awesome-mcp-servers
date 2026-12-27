@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ezdis-net-en-connect-ai-mcp-8f3f1088",
+  "source": {
+    "issue": 12766,
+    "projectUrl": "https://www.ezdis.net/en/connect-ai-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.ezdis.net/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Codex",
+    "Claude Code",
+    "Gemini CLI",
+    "Cursor",
+    "VS Code"
+  ]
+}
