@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "ZRagy",
+  "description": "Clean-room Pure Rust (std-only) MCP server and Antigravity plugin connecting your separate Gemini Web quota for chat, web search, multimodal file analysis, Nano Banana image generation, and Google Veo video generation over stdio.",
+  "links": {
+    "homepage": "https://zamallrock.github.io/zragy/",
+    "docs": "https://zamallrock.github.io/zragy/"
+  },
+  "id": "github-zamallrock-zragy-3c6e8f43",
+  "source": {
+    "issue": 13119,
+    "projectUrl": "https://github.com/zamallrock/zragy"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @zamallrock in #13119 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13119: I am the repository owner of https://github.com/zamallrock/zragy and verified maintainer listed in glama.json (https://glama.ai/mcp/servers/zamallrock/zragy). Official documentation: https://zamallrock.github.io/zragy/.",
+      "Requested profile metadata in #13119: Name: ZRagy Website: https://zamallrock.github.io/zragy/ Docs URL: https://zamallrock.github.io/zragy/ Description: Clean-room Pure Rust (std-only) MCP server and Antigravity plugin connecting your separate Gemini..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@zamallrock"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
