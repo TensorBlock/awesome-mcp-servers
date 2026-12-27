@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tavern-gripe-connect-c515a5dd",
+  "source": {
+    "issue": 11066,
+    "projectUrl": "https://tavern.gripe/connect"
+  },
+  "links": {
+    "endpoint": "https://tavern.gripe/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Go MCP SDK"
+  ]
+}

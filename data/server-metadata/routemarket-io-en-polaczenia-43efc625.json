@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "routemarket-io-en-polaczenia-43efc625",
+  "source": {
+    "issue": 7763,
+    "projectUrl": "https://routemarket.io/en/polaczenia"
+  },
+  "links": {
+    "endpoint": "https://routemarket.io/route-builder-api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Gemini",
+    "any MCP client with OAuth"
+  ],
+  "license": "Proprietary (hosted service)"
+}

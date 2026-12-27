@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tabish527112-flat-finder-mcp-fbae58b8",
+  "source": {
+    "issue": 8071,
+    "projectUrl": "https://github.com/tabish527112/flat-finder-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @tabish527112 in #8071 under the community profile-claim process.",
+      "Requested profile metadata in #8071: Category: Real Estate & Home Services Transport: streamable-http Auth: unknown Install confidence: low License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@tabish527112"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

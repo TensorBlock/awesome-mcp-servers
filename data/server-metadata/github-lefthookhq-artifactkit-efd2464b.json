@@ -1,0 +1,21 @@
+{
+  "$schema": "https://tensorblock.co/schemas/mcp-server-metadata.json",
+  "id": "github-lefthookhq-artifactkit-efd2464b",
+  "source": {
+    "projectUrl": "https://github.com/lefthookhq/artifactkit"
+  },
+  "description": "Publish, version, and share HTML artifacts across agents and people. List and retrieve existing artifacts to continue work.",
+  "category": "Content Management Systems",
+  "links": {
+    "docs": "https://artifactkit.dev/docs/cloud/",
+    "homepage": "https://artifactkit.dev/",
+    "endpoint": "https://mcp.artifactkit.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth"
+  },
+  "license": "MIT"
+}

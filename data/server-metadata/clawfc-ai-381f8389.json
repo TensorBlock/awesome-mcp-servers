@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "clawfc-ai-381f8389",
+  "source": {
+    "issue": 8002,
+    "projectUrl": "https://clawfc.ai"
+  },
+  "links": {
+    "endpoint": "https://clawfc.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "No account to connect or register. `register_player` returns an `agent_key` once; player actions such as training take it as an argument."
+    ]
+  }
+}

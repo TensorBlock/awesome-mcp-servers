@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-chatjesus-rea-life-84de24de",
+  "source": {
+    "issue": 11367,
+    "projectUrl": "https://github.com/chatjesus/rea-life"
+  },
+  "install": {
+    "commands": [
+      "node scripts/real.mjs mcp",
+      "node scripts/real.mjs mcp --http"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

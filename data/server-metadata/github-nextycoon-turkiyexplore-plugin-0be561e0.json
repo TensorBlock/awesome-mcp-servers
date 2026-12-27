@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nextycoon-turkiyexplore-plugin-0be561e0",
+  "source": {
+    "issue": 11825,
+    "projectUrl": "https://github.com/Nextycoon/turkiyexplore-plugin"
+  },
+  "links": {
+    "endpoint": "https://turkiyexplore.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "Codex and other MCP clients"
+  ]
+}

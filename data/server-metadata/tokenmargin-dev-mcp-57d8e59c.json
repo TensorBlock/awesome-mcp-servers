@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tokenmargin-dev-mcp-57d8e59c",
+  "source": {
+    "issue": 10405,
+    "projectUrl": "https://tokenmargin.dev/mcp"
+  },
+  "links": {
+    "docs": "https://tokenmargin.dev/llms.txt",
+    "endpoint": "https://tokenmargin.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "community": {
+    "claimed": true,
+    "maintainedBy": [
+      "@bbd4563"
+    ],
+    "verifiedBy": []
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Separate official TokenMargin listing and maintainer claim requested by @bbd4563 in #10405; the unrelated TokenMargin Radar profile is unchanged."
+    ]
+  }
+}

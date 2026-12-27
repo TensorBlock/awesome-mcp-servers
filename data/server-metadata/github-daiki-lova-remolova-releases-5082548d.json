@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-daiki-lova-remolova-releases-5082548d",
+  "source": {
+    "projectUrl": "https://github.com/daiki-lova/remolova-releases"
+  },
+  "description": "Local Apple Silicon macOS app, Chrome extension, and Skills over MCP server for background tabs of your everyday signed-in Chrome with zero-LLM replay, 33 blocked sensitive domains, and CDP network Dry Run.",
+  "category": "Browser Automation & Web Scraping",
+  "links": {
+    "repo": "https://github.com/daiki-lova/remolova-releases",
+    "docs": "https://remolova.com/setup",
+    "homepage": "https://remolova.com/",
+    "endpoint": "http://127.0.0.1:9400/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Runs 100% locally on Apple Silicon macOS 14+ at http://127.0.0.1:9400/mcp with a local Chrome extension bridge. Free forever (up to 3 saved procedures); optional $14 one-time Pro upgrade."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Antigravity",
+    "Cursor"
+  ],
+  "tools": {
+    "count": 22,
+    "source": "self_reported"
+  },
+  "license": "Proprietary"
+}

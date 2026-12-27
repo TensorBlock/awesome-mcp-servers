@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gmapscrawl-com-google-maps-scraper-mcp-d195354c",
+  "source": {
+    "issue": 8884,
+    "projectUrl": "https://gmapscrawl.com/google-maps-scraper-mcp"
+  },
+  "links": {
+    "endpoint": "https://gmapscrawl.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Codex",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "Commercial hosted service. The public connection examples repository is MIT licensed."
+}

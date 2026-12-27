@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-djacobsmeyer-jira-cloud-mcp-b7175a14",
+  "source": {
+    "issue": 12635,
+    "projectUrl": "https://github.com/djacobsmeyer/jira-cloud-mcp"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "The public source repository was archived by its owner; last checked 2026-12-27. The entry remains indexed because the source is still available."
+    ]
+  }
+}

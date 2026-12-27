@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-botshelfvampire-swaproute-mcp-a8f5fa05",
+  "source": {
+    "issue": 11884,
+    "projectUrl": "https://github.com/BotShelfVampire/swaproute-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y -p github:BotShelfVampire/swaproute-mcp swaproute-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

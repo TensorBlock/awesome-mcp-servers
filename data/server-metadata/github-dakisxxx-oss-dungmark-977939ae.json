@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dakisxxx-oss-dungmark-977939ae",
+  "source": {
+    "issue": 8982,
+    "projectUrl": "https://github.com/dakisxxx-oss/dungmark"
+  },
+  "install": {
+    "commands": [
+      "MCP registry name: io.github.dakisxxx-oss/dungmark"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

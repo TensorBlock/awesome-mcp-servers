@@ -6,7 +6,8 @@
     "projectUrl": "https://domain-discovery.remotify.run"
   },
   "links": {
-    "endpoint": "https://domain-discovery.remotify.run/mcp"
+    "endpoint": "https://domain-discovery.remotify.run/mcp",
+    "repo": "https://github.com/onlsol/domain-discovery.remotify.run"
   },
   "install": {
     "commands": [

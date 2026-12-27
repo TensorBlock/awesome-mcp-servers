@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "visualmade-ai-en-developers-mcp-f1835ed5",
+  "source": {
+    "issue": 7831,
+    "projectUrl": "https://visualmade.ai/en/developers/mcp"
+  },
+  "links": {
+    "endpoint": "https://visualmade.ai/mcp",
+    "docs": "https://visualmade.ai/en/developers/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 Authorization Code with PKCE S256 and dynamic client registration."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "ChatGPT Developer Mode",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Proprietary hosted service; MIT client configuration and documentation.",
+  "description": "Pay-per-run hosted remote MCP server for AI image and video generation across 18 model families, with OAuth 2.1 + PKCE, upfront quotes, and per-connection spend caps.",
+  "tools": {
+    "count": 5,
+    "names": [
+      "list_models",
+      "get_balance",
+      "prepare_generation",
+      "submit_generation",
+      "get_generation"
+    ],
+    "source": "self_reported"
+  }
+}

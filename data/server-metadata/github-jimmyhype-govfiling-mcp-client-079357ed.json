@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jimmyhype-govfiling-mcp-client-079357ed",
+  "source": {
+    "issue": 11514,
+    "projectUrl": "https://github.com/jimmyhype/govfiling-mcp-client"
+  },
+  "links": {
+    "endpoint": "https://govfiling-x402.hype-support.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}

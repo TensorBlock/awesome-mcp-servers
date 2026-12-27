@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sapuyou45-bit-ai-divination-skills-14c07c94",
+  "source": {
+    "projectUrl": "https://github.com/sapuyou45-bit/ai-divination-skills"
+  },
+  "description": "Oraclebone, formerly ai-divination-skills, provides local tarot, I Ching, and Xiao Liu Ren tools over MCP stdio. Bazi and lunar-calendar conversion require the optional oraclebone[lunar] extra.",
+  "links": {
+    "repo": "https://github.com/sapuyou45-bit/oraclebone",
+    "docs": "https://github.com/sapuyou45-bit/oraclebone#readme"
+  },
+  "install": {
+    "commands": [
+      "uvx --from oraclebone oraclebone-mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}

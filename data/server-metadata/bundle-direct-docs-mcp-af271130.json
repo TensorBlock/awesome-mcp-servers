@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bundle-direct-docs-mcp-af271130",
+  "source": {
+    "issue": 7271,
+    "projectUrl": "https://bundle.direct/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://app.bundle.direct/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude"
+  ],
+  "license": "Proprietary (hosted service)"
+}

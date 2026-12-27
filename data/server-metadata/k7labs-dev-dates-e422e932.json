@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "k7labs-dev-dates-e422e932",
+  "source": {
+    "issue": 11532,
+    "projectUrl": "https://k7labs.dev/dates/"
+  },
+  "links": {
+    "endpoint": "https://k7labs.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client with remote Streamable HTTP support",
+    "tested with the official MCP TypeScript SDK client"
+  ],
+  "license": "Hosted service; source not published"
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "evergreensite-com-9d263160",
+  "source": {
+    "issue": 7535,
+    "projectUrl": "https://www.evergreensite.com"
+  },
+  "links": {
+    "endpoint": "https://www.evergreensite.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop / claude.ai",
+    "Cursor"
+  ],
+  "license": "Proprietary (hosted service; free plan available)"
+}

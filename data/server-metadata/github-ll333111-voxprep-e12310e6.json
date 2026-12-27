@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ll333111-voxprep-e12310e6",
+  "source": {
+    "issue": 8305,
+    "projectUrl": "https://github.com/LL333111/voxprep"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT"
+}

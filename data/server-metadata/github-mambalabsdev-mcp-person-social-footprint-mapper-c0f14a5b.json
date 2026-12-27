@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-person-social-footprint-mapper-c0f14a5b",
+  "source": {
+    "issue": 11242,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-person-social-footprint-mapper"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-person-social-footprint-mapper"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}

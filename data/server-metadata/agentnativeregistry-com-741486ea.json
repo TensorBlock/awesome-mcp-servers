@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "agentnativeregistry-com-741486ea",
+  "source": {
+    "issue": 13104,
+    "projectUrl": "https://agentnativeregistry.com"
+  },
+  "links": {
+    "repo": "https://github.com/cushmachine/anr-standard",
+    "endpoint": "https://agentnativeregistry.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y -p anr-standard anr-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "biking-network-mcp-bikes-e09af380",
+  "source": {
+    "issue": 12858,
+    "projectUrl": "https://biking.network/mcp/bikes"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT"
+  ],
+  "license": "MIT (repository); hosted service"
+}

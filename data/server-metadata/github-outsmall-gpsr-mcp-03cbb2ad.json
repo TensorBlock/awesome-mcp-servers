@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-outsmall-gpsr-mcp-03cbb2ad",
+  "source": {
+    "issue": 13038,
+    "projectUrl": "https://github.com/outsmall/gpsr-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y gpsr-mcp@0.3.6",
+      "npx -y gpsr-mcp@0.3.6 --demo"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13014. Source: https://www.npmjs.com/package/gpsr-mcp/v/0.3.6 https://github.com/outsmall/gpsr-mcp https://github.com/TensorBlock/awesome-mcp-servers/blob/main/data/server-metadata/github-outsmall-gpsr-mcp-03cbb2ad.json The 0.3.6...",
+      "Metadata updated from issue #13038. Source: https://github.com/outsmall/gpsr-mcp/blob/main/server.mjs https://www.npmjs.com/package/gpsr-mcp/v/0.3.6 https://xiaochucompliance.com/mcp/combined This profile describes the local stdio npm package. Its one tool is..."
+    ]
+  },
+  "name": "Free EU Product Compliance Check by Xiaochu Compliance — GPSR Listing Audit",
+  "description": "Audit GPSR listing fields locally with gpsr-mcp. Find missing manufacturer, EU responsible person and safety fields across 1–100 anonymous rows. The separate remote MCP provides EU legal sources, safety alerts and free product prechecks; see the docs for its seven tools.",
+  "links": {
+    "docs": "https://github.com/outsmall/gpsr-mcp#readme"
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "review_listing_fields"
+    ],
+    "source": "self_reported"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-umutoku-ev-teslim-dosyasi-04444d07",
+  "source": {
+    "issue": 7322,
+    "projectUrl": "https://github.com/Umutoku/ev-teslim-dosyasi"
+  },
+  "install": {
+    "commands": [
+      "python -B <absolute-script-path>/mcp_server.py --data <local-data-folder>"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Local stdio protocol verified directly. Windows MCPB bundle provided for compatible clients."
+  ],
+  "license": "MIT"
+}

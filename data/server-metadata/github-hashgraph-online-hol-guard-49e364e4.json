@@ -11,8 +11,7 @@
   },
   "install": {
     "commands": [
-      "pipx install hol-guard",
-      "hol-guard mcp serve --stdio"
+      "uvx --from hol-guard hol-guard mcp serve --stdio"
     ],
     "env": [],
     "confidence": "high"

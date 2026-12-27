@@ -1,0 +1,103 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "lodol-com-mcp-e764ef01",
+  "source": {
+    "issue": 11760,
+    "projectUrl": "https://www.lodol.com/mcp"
+  },
+  "links": {
+    "docs": "https://docs.lodol.com/docs/build-with-ai",
+    "endpoint": "https://mcp.lodol.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth (OAuth 2.1 with PKCE S256, dynamic client registration or client ID metadata documents), or a Lodol workspace API key as a bearer token. No environment variables."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Codex"
+  ],
+  "tools": {
+    "count": 60,
+    "names": [
+      "add_comment",
+      "bring_over",
+      "create_document",
+      "create_folder",
+      "create_value",
+      "create_website",
+      "create_workflow",
+      "decide_approval",
+      "delete_run",
+      "delete_value",
+      "duplicate_item",
+      "edit_document",
+      "edit_table",
+      "edit_website_images",
+      "edit_workflow",
+      "execute_read_only_action",
+      "get_action_schema",
+      "get_activity",
+      "get_document",
+      "get_folder",
+      "get_guide",
+      "get_imported_workflow",
+      "get_run",
+      "get_usage",
+      "get_value",
+      "get_website",
+      "get_workflow",
+      "link_to_import",
+      "list_approvals",
+      "list_comments",
+      "list_documents",
+      "list_folders",
+      "list_imports",
+      "list_knowledge_bases",
+      "list_runs",
+      "list_trash",
+      "list_values",
+      "list_versions",
+      "list_website_connections",
+      "list_websites",
+      "list_workflows",
+      "list_workspaces",
+      "move_to_folder",
+      "move_to_trash",
+      "rename_folder",
+      "resolve_comment",
+      "restore_from_trash",
+      "restore_version",
+      "retry_run",
+      "run_workflow",
+      "search_actions",
+      "search_apps",
+      "stop_run",
+      "turn_off_workflow",
+      "turn_on_workflow",
+      "update_value",
+      "update_website",
+      "update_workflow_settings",
+      "validate_workflow",
+      "view_website"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Proprietary (hosted, closed source)",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #11760. Source: https://docs.lodol.com/docs/build-with-ai https://registry.modelcontextprotocol.io/v0.1/servers/com.lodol%2Fmcp/versions/latest https://www.lodol.com/mcp"
+    ]
+  }
+}

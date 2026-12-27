@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-crazyleg-clearprose-mcp-e244549f",
+  "source": {
+    "issue": 8996,
+    "projectUrl": "https://github.com/crazyleg/clearprose-mcp"
+  },
+  "links": {
+    "endpoint": "https://clearprose.ai/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "CLEARPROSE_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Cline",
+    "Gemini CLI",
+    "Continue.dev",
+    "Open WebUI",
+    "Raycast",
+    "Zed",
+    "Goose"
+  ],
+  "license": "MIT"
+}

@@ -1,13 +1,11 @@
 import { readFileSync } from "node:fs";
-import { generateClientConfig, type ClientName } from "./generateConfig.js";
+import { CLIENTS, generateClientConfig, type ClientName } from "./generateConfig.js";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
 
-const clients = ["claude", "cursor", "codex", "vscode"] satisfies ClientName[];
-
-const usage = "Usage: npm run config:generate -- <serverId> [claude|cursor|codex|vscode]";
+const usage = `Usage: npm run config:generate -- <serverId> [${CLIENTS.join("|")}]`;
 
 const isClientName = (value: string): value is ClientName =>
-  clients.includes(value as ClientName);
+  CLIENTS.includes(value as ClientName);
 
 const [serverId, clientArg = "claude"] = process.argv.slice(2);
 
@@ -23,7 +21,7 @@ if (!isClientName(clientArg)) {
 }
 
 const catalog = JSON.parse(readFileSync("data/catalog.json", "utf8")) as CatalogEntry[];
-const entry = catalog.find((candidate) => candidate.id === serverId);
+const entry = catalog.find((candidate) => candidate.id === serverId || candidate.previousIds?.includes(serverId));
 
 if (!entry) {
   console.error(`Server not found: ${serverId}`);

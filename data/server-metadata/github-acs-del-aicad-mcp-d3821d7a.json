@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-acs-del-aicad-mcp-d3821d7a",
+  "source": {
+    "issue": 11107,
+    "projectUrl": "https://github.com/ACs-del/aicad-mcp"
+  },
+  "links": {
+    "endpoint": "https://aicadhub.com/api/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}

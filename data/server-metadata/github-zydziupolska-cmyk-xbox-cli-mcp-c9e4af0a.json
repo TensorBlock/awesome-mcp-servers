@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zydziupolska-cmyk-xbox-cli-mcp-c9e4af0a",
+  "source": {
+    "issue": 7829,
+    "projectUrl": "https://github.com/zydziupolska-cmyk/xbox-cli-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "axionaut-skillshield-mcp",
+  "source": {
+    "projectUrl": "https://axionaut.github.io/GoldRush/skillshield/"
+  },
+  "description": "Static security firewall and pre-sign EVM transaction guard for AI agents (SKILL.md prompt-injection audit, MCP manifest poisoning detection, package.json hook audit, secret redaction, and GoPlus-backed EVM drainer/approval guard).",
+  "category": "security",
+  "links": {
+    "repo": "https://github.com/axionaut/skillshield-action",
+    "homepage": "https://axionaut.github.io/GoldRush/skillshield/",
+    "docs": "https://axionaut.github.io/GoldRush/skillshield/",
+    "endpoint": "https://goldrush-x402-api.goldrush-axionaut.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No API key required for initialize, tools/list, and static security tools; guard_evm_tx settles $0.03 USDC per call via HTTP 402 x402/MPP."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "other MCP clients"
+  ],
+  "tools": {
+    "count": 5,
+    "names": [
+      "scan_skill",
+      "scan_mcp_manifest",
+      "scan_package",
+      "redact_secrets",
+      "guard_evm_tx"
+    ],
+    "source": "verified"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "verified",
+    "notes": [
+      "Verified live Streamable HTTP initialize and tools/list returning 5 tools at https://goldrush-x402-api.goldrush-axionaut.workers.dev/mcp."
+    ]
+  }
+}

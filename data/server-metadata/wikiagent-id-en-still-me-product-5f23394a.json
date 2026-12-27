@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "wikiagent-id-en-still-me-product-5f23394a",
+  "source": {
+    "issue": 8492,
+    "projectUrl": "https://wikiagent.id/en/still-me/product/"
+  },
+  "links": {
+    "endpoint": "https://mcp.wikiagent.id/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Any MCP client that supports remote streamable-http servers with API-key auth",
+    "an optional relay is available for SillyTavern."
+  ],
+  "license": "Hosted service (server code is not published); free during trial. The optional SillyTavern relay client is MIT-licensed."
+}

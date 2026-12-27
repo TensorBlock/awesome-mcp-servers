@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-theliquidationlab-blackvault-commander-mcp-0431efd9",
+  "source": {
+    "issue": 7816,
+    "projectUrl": "https://github.com/theliquidationlab/blackvault-commander-mcp"
+  },
+  "links": {
+    "endpoint": "https://commander.liquiditylabsstudio.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}

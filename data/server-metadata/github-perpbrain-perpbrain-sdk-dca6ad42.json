@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-perpbrain-perpbrain-sdk-dca6ad42",
+  "source": {
+    "issue": 8887,
+    "projectUrl": "https://github.com/PERPBRAIN/perpbrain-sdk"
+  },
+  "install": {
+    "commands": [
+      "uvx perpbrain==0.3.1 mcp (PyPI), or npx -y -p @perpbrain/sdk perpbrain-mcp (npm launcher). stdio, no keys or environment variables. Client config: {\"mcpServers\":{\"perpbrain\":{\"command\":\"uvx\",\"args\":[\"perpbrain==0.3.1\",\"mcp\"]}}}. Official MCP Registry id: io.github.PERPBRAIN/perpbrain. Docs: https://perpbrain.com"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "uvx perpbrain==0.3.1 mcp (PyPI), or npx -y -p @perpbrain/sdk perpbrain-mcp (npm launcher). stdio, no keys or environment variables. Client config: {\"mcpServers\":{\"perpbrain\":{\"command\":\"uvx\",\"args\":[\"perpbrain==0.3.1\",\"mcp\"]}}}...."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code (any MCP stdio client)"
+  ],
+  "license": "No response"
+}

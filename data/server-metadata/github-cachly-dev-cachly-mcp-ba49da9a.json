@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cachly-dev-cachly-mcp-ba49da9a",
+  "source": {
+    "issue": 8394,
+    "projectUrl": "https://github.com/cachly-dev/cachly-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.cachly.dev/mcp"
+  },
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "GitHub Copilot",
+    "Windsurf",
+    "Cline",
+    "Continue.dev",
+    "Zed",
+    "Codex CLI",
+    "Gemini CLI",
+    "Google Antigravity",
+    "Grok Build",
+    "JetBrains IDEs"
+  ],
+  "license": "Apache-2.0",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ]
+}

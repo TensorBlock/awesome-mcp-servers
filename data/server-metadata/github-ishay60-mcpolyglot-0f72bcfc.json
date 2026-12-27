@@ -7,13 +7,12 @@
   },
   "install": {
     "commands": [
-      "npx @mcpolyglot/cli init \"$DATABASE_URL\"",
-      "npx @mcpolyglot/cli serve"
+      "npx -y @mcpolyglot/cli serve --config /absolute/path/to/mcpolyglot.config.ts"
     ],
     "env": [
       "DATABASE_URL"
     ],
-    "confidence": "medium"
+    "confidence": "high"
   },
   "transport": [
     "stdio",
@@ -31,5 +30,8 @@
     "Cursor",
     "any MCP client"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "links": {
+    "docs": "https://github.com/ishay60/mcpolyglot#readme"
+  }
 }

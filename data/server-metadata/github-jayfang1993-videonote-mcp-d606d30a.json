@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jayfang1993-videonote-mcp-d606d30a",
+  "source": {
+    "issue": 11228,
+    "projectUrl": "https://github.com/JayFang1993/videonote-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y videonote-mcp mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}

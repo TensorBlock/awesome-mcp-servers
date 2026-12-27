@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "factindex-org-4d51ea4c",
+  "source": {
+    "issue": 9065,
+    "projectUrl": "https://factindex.org"
+  },
+  "links": {
+    "endpoint": "https://mcp.factindex.org"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code and any streamable-HTTP MCP client"
+  ],
+  "license": "Hosted service, free tier; the server source is not public."
+}

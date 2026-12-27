@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cocoindex-io-cocomem-6d1b2eaf",
+  "source": {
+    "issue": 8911,
+    "projectUrl": "https://github.com/cocoindex-io/cocomem"
+  },
+  "install": {
+    "commands": [
+      "uvx cocomem mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Gemini CLI",
+    "opencode",
+    "Cursor",
+    "other stdio MCP clients"
+  ],
+  "license": "Apache-2.0"
+}

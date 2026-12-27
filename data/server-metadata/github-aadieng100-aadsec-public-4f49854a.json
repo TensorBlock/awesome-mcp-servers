@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aadieng100-aadsec-public-4f49854a",
+  "source": {
+    "issue": 9141,
+    "projectUrl": "https://github.com/aadieng100/aadsec-public"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Proprietary"
+}

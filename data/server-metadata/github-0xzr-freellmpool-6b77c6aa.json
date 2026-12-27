@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-0xzr-freellmpool-6b77c6aa",
+  "source": {
+    "projectUrl": "https://github.com/0xzr/freellmpool"
+  },
+  "links": {
+    "docs": "https://github.com/0xzr/freellmpool/blob/main/docs/MCP.md"
+  },
+  "install": {
+    "commands": [
+      "uvx freellmpool mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

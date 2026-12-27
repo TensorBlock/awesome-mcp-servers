@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-borbur14-ticketwhistle-mcp-77385258",
+  "source": {
+    "issue": 7402,
+    "projectUrl": "https://github.com/Borbur14/ticketwhistle-mcp"
+  },
+  "links": {
+    "endpoint": "https://ticketwhistle.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP client"
+  ],
+  "license": "MIT"
+}

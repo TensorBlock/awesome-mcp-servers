@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alaa-eldeen-essam-hibr-7b84deb5",
+  "source": {
+    "issue": 12078,
+    "projectUrl": "https://github.com/Alaa-Eldeen-Essam/hibr"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Apache-2.0",
+  "links": {
+    "docs": "https://alaa-eldeen-essam.github.io/hibr/ocr-mcp-server.html"
+  },
+  "install": {
+    "commands": [
+      "uvx --from \"hibr[mcp]\" hibr mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "read_document",
+      "find_text",
+      "extract_fields",
+      "list_engines"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #12078. Source: https://github.com/Alaa-Eldeen-Essam/hibr#readme https://alaa-eldeen-essam.github.io/hibr/ocr-mcp-server.html https://pypi.org/project/hibr/"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alephgrid-alephgrid-46671884",
+  "source": {
+    "issue": 13036,
+    "projectUrl": "https://github.com/alephgrid/alephgrid"
+  },
+  "links": {
+    "docs": "https://github.com/alephgrid/alephgrid/blob/main/docs/MCP.md",
+    "endpoint": "http://127.0.0.1:7878/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "ALEPHGRID_AGENT_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Start Alephgrid separately, then use a workbook-scoped agent token in the Authorization: Bearer header for HTTP or ALEPHGRID_AGENT_TOKEN for the documented stdio bridge."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "MCP Inspector"
+  ],
+  "license": "Apache-2.0"
+}

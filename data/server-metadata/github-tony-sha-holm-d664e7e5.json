@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tony-sha-holm-d664e7e5",
+  "source": {
+    "projectUrl": "https://github.com/tony-sha/holm"
+  },
+  "links": {
+    "repo": "https://github.com/tony-sha/holm",
+    "homepage": "https://tony-sha.github.io/holm/",
+    "docs": "https://github.com/tony-sha/holm#readme"
+  },
+  "install": {
+    "commands": [
+      "brew install --cask tony-sha/tap/holm",
+      "npx -y holm-mcp"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "100% local, zero-network Rust/SQLite core. Read-only by default; interactive native SwiftUI panels, record writes, and workspace shaping require explicit --allow-ui, --allow-write, or --allow-shape flags."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex CLI",
+    "Claude",
+    "Cursor",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 15,
+    "names": [
+      "list_islands",
+      "query_records",
+      "export_html",
+      "get_ir_guide",
+      "get_island_spec",
+      "validate_island",
+      "add_record",
+      "batch_add_records",
+      "update_record",
+      "delete_record",
+      "quick_capture",
+      "create_island",
+      "patch_island",
+      "render_a2ui_island",
+      "request_human_decision"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}

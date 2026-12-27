@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "variafy-com-help-5627167a",
+  "source": {
+    "issue": 8486,
+    "projectUrl": "https://www.variafy.com/help"
+  },
+  "links": {
+    "endpoint": "https://www.variafy.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "Grok",
+    "Mistral Vibe",
+    "Claude Code"
+  ],
+  "license": "Proprietary (hosted service); client plugins MIT: https://github.com/DenysVolynskyi/variafy-plugins"
+}

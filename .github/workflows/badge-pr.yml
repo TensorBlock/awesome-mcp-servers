@@ -1,0 +1,41 @@
+name: MCP Badge PR
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/*.md'
+      - '.github/workflows/badge-pr.yml'
+      - '.github/scripts/dispatch-badge-pr*'
+      - '.github/scripts/comment-merged-pr.mjs'
+  workflow_dispatch:
+    inputs:
+      pull_request:
+        description: 'Merged catalog PR number (manual retry; prior Badge PRs are skipped)'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  dispatch:
+    if: github.repository == 'TensorBlock/awesome-mcp-servers' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test dispatch rules
+        run: node --test .github/scripts/dispatch-badge-pr.test.mjs .github/scripts/comment-merged-pr.test.mjs
+      - name: Send accepted contributions to the Badge agent
+        run: node .github/scripts/dispatch-badge-pr.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MCP_BADGE_PR_WEBHOOK_URL: ${{ secrets.MCP_BADGE_PR_WEBHOOK_URL }}

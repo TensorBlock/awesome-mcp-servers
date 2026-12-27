@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nocturntools-romania-supplier-checks-ad8fe2b1",
+  "source": {
+    "issue": 10923,
+    "projectUrl": "https://github.com/nocturntools/romania-supplier-checks"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=nocturntools/ro-supplier-monitor"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code / GitHub Copilot",
+    "any streamable-HTTP MCP client"
+  ],
+  "license": "MIT"
+}

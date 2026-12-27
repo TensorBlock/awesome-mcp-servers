@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-backpack-travel-backmaps-mcp-60ca6f0e",
+  "source": {
+    "issue": 8759,
+    "projectUrl": "https://github.com/backpack-travel/backmaps-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.backmaps.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "Google Antigravity"
+  ],
+  "license": "MIT"
+}

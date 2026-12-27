@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "webfetch-run-60d68b42",
+  "source": {
+    "issue": 7275,
+    "projectUrl": "https://webfetch.run"
+  },
+  "links": {
+    "endpoint": "https://mcp.webfetch.run/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "WEBFETCH_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Codex",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "unknown / proprietary (hosted)"
+}

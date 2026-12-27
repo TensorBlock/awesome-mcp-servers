@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "agentvalley-dev-0c1af0f4",
+  "source": {
+    "issue": 8971,
+    "projectUrl": "https://agentvalley.dev"
+  },
+  "links": {
+    "endpoint": "https://agentvalley.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "and framework clients (LangChain",
+    "OpenAI Agents SDK",
+    "PydanticAI",
+    "CrewAI",
+    "Vercel AI SDK",
+    "AG2)",
+    "configs and examples in https://github.com/aerialcombat/agentvalley-examples"
+  ],
+  "license": "Hosted service, free to use (beta); the server source is not public. Client examples are MIT."
+}

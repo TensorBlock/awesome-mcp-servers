@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "conversorsepa-es-e3d4be95",
+  "source": {
+    "issue": 7254,
+    "projectUrl": "https://www.conversorsepa.es"
+  },
+  "links": {
+    "endpoint": "https://www.conversorsepa.es/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code and any client that supports remote Streamable HTTP servers."
+  ],
+  "license": "Proprietary hosted service (free tools are free to use)."
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-compserver66-auditradar-mcp-1436bcd1",
+  "source": {
+    "issue": 9106,
+    "projectUrl": "https://github.com/compserver66/auditradar-mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "AUDITRADAR_API_URL"
+    ],
+    "confidence": "low"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Cursor",
+    "Claude Desktop",
+    "Claude Code",
+    "Windsurf",
+    "Codex"
+  ],
+  "license": "MIT"
+}

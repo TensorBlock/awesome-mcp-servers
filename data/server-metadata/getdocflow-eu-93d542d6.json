@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "getdocflow-eu-93d542d6",
+  "source": {
+    "issue": 9198,
+    "projectUrl": "https://getdocflow.eu"
+  },
+  "links": {
+    "endpoint": "https://getdocflow.eu/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}

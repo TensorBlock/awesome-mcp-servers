@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mentionfox-com-mcp-3a0867b4",
+  "source": {
+    "issue": 7766,
+    "projectUrl": "https://mentionfox.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://mentionfox.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "unknown"
+  ],
+  "license": "unknown"
+}

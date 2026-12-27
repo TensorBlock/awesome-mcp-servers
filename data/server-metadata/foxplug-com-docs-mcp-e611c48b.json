@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "foxplug-com-docs-mcp-e611c48b",
+  "source": {
+    "issue": 8230,
+    "projectUrl": "https://foxplug.com/docs/mcp/"
+  },
+  "links": {
+    "endpoint": "https://foxplug.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "other MCP clients with remote support"
+  ],
+  "license": "MIT (setup repository)"
+}

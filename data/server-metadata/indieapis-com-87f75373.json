@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "indieapis-com-87f75373",
+  "source": {
+    "issue": 7689,
+    "projectUrl": "https://indieapis.com/"
+  },
+  "links": {
+    "endpoint": "https://indieapis.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  }
+}

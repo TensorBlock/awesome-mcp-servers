@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cancelyoursaas-leadcut-mcp-ca9f63a6",
+  "source": {
+    "issue": 12021,
+    "projectUrl": "https://github.com/CancelYourSaas/leadcut-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @cancelyoursaas/leadcut-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "any MCP client"
+  ],
+  "license": "MIT"
+}

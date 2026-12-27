@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tripmemoapp-tripmemo-mcp-b2af9b13",
+  "source": {
+    "issue": 9144,
+    "projectUrl": "https://github.com/tripmemoapp/tripmemo-mcp"
+  },
+  "links": {
+    "endpoint": "https://tripmemo.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "any client that supports remote Streamable HTTP servers"
+  ],
+  "license": "Proprietary (hosted service)"
+}

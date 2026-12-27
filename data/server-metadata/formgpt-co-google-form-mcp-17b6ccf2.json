@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "formgpt-co-google-form-mcp-17b6ccf2",
+  "source": {
+    "issue": 9251,
+    "projectUrl": "https://formgpt.co/google-form-mcp"
+  },
+  "links": {
+    "endpoint": "https://formgpt.co/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "Proprietary (hosted service)"
+}

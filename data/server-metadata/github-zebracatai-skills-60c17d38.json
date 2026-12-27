@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zebracatai-skills-60c17d38",
+  "source": {
+    "issue": 8004,
+    "projectUrl": "https://github.com/zebracatai/skills"
+  },
+  "links": {
+    "endpoint": "https://mcp.zebracat.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "OpenClaw",
+    "Hermes",
+    "other MCP clients"
+  ],
+  "license": "MIT"
+}

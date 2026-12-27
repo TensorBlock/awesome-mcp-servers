@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-verilineapi-veriline-mcp-aee7eddb",
+  "source": {
+    "issue": 8702,
+    "projectUrl": "https://github.com/verilineapi/veriline-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @verilineapi/mcp"
+    ],
+    "env": [
+      "VERILINE_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

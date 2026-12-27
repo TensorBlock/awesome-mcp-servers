@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-robocular-cutline-mcp-be40db8f",
+  "source": {
+    "issue": 9059,
+    "projectUrl": "https://github.com/Robocular/cutline-mcp"
+  },
+  "links": {
+    "endpoint": "https://cutlinedrops.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx skills add Robocular/cutline-mcp",
+      "node bin/cutline.mjs drops"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "Codex",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}

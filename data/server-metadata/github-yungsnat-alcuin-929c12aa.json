@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yungsnat-alcuin-929c12aa",
+  "source": {
+    "issue": 8354,
+    "projectUrl": "https://github.com/yungSNAT/Alcuin"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "OPENAI_API_KEY",
+      "AZURE_OPENAI_API_KEY",
+      "AZURE_OPENAI_ENDPOINT"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "Apache-2.0"
+}

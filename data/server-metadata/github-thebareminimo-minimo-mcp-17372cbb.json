@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-thebareminimo-minimo-mcp-17372cbb",
+  "source": {
+    "issue": 7868,
+    "projectUrl": "https://github.com/thebareminimo/minimo-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.minimo.it/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary hosted server (repo docs/config are MIT)"
+}

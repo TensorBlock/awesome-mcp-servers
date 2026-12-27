@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-haoming-luo-agentfem-mcp-9d2dae1c",
+  "source": {
+    "projectUrl": "https://github.com/haoming-luo/agentfem-mcp"
+  },
+  "links": {
+    "docs": "https://github.com/haoming-luo/agentfem-mcp#readme"
+  },
+  "install": {
+    "commands": [
+      "uvx --from agentfem-mcp agentfem-mcp"
+    ],
+    "env": [
+      "AGENTFEM_MCP_ROOTS"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

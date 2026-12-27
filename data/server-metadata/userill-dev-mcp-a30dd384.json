@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "userill-dev-mcp-a30dd384",
+  "source": {
+    "issue": 8938,
+    "projectUrl": "https://userill.dev/mcp"
+  },
+  "links": {
+    "endpoint": "https://userill.dev/api/plugin/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT"
+  ]
+}
