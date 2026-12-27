@@ -9,12 +9,13 @@
     "endpoint": "https://shadb.com/mcp"
   },
   "install": {
-    "commands": [],
-    "env": [
-      "SHADB_API_KEY",
-      "YOUR_KEY"
+    "commands": [
+      "npx -y github:n-asuy/shadb-mcp"
     ],
-    "confidence": "low"
+    "env": [
+      "SHADB_API_KEY"
+    ],
+    "confidence": "medium"
   },
   "transport": [
     "stdio",
@@ -23,7 +24,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "bearer"
+      "Set SHADB_API_KEY for local stdio, or send it as a Bearer token for remote Streamable HTTP."
     ]
   },
   "clients": [
