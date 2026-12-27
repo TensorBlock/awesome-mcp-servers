@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-dead-ender-memlantern-f4725257",
   "source": {
-    "issue": 12957,
+    "issue": 13041,
     "projectUrl": "https://github.com/Dead-ender/memlantern"
   },
   "install": {
@@ -20,5 +20,12 @@
     "Claude Code",
     "Claude Desktop"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "description": "This MCP server lets agents remember, recall, correct and forget facts between conversations. Search works by meaning and by words on your own computer, and everything is kept in one SQLite file or in Postgres.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13041. Source: The only change is that the last sentence of the current description is removed, so that it describes only the project. The entry is in docs/knowledge-management--memory.md."
+    ]
+  }
 }
