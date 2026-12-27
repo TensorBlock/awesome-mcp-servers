@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pnelycri-cvrp-solver-kit-1bcd1958",
+  "source": {
+    "issue": 12991,
+    "projectUrl": "https://github.com/pnelycrI/cvrp-solver-kit"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}
