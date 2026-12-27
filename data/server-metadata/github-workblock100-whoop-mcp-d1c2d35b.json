@@ -18,7 +18,7 @@
   "auth": {
     "type": "unknown",
     "notes": [
-      "unknown"
+      "WHOOP OAuth is required to use your own data. Demo mode uses fictional data and does not require WHOOP sign-in."
     ]
   },
   "clients": [
