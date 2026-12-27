@@ -310,6 +310,7 @@ test("parses bold add-server issue fields and category path hints", () => {
 });
 
 test("maps category to docs path", () => {
+  assert.equal(docPathForCategory("IT & Device Management"), "docs/it--device-management.md");
   assert.equal(docPathForCategory("Databases"), "docs/databases.md");
   assert.equal(docPathForCategory("Finance & Crypto"), "docs/finance--crypto.md");
   assert.equal(docPathForCategory("Social Media & Content Platforms"), "docs/social-media--content-platforms.md");

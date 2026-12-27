@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-signaldata-lab-a838b53b",
+  "source": {
+    "projectUrl": "https://apify.com/signaldata-lab"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?actors=signaldata-lab/federal-register-alert,signaldata-lab/fda-recall-alert,signaldata-lab/us-product-recall-alert,signaldata-lab/us-vehicle-recall-lookup,signaldata-lab/us-federal-contract-award-alert"
+  }
+}

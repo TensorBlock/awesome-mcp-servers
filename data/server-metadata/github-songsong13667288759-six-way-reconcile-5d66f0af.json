@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-songsong13667288759-six-way-reconcile-5d66f0af",
+  "source": {
+    "issue": 12509,
+    "projectUrl": "https://github.com/Songsong13667288759/six-way-reconcile"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "WorkBuddy",
+    "CodeBuddy",
+    "Claude Code",
+    "Gemini CLI",
+    "any MCP stdio client"
+  ],
+  "license": "MIT"
+}

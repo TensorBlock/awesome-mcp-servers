@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yjb98hrh9b-eng-cleanroom-guard-mcp-d36faced",
+  "source": {
+    "issue": 12084,
+    "projectUrl": "https://github.com/yjb98hrh9b-eng/cleanroom-guard-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Codex"
+  ],
+  "license": "MIT"
+}

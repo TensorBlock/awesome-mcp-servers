@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dfbustosus-llmrace-93919a65",
+  "source": {
+    "issue": 12283,
+    "projectUrl": "https://github.com/dfbustosus/llmrace"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @dfbustosus in #12283 under the community profile-claim process.",
+      "Requested profile metadata in #12283: - Category: AI & LLM Integration (benchmarking LLM providers) - Transport: stdio (`llmrace --mcp`) - Install: `pip install llmrace`, `cargo install llmrace`, or `docker run --rm -i ghcr.io/dfbustosus/llmrace --mcp`..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@dfbustosus"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

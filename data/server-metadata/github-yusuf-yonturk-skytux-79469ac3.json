@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yusuf-yonturk-skytux-79469ac3",
+  "source": {
+    "issue": 12261,
+    "projectUrl": "https://github.com/Yusuf-Yonturk/skytux"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code"
+  ],
+  "license": "GPL-3.0-or-later",
+  "links": {
+    "docs": "https://github.com/Yusuf-Yonturk/skytux#install"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "PYTHONPATH (path of the cloned folder)"
+    ],
+    "confidence": "low"
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "windows",
+      "open",
+      "screenshot",
+      "act"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #12261."
+    ]
+  }
+}

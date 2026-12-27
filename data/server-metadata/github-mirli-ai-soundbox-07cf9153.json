@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mirli-ai-soundbox-07cf9153",
+  "source": {
+    "issue": 12313,
+    "projectUrl": "https://github.com/mirli-ai/soundbox"
+  },
+  "links": {
+    "docs": "https://github.com/mirli-ai/soundbox/blob/main/docs/MCP-CONNECT.md",
+    "endpoint": "http://127.0.0.1:17494/mcp"
+  },
+  "transport": ["streamable-http", "stdio"],
+  "auth": {
+    "type": "none",
+    "notes": ["No authentication by default. If MIRLI_API_TOKEN is set on the running Mirli app, clients must supply the configured token."]
+  }
+}

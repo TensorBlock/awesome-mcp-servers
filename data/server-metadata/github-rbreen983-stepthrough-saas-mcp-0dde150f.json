@@ -1,15 +1,11 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mayleaf-aiactkit-36ed1f95",
+  "id": "github-rbreen983-stepthrough-saas-mcp-0dde150f",
   "source": {
-    "issue": 11472,
-    "projectUrl": "https://github.com/mayleaf/aiactkit"
-  },
-  "links": {
-    "endpoint": "https://aiactkit.mayleaf.dev/api/mcp"
+    "issue": 12819,
+    "projectUrl": "https://github.com/rbreen983/stepthrough-saas-mcp"
   },
   "transport": [
-    "stdio",
     "streamable-http"
   ],
   "auth": {
@@ -20,7 +16,6 @@
     "Claude Code",
     "Claude Desktop",
     "Cursor",
-    "Codex CLI",
     "VS Code"
   ],
   "license": "MIT"

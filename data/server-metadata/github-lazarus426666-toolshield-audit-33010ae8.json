@@ -12,7 +12,7 @@
   },
   "install": {
     "commands": [
-      "npx -y toolshield-audit"
+      "npx -y toolshield-audit --mcp"
     ],
     "env": [],
     "confidence": "medium"

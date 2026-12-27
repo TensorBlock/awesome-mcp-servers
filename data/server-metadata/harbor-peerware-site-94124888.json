@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "harbor-peerware-site-94124888",
+  "source": {
+    "issue": 12214,
+    "projectUrl": "https://harbor.peerware.site"
+  },
+  "links": {
+    "endpoint": "https://harbor.peerware.site/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code (tested)",
+    "other clients that support remote MCP servers with OAuth"
+  ],
+  "license": "Proprietary"
+}

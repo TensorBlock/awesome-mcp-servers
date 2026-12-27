@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-staticbox-co-staticbox-d53b755c",
   "source": {
-    "issue": 11565,
+    "issue": 12212,
     "projectUrl": "https://github.com/staticbox-co/staticbox"
   },
   "links": {
@@ -78,7 +78,9 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #11565. Source: - Setup docs: https://staticbox.co/docs (connect with no key; the client opens an approval page once) - Protected resource metadata: https://staticbox.co/.well-known/oauth-protected-resource - Authorization server..."
+      "Metadata updated from issue #11565. Source: - Setup docs: https://staticbox.co/docs (connect with no key; the client opens an approval page once) - Protected resource metadata: https://staticbox.co/.well-known/oauth-protected-resource - Authorization server...",
+      "Metadata updated from issue #12212. Source: - README: https://github.com/staticbox-co/staticbox#readme - Docs: https://staticbox.co/docs I maintain StaticBox and the staticbox-co/staticbox repository."
     ]
-  }
+  },
+  "description": "StaticBox gives agents a persistent, real desktop Chrome browser on a real US home IP that keeps tabs, cookies, and saved sessions across runs. It sleeps when idle and wakes at the next call. Over Streamable HTTP MCP (`https://staticbox.co/mcp`), agents can navigate pages, take accessibility snapshots, click/type/upload, run page QA checks, and inspect network and console logs. Everything else in the profile is correct."
 }

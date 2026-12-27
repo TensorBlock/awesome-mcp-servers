@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-venkork-costrail-mcp-f7ac465f",
+  "source": {
+    "issue": 12164,
+    "projectUrl": "https://github.com/venkork/costrail-mcp"
+  },
+  "links": {
+    "endpoint": "https://food-cost-calculator.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Antigravity",
+    "any MCP Streamable HTTP client"
+  ],
+  "license": "MIT"
+}

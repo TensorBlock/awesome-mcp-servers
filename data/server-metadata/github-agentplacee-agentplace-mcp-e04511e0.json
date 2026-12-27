@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-agentplacee-agentplace-mcp-e04511e0",
+  "source": {
+    "issue": 12428,
+    "projectUrl": "https://github.com/agentplacee/agentplace-mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Previews require no API key or wallet. Review transactions separately in a wallet."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "GitHub Copilot CLI"
+  ],
+  "license": "unknown",
+  "transport": [
+    "stdio"
+  ],
+  "links": {
+    "docs": "https://github.com/agentplacee/agentplace-mcp#readme"
+  }
+}

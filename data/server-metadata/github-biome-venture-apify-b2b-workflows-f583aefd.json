@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-biome-venture-apify-b2b-workflows-f583aefd",
+  "source": {
+    "projectUrl": "https://github.com/biome-venture/apify-b2b-workflows"
+  },
+  "links": {
+    "repo": "https://github.com/biome-venture/apify-b2b-workflows",
+    "docs": "https://apify.com/biomee/b2b-domain-lead-enricher",
+    "homepage": "https://domain-lead-enrichment-api.calcflow.workers.dev"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:biome-venture/apify-b2b-workflows"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Requires APIFY_TOKEN environment variable for live tool calls; initialize and tools/list work without authentication."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf"
+  ],
+  "tools": {
+    "count": 2,
+    "names": [
+      "enrich_b2b_domain",
+      "search_ats_jobs"
+    ],
+    "source": "verified"
+  },
+  "license": "MIT"
+}

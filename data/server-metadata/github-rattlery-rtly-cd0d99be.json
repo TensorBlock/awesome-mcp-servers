@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-rattlery-rtly-cd0d99be",
+  "source": {
+    "issue": 12596,
+    "projectUrl": "https://github.com/rattlery/rtly"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "opencode",
+    "VS Code",
+    "Zed"
+  ],
+  "license": "Apache-2.0"
+}
