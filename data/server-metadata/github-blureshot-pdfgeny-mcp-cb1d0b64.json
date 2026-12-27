@@ -21,7 +21,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "Rendering requires a PDFGeny API key and uses account credits. Template browsing does not require a key."
     ]
   },
   "clients": [
