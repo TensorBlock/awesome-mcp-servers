@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "help-blotato-com-start-with-an-ai-agent-mcp-setup-a91f9cc6",
+  "source": {
+    "projectUrl": "https://help.blotato.com/start-with-an-ai-agent/mcp/setup",
+    "previousProjectUrls": [
+      "https://help.blotato.com/api/mcp/setup"
+    ]
+  },
+  "links": {
+    "docs": "https://help.blotato.com/start-with-an-ai-agent/mcp/setup",
+    "endpoint": "https://mcp.blotato.com/mcp"
+  }
+}
