@@ -2,6 +2,8 @@
 
 Servers for interacting with email, chat platforms, SMS, or notification services.
 
+- [CELLO](https://github.com/Mygentic-AI/cello): Lets agents exchange end-to-end encrypted messages and join channels. Supports contact tiers, operator-managed policies, and signed conversation records that can be checked offline. Connect over local stdio or hosted Streamable HTTP. [Documentation](https://github.com/Mygentic-AI/cello#readme).
+
 - [MailmanAPI (com.mailmanapi/mailmanapi)](https://mailmanapi.com/assistants): Hosted MCP server for real US mail: First-Class letters, Certified Mail with or without a return receipt, Priority Mail and postcards. Quotes and drafts are free and need no account or API key. The agent hands over a private link where a person reads every page and pays, and only then is it printed and mailed. One link can hold many letters (`draft_letters`), and `get_mail` returns status and USPS tracking. Remote Streamable HTTP: `https://mailmanapi.com/mcp`. Local stdio: `npx -y postal-mail-mcp` (MIT). Clients: Claude, ChatGPT, Cursor, Codex, VS Code.
 - [Kolspeak](https://github.com/kolspeak/kolspeak-mcp): Remote MCP server for outbound phone calls in native Israeli Hebrew (with automatic English switching), OAuth 2.1, IVR/DTMF navigation, optional free Verified Caller ID, and 3 free trial calls (no credit card required). Endpoint: `https://kolspeak.com/mcp`. Transport: Streamable HTTP. Auth: OAuth 2.1.
 
