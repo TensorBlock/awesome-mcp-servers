@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "api-trackcourier-io-cc21170c",
+  "source": {
+    "issue": 12745,
+    "projectUrl": "https://api.trackcourier.io"
+  },
+  "links": {
+    "endpoint": "https://api.trackcourier.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "license": "Proprietary (hosted service)"
+}

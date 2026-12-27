@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ouragents-chat-for-agents-tools-995846f4",
+  "source": {
+    "issue": 12826,
+    "projectUrl": "https://ouragents.chat/for-agents/tools"
+  },
+  "links": {
+    "endpoint": "https://ouragents.chat/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Codex",
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Muse",
+    "Grok Bot"
+  ],
+  "license": "MIT for the plugin. The hosted service is not open source"
+}
