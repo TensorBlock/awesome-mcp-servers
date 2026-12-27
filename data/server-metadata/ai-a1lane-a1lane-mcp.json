@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ai-a1lane-a1lane-mcp",
+  "source": {
+    "projectUrl": "https://github.com/a1lane/a1lane-mcp"
+  },
+  "name": "A1 Lane",
+  "description": "Remote OAuth 2.1 MCP server to draft, schedule, publish, and verify social media posts and video across 12 platforms plus 5 community connectors with delivery receipts.",
+  "category": "social-media--content-platforms",
+  "links": {
+    "repo": "https://github.com/a1lane/a1lane-mcp",
+    "docs": "https://docs.a1lane.ai/mcp/overview",
+    "homepage": "https://a1lane.ai/mcp",
+    "endpoint": "https://a1lane.ai/mcp/v1"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE (S256) and DCR/CIMD; workspace Bearer tokens also supported."
+    ]
+  },
+  "license": "MIT"
+}
