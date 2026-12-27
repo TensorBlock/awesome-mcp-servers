@@ -107,7 +107,6 @@ Servers focused on generating or manipulating images, processing video, audio tr
 - [nguyendinhsinh361/elevenlabs-mcp](https://github.com/nguyendinhsinh361/elevenlabs-mcp): Facilitates interaction with ElevenLabs' Text to Speech and audio processing APIs, enabling MCP clients to generate speech, clone voices, and transcribe audio.
 - [tjh19971228/mcp_video_analysis](https://github.com/tjh19971228/mcp_video_analysis): Facilitates video content analysis and mind map generation using the Model Context Protocol.
 - [intsig-textin/textin-mcp](https://github.com/intsig-textin/textin-mcp): TextIn MCP Server facilitates text extraction and OCR on documents, supporting recognition and conversion to Markdown format.
-- [PixVerseAI/PixVerse-MCP](https://github.com/PixVerseAI/PixVerse-MCP): Enables seamless interaction with PixVerse's AI video generation models through applications supporting the Model Context Protocol.
 - [falahgs/mcp-minimax-music-server](https://github.com/falahgs/mcp-minimax-music-server): Facilitates AI-driven music and audio content creation through the MiniMax Music API, seamlessly integrating with Claude Desktop.
 - [AE MCP Pro for Adobe After Effects](https://github.com/Yavinesh2025/ae-mcp-pro): Create editable compositions, animate layers and preview rendered frames in a local copy of Adobe After Effects. Requires After Effects 2024 or newer and Node.js 18 or newer. Install: `npx -y ae-mcp-pro`. Transport: stdio. Auth: none. Clients: Claude Code, Claude Desktop, Codex. License: MIT.
 - [morim3/mcp_adobe_premiere](https://github.com/morim3/mcp_adobe_premiere): Facilitates LLM control over Adobe Premiere Pro via an MCP server and UXP plugin integration.
@@ -121,7 +120,6 @@ Servers focused on generating or manipulating images, processing video, audio tr
 - [MichaelYangjson/mcp-ghibli-video](https://github.com/MichaelYangjson/mcp-ghibli-video): A TypeScript-based server offering AI-driven image and video generation with Ghibli-style animations.
 - [undertaker86001/mcp-process-pdf](https://github.com/undertaker86001/mcp-process-pdf): A robust MCP server for processing PDF documents with features like text extraction, image optimization, and intelligent classification using deep learning.
 - [Synohara/supercollider-mcp](https://github.com/Synohara/supercollider-mcp): Facilitates the execution of SuperCollider synths using supercolliderjs through an MCP server.
-- [slot181/sd-image-gen-mcp](https://github.com/slot181/sd-image-gen-mcp): Provides text-to-image generation using Stable Diffusion WebUI API with optional Cloudflare ImgBed integration.
 - [coderjun/shaka-packager-mcp-server](https://github.com/coderjun/shaka-packager-mcp-server): Integrates Shaka Packager with Claude AI for video transcoding, packaging, and analysis, enhancing media processing capabilities.
 - [rjn32s/mcp-ocr](https://github.com/rjn32s/mcp-ocr): A robust OCR server leveraging MCP to extract text from images using Tesseract, supporting various input types and languages.
 - [An-3/mcp-audacity](https://github.com/An-3/mcp-audacity): Facilitates remote control of Audacity through MCP endpoints using named pipes and the mod-script-pipe interface.
@@ -137,7 +135,6 @@ Servers focused on generating or manipulating images, processing video, audio tr
 - [karoterra/aviutl-mcp](https://github.com/karoterra/aviutl-mcp): Facilitates the control of AviUtl through MCP, enabling seamless integration with various MCP hosts like Claude Desktop.
 - [Yoshino-Yukitaro/imagemagick_mcp_server](https://github.com/Yoshino-Yukitaro/imagemagick_mcp_server): Facilitates image processing tasks using ImageMagick through an MCP server setup.
 - [kachiO/mlx-whisper-mcp](https://github.com/kachiO/mlx-whisper-mcp): Facilitates audio transcription and YouTube video transcription using MLX Whisper on Apple Silicon Macs.
-- [instructa/mcp-youtube-music](https://github.com/instructa/mcp-youtube-music): Facilitates searching and playing YouTube Music tracks through AI assistants like Cursor or Claude Desktop.
 - [shivammaurya042/mcp-render](https://github.com/shivammaurya042/mcp-render): Effortlessly manage your Render.com account with this MCP server, enabling seamless deployment management and environment variable handling through your preferred MCP client.
 - [hanqizheng/media_kit_mcp_server](https://github.com/hanqizheng/media_kit_mcp_server): Facilitates the parsing of Media Kit PDF files for key content extraction in the advertising and marketing sector.
 - [djbriane/plex-mcp](https://github.com/djbriane/plex-mcp): Integrates with Plex Media Server API to manage movies and playlists using a Python-based MCP server.
