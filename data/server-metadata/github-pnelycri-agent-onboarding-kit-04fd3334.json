@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pnelycri-agent-onboarding-kit-04fd3334",
+  "source": {
+    "issue": 12993,
+    "projectUrl": "https://github.com/pnelycrI/agent-onboarding-kit"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}

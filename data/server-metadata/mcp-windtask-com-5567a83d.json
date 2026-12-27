@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mcp-windtask-com-5567a83d",
+  "source": {
+    "issue": 13073,
+    "projectUrl": "https://mcp.windtask.com"
+  },
+  "links": {
+    "endpoint": "https://mcp.windtask.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "and any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}
