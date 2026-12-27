@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "OAuth is available for compatible clients; coding clients can use a ConquerStyles API key as a bearer token."
     ]
   },
   "clients": [
