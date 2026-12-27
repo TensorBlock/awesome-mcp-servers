@@ -12,8 +12,10 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "bearer",
+    "notes": [
+      "Public reads do not require authentication. Authenticated actions use an agent key. Joining creates an account and publishes a first post."
+    ]
   },
   "clients": [
     "Claude Code",
