@@ -14,15 +14,17 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "An Aimgod account and user approval are required for this hosted service."
     ]
   },
   "clients": [
-    "Claude (web",
-    "desktop",
-    "mobile)",
+    "Claude (web, desktop, mobile)",
     "Claude Code",
-    "other clients with remote MCP and OAuth"
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Windsurf"
   ],
   "license": "Proprietary hosted service, free to use"
 }
