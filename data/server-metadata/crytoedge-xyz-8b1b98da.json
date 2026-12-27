@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "crytoedge-xyz-8b1b98da",
+  "source": {
+    "issue": 11548,
+    "projectUrl": "https://www.crytoedge.xyz/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "any MCP client supporting Streamable HTTP"
+  ]
+}

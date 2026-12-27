@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-data-and-apis-dataandapis-mcp-400c5f10",
+  "source": {
+    "issue": 11071,
+    "projectUrl": "https://github.com/Data-And-Apis/dataandapis-mcp"
+  },
+  "links": {
+    "endpoint": "https://dataandapis.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Any MCP client that supports remote Streamable HTTP servers with an API key header"
+  ],
+  "license": "MIT"
+}

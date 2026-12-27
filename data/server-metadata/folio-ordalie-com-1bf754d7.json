@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "folio-ordalie-com-1bf754d7",
+  "source": {
+    "issue": 11575,
+    "projectUrl": "https://folio.ordalie.com"
+  },
+  "links": {
+    "endpoint": "https://folio.ordalie.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex CLI",
+    "Gemini CLI",
+    "Cursor",
+    "VS Code",
+    "Cline"
+  ],
+  "license": "Proprietary hosted service (skills and client manifests: MIT)"
+}

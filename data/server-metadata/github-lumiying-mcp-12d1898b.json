@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lumiying-mcp-12d1898b",
+  "source": {
+    "issue": 12134,
+    "projectUrl": "https://github.com/lumiying/mcp"
+  },
+  "links": {
+    "endpoint": "https://lumiying.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y mcp-remote https://lumiying.com/api/mcp",
+      "npx skills add lumiying/mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 with PKCE (sign in with a Pro or Ultra LumiYing account; REST fallback supports `LUMIYING_API_KEY`)."
+    ]
+  },
+  "license": "MIT"
+}

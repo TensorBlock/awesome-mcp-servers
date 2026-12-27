@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mydreampeaks-com-docs-api-ebbc2a41",
+  "source": {
+    "issue": 11641,
+    "projectUrl": "https://mydreampeaks.com/docs/api/"
+  },
+  "links": {
+    "endpoint": "https://mydreampeaks.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "license": "Proprietary (hosted service)"
+}

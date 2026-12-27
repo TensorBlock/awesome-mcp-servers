@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tidlly-com-ea9c37d7",
+  "source": {
+    "issue": 11041,
+    "projectUrl": "https://tidlly.com",
+    "previousProjectUrls": [
+      "https://tadween.app"
+    ]
+  },
+  "links": {
+    "endpoint": "https://app.tidlly.com/mcp-oauth-dynamic"
+  }
+}

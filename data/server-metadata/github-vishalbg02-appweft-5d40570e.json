@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vishalbg02-appweft-5d40570e",
+  "source": {
+    "issue": 10646,
+    "projectUrl": "https://github.com/vishalbg02/AppWeft"
+  },
+  "links": {
+    "docs": "https://github.com/vishalbg02/AppWeft#try-with-npx"
+  },
+  "install": {
+    "commands": [
+      "npx --yes appweft@0.4.4 --project /absolute/path/to/project mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "No server key. Live requests use the user's signed-in local Claude Code or Codex client and share selected files and context with that provider."
+    ]
+  },
+  "tools": {
+    "count": 13,
+    "names": [
+      "ask_chatgpt",
+      "ask_claude",
+      "routing",
+      "submit",
+      "status",
+      "jobs",
+      "control",
+      "presets",
+      "preview",
+      "export",
+      "attachment",
+      "asset_plan",
+      "review"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #10646. Source: I maintain App Weft. The [accepted entry](https://github.com/TensorBlock/awesome-mcp-servers/pull/10461) shows a missing install target. Please prompt users to replace the project path with a dedicated trusted..."
+    ]
+  }
+}

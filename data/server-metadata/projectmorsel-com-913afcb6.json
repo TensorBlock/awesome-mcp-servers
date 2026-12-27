@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "projectmorsel-com-913afcb6",
+  "source": {
+    "issue": 10731,
+    "projectUrl": "https://www.projectmorsel.com/"
+  },
+  "links": {
+    "endpoint": "https://api.projectmorsel.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Any MCP client that supports remote servers with OAuth"
+  ],
+  "license": "Proprietary"
+}

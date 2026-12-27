@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "goodgosh-studio-offer-checker-7bfa66fe",
+  "source": {
+    "issue": 10942,
+    "projectUrl": "https://goodgosh.studio/offer-checker/"
+  },
+  "links": {
+    "endpoint": "https://goodgosh.studio/wp-json/goodgosh/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT setup is documented",
+    "client requirements apply."
+  ],
+  "license": "Hosted service; no open-source license claimed for the hosted implementation."
+}

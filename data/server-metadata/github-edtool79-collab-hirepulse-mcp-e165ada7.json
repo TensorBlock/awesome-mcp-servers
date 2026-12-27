@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-edtool79-collab-hirepulse-mcp-e165ada7",
+  "source": {
+    "issue": 11290,
+    "projectUrl": "https://github.com/edtool79-collab/hirepulse-mcp"
+  },
+  "links": {
+    "endpoint": "https://gethirepulse.xyz/mcp?profile=b2b"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}

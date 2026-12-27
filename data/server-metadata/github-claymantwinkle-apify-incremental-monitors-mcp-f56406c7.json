@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-claymantwinkle-apify-incremental-monitors-mcp-f56406c7",
+  "source": {
+    "issue": 10845,
+    "projectUrl": "https://github.com/ClaymanTwinkle/apify-incremental-monitors-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=kesar_chen/google-patents-monitor"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}

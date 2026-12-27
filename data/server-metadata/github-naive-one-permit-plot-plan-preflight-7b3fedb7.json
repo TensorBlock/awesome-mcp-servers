@@ -1,0 +1,11 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-naive-one-permit-plot-plan-preflight-7b3fedb7",
+  "source": {
+    "issue": 12690,
+    "projectUrl": "https://github.com/naive-one/permit-plot-plan-preflight"
+  },
+  "transport": [
+    "stdio"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-babang1da-rattle-plot-46404960",
+  "source": {
+    "issue": 11251,
+    "projectUrl": "https://github.com/babang1da/rattle-plot"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code"
+  ],
+  "license": "MIT"
+}

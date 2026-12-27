@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "spellingjoy-com-tools-chatgpt-claude-11b50409",
+  "source": {
+    "issue": 12233,
+    "projectUrl": "https://spellingjoy.com/tools/chatgpt-claude"
+  },
+  "links": {
+    "endpoint": "https://mcp.spellingjoy.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Remote endpoint (Streamable HTTP): https://mcp.spellingjoy.com/mcp No account, no key, no environment variables. Claude Code: claude mcp add --transport http spellingjoy https://mcp.spellingjoy.com/mcp Docs:..."
+    ]
+  },
+  "clients": [
+    "Claude"
+  ]
+}

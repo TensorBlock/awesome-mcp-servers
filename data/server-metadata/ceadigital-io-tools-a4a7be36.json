@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ceadigital-io-tools-a4a7be36",
+  "source": {
+    "projectUrl": "https://ceadigital.io/tools",
+    "previousProjectUrls": [
+      "https://github.com/ceadigital/b2a-mcp-server"
+    ]
+  },
+  "links": {
+    "homepage": "https://ceadigital.io",
+    "docs": "https://registry.modelcontextprotocol.io/?q=io.ceadigital%2Fb2a-fulfillment-factory"
+  },
+  "verification": {
+    "status": "failing",
+    "notes": [
+      "Published MCP endpoint returned HTTP 404 on 2026-12-25. Recheck before restoring install configs."
+    ]
+  }
+}

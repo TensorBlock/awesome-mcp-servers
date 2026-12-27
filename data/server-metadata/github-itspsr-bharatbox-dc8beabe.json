@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-itspsr-bharatbox-dc8beabe",
+  "source": {
+    "issue": 10695,
+    "projectUrl": "https://github.com/itspsr/bharatbox/tree/main/mcp"
+  },
+  "links": {
+    "endpoint": "https://github.com/itspsr/bharatbox/tree/main/mcp"
+  },
+  "install": {
+    "commands": [
+      "npm --prefix mcp run setup"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "license": "AGPL-3.0-only"
+}

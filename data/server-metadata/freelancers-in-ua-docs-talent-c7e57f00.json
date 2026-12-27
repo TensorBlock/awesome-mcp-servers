@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "freelancers-in-ua-docs-talent-c7e57f00",
+  "source": {
+    "issue": 12325,
+    "projectUrl": "https://freelancers.in.ua/docs/talent"
+  },
+  "links": {
+    "endpoint": "https://freelancers.in.ua/api/agents/talent/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "other clients that support remote Streamable HTTP servers"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "chart-viz-apikeg-com-e30e5ad2",
+  "source": {
+    "projectUrl": "https://chart-viz.apikeg.com"
+  },
+  "links": {
+    "repo": "https://github.com/doco-studios/apikeg-mcp",
+    "docs": "https://chart-viz.apikeg.com/llms.txt",
+    "homepage": "https://chart-viz.apikeg.com",
+    "endpoint": "https://chart-viz.apikeg.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http apikeg-chart-viz https://chart-viz.apikeg.com/mcp --header \"Authorization: Bearer $APIKEG_API_KEY\""
+    ],
+    "env": [
+      "APIKEG_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Paid tools take an API key sent as Authorization: Bearer, an OAuth sign-in, or an x402 payment.",
+      "Listing tools and dry runs need no sign-in."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 2,
+    "names": [
+      "render_chart",
+      "render_kpi_card"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claim and metadata from the maintainer, DOCO LLC, which runs apikeg.com and the GitHub organization doco-studios: https://apikeg.com/about",
+      "The linked repository has setup files, agent skills and examples (MIT)."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@doco-studios"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

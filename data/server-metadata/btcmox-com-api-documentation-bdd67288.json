@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "btcmox-com-api-documentation-bdd67288",
+  "source": {
+    "issue": 11828,
+    "projectUrl": "https://www.btcmox.com/api-documentation/"
+  },
+  "links": {
+    "endpoint": "https://www.btcmox.com/api/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

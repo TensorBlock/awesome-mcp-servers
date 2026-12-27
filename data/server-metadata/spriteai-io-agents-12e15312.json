@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "spriteai-io-agents-12e15312",
+  "source": {
+    "issue": 11582,
+    "projectUrl": "https://spriteai.io/agents"
+  },
+  "links": {
+    "endpoint": "https://spriteai.io/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth (API-key connection also documented)"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Hosted service; the official companion skill is MIT. The hosted backend is not distributed."
+}

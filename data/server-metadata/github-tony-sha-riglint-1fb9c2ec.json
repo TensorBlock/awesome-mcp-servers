@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tony-sha-riglint-1fb9c2ec",
+  "source": {
+    "projectUrl": "https://github.com/tony-sha/riglint"
+  },
+  "links": {
+    "repo": "https://github.com/tony-sha/riglint",
+    "homepage": "https://tony-sha.github.io/riglint/",
+    "docs": "https://github.com/tony-sha/riglint#readme"
+  },
+  "install": {
+    "commands": [
+      "npx -y @tony-sha/riglint mcp"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No API key or external network calls required; read-only by default with default-on redaction. File writes are disabled unless --output-dir or RIGLINT_OUTPUT_DIR is configured."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Codex CLI",
+    "Cursor",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 4,
+    "names": [
+      "riglint_audit",
+      "riglint_context_tax",
+      "riglint_skill_collisions",
+      "riglint_export_report"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}
