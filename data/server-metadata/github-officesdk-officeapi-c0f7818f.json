@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-officesdk-officeapi-c0f7818f",
+  "source": {
+    "issue": 13029,
+    "projectUrl": "https://github.com/officesdk/OfficeAPI"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "OFFICEAPI_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "See LICENSE in the repository"
+}
