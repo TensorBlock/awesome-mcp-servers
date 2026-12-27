@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-creed-space-mettle-492defca",
+  "source": {
+    "issue": 12926,
+    "projectUrl": "https://github.com/Creed-Space/METTLE"
+  },
+  "install": {
+    "commands": [
+      "uvx --with 'mettle-verifier[mcp]==0.5.14' mettle-verifier@0.5.14"
+    ],
+    "env": [
+      "METTLE_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "Apache-2.0"
+}
