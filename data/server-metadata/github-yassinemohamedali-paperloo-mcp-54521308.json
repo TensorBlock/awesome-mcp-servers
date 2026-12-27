@@ -5,12 +5,44 @@
     "issue": 13153,
     "projectUrl": "https://github.com/yassinemohamedali/Paperloo-MCP"
   },
+  "links": {
+    "homepage": "https://paperloo.vercel.app",
+    "docs": "https://paperloo.vercel.app/docs",
+    "endpoint": "https://paperloo.vercel.app/api/mcp",
+    "repo": "https://github.com/yassinemohamedali/Paperloo-MCP"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http --header \"X-API-Key: <your X-API-Key>\" paperloo https://paperloo.vercel.app/api/mcp"
+    ],
+    "env": [
+      "X-API-Key"
+    ],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Workspace API key sent as the X-API-Key header, or as Authorization: Bearer.",
+      "initialize and tools/list answer without a key; tool calls return 401 without one.",
+      "audit_site on a public URL answers without a key. A workspace key is created in Settings, under API Keys, at https://paperloo.vercel.app/settings"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Cursor",
+    "VS Code",
+    "other MCP clients with remote streamable-http support"
+  ],
   "verification": {
     "status": "self_reported",
     "notes": [
       "Profile claimed by @yassinemohamedali in #13153 under the community profile-claim process.",
-      "Optional maintainer proof submitted in #13153: Server: Paperloo (io.github.yassinemohamedali/paperloo) Server id: github-yassinemohamedali-paperloo-mcp-54521308 Maintainer proof: - GitHub org/repo access: - Preferred maintainer handle: - Notes:",
-      "Requested profile metadata in #13153: Category: Security Transport: streamable-http Auth: bearer Install confidence: low License: unknown Verification: verified"
+      "Install command, auth and links supplied by the maintainer in #13154 from the published manifest at https://paperloo.vercel.app/server.json and the registry entry io.github.yassinemohamedali/paperloo (v1.0.5, X-API-Key declared required and secret)."
     ]
   },
   "community": {
