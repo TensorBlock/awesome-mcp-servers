@@ -13,7 +13,9 @@
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "No key is required for daily-limited single lookups and short previews. An optional Bearer API key enables bulk results."
+    ]
   },
   "clients": [
     "Claude Code",
