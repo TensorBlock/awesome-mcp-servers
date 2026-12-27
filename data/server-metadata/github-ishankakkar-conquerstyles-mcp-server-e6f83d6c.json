@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ishankakkar-conquerstyles-mcp-server-e6f83d6c",
+  "source": {
+    "issue": 13178,
+    "projectUrl": "https://github.com/ishankakkar/conquerstyles-mcp-server"
+  },
+  "links": {
+    "endpoint": "https://mcp.conquerstyles.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "Google Antigravity"
+  ],
+  "license": "Proprietary (hosted service)"
+}
