@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-roamloop-hardware-anything-5f67500f",
+  "source": {
+    "issue": 13143,
+    "projectUrl": "https://github.com/roamloop/hardware-anything"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 11,
+    "names": [
+      "hw_scan",
+      "hw_sense",
+      "hw_calibrate",
+      "hw_act_move",
+      "hw_estop",
+      "hw_verify_receipts",
+      "hw_look",
+      "hw_ask_world",
+      "hw_modbus_read",
+      "hw_mqtt_read",
+      "hw_doctor"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13143. Source: Hardware-Anything 0.4.0 returns these 11 tool names from `tools/list` over local stdio without server credentials. Device permissions are separate. This is self-reported, with no claim of independent certification...."
+    ]
+  }
+}
