@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gugudata-ai-document-fc3b9b87",
+  "source": {
+    "issue": 11846,
+    "projectUrl": "https://www.gugudata.ai/document"
+  },
+  "links": {
+    "endpoint": "https://mcp.gugudata.ai"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}

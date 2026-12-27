@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pathprobe-dev-jackedin-mcp-35b86c8f",
+  "source": {
+    "issue": 11237,
+    "projectUrl": "https://github.com/pathprobe-dev/jackedin-mcp"
+  },
+  "install": {
+    "commands": [
+      "jackedin mcp"
+    ],
+    "env": [
+      "JACKEDIN_API_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Cline"
+  ],
+  "license": "Commercial / proprietary (72-hour free trial with every feature unlocked, no card; $19 USD one-time license for 1..."
+}

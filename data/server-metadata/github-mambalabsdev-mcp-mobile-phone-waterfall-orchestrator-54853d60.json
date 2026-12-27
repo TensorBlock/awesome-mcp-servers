@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-mobile-phone-waterfall-orchestrator-54853d60",
+  "source": {
+    "issue": 11203,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-mobile-phone-waterfall-orchestrator"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-mobile-phone-waterfall-orchestrator"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}

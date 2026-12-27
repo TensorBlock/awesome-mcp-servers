@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "claudecodegames-com-7548f72c",
+  "source": {
+    "issue": 12089,
+    "projectUrl": "https://claudecodegames.com"
+  },
+  "links": {
+    "endpoint": "https://claudecodegames.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude (custom connector)",
+    "other clients that support streamable HTTP"
+  ],
+  "license": "proprietary"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alokemajumder-wazuh-mcp-server-27ff2c29",
+  "source": {
+    "issue": 10951,
+    "projectUrl": "https://github.com/alokemajumder/Wazuh-MCP-Server"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @alokemajumder in #10951 under the community profile-claim process.",
+      "Requested profile metadata in #10951: The profile currently shows the install target, transport and auth as missing or unknown. Correct values: - Transport: Streamable HTTP, endpoint `http://localhost:3000/mcp` (no stdio) - Auth: Bearer token..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@alokemajumder"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "stocksdeveloper-in-free-strategy-backtesting-264a3ea4",
+  "source": {
+    "issue": 11507,
+    "projectUrl": "https://stocksdeveloper.in/free-strategy-backtesting/"
+  },
+  "links": {
+    "endpoint": "https://lab.stocksdeveloper.in/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}

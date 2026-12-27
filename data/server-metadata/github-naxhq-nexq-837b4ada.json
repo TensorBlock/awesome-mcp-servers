@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-naxhq-nexq-837b4ada",
+  "source": {
+    "issue": 11142,
+    "projectUrl": "https://github.com/naxhq/NexQ"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "OpenCode"
+  ],
+  "license": "MIT"
+}

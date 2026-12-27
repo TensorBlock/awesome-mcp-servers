@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-quality-network-finedata-mcp-c9083f5a",
+  "source": {
+    "issue": 10650,
+    "projectUrl": "https://github.com/quality-network/finedata-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.finedata.ai/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx @finedata/mcp-server",
+      "finedata-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "license": "MIT"
+}

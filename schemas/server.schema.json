@@ -26,6 +26,11 @@
       "type": "string",
       "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
     },
+    "previousIds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" }
+    },
     "name": { "type": "string", "minLength": 1 },
     "description": { "type": "string", "minLength": 1 },
     "category": { "type": "string", "minLength": 1 },
@@ -138,6 +143,8 @@
         "repoPublic": { "type": ["boolean", "null"] },
         "packageFound": { "type": ["boolean", "null"] },
         "endpointReachable": { "type": ["boolean", "null"] },
+        "handshake": { "enum": ["verified", "auth_required", "unreachable"] },
+        "httpStatus": { "type": "integer", "minimum": 100, "maximum": 599 },
         "lastCheckedAt": {
           "anyOf": [
             { "type": "string", "format": "date-time", "minLength": 1 },

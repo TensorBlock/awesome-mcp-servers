@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sergio12s-manus-agent-d552269c",
+  "source": {
+    "issue": 12182,
+    "projectUrl": "https://github.com/sergio12S/manus-agent"
+  },
+  "links": {
+    "endpoint": "https://manuspay.xyz/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "other Streamable HTTP clients"
+  ]
+}

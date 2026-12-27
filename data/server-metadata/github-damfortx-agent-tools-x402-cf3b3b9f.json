@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-damfortx-agent-tools-x402-cf3b3b9f",
+  "source": {
+    "issue": 11338,
+    "projectUrl": "https://github.com/Damfortx/agent-tools-x402"
+  },
+  "links": {
+    "endpoint": "https://locomotive-production-fccf7f06.up.railway.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Repository Node.js discovery example (tools/list only)"
+  ],
+  "license": "unknown"
+}

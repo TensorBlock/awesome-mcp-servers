@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "nucmesh-com-c7aeedd6",
+  "source": {
+    "issue": 11995,
+    "projectUrl": "https://nucmesh.com"
+  },
+  "links": {
+    "endpoint": "https://nucmesh.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code (GitHub Copilot)",
+    "Windsurf",
+    "any Streamable HTTP MCP client"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "shopblips-com-docs-mcp-1f9de3a2",
+  "source": {
+    "issue": 12846,
+    "projectUrl": "https://shopblips.com/docs/mcp/"
+  },
+  "links": {
+    "endpoint": "https://api.shopblips.com/v1/24-hour-list/account/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "license": "Proprietary (hosted service)"
+}

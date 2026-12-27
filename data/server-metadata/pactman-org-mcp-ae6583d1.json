@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "pactman-org-mcp-ae6583d1",
+  "source": {
+    "issue": 11573,
+    "projectUrl": "https://pactman.org/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.pactman.org/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT and Gemini (tested)."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sealedin-sealedin-github-io-a31f7e69",
+  "source": {
+    "issue": 11044,
+    "projectUrl": "https://github.com/sealedin/sealedin.github.io"
+  },
+  "links": {
+    "endpoint": "https://sealedin-mcp.vercel.app/mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT"
+}

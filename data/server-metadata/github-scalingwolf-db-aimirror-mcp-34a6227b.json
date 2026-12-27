@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-scalingwolf-db-aimirror-mcp-34a6227b",
+  "source": {
+    "issue": 12292,
+    "projectUrl": "https://github.com/scalingwolf/db-aimirror-mcp"
+  },
+  "links": {
+    "endpoint": "http://localhost:3000/mcp"
+  },
+  "install": {
+    "commands": [
+      "docker run -i --rm -e DATABASE_URL ghcr.io/scalingwolf/db-aimirror-mcp:latest --stdio"
+    ],
+    "env": [
+      "DATABASE_URL",
+      "MCP_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "other stdio or Streamable HTTP clients"
+  ],
+  "license": "ISC"
+}

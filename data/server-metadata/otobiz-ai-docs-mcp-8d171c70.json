@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "otobiz-ai-docs-mcp-8d171c70",
+  "source": {
+    "issue": 12045,
+    "projectUrl": "https://otobiz.ai/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.otobiz.ai"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ]
+}

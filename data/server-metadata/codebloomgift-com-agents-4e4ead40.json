@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "codebloomgift-com-agents-4e4ead40",
+  "source": {
+    "issue": 10758,
+    "projectUrl": "https://codebloomgift.com/agents"
+  },
+  "links": {
+    "endpoint": "https://codebloomgift.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client with remote Streamable HTTP support (e.g. Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI)"
+  ],
+  "license": "Hosted service (manifests MIT: https://github.com/angelocastellani/codebloom-mcp)"
+}

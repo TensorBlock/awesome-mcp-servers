@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-acs-del-jev-mcp-starter-05d99056",
+  "source": {
+    "issue": 11696,
+    "projectUrl": "https://github.com/ACs-del/jev-mcp-starter"
+  },
+  "links": {
+    "endpoint": "https://jevmodel.org/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "JEVMODEL_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key (Bearer token)"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Cline",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

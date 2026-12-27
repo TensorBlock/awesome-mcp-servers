@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "askserp-com-docs-e36a0665",
+  "source": {
+    "issue": 12626,
+    "projectUrl": "https://askserp.com/docs"
+  },
+  "links": {
+    "endpoint": "https://mcp.askserp.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Codex"
+  ],
+  "license": "Proprietary"
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "pnl-social-agents-3f1d4e44",
+  "source": {
+    "projectUrl": "https://pnl.social/agents"
+  },
+  "description": "PNL's hosted MCP server for crypto trader data: ranked traders by name on Hyperliquid perps and Solana memecoins, what a trader holds, who is long or short in a market, how traders compare, and which coins are called most. 30 tools: 20 are read-only and answer without a key, 9 prepare or send Solana swaps and Hyperliquid orders that the user's own wallet signs, 1 claims paid data access.",
+  "category": "Finance & Crypto",
+  "links": {
+    "repo": "https://github.com/0motionguy/pnl-trader-kit",
+    "docs": "https://pnl.social/docs/mcp",
+    "homepage": "https://pnl.social",
+    "endpoint": "https://pnl.meme/v1/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http pnl https://pnl.meme/v1/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No key is needed to connect or to call the read-only tools; the limit without a key is 30 requests a minute.",
+      "Optional: a free PNL key as Authorization: Bearer <key> gives 500 calls a day; paid plans raise that.",
+      "copy_feed answers a Solana wallet's swaps without a key; a Hyperliquid account's fills need a paid plan.",
+      "The nine trade tools never take a private key: the user's own wallet signs."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "any MCP client supporting Streamable HTTP"
+  ],
+  "tools": {
+    "count": 30,
+    "names": [
+      "get_started",
+      "get_usage",
+      "get_trader",
+      "compare_traders",
+      "get_token",
+      "get_token_history",
+      "get_coin",
+      "get_pulse",
+      "get_leaderboard",
+      "get_call_feed",
+      "get_trending_tokens",
+      "get_mindshare",
+      "get_theses_feed",
+      "get_pump_feed",
+      "get_perps_market",
+      "get_market_platforms",
+      "get_wallet_trades",
+      "get_x_mentions",
+      "build_swap",
+      "send_swap",
+      "perps_order",
+      "perps_trailing_stop",
+      "perps_twap",
+      "perps_modify",
+      "perps_leverage",
+      "perps_cancel",
+      "approve_builder_fee",
+      "copy_feed",
+      "get_offer",
+      "buy_plan"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Proprietary hosted service; the client kit (plugin, skill, examples) is MIT."
+}

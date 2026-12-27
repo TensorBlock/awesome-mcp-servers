@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "zaptoll-com-docs-803063b4",
+  "source": {
+    "projectUrl": "https://zaptoll.com/docs",
+    "previousProjectUrls": [
+      "https://github.com/agrandrey-sys/zaptoll"
+    ]
+  },
+  "links": {
+    "endpoint": "https://zaptoll.com/mcp"
+  }
+}
