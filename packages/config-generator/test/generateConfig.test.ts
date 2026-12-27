@@ -276,6 +276,22 @@ describe("generateClientConfig", () => {
     });
   });
 
+  it.each(["uvcpipe", "pdprobe"])("launches only the stdio subcommand for %s", command => {
+    const commands = [`brew install raydeoliveira/tap/${command}`, `${command} mcp`];
+    const entry = createEntry({ install: { commands, env: [], confidence: "high" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command, args: ["mcp"] });
+  });
+
+  it.each(["uvcpipe key", "pdprobe trigger", "uvcpipe mcp install", "pdprobe mcp --help", "pdprobe mcp install"])(
+    "does not turn %s into a server launch",
+    command => {
+      const entry = createEntry({ install: { commands: [command], env: [], confidence: "medium" } });
+      expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+        command: "<command>", args: ["<args>"],
+      });
+    },
+  );
+
   it.each(["localcloud", "lc", "/opt/homebrew/bin/localcloud", "/home/linuxbrew/.linuxbrew/bin/localcloud"])("recognizes %s mcp as a stdio launch command", (command) => {
     const entry = createEntry({ install: { commands: [`${command} mcp`], env: [], confidence: "high" } });
     expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({command, args: ["mcp"]});
