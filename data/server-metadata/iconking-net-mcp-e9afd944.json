@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "iconking-net-mcp-e9afd944",
+  "source": {
+    "issue": 12951,
+    "projectUrl": "https://www.iconking.net/mcp"
+  },
+  "links": {
+    "endpoint": "https://www.iconking.net/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor"
+  ]
+}

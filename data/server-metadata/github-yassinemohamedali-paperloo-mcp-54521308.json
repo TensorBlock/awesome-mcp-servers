@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yassinemohamedali-paperloo-mcp-54521308",
+  "source": {
+    "issue": 13153,
+    "projectUrl": "https://github.com/yassinemohamedali/Paperloo-MCP"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @yassinemohamedali in #13153 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13153: Server: Paperloo (io.github.yassinemohamedali/paperloo) Server id: github-yassinemohamedali-paperloo-mcp-54521308 Maintainer proof: - GitHub org/repo access: - Preferred maintainer handle: - Notes:",
+      "Requested profile metadata in #13153: Category: Security Transport: streamable-http Auth: bearer Install confidence: low License: unknown Verification: verified"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@yassinemohamedali"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

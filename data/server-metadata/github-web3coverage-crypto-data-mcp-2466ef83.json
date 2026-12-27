@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-web3coverage-crypto-data-mcp-2466ef83",
+  "source": {
+    "issue": 13109,
+    "projectUrl": "https://github.com/web3coverage/crypto-data-mcp"
+  },
+  "links": {
+    "endpoint": "https://web3coverage.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "Cline"
+  ],
+  "license": "MIT"
+}
