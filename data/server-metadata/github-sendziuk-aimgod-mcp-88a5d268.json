@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sendziuk-aimgod-mcp-88a5d268",
+  "source": {
+    "issue": 13123,
+    "projectUrl": "https://github.com/sendziuk/aimgod-mcp"
+  },
+  "links": {
+    "endpoint": "https://app.aimgod.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "An Aimgod account and user approval are required for this hosted service."
+    ]
+  },
+  "clients": [
+    "Claude (web, desktop, mobile)",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Windsurf"
+  ],
+  "license": "Proprietary hosted service, free to use"
+}
