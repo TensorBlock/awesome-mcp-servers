@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-khadinakbarlabs-humanizer-pro-mcp-b0576c49",
+  "source": {
+    "issue": 13040,
+    "projectUrl": "https://github.com/khadinakbarlabs/humanizer-pro-mcp"
+  },
+  "links": {
+    "endpoint": "https://texthumanizer.pro/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "LM Studio"
+  ],
+  "license": "MIT (repository metadata and documentation only; hosted service proprietary)"
+}

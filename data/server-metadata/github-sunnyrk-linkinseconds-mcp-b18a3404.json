@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sunnyrk-linkinseconds-mcp-b18a3404",
+  "source": {
+    "issue": 12972,
+    "projectUrl": "https://github.com/sunnyRK/linkinseconds-mcp"
+  },
+  "links": {
+    "endpoint": "https://linkinseconds.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary hosted service"
+}

@@ -5,7 +5,8 @@
     "projectUrl": "https://help.blotato.com/start-with-an-ai-agent/mcp/setup",
     "previousProjectUrls": [
       "https://help.blotato.com/api/mcp/setup"
-    ]
+    ],
+    "issue": 12913
   },
   "links": {
     "repo": "https://github.com/blotato/blotato-mcp",
@@ -94,7 +95,18 @@
     "status": "self_reported",
     "notes": [
       "Tool names match tools/list on https://mcp.blotato.com/mcp on 2026-12-27.",
-      "Listed in the official MCP Registry as com.blotato/mcp."
+      "Listed in the official MCP Registry as com.blotato/mcp.",
+      "Profile claimed by @blotato-integrations in #12913 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #12913: @blotato-integrations is Blotato's integrations account and has write access to https://github.com/blotato/blotato-mcp. It opened #12908, which updated this entry.",
+      "Requested profile metadata in #12913: Name: Blotato"
     ]
+  },
+  "name": "Blotato",
+  "community": {
+    "maintainedBy": [
+      "@blotato-integrations"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }

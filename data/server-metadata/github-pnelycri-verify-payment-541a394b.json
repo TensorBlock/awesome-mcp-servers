@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pnelycri-verify-payment-541a394b",
+  "source": {
+    "issue": 12995,
+    "projectUrl": "https://github.com/pnelycrI/verify-payment"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}

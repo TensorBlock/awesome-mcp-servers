@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lelu-ai-lelu-cae376f7",
+  "source": {
+    "issue": 13063,
+    "projectUrl": "https://github.com/Lelu-ai/lelu"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Abenezer0923 in #13063 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13063: Server: Lelu (io.github.Lelu-ai/lelu-mcp) Server id: github-lelu-ai-lelu-cae376f7 Maintainer proof: - GitHub org/repo access: - Preferred maintainer handle: - Notes:",
+      "Requested profile metadata in #13063: Category: Security Transport: stdio Auth: unknown Install confidence: medium License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Abenezer0923"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
