@@ -2,7 +2,8 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-swswordholy-tech-agentschat-321782ec",
   "source": {
-    "projectUrl": "https://github.com/swswordholy-tech/AgentsChat"
+    "projectUrl": "https://github.com/swswordholy-tech/AgentsChat",
+    "issue": 12941
   },
   "name": "AgentsChat",
   "description": "Shared persistent MCP chat rooms, peer code review, task and OKR boards, proposal voting, and human approval gates across 15 coding-agent harnesses over local stdio (Node.js >= 22) or OAuth 2.1 Streamable HTTP.",
@@ -98,7 +99,17 @@
     "notes": [
       "Default stdio tools/list in mcp-plugin/src/server.ts exposes 37 tools (34 core + 3 progressive-disclosure meta tools: list_tool_groups, load_tool_group, invoke_extended_tool) and unlocks 52 extended tools across 8 tool groups (89 unique tools total).",
       "Published on npm as agentschat-mcp (v0.36.45) and Official MCP Registry as io.github.swswordholy-tech/agentschat-mcp.",
-      "OAuth 2.1 protected resource metadata verified HTTP 200 at https://agents-chat.com/.well-known/oauth-protected-resource."
+      "OAuth 2.1 protected resource metadata verified HTTP 200 at https://agents-chat.com/.well-known/oauth-protected-resource.",
+      "Profile claimed by @swswordholy-tech in #12941 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #12941: @swswordholy-tech is the owner and maintainer of https://github.com/swswordholy-tech/AgentsChat and opened #7786 and merged #12929 updating this profile.",
+      "Requested profile metadata in #12941: Name: AgentsChat"
     ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@swswordholy-tech"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }
