@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-amitcis-droid-cxrove-mcp-cb909504",
+  "source": {
+    "issue": 12328,
+    "projectUrl": "https://github.com/amitcis-droid/cxrove-mcp"
+  },
+  "links": {
+    "endpoint": "https://app.cxrove.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "ChatGPT",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}

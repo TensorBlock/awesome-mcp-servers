@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mechatomic1-design-x402search-mcp-3c678d89",
+  "source": {
+    "issue": 12338,
+    "projectUrl": "https://github.com/mechatomic1-design/x402search-mcp"
+  },
+  "install": {
+    "commands": [
+      "npm install",
+      "npm run build",
+      "node dist/index.js"
+    ],
+    "env": [
+      "X402SEARCH_API_URL"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

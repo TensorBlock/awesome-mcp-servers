@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-seltz-ai-seltz-mcp-d806a8e2",
+  "source": {
+    "issue": 12836,
+    "projectUrl": "https://github.com/seltz-ai/seltz-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.seltz.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Antigravity",
+    "Hermes Agent"
+  ]
+}

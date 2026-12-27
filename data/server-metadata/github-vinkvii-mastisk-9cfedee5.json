@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vinkvii-mastisk-9cfedee5",
+  "source": {
+    "issue": 12711,
+    "projectUrl": "https://github.com/vinkvii/mastisk"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Required for the HTTP bridge; local stdio does not require a token."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "hofmigration-com-integrations-28777efa",
+  "source": {
+    "issue": 12493,
+    "projectUrl": "https://www.hofmigration.com/integrations"
+  },
+  "links": {
+    "endpoint": "https://www.hofmigration.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Proprietary hosted service, free to use"
+}

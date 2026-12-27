@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tooloy-com-docs-mcp-50cf90fd",
+  "source": {
+    "issue": 12136,
+    "projectUrl": "https://tooloy.com/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://tooloy.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client that supports remote Streamable HTTP servers",
+    "tested with Claude Code"
+  ],
+  "license": "MIT (config and skills repo: https://github.com/TooloyHQ/skills); hosted service"
+}

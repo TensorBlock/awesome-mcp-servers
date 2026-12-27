@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "loont-com-88fdbbc6",
+  "source": {
+    "issue": 12174,
+    "projectUrl": "https://loont.com"
+  },
+  "links": {
+    "endpoint": "https://loont.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Hosted service; no public source repository"
+}

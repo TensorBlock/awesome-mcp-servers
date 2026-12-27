@@ -1,7 +1,8 @@
 import type { CatalogEntry, Confidence } from "../../catalog-builder/src/types.js";
 import { hasFreshRemoteVerification } from "../../catalog-builder/src/remoteProbe.js";
 
-export type ClientName = "claude" | "cursor" | "codex" | "vscode";
+export const CLIENTS = ["claude", "cursor", "codex", "vscode", "claude-code", "windsurf", "cline"] as const;
+export type ClientName = typeof CLIENTS[number];
 
 export interface GeneratedConfig {
   serverId: string;
@@ -103,11 +104,22 @@ const renderNativeConfig = (
   }
   const filename = {
     claude: "claude_desktop_config.json",
+    "claude-code": ".mcp.json",
+    windsurf: "mcp_config.json",
+    cline: "cline_mcp_settings.json",
     cursor: ".cursor/mcp.json",
     vscode: "~/.copilot/mcp-config.json",
   }[client];
   const type = !remote ? "stdio" : legacySse ? "sse" : "http";
-  const target = client === "vscode" ? { type, ...server } : server;
+  let target: object = server;
+  if (client === "vscode" || client === "claude-code") {
+    target = { type, ...server };
+  } else if (remote && client === "windsurf") {
+    target = { serverUrl: server.url };
+  } else if (remote && client === "cline") {
+    // Cline treats a bare URL as legacy SSE.
+    target = { type: legacySse ? "sse" : "streamableHttp", url: server.url };
+  }
   return { filename, format: "json", content: JSON.stringify({ mcpServers: { [entry.id]: target } }, null, 2) };
 };
 
@@ -245,6 +257,10 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
   const binaryName = normalizedBinary.split("/").pop();
   if (binaryName === "999k") {
     return firstArg === "stdio-mcp";
+  }
+
+  if (binaryName === "action-hub") {
+    return firstArg === "start" || firstArg === "connect";
   }
 
   if (binaryName === "localcloud" || binaryName === "lc") {

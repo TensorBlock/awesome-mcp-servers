@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "nandai-org-integrations-model-context-protocol-mcp-911366a6",
+  "source": {
+    "projectUrl": "https://nandai.org/integrations/model-context-protocol-mcp",
+    "previousProjectUrls": [
+      "https://github.com/karany97/destiny"
+    ]
+  },
+  "links": {
+    "repo": "https://huggingface.co/spaces/nandai-org/Destiny-Apple-Silicon-Workspace",
+    "docs": "https://nandai.org/integrations/model-context-protocol-mcp",
+    "homepage": "https://nandai.org"
+  }
+}
