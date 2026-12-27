@@ -8,7 +8,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "bearer"
+      "HTTP connections require a bridge token; local stdio does not."
     ]
   },
   "clients": [
