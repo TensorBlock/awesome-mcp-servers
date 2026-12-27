@@ -1,12 +1,20 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-cushmachine-anr-standard-a8a9b139",
+  "id": "agentnativeregistry-com-741486ea",
   "source": {
     "issue": 13104,
-    "projectUrl": "https://github.com/cushmachine/anr-standard"
+    "projectUrl": "https://agentnativeregistry.com"
   },
   "links": {
+    "repo": "https://github.com/cushmachine/anr-standard",
     "endpoint": "https://agentnativeregistry.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y -p anr-standard anr-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
   },
   "transport": [
     "stdio",
@@ -17,12 +25,9 @@
     "notes": []
   },
   "clients": [
-    "Claude Desktop",
     "Claude Code",
     "Cursor",
-    "Codex",
-    "VS Code",
-    "Gemini CLI"
+    "Codex"
   ],
   "license": "MIT"
 }
