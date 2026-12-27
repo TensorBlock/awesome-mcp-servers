@@ -9,9 +9,7 @@
     "commands": [
       "uvx --with 'mettle-verifier[mcp]==0.5.14' mettle-verifier@0.5.14"
     ],
-    "env": [
-      "METTLE_API_KEY"
-    ],
+    "env": [],
     "confidence": "medium"
   },
   "transport": [
@@ -19,7 +17,9 @@
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "Quick screenings require no API key. Authenticated suites require a caller-supplied METTLE_API_KEY."
+    ]
   },
   "clients": [
     "Claude Code",
