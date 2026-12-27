@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gautham-ai-dev-vibeai-mit-tools-51779d88",
+  "source": {
+    "issue": 12987,
+    "projectUrl": "https://github.com/Gautham-AI-dev/vibeai-mit-tools"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Codex",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}

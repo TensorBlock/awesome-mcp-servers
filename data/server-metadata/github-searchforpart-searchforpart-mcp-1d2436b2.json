@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-searchforpart-searchforpart-mcp-1d2436b2",
+  "source": {
+    "issue": 12984,
+    "projectUrl": "https://github.com/searchforpart/searchforpart-mcp"
+  },
+  "links": {
+    "endpoint": "https://searchforpart.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT (developer mode)",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

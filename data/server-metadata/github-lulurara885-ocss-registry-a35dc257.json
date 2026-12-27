@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lulurara885-ocss-registry-a35dc257",
+  "source": {
+    "issue": 12854,
+    "projectUrl": "https://github.com/lulurara885/ocss-registry"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Apache-2.0"
+}

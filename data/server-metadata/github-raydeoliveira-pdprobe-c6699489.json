@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-raydeoliveira-pdprobe-c6699489",
+  "source": {
+    "projectUrl": "https://github.com/raydeoliveira/pdprobe"
+  },
+  "description": "Read USB-C voltage and current from a Power-Z KM003C or FNIRSI FNB58, or compare charger ratings with 3 A and 5 A cable limits offline. Live PPS requests require Pro.",
+  "links": {
+    "docs": "https://raydeoliveira.github.io/scoop-hardware/pdprobe.html?src=tensorblock",
+    "homepage": "https://www.raymonddeoliveira.com/software/pdprobe?src=tensorblock"
+  },
+  "install": {
+    "commands": [
+      "brew install raydeoliveira/tap/pdprobe",
+      "pdprobe mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Readings and PPS previews are free. Live PPS requests require Pro."
+    ]
+  },
+  "tools": {
+    "count": 6,
+    "names": [
+      "list_pd_profiles",
+      "probe_pd_devices",
+      "audit_pdos",
+      "read_pd_telemetry",
+      "trigger_pd_pps",
+      "reset_pd_safe5v"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Proprietary (Free Core and optional Pro)"
+}

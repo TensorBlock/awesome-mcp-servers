@@ -28,5 +28,20 @@
     "Windsurf",
     "VS Code"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @lewisdonovan in #12718 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #12718: Server: lewisdonovan/google-news-scraper (google-news-scraper-mcp) Server id: github-lewisdonovan-google-news-scraper-ba00ae44 Maintainer proof: - GitHub org/repo access: - Preferred maintainer handle: - Notes:",
+      "Requested profile metadata in #12718: Category: Search Transport: stdio Auth: none Install confidence: medium License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@lewisdonovan"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
