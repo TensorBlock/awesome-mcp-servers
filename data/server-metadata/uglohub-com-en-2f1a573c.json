@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "uglohub-com-en-2f1a573c",
+  "source": {
+    "issue": 13271,
+    "projectUrl": "https://uglohub.com/en/"
+  },
+  "links": {
+    "endpoint": "https://api.uglohub.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "OpenCode",
+    "any MCP-compatible client"
+  ],
+  "license": "proprietary"
+}

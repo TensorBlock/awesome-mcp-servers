@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gscwizard-com-docs-mcp-and-chatgpt-html-619cf899",
+  "source": {
+    "issue": 13298,
+    "projectUrl": "https://www.gscwizard.com/docs/mcp-and-chatgpt.html"
+  },
+  "links": {
+    "endpoint": "https://mcp.gscwizard.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}

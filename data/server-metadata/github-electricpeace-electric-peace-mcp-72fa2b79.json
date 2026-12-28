@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-electricpeace-electric-peace-mcp-72fa2b79",
+  "source": {
+    "issue": 13265,
+    "projectUrl": "https://github.com/electricpeace/electric-peace-mcp"
+  },
+  "links": {
+    "endpoint": "https://electricpeace.xyz/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop (custom connector)",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "n8n",
+    "other Streamable HTTP clients"
+  ],
+  "license": "MIT"
+}

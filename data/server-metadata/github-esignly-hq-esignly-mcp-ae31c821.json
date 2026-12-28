@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-esignly-hq-esignly-mcp-ae31c821",
+  "source": {
+    "issue": 13253,
+    "projectUrl": "https://github.com/esignly-hq/esignly-mcp"
+  },
+  "links": {
+    "endpoint": "https://acc.esignly.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "ESIGNLY_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Gemini CLI",
+    "Antigravity",
+    "n8n"
+  ],
+  "license": "MIT"
+}
