@@ -2,10 +2,10 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "clipvaultsave-com-mcp-fec5542f",
   "source": {
-    "issue": 13190,
+    "issue": 9882,
     "projectUrl": "https://clipvaultsave.com/mcp"
   },
-  "description": "Resolve public video links from 45 platforms into direct media URLs via MCP. Free tier: no login needed, 20 successful resolves/day per IP. Also update docs/multimedia-processing.md ClipVault entry from 33 to 45 platforms. Prepared branch: https://github.com/clipvaultsave/awesome-mcp-servers/tree/patch-2",
+  "description": "Resolve public video links from 45 platforms into direct media URLs via MCP. Free tier: up to 20 successful resolves per day per IP, without a login.",
   "links": {
     "homepage": "https://clipvaultsave.com/mcp",
     "docs": "https://clipvaultsave.com/api",
@@ -45,7 +45,7 @@
     "notes": [
       "Maintainer profile claimed by @clipvaultsave in #9882; this claim is separate from independent TensorBlock verification.",
       "Metadata updated from issue #12724. Source: https://clipvaultsave.com/api",
-      "Metadata updated from issue #13190. Source: Source: https://clipvaultsave.com (45 platforms) and https://github.com/clipvaultsave/clipvaultsave README. Maintainer @clipvaultsave."
+      "Metadata updated from issue #13190. Source: https://clipvaultsave.com/api#mcp and https://github.com/clipvaultsave/clipvaultsave."
     ]
   }
 }
