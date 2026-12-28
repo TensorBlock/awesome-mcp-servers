@@ -28,5 +28,38 @@
     "Cline",
     "any MCP stdio client"
   ],
-  "license": "MPL-2.0"
+  "license": "MPL-2.0",
+  "name": "server-noonien",
+  "description": "Shared agent memory with safe transactions: a serverless, conflict-free MCP knowledge graph that converges across machines.",
+  "links": {
+    "docs": "https://github.com/sequico/server-noonien/tree/main/docs"
+  },
+  "tools": {
+    "count": 15,
+    "names": [
+      "create_entities",
+      "create_relations",
+      "add_observations",
+      "delete_entities",
+      "delete_observations",
+      "delete_relations",
+      "read_graph",
+      "search_nodes",
+      "open_nodes",
+      "find_memory",
+      "edit_memory",
+      "decide_memory",
+      "import_graph",
+      "export_graph",
+      "validate_memory"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from the repository snapshot (Shared agent memory with safe transactions: a serverless, conflict-free MCP knowledge graph that converges across machines.)",
+      "Node.js 24+. Source: https://github.com/sequico/server-noonien/blob/main/README.md https://github.com/sequico/server-noonien/blob/main/docs/README.md https://registry.npmjs.org/server-noonien/latest"
+    ]
+  }
 }
