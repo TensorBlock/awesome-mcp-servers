@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-threatlandscape-mcp-0894c12f",
+  "source": {
+    "issue": 13408,
+    "projectUrl": "https://github.com/threatlandscape/MCP"
+  },
+  "links": {
+    "endpoint": "https://mcp.threatlandscape.io/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_THREATLANDSCAPE_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "Windsurf",
+    "Continue",
+    "other remote MCP clients"
+  ],
+  "license": "unknown"
+}
