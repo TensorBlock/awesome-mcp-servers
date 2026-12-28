@@ -58,7 +58,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #12824. Node.js 24+ (baseline Node 26). Source: https://github.com/sequico/server-noonien/blob/main/README.md https://github.com/sequico/server-noonien/blob/main/docs/whats-new-2.0.md https://registry.npmjs.org/server-noonien/latest",
+      "Metadata updated from issue #12824. Node.js 24+ (baseline Node 26). Source: https://github.com/sequico/server-noonien/blob/main/README.md https://github.com/sequico/server-noonien/blob/main/docs/whatsnew_v2.md https://registry.npmjs.org/server-noonien/latest",
       "Current upstream documentation lists 15 tools and requires Node.js 24+: https://github.com/sequico/server-noonien/blob/main/README.md and https://github.com/sequico/server-noonien/blob/main/docs/mcp-tools.md"
     ]
   }
