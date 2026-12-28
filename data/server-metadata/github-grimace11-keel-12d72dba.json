@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-grimace11-keel-12d72dba",
+  "source": {
+    "issue": 13276,
+    "projectUrl": "https://github.com/GRimAce11/Keel"
+  },
+  "links": {
+    "docs": "https://github.com/GRimAce11/Keel/blob/main/REFERENCE.md"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "none"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "keel_context",
+      "keel_where",
+      "keel_impact",
+      "keel_check"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13276. Source: https://github.com/GRimAce11/Keel#readme (I am the author). The README shows `claude mcp add keel -- keel mcp` for Claude Code."
+    ]
+  }
+}
