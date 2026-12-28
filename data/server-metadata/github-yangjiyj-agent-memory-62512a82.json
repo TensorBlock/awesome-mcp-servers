@@ -5,21 +5,13 @@
     "issue": 13348,
     "projectUrl": "https://github.com/yangjiyj/agent-memory"
   },
-  "install": {
-    "commands": [
-      "docker compose --profile demo up",
-      "node hub/server.mjs"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "stdio"
   ],
   "auth": {
     "type": "bearer",
     "notes": [
-      "bearer"
+      "Device agents authenticate to the self-hosted hub with a device token; MCP clients connect to the local device agent over stdio."
     ]
   },
   "clients": [
