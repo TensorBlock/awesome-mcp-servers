@@ -318,3 +318,5 @@ Servers integrating with project management and task tracking tools.
 - [Aimgod](https://github.com/sendziuk/aimgod-mcp): Lets agents plan the day by creating and organizing tasks, tracking recurring habits, managing goals, and updating Focus notes. Connect over Streamable HTTP with OAuth. [Documentation](https://aimgod.com/claude).
 
 - [Autovella](https://github.com/yashaswigarg-tech/autovella-mcp-registry): Work with projects, tasks, CRM records, timesheets, expenses and invoices in an Autovella account. Read-only access is available; write access can create, update or delete records within the account permissions. Connect using OAuth or an Autovella personal access token.
+
+- [Crewforce](https://crewforce.app/features/mcp): Hosted MCP server for managing staff leave. Check team absences and personal balances, submit leave requests, review and approve or decline pending requests, and manage blackout dates according to workspace permissions. Transport: Streamable HTTP. Auth: OAuth.
