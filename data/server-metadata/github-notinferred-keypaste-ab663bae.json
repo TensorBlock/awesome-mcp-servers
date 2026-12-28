@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-notinferred-keypaste-ab663bae",
+  "source": {
+    "issue": 13429,
+    "projectUrl": "https://github.com/notinferred/keypaste"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Install the desktop app and CLI from https://keypaste.com/download/. Run keypaste setup with a vault selected. Unlock the vault and connect the client under Agents. The client starts keypaste mcp locally."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Claude Desktop",
+    "VS Code",
+    "Gemini CLI",
+    "Devin"
+  ],
+  "license": "AGPL-3.0-only"
+}
