@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-n-asuy-yomogi-mcp-f3f1fdc8",
+  "source": {
+    "issue": 13359,
+    "projectUrl": "https://github.com/n-asuy/yomogi-mcp"
+  },
+  "links": {
+    "endpoint": "https://yomogi.ai/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}
