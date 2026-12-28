@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-coderigenius-math-all-mcp-07f2a18f",
+  "source": {
+    "issue": 12632,
+    "projectUrl": "https://github.com/CoderiGenius/math-all-mcp"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "The public source repository was archived by its owner; last checked 2026-12-27. The entry remains indexed because the source is still available."
+    ]
+  }
+}

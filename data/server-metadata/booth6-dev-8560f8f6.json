@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "booth6-dev-8560f8f6",
+  "source": {
+    "issue": 13031,
+    "projectUrl": "https://booth6.dev"
+  },
+  "links": {
+    "endpoint": "https://booth6.dev/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "BOOTH6_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "API key or OAuth depending on the client."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "ChatGPT",
+    "OpenClaw"
+  ],
+  "license": "MIT-0 (skill docs)"
+}

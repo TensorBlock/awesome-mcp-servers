@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cosmix-jira-mcp-128014f8",
+  "source": {
+    "issue": 12633,
+    "projectUrl": "https://github.com/cosmix/jira-mcp"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "The public source repository was archived by its owner; last checked 2026-12-27. The entry remains indexed because the source is still available."
+    ]
+  }
+}

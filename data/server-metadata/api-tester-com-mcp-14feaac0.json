@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "api-tester-com-mcp-14feaac0",
+  "source": {
+    "issue": 13199,
+    "projectUrl": "https://api-tester.com/mcp/"
+  },
+  "links": {
+    "endpoint": "https://api-tester.com/mcp/http",
+    "docs": "https://api-tester.com/mcp/docs.html"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Streamable HTTP accepts OAuth sign-in or an x-api-key header. The separate SSE endpoint https://api-tester.com/mcp/sse requires x-api-key."
+    ]
+  },
+  "clients": [
+    "claude.ai",
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "Proprietary (hosted service; free plan available)"
+}

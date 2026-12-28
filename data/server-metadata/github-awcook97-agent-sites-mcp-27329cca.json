@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-awcook97-agent-sites-mcp-27329cca",
+  "source": {
+    "issue": 13251,
+    "projectUrl": "https://github.com/awcook97/agent-sites-mcp"
+  },
+  "links": {
+    "endpoint": "https://agentsites.org/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Any Streamable HTTP MCP client",
+    "the Claude Code install command above was tested and connects."
+  ],
+  "license": "MIT (the connector repository's own LICENSE file). The hosted service itself is not open source."
+}

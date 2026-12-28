@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "topvacaturebank-nl-developers-mcp-47744a94",
+  "source": {
+    "issue": 13167,
+    "projectUrl": "https://www.topvacaturebank.nl/developers/mcp"
+  },
+  "links": {
+    "endpoint": "https://www.topvacaturebank.nl/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "Proprietary (hosted service, no public source repository)"
+}

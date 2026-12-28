@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-udbhav8-everynursejob-mcp-8e166b33",
+  "source": {
+    "issue": 13257,
+    "projectUrl": "https://github.com/Udbhav8/everynursejob-mcp"
+  },
+  "links": {
+    "endpoint": "https://everynursejob.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y mcp-remote https://everynursejob.com/mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}

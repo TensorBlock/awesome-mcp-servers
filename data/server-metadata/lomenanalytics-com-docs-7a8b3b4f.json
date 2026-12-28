@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "lomenanalytics-com-docs-7a8b3b4f",
+  "source": {
+    "issue": 13091,
+    "projectUrl": "https://lomenanalytics.com/docs"
+  },
+  "links": {
+    "endpoint": "https://lomenanalytics.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Lovable"
+  ],
+  "license": "Proprietary (hosted service)"
+}
