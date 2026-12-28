@@ -259,6 +259,10 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
     return firstArg === "mcp" && parts.length === 2;
   }
 
+  if (binaryName === "spacelaunch") {
+    return parts.length === 1 || (firstArg === "--text" && parts.length === 2);
+  }
+
   if (binaryName === "999k") {
     return firstArg === "stdio-mcp";
   }
