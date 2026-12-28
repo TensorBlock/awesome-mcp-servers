@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "quasarank-com-docs-mcp-and-agents-c8eb4e64",
+  "source": {
+    "issue": 13434,
+    "projectUrl": "https://quasarank.com/docs/mcp-and-agents"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:7810/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_QUASARANK_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "any standard MCP client"
+  ],
+  "license": "MIT"
+}
