@@ -157,6 +157,7 @@ Servers enhancing developer workflows, integrating with IDEs, accessing document
 - [taggartbg/vibeframe](https://github.com/taggartbg/vibeframe): Vibeframe is a VSCode extension that enables seamless integration of MCP server UIs directly within the IDE, supporting server discovery and secure communication.
 - [nandishnagaraj/zephyr-mcp-server](https://github.com/nandishnagaraj/zephyr-mcp-server): Integrates with Zephyr Scale to fetch and filter test cases using the Model Context Protocol.
 - [Disdjj/mcp-coco](https://github.com/Disdjj/mcp-coco): Facilitates pair programming by providing a question-and-answer interface for code review, enhancing collaboration with Codelf.
+- [hidsp/dot-agents-mcp](https://github.com/hidsp/dot-agents-mcp): Official MCP server for dot-agents to inspect, sync, lint, and manage AI coding agent rules and MCP configs across Claude Code, Codex, Cursor, Windsurf, and Cline.
 - [rajpanjabi/MCP](https://github.com/rajpanjabi/MCP): A lightweight server providing GitHub utilities for AI applications to interact with repositories, featuring functions like fetching repository summaries and recent commits.
 - [solaconsay/netsensei](https://github.com/solaconsay/netsensei): NetSensei empowers network administrators with a suite of tools for network diagnostics and management using the Model Context Protocol.
 - [a-tak/get-time-mcp](https://github.com/a-tak/get-time-mcp): Provides the current system date and time in a timezone-aware format to address Claude's limitations.
