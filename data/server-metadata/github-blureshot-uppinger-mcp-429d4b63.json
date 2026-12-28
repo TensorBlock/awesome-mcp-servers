@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-blureshot-uppinger-mcp-429d4b63",
+  "source": {
+    "issue": 13201,
+    "projectUrl": "https://github.com/blureshot/uppinger-mcp"
+  },
+  "links": {
+    "endpoint": "https://uppinger.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "UPPINGER_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}
