@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-savaskalkan-snapp-mcp-ef43f247",
   "source": {
-    "issue": 13207,
+    "issue": 13192,
     "projectUrl": "https://github.com/savaskalkan/snapp-mcp"
   },
   "links": {
@@ -23,23 +23,29 @@
     "Claude Code",
     "ChatGPT (custom connector)",
     "Cursor",
-    "Muse",
-    "Tools (9): get_profile",
-    "list_apps",
-    "get_app_status",
-    "create_app",
-    "change_app",
-    "share_app",
-    "list_versions",
-    "restore_version",
-    "get_store_status"
+    "Muse"
   ],
   "license": "MIT (documentation repository; the hosted server is closed source)",
-  "description": "The Snapp MCP server lets an agent build native iOS and Android apps (React Native and Expo), websites and games from a description, in the user's own Snapp account. It can start a build, check its status, change an app in plain words, share it, restore an earlier version and follow its App Store and Google Play release. Publishing to both stores is one tap for the user in Snapp. A free Snapp account works.",
+  "description": "Build mobile apps, websites and games in a Snapp account. With write access, an agent can start builds, edit apps, toggle share links and restore versions; builds and edits use Snapp credits. Agents can check build and store status but cannot publish apps. A free Snapp account can connect; publishing is done by the user in Snapp and requires a paid plan.",
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #13207. Source: README of the project: https://github.com/savaskalkan/snapp-mcp (I am the maker of Snapp; the listing came from my issue #13192)."
+      "Metadata update from issue #13207; project documentation: https://github.com/savaskalkan/snapp-mcp."
     ]
+  },
+  "tools": {
+    "count": 9,
+    "names": [
+      "get_profile",
+      "list_apps",
+      "get_app_status",
+      "create_app",
+      "change_app",
+      "share_app",
+      "list_versions",
+      "restore_version",
+      "get_store_status"
+    ],
+    "source": "self_reported"
   }
 }
