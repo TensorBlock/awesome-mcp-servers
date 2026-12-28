@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-google-sheets-import-export-9c230d9a",
+  "source": {
+    "issue": 13355,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-google-sheets-import-export"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-google-sheets-import-export"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Requires an Apify API token. Google credentials supplied for sheet access are passed as actor run input; Apify retains that input under the account data retention settings."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
