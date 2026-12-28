@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mical479-apify-b2b-mcp-starter-37220e55",
+  "source": {
+    "projectUrl": "https://github.com/Mical479/apify-b2b-mcp-starter"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=micalj/ats-b2b-signals,micalj/app-store-pain-points,micalj/website-contact-enricher,micalj/audio-podcast-ai-transcriber,micalj/saas-pricing-vision"
+  },
+  "auth": {
+    "type": "bearer",
+    "notes": ["Apify also supports OAuth."]
+  }
+}
