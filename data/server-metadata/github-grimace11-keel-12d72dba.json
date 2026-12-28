@@ -9,10 +9,10 @@
     "docs": "https://github.com/GRimAce11/Keel/blob/main/REFERENCE.md"
   },
   "install": {
-    "commands": [],
-    "env": [
-      "none"
+    "commands": [
+      "keel mcp"
     ],
+    "env": [],
     "confidence": "low"
   },
   "transport": [
@@ -36,7 +36,7 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #13276. Source: https://github.com/GRimAce11/Keel#readme (I am the author). The README shows `claude mcp add keel -- keel mcp` for Claude Code."
+      "Metadata updated from issue #13276. The upstream README documents installing the Keel binary before running `keel mcp`: https://github.com/GRimAce11/Keel#readme."
     ]
   }
 }
