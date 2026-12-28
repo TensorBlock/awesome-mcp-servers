@@ -6,7 +6,8 @@
     "projectUrl": "https://github.com/savaskalkan/snapp-mcp"
   },
   "links": {
-    "endpoint": "https://snappai.co/mcp"
+    "endpoint": "https://snappai.co/mcp",
+    "docs": "https://snappai.co/connect"
   },
   "transport": [
     "streamable-http"
@@ -20,7 +21,31 @@
   "clients": [
     "Claude",
     "Claude Code",
-    "ChatGPT (custom connector)"
+    "ChatGPT (custom connector)",
+    "Cursor",
+    "Muse"
   ],
-  "license": "MIT (documentation repository; the hosted server is closed source)"
+  "license": "MIT (documentation repository; the hosted server is closed source)",
+  "description": "Build mobile apps, websites and games in a Snapp account. With write access, an agent can start builds, edit apps, toggle share links and restore versions; builds and edits use Snapp credits. Agents can check build and store status but cannot publish apps. A free Snapp account can connect; publishing is done by the user in Snapp and requires a paid plan.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata update from issue #13207; project documentation: https://github.com/savaskalkan/snapp-mcp."
+    ]
+  },
+  "tools": {
+    "count": 9,
+    "names": [
+      "get_profile",
+      "list_apps",
+      "get_app_status",
+      "create_app",
+      "change_app",
+      "share_app",
+      "list_versions",
+      "restore_version",
+      "get_store_status"
+    ],
+    "source": "self_reported"
+  }
 }
