@@ -13,9 +13,7 @@
     "notes": []
   },
   "clients": [
-    "Any MCP client that can launch a stdio server",
-    "for example via `docker run -i`. The repository tests the server protocol handling in its own test suite",
-    "no specific vendor client is verified here."
+    "MCP clients that support local stdio servers"
   ],
   "license": "MIT"
 }
