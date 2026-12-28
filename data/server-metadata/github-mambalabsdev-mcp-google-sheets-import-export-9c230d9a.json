@@ -20,13 +20,12 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "Requires an Apify API token. Google credentials supplied for sheet access are passed as actor run input; Apify retains that input under the account data retention settings."
     ]
   },
   "clients": [
     "Claude Desktop",
-    "Cursor",
-    "and other MCP clients that run stdio servers"
+    "Cursor"
   ],
   "license": "MIT"
 }
