@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "okhlopkov-com-mcp-2265560e",
+  "source": {
+    "issue": 13419,
+    "projectUrl": "https://okhlopkov.com/mcp/"
+  },
+  "links": {
+    "endpoint": "https://mcp.okhlopkov.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Codex",
+    "ChatGPT desktop",
+    "Cursor",
+    "Antigravity",
+    "OpenCode"
+  ],
+  "license": "Proprietary (hosted service)"
+}
