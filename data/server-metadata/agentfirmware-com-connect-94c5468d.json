@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "agentfirmware-com-connect-94c5468d",
+  "source": {
+    "issue": 13219,
+    "projectUrl": "https://agentfirmware.com/connect"
+  },
+  "links": {
+    "endpoint": "https://agentfirmware.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT (depends on plan and workspace settings)",
+    "other apps that support remote MCP servers with OAuth sign-in"
+  ],
+  "license": "unknown"
+}
