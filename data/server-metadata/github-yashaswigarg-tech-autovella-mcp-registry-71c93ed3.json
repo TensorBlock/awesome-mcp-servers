@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "OAuth for web assistants; personal access token for coding tools."
     ]
   },
   "clients": [
