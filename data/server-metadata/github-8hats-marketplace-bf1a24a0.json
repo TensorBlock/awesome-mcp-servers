@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-8hats-marketplace-bf1a24a0",
+  "source": {
+    "issue": 13203,
+    "projectUrl": "https://github.com/8hats/marketplace/tree/main/plugins/8hats-checkup-mcp"
+  },
+  "links": {
+    "endpoint": "https://app.8hats.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code"
+  ],
+  "license": "MIT"
+}
