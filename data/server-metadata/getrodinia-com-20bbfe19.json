@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "getrodinia-com-20bbfe19",
+  "source": {
+    "issue": 13280,
+    "projectUrl": "https://getrodinia.com"
+  },
+  "links": {
+    "endpoint": "https://getrodinia.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "GitHub Copilot",
+    "VS Code",
+    "Claude",
+    "ChatGPT",
+    "Cursor and other MCP clients"
+  ],
+  "license": "MIT for the plugin files; the hosted Rodinia service is proprietary"
+}
