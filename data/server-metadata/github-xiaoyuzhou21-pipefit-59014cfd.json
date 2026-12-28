@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-xiaoyuzhou21-pipefit-59014cfd",
+  "source": {
+    "issue": 13214,
+    "projectUrl": "https://github.com/xiaoyuzhou21/pipefit"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}

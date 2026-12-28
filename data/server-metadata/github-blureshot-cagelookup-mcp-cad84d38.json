@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-blureshot-cagelookup-mcp-cad84d38",
+  "source": {
+    "issue": 13131,
+    "projectUrl": "https://github.com/blureshot/cagelookup-mcp"
+  },
+  "links": {
+    "endpoint": "https://cagelookup.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No key is required for daily-limited single lookups and short previews. An optional Bearer API key enables bulk results."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}

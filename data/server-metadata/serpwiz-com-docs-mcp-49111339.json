@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "serpwiz-com-docs-mcp-49111339",
+  "source": {
+    "issue": 13171,
+    "projectUrl": "https://serpwiz.com/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.serpwiz.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Cline",
+    "Gemini CLI"
+  ],
+  "license": "Proprietary (hosted service); install files at https://github.com/serpwiz/serpwiz-mcp are MIT"
+}

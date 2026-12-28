@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sieveline-clariva-tech-docs-764b9e92",
+  "source": {
+    "issue": 13319,
+    "projectUrl": "https://sieveline.clariva.tech/docs"
+  },
+  "links": {
+    "endpoint": "https://sieveline.clariva.tech/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Claude Code"
+  ],
+  "license": "Proprietary hosted service"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "shortsmonkey-com-en-youtube-mcp-4d84c68a",
+  "source": {
+    "issue": 13324,
+    "projectUrl": "https://www.shortsmonkey.com/en/youtube-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.shortsmonkey.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Cursor"
+  ],
+  "license": "unknown"
+}

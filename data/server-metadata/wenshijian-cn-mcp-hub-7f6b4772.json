@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "wenshijian-cn-mcp-hub-7f6b4772",
+  "source": {
+    "projectUrl": "https://wenshijian.cn/mcp-hub"
+  },
+  "links": {
+    "repo": "https://github.com/JianingFulio/wenxianji-mcp",
+    "docs": "https://wenshijian.cn/docs/mcp",
+    "homepage": "https://wenshijian.cn/",
+    "endpoint": "https://wenshijian.cn/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.0 (RFC 9728 / 8414 / 7591 / PKCE S256 / RFC 8252 loopback) or self-service Personal MCP API Key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Hermes Agent",
+    "OpenClaw",
+    "WorkBuddy"
+  ],
+  "tools": {
+    "count": 12,
+    "names": [
+      "search_leads",
+      "list_search_leads",
+      "get_lead_detail",
+      "match_company_list",
+      "list_collections",
+      "save_leads_to_collection",
+      "add_lead_note",
+      "get_account_entitlements",
+      "request_company_dig",
+      "submit_public_url_verification",
+      "request_scope_dig",
+      "get_dig_status"
+    ]
+  },
+  "license": "Proprietary hosted service (MIT docs/templates)"
+}
