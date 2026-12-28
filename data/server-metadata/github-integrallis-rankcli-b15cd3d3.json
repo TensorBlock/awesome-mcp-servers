@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-integrallis-rankcli-b15cd3d3",
+  "source": {
+    "issue": 12831,
+    "projectUrl": "https://github.com/integrallis/rankcli"
+  },
+  "links": {
+    "endpoint": "https://mcp.rankcli.dev/mcp/free"
+  },
+  "install": {
+    "commands": [
+      "npx -y @rankcli/mcp-server"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "ChatGPT (custom connector)"
+  ],
+  "license": "FSL-1.1-MIT"
+}

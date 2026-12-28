@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tommyturbotech-mealprepfinder-open-data-616184fb",
+  "source": {
+    "projectUrl": "https://github.com/TommyTurboTech/mealprepfinder-open-data"
+  },
+  "name": "MealPrepFinder True Cost",
+  "description": "Free, read-only remote Streamable HTTP MCP server for US meal delivery True Cost pricing (shipping and mandatory fees included), unblended index medians, cook-vs-buy math, and 649 meal services and planning apps under CC BY 4.0.",
+  "category": "Search",
+  "links": {
+    "repo": "https://github.com/TommyTurboTech/mealprepfinder-open-data",
+    "docs": "https://mealprepfinder.com/mcp/",
+    "homepage": "https://mealprepfinder.com/",
+    "endpoint": "https://mealprepfinder.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http mealprepfinder https://mealprepfinder.com/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public read-only MCP server with no API key or OAuth required."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Cline",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 6,
+    "names": [
+      "get_true_cost",
+      "compare_meal_services",
+      "find_meal_prep",
+      "get_true_cost_index",
+      "calculate_cook_vs_buy",
+      "compare_meal_planning_apps"
+    ],
+    "source": "self_reported"
+  },
+  "license": "CC-BY-4.0 (data), MIT (code)"
+}

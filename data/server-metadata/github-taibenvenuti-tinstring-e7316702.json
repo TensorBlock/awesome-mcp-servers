@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-taibenvenuti-tinstring-e7316702",
+  "source": {
+    "issue": 13145,
+    "projectUrl": "https://github.com/taibenvenuti/tinstring"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT custom MCP (tested)",
+    "other hosts not yet verified."
+  ],
+  "license": "MIT"
+}

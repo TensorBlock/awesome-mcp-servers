@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ringtrove-com-guides-mcp-cdd828ed",
+  "source": {
+    "issue": 12844,
+    "projectUrl": "https://www.ringtrove.com/guides/mcp"
+  },
+  "links": {
+    "endpoint": "https://api.ringtrove.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "VS Code"
+  ],
+  "license": "Hosted service, server code not public"
+}

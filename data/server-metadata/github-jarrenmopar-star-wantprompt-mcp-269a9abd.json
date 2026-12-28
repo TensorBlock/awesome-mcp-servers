@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jarrenmopar-star-wantprompt-mcp-269a9abd",
+  "source": {
+    "issue": 13098,
+    "projectUrl": "https://github.com/jarrenmopar-star/wantprompt-mcp"
+  },
+  "links": {
+    "endpoint": "https://relay.wantprompt.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y wantprompt-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "Cline",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

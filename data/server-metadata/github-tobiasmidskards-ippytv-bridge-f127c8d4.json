@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tobiasmidskards-ippytv-bridge-f127c8d4",
+  "source": {
+    "issue": 13158,
+    "projectUrl": "https://github.com/Tobiasmidskards/ippytv-bridge"
+  },
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "HTTP connections require a bridge token; local stdio does not."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "other MCP clients"
+  ],
+  "license": "MIT"
+}

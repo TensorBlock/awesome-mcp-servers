@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "skiptherest-com-api-d35a5238",
+  "source": {
+    "issue": 13061,
+    "projectUrl": "https://skiptherest.com/api"
+  },
+  "links": {
+    "endpoint": "https://skiptherest.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client that connects to a remote server over Streamable HTTP"
+  ],
+  "license": "unknown"
+}

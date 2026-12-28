@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-netizensnoopy-weblens-bee59ded",
+  "source": {
+    "issue": 13135,
+    "projectUrl": "https://github.com/netizensnoopy/weblens"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex CLI",
+    "Gemini CLI",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}
