@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jackskyhades0910-agent-delegate-mcp-826e635b",
+  "source": {
+    "issue": 13374,
+    "projectUrl": "https://github.com/JACKSKYHADES0910/Agent-Delegate-MCP"
+  },
+  "install": {
+    "commands": [
+      "node server.mjs"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Codex",
+    "Claude Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}
