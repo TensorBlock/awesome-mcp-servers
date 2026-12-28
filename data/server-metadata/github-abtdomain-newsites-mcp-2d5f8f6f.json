@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-abtdomain-newsites-mcp-2d5f8f6f",
+  "source": {
+    "issue": 12342,
+    "projectUrl": "https://github.com/ABTdomain/newsites-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.newsites.io/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Gemini CLI",
+    "Grok Build"
+  ],
+  "license": "unknown"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-apenugon-markitdown-rattle-6d88f720",
+  "source": {
+    "issue": 12178,
+    "projectUrl": "https://github.com/apenugon/markitdown-rattle"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "Claude Code",
+    "VS Code",
+    "Antigravity"
+  ],
+  "license": "Apache-2.0"
+}

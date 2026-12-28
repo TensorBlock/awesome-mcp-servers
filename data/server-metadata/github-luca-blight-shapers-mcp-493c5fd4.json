@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-luca-blight-shapers-mcp-493c5fd4",
+  "source": {
+    "projectUrl": "https://github.com/Luca-Blight/shapers-mcp"
+  },
+  "description": "Find engineers and scientists through GitHub contributions, Hugging Face models, research papers, patents, NASA reports and SEC filings. Check each person's contribution against linked sources.",
+  "links": {
+    "homepage": "https://shapers.si",
+    "docs": "https://shapers.si/docs/mcp",
+    "endpoint": "https://shapers.si/mcp"
+  },
+  "install": {
+    "commands": [
+      "codex mcp add shapers --url https://shapers.si/mcp",
+      "claude mcp add --transport http shapers https://shapers.si/mcp"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in through your MCP client. For API key access, use X-API-Key or an Authorization bearer header in private client settings.",
+      "The separate x402 HTTP API supports pay-per-call requests in USDC on Base."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "Grok Build"
+  ],
+  "tools": {
+    "count": 4,
+    "names": [
+      "find_candidates",
+      "get_profile",
+      "find_similar_projects",
+      "list_sources"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT (bridge)"
+}

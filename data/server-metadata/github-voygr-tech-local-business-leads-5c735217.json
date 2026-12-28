@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-voygr-tech-local-business-leads-5c735217",
+  "source": {
+    "issue": 12141,
+    "projectUrl": "https://github.com/voygr-tech/local-business-leads"
+  },
+  "links": {
+    "endpoint": "https://api.voygr.tech/places/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "GitHub Copilot",
+    "Gemini CLI",
+    "Cursor",
+    "Kiro",
+    "MCP Inspector"
+  ],
+  "license": "Hosted service: proprietary; public client repo (plugin, skill, docs): MIT"
+}

@@ -6,7 +6,7 @@
     "projectUrl": "https://github.com/bluebnc-mcp/bluebnc-yacht-charter-mcp"
   },
   "links": {
-    "endpoint": "https://www.bluebnc.com/mcp"
+    "endpoint": "https://api.azulprive.com/public/mcp"
   },
   "transport": [
     "streamable-http"

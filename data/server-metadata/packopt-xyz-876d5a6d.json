@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "packopt-xyz-876d5a6d",
+  "source": {
+    "projectUrl": "https://packopt.xyz",
+    "previousProjectUrls": [
+      "https://github.com/bittee/packopt-mcp"
+    ]
+  }
+}

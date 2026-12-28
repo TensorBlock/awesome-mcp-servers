@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-youtube-channel-email-finder-5e66df07",
+  "source": {
+    "issue": 12560,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-youtube-channel-email-finder"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-youtube-channel-email-finder"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}

@@ -2,6 +2,17 @@
 
 TensorBlock MCP Index turns this awesome list into structured data that agents and users can search, compare, and install from.
 
+## How we review listings
+
+A listing documents a project; it is not a security certification. Submit a category entry or use the existing GitHub issue form. No account on TensorBlock, claim, badge or extra form is required.
+
+- We check that the source identifies an MCP server, the link and category fit, and the description is accurate and not a duplicate. Optional metadata is not a condition of inclusion.
+- Shell access, browser automation, local credentials, paid APIs and other sensitive capabilities are not automatic blockers. Describe material access, costs and side effects plainly. Reviewers can correct wording or category on the same PR.
+- We reserve manual decisions for specific unresolved risks (such as exposing credentials or enabling unauthorized access), disputed ownership, new categories, client specifications and code changes. We do not reject a submission solely because it is awaiting a decision.
+- A public archived repository can stay indexed with a partial status and an archive note. We check the original source before suggesting a replacement and preserve existing profile links.
+
+## Optional metadata
+
 The indexer reads the markdown catalog and generates:
 
 - structured catalog entries,

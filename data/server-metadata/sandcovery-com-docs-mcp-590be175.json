@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "sandcovery-com-docs-mcp-590be175",
+  "source": {
+    "issue": 13288,
+    "projectUrl": "https://www.sandcovery.com/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://www.sandcovery.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "ChatGPT",
+    "Codex"
+  ]
+}

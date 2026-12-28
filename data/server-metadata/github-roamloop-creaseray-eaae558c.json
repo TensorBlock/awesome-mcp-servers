@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-roamloop-creaseray-eaae558c",
+  "source": {
+    "issue": 13267,
+    "projectUrl": "https://github.com/roamloop/creaseray"
+  },
+  "description": "Render a local photo or OBJ for a folded print or two angled displays. Save a PDF, a PNG strip and an interactive preview. Use Node.js 22+ in a writable folder. Call creaseray_render with {} to try the ray. To enable your own files append --assets and a dedicated folder's absolute path.",
+  "links": {
+    "docs": "https://github.com/roamloop/creaseray#let-an-agent-change-the-artwork"
+  },
+  "install": {
+    "commands": [
+      "npx --yes --ignore-scripts https://github.com/roamloop/creaseray/releases/download/v0.2.0/creaseray-0.2.0.tgz --mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 1,
+    "names": [
+      "creaseray_render"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13267. Source: https://github.com/roamloop/creaseray/releases/tag/v0.2.0 The installation uses the tarball attached to the GitHub release. The local stdio server lists creaseray_render. The server needs no account or credentials."
+    ]
+  }
+}

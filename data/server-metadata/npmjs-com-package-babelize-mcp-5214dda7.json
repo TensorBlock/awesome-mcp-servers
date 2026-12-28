@@ -1,6 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "npmjs-com-package-babelize-mcp-5214dda7",
+  "links": {
+    "docs": "https://docs.babelize.co/integrations/mcp-server"
+  },
   "source": {
     "issue": 5062,
     "projectUrl": "https://www.npmjs.com/package/@babelize/mcp"

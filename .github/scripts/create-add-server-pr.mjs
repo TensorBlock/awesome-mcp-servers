@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { configureBot, isAutomationBot, pushDraft, submissionCommitArgs } from "./contribution.mjs";
 import { slugFromUrl } from "./comment-merged-pr.mjs";
 import { extractField } from "./triage-issue.mjs";
 
@@ -52,6 +53,7 @@ export const CATEGORY_TO_DOCS_PATH = {
   "Hardware & IoT": "docs/hardware--iot.md",
   "Healthcare & Life Sciences": "docs/healthcare--life-sciences.md",
   Infrastructure: "docs/infrastructure.md",
+  "IT & Device Management": "docs/it--device-management.md",
   "Knowledge Management & Memory": "docs/knowledge-management--memory.md",
   "Location & Maps": "docs/location--maps.md",
   "Marketing, Sales & CRM": "docs/marketing-sales--crm.md",
@@ -84,6 +86,7 @@ const ISSUE_FORM_FIELD_LABELS = [
   "Auth requirements",
   "Known supported clients",
   "License",
+  "Commit credit",
 ].map(canonicalLabel);
 
 export function parseAddServerIssue(body, issue = {}) {
@@ -821,7 +824,7 @@ async function main() {
   if (prior.length) {
     const head = await request(`/commits/${prior[0].head.sha}`);
     // Preserve maintainer corrections; the reviewer will reconcile edits.
-    if (!prior[0].draft || head.author?.login !== "github-actions[bot]") return;
+    if (!prior[0].draft || !isAutomationBot(head.committer)) return;
   }
   const submission = parseAddServerIssue(issue.body ?? "", issue);
   const errors = validateSubmission(submission);
@@ -847,8 +850,7 @@ async function main() {
   const title = `Add ${submission.serverName} MCP server`;
   const body = buildPrBody({ issue, submission, docPath, entry, metadataSidecar });
 
-  run("git", ["config", "user.name", "github-actions[bot]"]);
-  run("git", ["config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"]);
+  configureBot(run);
   run("git", ["fetch", "origin", DEFAULT_BASE_BRANCH]);
   run("git", ["checkout", "-B", branch, `origin/${DEFAULT_BASE_BRANCH}`]);
 
@@ -861,8 +863,8 @@ async function main() {
     return;
   }
 
-  run("git", ["commit", "-m", title]);
-  run("git", ["push", "--force-with-lease", "origin", `HEAD:${branch}`]);
+  run("git", submissionCommitArgs(title, issue));
+  pushDraft(run, branch);
 
   let pullRequest;
   try {

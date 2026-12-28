@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vjvasiljev-balticfirms-mcp-7450a5cd",
+  "source": {
+    "issue": 12280,
+    "projectUrl": "https://github.com/vjvasiljev/balticfirms-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.balticfirms.eu/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT (connection files in the repository)"
+}

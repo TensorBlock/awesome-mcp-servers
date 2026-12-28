@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-james-liebel-compkeeper-61bccb3e",
+  "source": {
+    "issue": 13211,
+    "projectUrl": "https://github.com/James-Liebel/compkeeper"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Apache-2.0"
+}

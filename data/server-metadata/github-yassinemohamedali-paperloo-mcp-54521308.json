@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yassinemohamedali-paperloo-mcp-54521308",
+  "source": {
+    "issue": 13153,
+    "projectUrl": "https://github.com/yassinemohamedali/Paperloo-MCP"
+  },
+  "links": {
+    "homepage": "https://paperloo.vercel.app",
+    "docs": "https://paperloo.vercel.app/docs",
+    "endpoint": "https://paperloo.vercel.app/api/mcp",
+    "repo": "https://github.com/yassinemohamedali/Paperloo-MCP"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http --header \"X-API-Key: YOUR_API_KEY\" paperloo https://paperloo.vercel.app/api/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Discovery does not require a key. The project documents a workspace API key for tool calls and workspace access, sent as X-API-Key or Authorization: Bearer. Keys are managed in Paperloo settings."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Cursor",
+    "VS Code",
+    "other MCP clients with remote streamable-http support"
+  ],
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @yassinemohamedali in #13153 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13153: Server: Paperloo (io.github.yassinemohamedali/paperloo) Server id: github-yassinemohamedali-paperloo-mcp-54521308 Maintainer proof: - GitHub org/repo access: - Preferred maintainer handle: - Notes:",
+      "Requested profile metadata in #13153: Category: Security Transport: streamable-http Auth: bearer Install confidence: low License: unknown Verification: verified"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@yassinemohamedali"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

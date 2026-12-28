@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-compatifyio-compatify-plugin-5fd2ac07",
+  "source": {
+    "issue": 12884,
+    "projectUrl": "https://github.com/CompatifyIO/compatify-plugin"
+  },
+  "links": {
+    "endpoint": "https://mcp.compatify.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT (plugin files)"
+}

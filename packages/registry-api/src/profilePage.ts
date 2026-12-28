@@ -2,7 +2,7 @@ import type { CatalogEntry } from "../../catalog-builder/src/types.js";
 import { badgeMarkdown } from "./badge.js";
 import { canonicalWebProfileUrl, webProfileUrl } from "./webProfile.js";
 
-const CLIENTS = ["claude-desktop", "cursor", "codex", "vscode"] as const;
+const CLIENTS = ["claude-desktop", "claude-code", "cursor", "codex", "vscode", "windsurf", "cline"] as const;
 const DISCORD_URL = "https://discord.com/invite/Ej5NmeHFf2";
 const ISSUE_FORM_BASE_URL = "https://github.com/TensorBlock/awesome-mcp-servers/issues/new";
 
