@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "citevy-com-docs-mcp-4316377e",
+  "source": {
+    "issue": 13318,
+    "projectUrl": "https://citevy.com/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://citevy.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "and other apps that support remote MCP servers"
+  ],
+  "license": "Proprietary hosted service"
+}
