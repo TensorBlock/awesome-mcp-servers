@@ -11,7 +11,7 @@
   "install": {
     "commands": [],
     "env": [
-      "YOUR_API_KEY"
+      "SUPERDESK_MCP_KEY"
     ],
     "confidence": "low"
   },
@@ -21,7 +21,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "Bearer API key from the MCP + PRO plan; the service also supports per-call USDC payments via x402."
     ]
   },
   "clients": [
