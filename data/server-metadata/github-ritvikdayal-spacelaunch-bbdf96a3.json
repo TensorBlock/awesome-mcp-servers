@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ritvikdayal-spacelaunch-bbdf96a3",
+  "source": {
+    "projectUrl": "https://github.com/RitvikDayal/spacelaunch"
+  },
+  "name": "SpaceLaunch",
+  "description": "Local MCP server in Rust that lets an agent see and use the desktop apps you approve on Windows, macOS and Linux (X11). It works by control name first and by coordinates when needed, remembers steps that worked, and asks you again before risky steps such as send, delete or pay.",
+  "links": {
+    "repo": "https://github.com/RitvikDayal/spacelaunch",
+    "docs": "https://github.com/RitvikDayal/spacelaunch#use-it-inside-your-ai-app",
+    "homepage": "https://ritvikdayal.github.io/spacelaunch/"
+  },
+  "install": {
+    "commands": [
+      "cargo install --locked --git https://github.com/RitvikDayal/spacelaunch",
+      "spacelaunch"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "OpenCode",
+    "Codex",
+    "Cursor",
+    "Claude Desktop",
+    "LM Studio"
+  ],
+  "tools": {
+    "count": 10,
+    "names": [
+      "apps",
+      "open",
+      "attach",
+      "look",
+      "act",
+      "point",
+      "detach",
+      "learn",
+      "notes",
+      "delegate"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}
