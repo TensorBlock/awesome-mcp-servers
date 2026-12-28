@@ -205,7 +205,7 @@ Browse the full directory in the category pages below, or use the [Registry API]
 | Databases | 299 | [Browse](docs/databases.md) |
 | Developer Productivity & Utilities | 414 | [Browse](docs/developer-productivity--utilities.md) |
 | Filesystems | 56 | [Browse](docs/filesystems.md) |
-| Finance & Crypto | 446 | [Browse](docs/finance--crypto.md) |
+| Finance & Crypto | 445 | [Browse](docs/finance--crypto.md) |
 | Frameworks | 245 | [Browse](docs/frameworks.md) |
 | Gaming | 108 | [Browse](docs/gaming.md) |
 | Hardware & IoT | 113 | [Browse](docs/hardware--iot.md) |
