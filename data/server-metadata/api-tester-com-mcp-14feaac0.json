@@ -6,16 +6,16 @@
     "projectUrl": "https://api-tester.com/mcp/"
   },
   "links": {
-    "endpoint": "https://api-tester.com/mcp/"
+    "endpoint": "https://api-tester.com/mcp/http",
+    "docs": "https://api-tester.com/mcp/docs.html"
   },
   "transport": [
-    "sse",
     "streamable-http"
   ],
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Streamable HTTP accepts OAuth sign-in or an x-api-key header. The separate SSE endpoint https://api-tester.com/mcp/sse requires x-api-key."
     ]
   },
   "clients": [
