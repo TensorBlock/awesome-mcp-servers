@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-1atex-veyshell-f5fdee85",
+  "source": {
+    "issue": 13362,
+    "projectUrl": "https://github.com/1atex/VeyShell"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "GPL-3.0-only"
+}
