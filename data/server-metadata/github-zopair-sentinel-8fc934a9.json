@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zopair-sentinel-8fc934a9",
+  "source": {
+    "issue": 13413,
+    "projectUrl": "https://github.com/zopair/SENTINEL"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client that can launch a stdio server",
+    "for example via `docker run -i`. The repository tests the server protocol handling in its own test suite",
+    "no specific vendor client is verified here."
+  ],
+  "license": "MIT"
+}
