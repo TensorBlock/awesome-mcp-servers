@@ -6,22 +6,22 @@
     "projectUrl": "https://github.com/prontaro/mcp"
   },
   "links": {
-    "endpoint": "https://prontaro.com/docs/cli/mcp/"
+    "docs": "https://prontaro.com/docs/cli/mcp/"
   },
   "install": {
     "commands": [
-      "MCP server: npx -y @prontaro/mcp"
+      "npx -y @prontaro/mcp"
     ],
     "env": [],
     "confidence": "medium"
   },
   "transport": [
-    "streamable-http"
+    "stdio"
   ],
   "auth": {
     "type": "unknown",
     "notes": [
-      "unknown"
+      "Requires the Prontaro CLI, a Prontaro account, and a running tunnel."
     ]
   },
   "clients": [
