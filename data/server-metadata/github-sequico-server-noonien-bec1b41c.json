@@ -30,7 +30,7 @@
   ],
   "license": "MPL-2.0",
   "name": "server-noonien",
-  "description": "Shared agent memory with safe transactions: a serverless, conflict-free MCP knowledge graph that converges across machines.",
+  "description": "Shared agent memory with safe transactions: serverless, conflict-free MCP knowledge graph.",
   "links": {
     "docs": "https://github.com/sequico/server-noonien/tree/main/docs"
   },
