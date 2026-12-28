@@ -2,6 +2,7 @@
 
 Servers focused on static analysis, linting, code metrics, security scanning, vulnerability checks, or code quality assessment.
 
+- [survival-agent-mcp](https://github.com/pabloamazonantigravity/survival-agent-mcp): Zero-dependency MCP server exposing 9 tools for SEO/security header audits (free preview), invoice/PDF JSON extraction, security code review, bug fixing, SQL optimization, and starter kits with Solana USDC (x402) pay-per-call billing.
 - [skill-doctor](https://github.com/oguzhan-yildirim/skill-doctor): Diagnose conflicting AI agent rules, skill trigger collisions, dormant unused skills, broken references, and context token bloat. Install: `npx -y @oguzhan-yildirim/skill-doctor`. Transport: stdio. Auth: none. License: MIT.
 - [Wraith](https://github.com/Colton-Cogg-1999/WraithMCP): Checks translation placeholders, inline tags and plural forms before writing locale files. Install: `npm install -g https://github.com/Colton-Cogg-1999/WraithMCP/releases/download/v0.1.0-beta.3/wraith-mcp-0.1.0-beta.3.tgz`.
 - [qordjr2037-ctrl/codebase-onboarding-qa-mcp](https://github.com/qordjr2037-ctrl/codebase-onboarding-qa-mcp) - Offline MCP server for 30-60-90 engineering codebase onboarding plans, Slack architecture Q&A cards, CODEOWNERS routing, and PR doc-drift audits.
