@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yangjiyj-agent-memory-62512a82",
+  "source": {
+    "issue": 13348,
+    "projectUrl": "https://github.com/yangjiyj/agent-memory"
+  },
+  "install": {
+    "commands": [
+      "docker compose --profile demo up",
+      "node hub/server.mjs"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Windsurf",
+    "Claude Desktop",
+    "OpenClaw",
+    "Hermes",
+    "OpenCode",
+    "Gemini CLI",
+    "Qwen Code"
+  ],
+  "license": "MIT"
+}
