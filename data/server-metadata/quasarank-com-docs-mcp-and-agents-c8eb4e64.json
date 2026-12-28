@@ -9,10 +9,10 @@
     "endpoint": "http://127.0.0.1:7810/mcp"
   },
   "install": {
-    "commands": [],
-    "env": [
-      "YOUR_QUASARANK_API_KEY"
+    "commands": [
+      "quasarank mcp --stdio"
     ],
+    "env": [],
     "confidence": "low"
   },
   "transport": [
@@ -21,7 +21,9 @@
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "Local stdio and loopback HTTP do not require authentication. The optional cloud MCP endpoint requires a Quasarank bearer API key."
+    ]
   },
   "clients": [
     "Claude Code",
