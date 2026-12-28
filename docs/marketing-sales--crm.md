@@ -918,3 +918,5 @@ Servers integrating with CRM platforms, marketing analytics, customer data platf
 
 - [Nagne B2B & Pan-Asia Market Alpha MCP](https://github.com/Anbongu/nagne-mcp): Looks up B2B buying signals, job postings, company data, and Pan-Asia crypto, beauty-product and merchandise market data. Supports local stdio with a free preview and hosted Streamable HTTP through Apify. Hosted calls use an Apify token and metered pricing. License: MIT.
 - [Rodinia (io.github.getrodinia/rodinia)](https://getrodinia.com): Ask about ads, store sales, email and profit across connected apps such as Google Ads, Meta Ads, Shopify, Klaviyo, QuickBooks and GA4. Suggested ad changes wait for the owner's approval. Preferred category if available: Marketing, Sales & CRM.
+
+- [LaunchYay](https://github.com/LaunchYay/launchyay-mcp): Draft and submit a product launch on LaunchYay, reserve a launch slot, and read votes and comments. Submitting and reserving require confirmation. Uses OAuth for a LaunchYay account; the free launch requires a LaunchYay badge on the product site.
