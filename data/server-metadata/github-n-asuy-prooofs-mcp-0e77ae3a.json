@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-n-asuy-prooofs-mcp-0e77ae3a",
+  "source": {
+    "issue": 13095,
+    "projectUrl": "https://github.com/n-asuy/prooofs-mcp"
+  },
+  "links": {
+    "endpoint": "https://prooofs.dev/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}
