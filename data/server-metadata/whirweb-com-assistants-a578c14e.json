@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "whirweb-com-assistants-a578c14e",
+  "source": {
+    "issue": 13416,
+    "projectUrl": "https://whirweb.com/assistants"
+  },
+  "links": {
+    "endpoint": "https://whirweb.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client that supports remote MCP servers over Streamable HTTP"
+  ],
+  "license": "Proprietary (hosted service)"
+}
