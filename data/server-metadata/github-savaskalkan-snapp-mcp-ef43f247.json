@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-savaskalkan-snapp-mcp-ef43f247",
+  "source": {
+    "issue": 13192,
+    "projectUrl": "https://github.com/savaskalkan/snapp-mcp"
+  },
+  "links": {
+    "endpoint": "https://snappai.co/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT (custom connector)"
+  ],
+  "license": "MIT (documentation repository; the hosted server is closed source)"
+}
