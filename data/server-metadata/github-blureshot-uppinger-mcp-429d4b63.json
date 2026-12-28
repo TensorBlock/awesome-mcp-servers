@@ -21,7 +21,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "No key is required for rate-limited one-off checks. Monitor management requires a paid API key sent as an Authorization Bearer token."
     ]
   },
   "clients": [
