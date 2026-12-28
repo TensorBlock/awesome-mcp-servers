@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-superdesk-one-superdesk-f56c8751",
+  "source": {
+    "issue": 13316,
+    "projectUrl": "https://github.com/superdesk-one/superdesk"
+  },
+  "links": {
+    "endpoint": "https://superdesk.one/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "Proprietary: the server is hosted, the repository holds setup guides"
+}
