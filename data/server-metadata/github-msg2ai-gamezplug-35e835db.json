@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-msg2ai-gamezplug-35e835db",
+  "source": {
+    "issue": 13384,
+    "projectUrl": "https://github.com/msg2ai/gamezplug"
+  },
+  "links": {
+    "endpoint": "https://mcp.gamezplug.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude"
+  ],
+  "license": "MIT"
+}
