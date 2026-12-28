@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "upwatchly-com-mcp-01f26442",
+  "source": {
+    "issue": 13344,
+    "projectUrl": "https://upwatchly.com/mcp/"
+  },
+  "links": {
+    "endpoint": "https://mcp.upwatchly.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Proprietary hosted service"
+}
