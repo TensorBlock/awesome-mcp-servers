@@ -2,6 +2,8 @@
 
 Servers for interacting with email, chat platforms, SMS, or notification services.
 
+- [ChatAPI WeChat MCP (chatapi-site/wechat-mcp)](https://github.com/chatapi-site/wechat-mcp): Open-source zero-dependency Node.js MCP server for WeChat (29 tools, 2 resources) built on the ChatAPI REST API — read and send WeChat messages, summarize group chats, group `@mentions`, quote replies, HD images & files, contacts, QR login lifecycle, and HMAC-signed webhooks. Transport: local stdio (`node ./src/index.mjs`, Docker) and hosted Streamable HTTP (`https://chatapi.site/mcp`). Auth: `CHATAPI_API_KEY` or OAuth 2.1. Docs: https://chatapi.site/docs. License: MIT.
+
 - [CELLO](https://github.com/Mygentic-AI/cello): Lets agents exchange end-to-end encrypted messages and join channels. Supports contact tiers, operator-managed policies, and signed conversation records that can be checked offline. Connect over local stdio or hosted Streamable HTTP. [Documentation](https://github.com/Mygentic-AI/cello#readme).
 
 - [MailmanAPI (com.mailmanapi/mailmanapi)](https://mailmanapi.com/assistants): Hosted MCP server for real US mail: First-Class letters, Certified Mail with or without a return receipt, Priority Mail and postcards. Quotes and drafts are free and need no account or API key. The agent hands over a private link where a person reads every page and pays, and only then is it printed and mailed. One link can hold many letters (`draft_letters`), and `get_mail` returns status and USPS tracking. Remote Streamable HTTP: `https://mailmanapi.com/mcp`. Local stdio: `npx -y postal-mail-mcp` (MIT). Clients: Claude, ChatGPT, Cursor, Codex, VS Code.
