@@ -7,7 +7,8 @@
   },
   "install": {
     "commands": [
-      "npx -y zas-agent@latest pair --profile claude-code"
+      "npx -y zas-agent@latest pair --profile claude-code",
+      "npx -y zas-agent@latest --profile claude-code"
     ],
     "env": [],
     "confidence": "medium"
@@ -16,8 +17,10 @@
     "stdio"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "unknown",
+    "notes": [
+      "Browser pairing requires the user to approve selected Zas channels. No API key is entered; the paired agent uses its own identity."
+    ]
   },
   "clients": [
     "Claude Code",
