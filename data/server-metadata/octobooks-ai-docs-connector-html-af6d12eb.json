@@ -18,10 +18,9 @@
     ]
   },
   "clients": [
-    "Claude (web",
-    "desktop)",
+    "Claude (web and desktop)",
     "Claude Code",
     "other clients with remote MCP and OAuth"
   ],
-  "license": "Proprietary (hosted server, the code is not public). Paid plans with a 7 day free trial."
+  "license": "Proprietary (hosted server, code not public)"
 }
