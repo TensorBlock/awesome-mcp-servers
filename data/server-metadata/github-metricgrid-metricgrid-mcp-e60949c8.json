@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-metricgrid-metricgrid-mcp-e60949c8",
+  "source": {
+    "issue": 13600,
+    "projectUrl": "https://github.com/metricgrid/metricgrid-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @metricgrid/mcp-server"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Requires an Apify token; Apify bills actor usage per event."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Codex"
+  ],
+  "license": "MIT"
+}
