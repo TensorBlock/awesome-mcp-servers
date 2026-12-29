@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ftw-ag-fair-trade-window-public-a8e03dea",
+  "source": {
+    "issue": 13523,
+    "projectUrl": "https://github.com/ftw-ag/fair-trade-window-public"
+  },
+  "links": {
+    "endpoint": "https://ftw.ag/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any remote Streamable HTTP MCP client",
+    "verified via MCP initialize with protocol version 2025-06-18."
+  ],
+  "license": "MIT"
+}
