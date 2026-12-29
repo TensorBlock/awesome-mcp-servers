@@ -849,3 +849,4 @@ Servers providing web search capabilities or interfacing with specialized search
 - [Google Trends MCP Server by Glimpse](https://meetglimpse.com/google-trends-mcp-server/): Compare keywords, analyze seasonality, and track demand with Google Trends data and estimated absolute search volumes.
 - [tlonaiagent-maker/geo-seo-audit](https://github.com/tlonaiagent-maker/geo-seo-audit): Audits a website for AI search readiness over plain HTTP. It checks AI crawler rules in robots.txt, llms.txt, llms-full.txt, JSON-LD, Open Graph, canonicals and sitemaps. Exposes 3 MCP tools. The same package is a CLI with CI gates (--fail-under, --fail-on-ai-block). 30-site benchmark: 28/30 (93.3%) at 952 ms median.
 - [Koliaski Krovatki](https://github.com/vchernega/koliaski-krovatki-mcp): Compare baby products and match strollers to a family’s needs.
+- [Mamy s Nami](https://github.com/vchernega/mamisnami-mcp): Find resale offers and plan a set of baby essentials.
