@@ -36,7 +36,16 @@
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Metadata updated from issue #13276. The upstream README documents installing the Keel binary before running `keel mcp`: https://github.com/GRimAce11/Keel#readme."
+      "Metadata updated from issue #13276. The upstream README documents installing the Keel binary before running `keel mcp`: https://github.com/GRimAce11/Keel#readme.",
+      "Profile claimed by @GRimAce11 in #13517 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13517: I own the GitHub repository."
     ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@GRimAce11"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }
