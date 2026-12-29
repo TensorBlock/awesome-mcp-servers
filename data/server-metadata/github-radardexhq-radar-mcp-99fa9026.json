@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-radardexhq-radar-mcp-99fa9026",
+  "source": {
+    "issue": 13571,
+    "projectUrl": "https://github.com/RadarDexHQ/radar-mcp"
+  },
+  "name": "Radar",
+  "links": {
+    "homepage": "https://radarscreener.xyz",
+    "docs": "https://radarscreener.xyz/agents",
+    "endpoint": "https://radarscreener.xyz/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "none"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "scan_token",
+      "deployer_forensics",
+      "check_same_ticker",
+      "get_feed"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13571. Source: https://radarscreener.xyz/agents https://radarscreener.xyz/.well-known/mcp.json https://github.com/RadarDexHQ/radar-mcp#readme Hosted remote server. No local install, API key or environment variables. Claude Code:..."
+    ]
+  }
+}
