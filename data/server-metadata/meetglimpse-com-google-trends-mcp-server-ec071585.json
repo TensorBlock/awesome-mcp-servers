@@ -6,6 +6,7 @@
     "projectUrl": "https://meetglimpse.com/google-trends-mcp-server/"
   },
   "links": {
+    "repo": "https://github.com/meetglimpse/google-trends-mcp-server",
     "endpoint": "https://api.meetglimpse.com/mcp"
   },
   "transport": [
