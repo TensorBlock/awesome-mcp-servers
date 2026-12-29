@@ -14,7 +14,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "bearer"
+      "OAuth is available in supported clients. Other clients can use a workspace bearer API key; a read-only key cannot make changes."
     ]
   },
   "clients": [
