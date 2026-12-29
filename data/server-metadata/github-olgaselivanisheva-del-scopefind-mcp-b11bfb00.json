@@ -2,11 +2,12 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-olgaselivanisheva-del-scopefind-mcp-b11bfb00",
   "source": {
-    "issue": 13671,
+    "issue": 13652,
     "projectUrl": "https://github.com/olgaselivanisheva-del/scopefind-mcp"
   },
   "links": {
     "endpoint": "https://scopefind-pilot.up.railway.app/mcp",
+    "homepage": "https://scopefind-pilot.up.railway.app",
     "docs": "https://scopefind-pilot.up.railway.app/home-services-api"
   },
   "transport": [
@@ -23,6 +24,23 @@
   ],
   "license": "Hosted service. No open-source license declared for the server or data.",
   "name": "Scopefind",
+  "description": "Compare US home service providers and visualization studios by coverage, scope, published prices and reported durations. Oakfold Studio operates the index and is listed in it.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @olgaselivanisheva-del in #13670 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13670: This account owns the public repository for Scopefind. Please associate this existing profile with the repository maintainer. The release manifest and the official registry identify the same hosted server....",
+      "Requested profile metadata in #13670: Name: Scopefind Website: https://scopefind-pilot.up.railway.app Docs URL: https://scopefind-pilot.up.railway.app/home-services-api Description: Compare US home service providers and visualization studios by...",
+      "Metadata updated from issue #13671. Source: The install config already points to the correct remote URL. Please recheck the low install confidence and tool list using tools/list and the read-only list_service_areas tool. The remote server requires no..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@olgaselivanisheva-del"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
   "tools": {
     "count": 8,
     "names": [
@@ -36,11 +54,5 @@
       "verify_offer"
     ],
     "source": "self_reported"
-  },
-  "verification": {
-    "status": "self_reported",
-    "notes": [
-      "Metadata updated from issue #13671. Source: The install config already points to the correct remote URL. Please recheck the low install confidence and tool list using tools/list and the read-only list_service_areas tool. The remote server requires no..."
-    ]
   }
 }
