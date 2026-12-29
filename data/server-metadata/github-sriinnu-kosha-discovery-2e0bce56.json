@@ -1,15 +1,31 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-sriinnu-kosha-discovery-2e0bce56",
-  "source": {
-    "issue": 13595,
-    "projectUrl": "https://github.com/sriinnu/kosha-discovery"
-  },
   "name": "Kosha Model Discovery",
-  "description": "AI model registry, pricing, OpenAI-compatible proxy, and off-peak quota routing across 48 providers, 22 subscription plans, and local runtimes (Ollama, llama.cpp, LM Studio, vLLM). Works zero-key out of the box with 2 runtime deps and zero telemetry.",
+  "description": "MCP server for comparing AI models and prices and checking provider availability and quotas. Public discovery works without keys. The project also provides an OpenAI-compatible proxy that can forward requests to configured providers and record spending.",
   "links": {
     "homepage": "https://kosha.srinivas.dev",
     "docs": "https://kosha.srinivas.dev/docs/mcp/"
+  },
+  "id": "github-sriinnu-kosha-discovery-2e0bce56",
+  "source": {
+    "issue": 13594,
+    "projectUrl": "https://github.com/sriinnu/kosha-discovery"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @sriinnu in #13594 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13594: I am the owner and sole maintainer of https://github.com/sriinnu/kosha-discovery, the npm package `@sriinnu/kosha-discovery`, and the Official MCP Registry entry `io.github.sriinnu/kosha-discovery` (v1.21.1,...",
+      "Requested profile metadata in #13594: Name: Kosha Model Discovery Website: https://kosha.srinivas.dev Docs URL: https://kosha.srinivas.dev/docs/mcp/ Description: AI model registry, pricing, OpenAI-compatible proxy, and off-peak quota routing across 48...",
+      "Metadata updated from issue #13595. Source: - v1.21.1 release (added `bin[\"kosha-discovery\"]`, `mcp` subcommand, `server.json` `packageArguments: [\"mcp\"]`, and 15/15 MCP tool annotations): https://github.com/sriinnu/kosha-discovery/releases/tag/v1.21.1 -..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@sriinnu"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   },
   "install": {
     "commands": [
@@ -54,11 +70,5 @@
     ],
     "source": "self_reported"
   },
-  "license": "MIT",
-  "verification": {
-    "status": "self_reported",
-    "notes": [
-      "Metadata updated from issue #13595. Source: - v1.21.1 release (added `bin[\"kosha-discovery\"]`, `mcp` subcommand, `server.json` `packageArguments: [\"mcp\"]`, and 15/15 MCP tool annotations): https://github.com/sriinnu/kosha-discovery/releases/tag/v1.21.1 -..."
-    ]
-  }
+  "license": "MIT"
 }
