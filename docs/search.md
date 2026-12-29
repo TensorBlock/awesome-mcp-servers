@@ -891,3 +891,4 @@ Servers providing web search capabilities or interfacing with specialized search
 - [Koliaski Krovatki](https://github.com/vchernega/koliaski-krovatki-mcp): Compare baby products and match strollers to a family’s needs.
 - [Mamy s Nami](https://github.com/vchernega/mamisnami-mcp): Find resale offers and plan a set of baby essentials.
 - [AgentIII AI Marketplace](https://github.com/vchernega/agentiii-mcp): Search a Russian directory of AI agents by business function.
+- [HeatmapSEO](https://github.com/BennettBlackCode/heatmapseo): Scan Google Maps rankings across a grid, compare competitors, and retrieve PNG heatmaps. Agents can start scans and schedule recurring checks, which can incur usage charges. The hosted MCP requires OAuth or an API key to call tools.

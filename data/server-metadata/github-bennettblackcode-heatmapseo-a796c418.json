@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bennettblackcode-heatmapseo-a796c418",
+  "source": {
+    "issue": 13856,
+    "projectUrl": "https://github.com/BennettBlackCode/heatmapseo"
+  },
+  "links": {
+    "endpoint": "https://app.heatmapseo.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Hosted tool calls require OAuth or an API key."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "AGPL-3.0"
+}
