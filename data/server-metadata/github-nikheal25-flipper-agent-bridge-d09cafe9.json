@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nikheal25-flipper-agent-bridge-d09cafe9",
+  "source": {
+    "issue": 13484,
+    "projectUrl": "https://github.com/nikheal25/flipper-agent-bridge"
+  },
+  "links": {
+    "docs": "https://nikheal25.github.io/flipper-agent-bridge/docs/usage/mcp"
+  },
+  "install": {
+    "commands": [
+      "flipper-bridge-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 20,
+    "names": [],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13484. Source: README, section \"MCP tools\": https://github.com/nikheal25/flipper-agent-bridge#mcp-tools The command `flipper-bridge-mcp` (MCP over stdio) exists after the install: clone the repository, `uv tool install .`,..."
+    ]
+  }
+}
