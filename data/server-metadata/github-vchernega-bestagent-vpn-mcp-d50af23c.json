@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vchernega-bestagent-vpn-mcp-d50af23c",
+  "source": {
+    "issue": 13724,
+    "projectUrl": "https://github.com/vchernega/bestagent-vpn-mcp"
+  },
+  "links": {
+    "endpoint": "https://bestagent-ai.com/vpn/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
