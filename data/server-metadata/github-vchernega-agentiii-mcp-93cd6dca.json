@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vchernega-agentiii-mcp-93cd6dca",
+  "source": {
+    "issue": 13723,
+    "projectUrl": "https://github.com/vchernega/agentiii-mcp"
+  },
+  "links": {
+    "endpoint": "https://agentiii.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

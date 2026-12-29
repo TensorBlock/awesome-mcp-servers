@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vchernega-koliaski-krovatki-mcp-880043e2",
+  "source": {
+    "issue": 13715,
+    "projectUrl": "https://github.com/vchernega/koliaski-krovatki-mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
