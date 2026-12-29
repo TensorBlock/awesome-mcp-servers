@@ -2,6 +2,7 @@
 
 Servers accessing scientific databases, research platforms, or providing tools for scientific computation/simulation.
 
+- [open-genealogy-mcp (io.github.ParaProServices/open-genealogy-mcp)](https://github.com/ParaProServices/open-genealogy-kit): Free Python toolkit and read-only MCP server for genealogy: checks GEDCOM files, hides living people by default, checks evidence and DNA matches, formats citations, and lists 61 archives and directories in 19 countries. Install: `uvx open-genealogy-mcp` (or `pip install open-genealogy-mcp`). Transport: `stdio` (plus opt-in stateless `--http`); offline/read-only by default, no authentication required. License: MIT.
 - [the-eye-citation-mcp](https://github.com/lewis-hue/the-eye-citation-mcp): Zero-key Python MCP server for live Crossref and OpenAlex DOI verification, retraction checks, manuscript citation auditing (Markdown, BibTeX, LaTeX), and APA 7th, IEEE, and BibTeX formatting.
 - [Solve Overnight](https://solveovernight.org/agents/mcp): Browse maths problems, check a candidate privately and retrieve public results for independent replay. Read-only Streamable HTTP at `https://solveovernight.org/api/v1/mcp`, no authentication required.
 - [Wwai Bio Microscope](https://github.com/stellarx-global/wwai-bio-microscope): Search and inspect 212 real optical biology microscope slides with calibrated micron scale bars, NGSS mapping, and structured observation guides (public read-only, no auth). Remote MCP: `https://mcp.wwaibio.com/mcp` (Registry: `com.wwaibio/microscope`).
