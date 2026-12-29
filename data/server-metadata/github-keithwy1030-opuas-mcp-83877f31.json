@@ -11,11 +11,10 @@
   },
   "install": {
     "commands": [
-      "pip install opuas-mcp"
+      "pip install opuas-mcp",
+      "python -m opuas_mcp.server"
     ],
     "env": [
-      "OPUAS_API_KEY (optional",
-      "secret)",
       "OPUAS_API_KEY"
     ],
     "confidence": "medium"
