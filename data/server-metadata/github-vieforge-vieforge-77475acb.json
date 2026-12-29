@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vieforge-vieforge-77475acb",
+  "source": {
+    "issue": 13486,
+    "projectUrl": "https://github.com/vieforge/vieforge"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex CLI",
+    "VS Code Copilot",
+    "Windsurf",
+    "Cline",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}
