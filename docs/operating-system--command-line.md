@@ -1,6 +1,7 @@
 ## 🖥️ Operating System & Command Line
 
 Servers providing access to the host operating system's command line/shell, executing OS commands, or managing system information.
+- [AstraDesk](https://github.com/Moresyl/AstraDesk): Lets agents inspect native controls, capture screenshots and send input in a separate Windows child session. For observation only, launch the installed server with `AstraDesk.exe mcp --read-only`. Transport: stdio. License: MIT.
 
 - [developerz-ai/mcp-ssh](https://github.com/developerz-ai/mcp-ssh): Gives an authenticated agent shell and file access on the host running the server. Uses OAuth; the default installer grants passwordless administrator access to the service user. Transport: Streamable HTTP. License: MIT.
 - [Mouse2Agent](https://github.com/askie/mouse2agent-agents): Local stdio MCP server in the free, closed-source desktop app for viewing screens, sending input, and transferring files across paired computers. AI access is off by default and enabled per computer. On macOS and Windows it can also interact with lock screens and administrator prompts; Linux input requires X11.
