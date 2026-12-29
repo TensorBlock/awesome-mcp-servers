@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-neojad-official-neojad-pause-0bce63bc",
+  "source": {
+    "issue": 13690,
+    "projectUrl": "https://github.com/neojad-official/neojad-pause"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Mistral Le Chat",
+    "Grok",
+    "Manus",
+    "Genspark",
+    "any remote MCP client"
+  ],
+  "license": "MIT (README and mcp.json only, see NOTICE.md)"
+}
