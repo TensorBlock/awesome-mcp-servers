@@ -5,10 +5,5 @@
     "issue": 13506,
     "projectUrl": "https://github.com/nghqqa/paper-studio"
   },
-  "auth": {
-    "type": "unknown",
-    "notes": [
-      "Website & Docker self-hosting docs: https://paper.nghqqa.cn/en/self-hosted-overleaf-docker/ AI Disclosure & MCP documentation: https://paper.nghqqa.cn/en/ai-disclosure-and-mcp/ Apache-2.0 open-source repository:..."
-    ]
-  }
+  "license": "Apache-2.0"
 }
