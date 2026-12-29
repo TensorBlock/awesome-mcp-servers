@@ -19,5 +19,9 @@
     "Codex",
     "VS Code"
   ],
-  "license": "CC-BY-4.0"
+  "license": "CC-BY-4.0",
+  "links": {
+    "docs": "https://www.prefecturestea.com/japan-trip-connector",
+    "endpoint": "https://www.prefecturestea.com/mcp/japan-trip"
+  }
 }
