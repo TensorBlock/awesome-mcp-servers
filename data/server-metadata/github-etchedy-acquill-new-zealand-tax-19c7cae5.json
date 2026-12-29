@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-etchedy-acquill-new-zealand-tax-19c7cae5",
+  "source": {
+    "issue": 13550,
+    "projectUrl": "https://github.com/Etchedy/acquill-new-zealand-tax"
+  },
+  "links": {
+    "endpoint": "https://tax-nz.acquill.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code and other clients that take remote MCP servers"
+  ],
+  "license": "unknown"
+}
