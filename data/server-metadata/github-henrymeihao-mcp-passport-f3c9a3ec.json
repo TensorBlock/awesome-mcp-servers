@@ -5,9 +5,6 @@
     "issue": 13637,
     "projectUrl": "https://github.com/henrymeihao/mcp-passport"
   },
-  "links": {
-    "endpoint": "https://mcp.example.com/mcp"
-  },
   "install": {
     "commands": [],
     "env": [
