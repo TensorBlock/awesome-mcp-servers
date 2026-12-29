@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nevueweb-nevue-mcp-55c5cb98",
+  "source": {
+    "issue": 13498,
+    "projectUrl": "https://github.com/nevueweb/nevue-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.nevue.io/api/v1/public/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "NEVUE_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code (tested by us)",
+    "Claude",
+    "Cursor",
+    "Codex",
+    "ChatGPT desktop"
+  ],
+  "license": "MIT for the repository files; the hosted service is proprietary"
+}
