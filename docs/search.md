@@ -167,6 +167,7 @@ Servers providing web search capabilities or interfacing with specialized search
 - [Viktor-berg5061/perplexity-serch-v2](https://github.com/Viktor-berg5061/perplexity-serch-v2): Provides web search capabilities using the Perplexity API with seamless integration for MCP-compatible AI assistants.
 - [douglarek/unsplash-mcp-server](https://github.com/douglarek/unsplash-mcp-server): Facilitates image search on Unsplash through an MCP server, leveraging the mark3labs/mcp-go library.
 - [hellokaton/unsplash-mcp-server](https://github.com/hellokaton/unsplash-mcp-server): Facilitates seamless integration and advanced search capabilities for Unsplash images within applications.
+- [Effole](https://www.effole.ru/mcp/): Explore Effole stroller models, materials and product descriptions from the brand’s collection.
 - [kouui/web-search-duckduckgo](https://github.com/kouui/web-search-duckduckgo): Enables web search and content fetching using DuckDuckGo and Jina API without requiring an API key.
 - [win4r/arxiv-search-MCP-Server](https://github.com/win4r/arxiv-search-MCP-Server): Facilitates academic paper searches on arXiv with customizable parameters and structured data access.
 - [URDJMK/serpapi-mcp-server](https://github.com/URDJMK/serpapi-mcp-server): Enables AI assistants to perform comprehensive search operations across Google and YouTube using MCP servers integrated with SerpAPI.
