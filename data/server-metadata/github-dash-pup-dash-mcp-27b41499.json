@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dash-pup-dash-mcp-27b41499",
+  "source": {
+    "issue": 13536,
+    "projectUrl": "https://github.com/dash-pup/dash-mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Cursor and Copilot Studio with a Dash API key"
+  ],
+  "license": "Proprietary hosted server"
+}
