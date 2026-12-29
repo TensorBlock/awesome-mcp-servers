@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-exhibitday-exhibitday-mcp-90e649e9",
+  "source": {
+    "issue": 13852,
+    "projectUrl": "https://github.com/exhibitday/exhibitday-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.exhibitday.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Gemini",
+    "Grok",
+    "Mistral",
+    "Claude Code",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT (repository files only; the hosted service is proprietary)"
+}
