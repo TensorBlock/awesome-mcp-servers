@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "diplomatica-io-mcp-server-2159420b",
+  "source": {
+    "issue": 13864,
+    "projectUrl": "https://diplomatica.io/mcp-server/"
+  },
+  "links": {
+    "endpoint": "https://diplomatica.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
