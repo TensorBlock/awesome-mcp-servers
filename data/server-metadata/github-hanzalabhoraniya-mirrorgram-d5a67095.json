@@ -11,7 +11,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "Telegram API credentials and an authenticated Telegram session are required. A Gemini API key is only needed for Gemini-powered features."
     ]
   },
   "clients": [
