@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "espiro-kolyaska-ru-mcp-78fecd97",
+  "source": {
+    "issue": 13779,
+    "projectUrl": "https://espiro-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://espiro-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

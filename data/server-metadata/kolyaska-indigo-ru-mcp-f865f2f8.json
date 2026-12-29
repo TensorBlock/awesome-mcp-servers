@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kolyaska-indigo-ru-mcp-f865f2f8",
+  "source": {
+    "issue": 13783,
+    "projectUrl": "https://kolyaska-indigo.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://kolyaska-indigo.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
