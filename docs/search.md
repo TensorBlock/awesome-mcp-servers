@@ -246,6 +246,7 @@ Servers providing web search capabilities or interfacing with specialized search
 - [exa-labs/exa-mcp-server](https://github.com/exa-labs/exa-mcp-server): Empower AI assistants to perform real-time web searches using Exa's API, providing structured results and caching capabilities.
 - [mybuddyandrew/rails_api_search](https://github.com/mybuddyandrew/rails_api_search): Facilitates efficient search across Rails API documentation with comprehensive support for all major framework components. Archived on GitHub; no longer actively maintained.
 - [Career Board Feed | HTF Agentic](https://apify.com/apifmcpfactory/career-board-feed): Combine named Greenhouse, Lever and Ashby boards into one feed with per-board coverage. Connect its Apify Streamable HTTP endpoint using OAuth. See the [HTF product guide](https://howthtechnologyfactory.pro/products/career-board-feed.html). Actor execution may be charged.
+- [Lokai AI Solutions](https://lokai.ru/mcp/): Find business AI use cases, deployment services and case studies by process or industry.
 - [fatwang2/search1api-mcp](https://github.com/fatwang2/search1api-mcp): Facilitates search and crawl operations using Search1API, offering seamless integration with various MCP clients.
 
 - [pranciskus/newsmcp](https://github.com/pranciskus/newsmcp): Real-time world news for AI agents — events clustered from hundreds of sources, classified by 12 topics and 30+ geographic regions, ranked by importance. Free, no API key required.
