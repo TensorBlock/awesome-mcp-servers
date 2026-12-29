@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-keithwy1030-opuas-mcp-83877f31",
+  "source": {
+    "issue": 13695,
+    "projectUrl": "https://github.com/KEithwy1030/opuas-mcp"
+  },
+  "description": "Football data MCP server: live win probability curves, shot-level xG with coordinates and pass networks for 10 competitions. Free 1,000 requests/day, no card; no odds data.",
+  "links": {
+    "docs": "https://opuas.kaimoweb.cloud/guides/football-data-api-for-ai-agents"
+  },
+  "install": {
+    "commands": [
+      "pip install opuas-mcp"
+    ],
+    "env": [
+      "OPUAS_API_KEY (optional",
+      "secret)",
+      "OPUAS_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key, optional, requires OPUAS_API_KEY for protected tools (sample and capabilities tools work with no key; free key 1,000 requests/day, no card)"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 6,
+    "names": [
+      "opuas_get_sample_match",
+      "opuas_get_capabilities",
+      "opuas_get_live_feed",
+      "opuas_get_match_probabilities",
+      "opuas_get_match_xg_3d",
+      "opuas_lookup_entity_map"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13695. Source: - README Install section + Quick Setup config: https://github.com/KEithwy1030/opuas-mcp#install - server.json (transport stdio, PyPI package opuas-mcp, OPUAS_API_KEY env var):..."
+    ]
+  }
+}
