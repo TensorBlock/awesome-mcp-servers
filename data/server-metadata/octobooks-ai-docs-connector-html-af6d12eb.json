@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "octobooks-ai-docs-connector-html-af6d12eb",
+  "source": {
+    "issue": 13500,
+    "projectUrl": "https://octobooks.ai/docs/connector.html"
+  },
+  "links": {
+    "endpoint": "https://mcp.octobooks.ai/octobooks/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude (web",
+    "desktop)",
+    "Claude Code",
+    "other clients with remote MCP and OAuth"
+  ],
+  "license": "Proprietary (hosted server, the code is not public). Paid plans with a 7 day free trial."
+}
