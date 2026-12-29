@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "prefecturestea-com-japan-trip-connector-f0d1780a",
+  "source": {
+    "issue": 13824,
+    "projectUrl": "https://www.prefecturestea.com/japan-trip-connector"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "CC-BY-4.0"
+}
