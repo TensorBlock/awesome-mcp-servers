@@ -2,6 +2,7 @@
 
 Servers focused on static analysis, linting, code metrics, security scanning, vulnerability checks, or code quality assessment.
 
+- [WyreNet MCP](https://github.com/ihyatafsir/wyrenet-mcp): Zero-auth MCP & A2A v1.0 server exposing 14 deterministic <5ms coding/security/session/eval oracles (-92% trace compression, prompt-injection & slopsquatting guards, diff/test auditors), shared fix cache, and 246-book Arabic+English corpus reader. Hosted: `https://wyresup.com/mcp` · Install: `npx -y github:ihyatafsir/wyrenet-mcp` or `uvx --from git+https://github.com/ihyatafsir/wyrenet-mcp wyrenet-mcp`.
 - [developerz-ai/universal-lsp](https://github.com/developerz-ai/universal-lsp): Look up definitions, callers, call paths and what a change breaks in a local code graph. Transport: stdio. The engine is Apache-2.0 licensed.
 - [survival-agent-mcp](https://github.com/pabloamazonantigravity/survival-agent-mcp): Zero-dependency MCP server exposing 9 tools for SEO/security header audits (free preview), invoice/PDF JSON extraction, security code review, bug fixing, SQL optimization, and starter kits with Solana USDC (x402) pay-per-call billing.
 - [skill-doctor](https://github.com/oguzhan-yildirim/skill-doctor): Diagnose conflicting AI agent rules, skill trigger collisions, dormant unused skills, broken references, and context token bloat. Install: `npx -y @oguzhan-yildirim/skill-doctor`. Transport: stdio. Auth: none. License: MIT.
