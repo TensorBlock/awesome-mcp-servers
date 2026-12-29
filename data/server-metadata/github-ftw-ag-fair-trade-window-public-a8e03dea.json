@@ -16,8 +16,7 @@
     "notes": []
   },
   "clients": [
-    "Any remote Streamable HTTP MCP client",
-    "verified via MCP initialize with protocol version 2025-06-18."
+    "Remote MCP clients supporting Streamable HTTP"
   ],
   "license": "MIT"
 }
