@@ -13,7 +13,9 @@
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "The free public sandbox requires no API key. Full-corpus access on the paid Team PRO plan requires a bearer API key."
+    ]
   },
   "clients": [
     "Claude.ai (No sign-in custom connector)",
@@ -23,5 +25,5 @@
     "OpenAI Responses API",
     "and any Streamable HTTP MCP client"
   ],
-  "license": "MIT (manifests and setup docs in docketgrade-mcp-plugin); Proprietary hosted service (docketgrade.com; CC BY 4.0..."
+  "license": "MIT for the setup docs and manifests; the hosted service is proprietary and its showcase dataset is CC BY 4.0."
 }
