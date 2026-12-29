@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "lokai-ru-mcp-8e510f24",
+  "source": {
+    "issue": 13749,
+    "projectUrl": "https://lokai.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://lokai.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
