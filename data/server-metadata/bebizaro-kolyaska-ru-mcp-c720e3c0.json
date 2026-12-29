@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bebizaro-kolyaska-ru-mcp-c720e3c0",
+  "source": {
+    "issue": 13776,
+    "projectUrl": "https://bebizaro-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://bebizaro-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
