@@ -6,7 +6,7 @@
     "projectUrl": "https://wndsoftware.com/ai-agents"
   },
   "links": {
-    "endpoint": "https://wndsoftware.com/docs/mcp"
+    "docs": "https://wndsoftware.com/docs/mcp"
   },
   "install": {
     "commands": [
@@ -20,8 +20,10 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "unknown",
+    "notes": [
+      "Desktop stdio does not require a separate MCP token. Self-hosted WND Gateway requires authentication configured by the operator."
+    ]
   },
   "clients": [
     "Claude Desktop",
