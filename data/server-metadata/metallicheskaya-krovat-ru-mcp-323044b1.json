@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "metallicheskaya-krovat-ru-mcp-323044b1",
+  "source": {
+    "issue": 13764,
+    "projectUrl": "https://metallicheskaya-krovat.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://metallicheskaya-krovat.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
