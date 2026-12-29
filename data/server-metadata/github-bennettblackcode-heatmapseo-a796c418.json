@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Hosted tool calls require OAuth or an API key."
     ]
   },
   "clients": [
