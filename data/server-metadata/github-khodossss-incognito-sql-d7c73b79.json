@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-khodossss-incognito-sql-d7c73b79",
+  "source": {
+    "issue": 13709,
+    "projectUrl": "https://github.com/khodossss/incognito-sql"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode"
+  ],
+  "license": "Apache-2.0"
+}
