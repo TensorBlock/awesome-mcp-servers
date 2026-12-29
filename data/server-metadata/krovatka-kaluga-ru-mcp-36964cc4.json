@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "krovatka-kaluga-ru-mcp-36964cc4",
+  "source": {
+    "issue": 13757,
+    "projectUrl": "https://krovatka-kaluga.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://krovatka-kaluga.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
