@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "adamex-kolyaska-ru-mcp-90608bd1",
+  "source": {
+    "issue": 13766,
+    "projectUrl": "https://adamex-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://adamex-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
