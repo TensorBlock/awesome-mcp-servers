@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-docketgrade-docketgrade-mcp-plugin-24e02319",
+  "source": {
+    "issue": 13575,
+    "projectUrl": "https://github.com/docketgrade/docketgrade-mcp-plugin"
+  },
+  "links": {
+    "endpoint": "https://docketgrade.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude.ai (No sign-in custom connector)",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "OpenAI Responses API",
+    "and any Streamable HTTP MCP client"
+  ],
+  "license": "MIT (manifests and setup docs in docketgrade-mcp-plugin); Proprietary hosted service (docketgrade.com; CC BY 4.0..."
+}
