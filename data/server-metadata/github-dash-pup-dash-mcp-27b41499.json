@@ -5,13 +5,16 @@
     "issue": 13536,
     "projectUrl": "https://github.com/dash-pup/dash-mcp"
   },
+  "links": {
+    "endpoint": "https://api.dashpup.ai/mcp/platform"
+  },
   "transport": [
     "streamable-http"
   ],
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Requires a paid Dash workspace. Use Dash sign-in via OAuth or supply a Dash API key as a bearer token in clients that support it."
     ]
   },
   "clients": [
