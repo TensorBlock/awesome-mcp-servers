@@ -300,7 +300,7 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
     return (firstArg === "exec" && !parts.includes("prove")) || firstArg === "start";
   }
 
-  if (["posh", "etude", "guardlink", "sightline-cli", "semgrep"].includes(binaryName ?? "")) return firstArg === "mcp";
+  if (["posh", "etude", "guardlink", "sightline-cli", "semgrep", "keel"].includes(binaryName ?? "")) return firstArg === "mcp";
 
   return binary !== "MCP" && !/^mcp\.json:?$/i.test(binary) && !/^https?:/i.test(binary) &&
     normalizedBinary.includes("mcp") && !isOneOff(parts, 1);
