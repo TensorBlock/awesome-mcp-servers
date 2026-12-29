@@ -668,3 +668,4 @@ Servers using tools for browser control, automation, and extracting content from
 
 - [Cutshort Jobs Scraper MCP](https://github.com/mambalabsdev/mcp-cutshort-jobs-scraper): Search Cutshort job listings by role, skill, or city and return structured job records. Runs an Apify actor that bills per event and requires an Apify API token.
 - [Yahoo Finance Quotes Fundamentals MCP (mambalabsdev/mcp-yahoo-finance-quotes-fundamentals)](https://github.com/mambalabsdev/mcp-yahoo-finance-quotes-fundamentals): Stock quotes, valuation ratios, financial statements, price history, and dividends per ticker. No Yahoo login or key. It runs a Mamba Labs actor on Apify and returns structured JSON.
+- [Moz Domain Authority Checker MCP (mambalabsdev/mcp-moz-domain-authority-checker)](https://github.com/mambalabsdev/mcp-moz-domain-authority-checker): Bulk Moz DA, PA, and Spam Score on your own Moz API token. It runs a Mamba Labs actor on Apify and returns structured JSON.
