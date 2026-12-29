@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-moresyl-astradesk-00cd6c14",
+  "source": {
+    "issue": 13847,
+    "projectUrl": "https://github.com/Moresyl/AstraDesk"
+  },
+  "description": "Inspect and operate a separate Windows desktop from a local MCP client. After installing the Windows x64 app, open PowerShell in its program folder and run .\\AstraDesk.exe mcp-config cursor --read-only --only astradesk_status to generate a one-tool connection. The full server has 50 tools, including command execution. Read-only mode offers 15 before filtering.",
+  "links": {
+    "docs": "https://github.com/Moresyl/AstraDesk/blob/v0.5.1/docs/MCP.md"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex",
+    "Claude Code",
+    "Cursor",
+    "Gemini CLI",
+    "VS Code",
+    "Windsurf",
+    "OpenCode"
+  ],
+  "tools": {
+    "count": 50,
+    "names": [],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13847. Source: [Client configuration and permission scopes for v0.5.1](https://github.com/Moresyl/AstraDesk/blob/v0.5.1/docs/MCP.md) · [Windows installers](https://github.com/Moresyl/AstraDesk/releases/tag/v0.5.1) I maintain..."
+    ]
+  }
+}
