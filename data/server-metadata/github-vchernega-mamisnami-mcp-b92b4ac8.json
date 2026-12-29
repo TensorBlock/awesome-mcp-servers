@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vchernega-mamisnami-mcp-b92b4ac8",
+  "source": {
+    "issue": 13717,
+    "projectUrl": "https://github.com/vchernega/mamisnami-mcp"
+  },
+  "links": {
+    "endpoint": "https://mamisnami.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
