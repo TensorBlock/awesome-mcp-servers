@@ -5,13 +5,6 @@
     "issue": 13529,
     "projectUrl": "https://github.com/EraAICode/turbo-mac-use"
   },
-  "install": {
-    "commands": [
-      "MCP client stdio configuration:"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "stdio"
   ],
