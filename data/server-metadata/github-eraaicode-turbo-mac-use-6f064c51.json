@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-eraaicode-turbo-mac-use-6f064c51",
+  "source": {
+    "issue": 13529,
+    "projectUrl": "https://github.com/EraAICode/turbo-mac-use"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Claude Code",
+    "Antigravity",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}
