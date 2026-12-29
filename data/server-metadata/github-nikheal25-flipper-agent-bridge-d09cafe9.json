@@ -15,7 +15,8 @@
     "notes": [
       "Profile claimed by @nikheal25 in #13482 under the community profile-claim process.",
       "Optional maintainer proof submitted in #13482: I am the owner of the GitHub repository nikheal25/flipper-agent-bridge. This issue is opened from the owner's account.",
-      "Requested profile metadata in #13482: Name: flipper-agent-bridge Website: https://nikheal25.github.io/flipper-agent-bridge/ Docs URL: https://nikheal25.github.io/flipper-agent-bridge/docs/usage/mcp"
+      "Requested profile metadata in #13482: Name: flipper-agent-bridge Website: https://nikheal25.github.io/flipper-agent-bridge/ Docs URL: https://nikheal25.github.io/flipper-agent-bridge/docs/usage/mcp",
+      "Metadata updated from issue #13484. Source: README, section \"MCP tools\": https://github.com/nikheal25/flipper-agent-bridge#mcp-tools The command `flipper-bridge-mcp` (MCP over stdio) exists after the install: clone the repository, `uv tool install .`,..."
     ]
   },
   "community": {
@@ -24,5 +25,26 @@
     ],
     "verifiedBy": [],
     "claimed": true
-  }
+  },
+  "install": {
+    "commands": [
+      "flipper-bridge-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 20,
+    "names": [],
+    "source": "self_reported"
+  },
+  "license": "MIT"
 }
