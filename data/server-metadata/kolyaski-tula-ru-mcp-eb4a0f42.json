@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kolyaski-tula-ru-mcp-eb4a0f42",
+  "source": {
+    "issue": 13755,
+    "projectUrl": "https://kolyaski-tula.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://kolyaski-tula.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
