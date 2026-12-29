@@ -3,11 +3,12 @@
   "name": "Radar",
   "links": {
     "homepage": "https://radarscreener.xyz",
-    "docs": "https://radarscreener.xyz/agents"
+    "docs": "https://radarscreener.xyz/agents",
+    "endpoint": "https://radarscreener.xyz/api/mcp"
   },
   "id": "github-radardexhq-radar-mcp-99fa9026",
   "source": {
-    "issue": 13570,
+    "issue": 13571,
     "projectUrl": "https://github.com/RadarDexHQ/radar-mcp"
   },
   "verification": {
@@ -15,7 +16,8 @@
     "notes": [
       "Profile claimed by @RadarDexHQ in #13570 under the community profile-claim process.",
       "Optional maintainer proof submitted in #13570: @RadarDexHQ owns https://github.com/RadarDexHQ/radar-mcp and opened #12610, which added this profile. The server's discovery document at https://radarscreener.xyz/.well-known/mcp.json links back to the same repository.",
-      "Requested profile metadata in #13570: Name: Radar Website: https://radarscreener.xyz Docs URL: https://radarscreener.xyz/agents"
+      "Requested profile metadata in #13570: Name: Radar Website: https://radarscreener.xyz Docs URL: https://radarscreener.xyz/agents",
+      "Metadata updated from issue #13571. Source: https://radarscreener.xyz/agents https://radarscreener.xyz/.well-known/mcp.json https://github.com/RadarDexHQ/radar-mcp#readme Hosted remote server. No local install, API key or environment variables. Claude Code:..."
     ]
   },
   "community": {
@@ -24,5 +26,28 @@
     ],
     "verifiedBy": [],
     "claimed": true
-  }
+  },
+  "install": {
+    "commands": [],
+    "env": [],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "scan_token",
+      "deployer_forensics",
+      "check_same_ticker",
+      "get_feed"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
 }
