@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "lcrs-fr-docs-api-connecteurs-14858a6c",
+  "source": {
+    "issue": 13667,
+    "projectUrl": "https://lcrs.fr/docs/api/connecteurs"
+  },
+  "links": {
+    "endpoint": "https://lcrs.fr/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "MCP TypeScript SDK"
+  ],
+  "license": "Hosted service, no open-source license for the server"
+}
