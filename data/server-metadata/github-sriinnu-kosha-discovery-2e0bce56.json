@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "Kosha Model Discovery",
+  "description": "AI model registry, pricing, OpenAI-compatible proxy, and off-peak quota routing across 48 providers, 22 subscription plans, and local runtimes (Ollama, llama.cpp, LM Studio, vLLM) — 15 MCP tools, 2 runtime deps, zero telemetry, FIDO2-signed releases.",
+  "links": {
+    "homepage": "https://kosha.srinivas.dev",
+    "docs": "https://kosha.srinivas.dev/docs/mcp/"
+  },
+  "id": "github-sriinnu-kosha-discovery-2e0bce56",
+  "source": {
+    "issue": 13594,
+    "projectUrl": "https://github.com/sriinnu/kosha-discovery"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @sriinnu in #13594 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13594: I am the owner and sole maintainer of https://github.com/sriinnu/kosha-discovery, the npm package `@sriinnu/kosha-discovery`, and the Official MCP Registry entry `io.github.sriinnu/kosha-discovery` (v1.21.1,...",
+      "Requested profile metadata in #13594: Name: Kosha Model Discovery Website: https://kosha.srinivas.dev Docs URL: https://kosha.srinivas.dev/docs/mcp/ Description: AI model registry, pricing, OpenAI-compatible proxy, and off-peak quota routing across 48..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@sriinnu"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
