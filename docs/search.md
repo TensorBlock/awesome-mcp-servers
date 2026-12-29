@@ -158,6 +158,7 @@ Servers providing web search capabilities or interfacing with specialized search
 - [Shoofio/brave-search-mcp-sse](https://github.com/Shoofio/brave-search-mcp-sse): Facilitates real-time streaming of Brave Search results to AI models via a centralized MCP/SSE interface, deployable with Docker or Helm.
 - [MaartenSmeets/mcp-server-search](https://github.com/MaartenSmeets/mcp-server-search): Facilitates AI models in retrieving real-time web information through Google search integration, ensuring efficient and ethical data access.
 - [tisDDM/searxng-mcp](https://github.com/tisDDM/searxng-mcp): Empower AI assistants to conduct privacy-focused web searches using SearXNG with seamless integration and zero-configuration setup.
+- [Beremennost i Rody – Maternity Guide](https://beremennostirody.ru/mcp/): Find public maternity hospital pages and family guides.
 - [gergelyszerovay/mcp-server-qdrant-retrieve](https://github.com/gergelyszerovay/mcp-server-qdrant-retrieve): Facilitates semantic search using Qdrant vector database for retrieving similar documents across multiple collections.
 - [appleinmusic/baidu-search-mcp](https://github.com/appleinmusic/baidu-search-mcp): Facilitates intelligent searches using Baidu Wenxin API with support for multiple models and deep search capabilities.
 - [aniketkadukar1/search-mcp](https://github.com/aniketkadukar1/search-mcp): Facilitates real-time documentation search for AI/ML libraries within IDEs using asynchronous processing and Tavily API integration.
