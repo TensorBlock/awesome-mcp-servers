@@ -8,7 +8,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "bearer"
+      "Pairing a personal WhatsApp account is required. The local HTTP transport uses bearer tokens."
     ]
   },
   "clients": [
@@ -31,5 +31,9 @@
     "Goose",
     "LM Studio"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ]
 }
