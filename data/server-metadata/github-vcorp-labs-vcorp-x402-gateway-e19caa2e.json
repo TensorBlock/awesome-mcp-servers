@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vcorp-labs-vcorp-x402-gateway-e19caa2e",
+  "source": {
+    "issue": 13845,
+    "projectUrl": "https://github.com/vcorp-labs/vcorp-x402-gateway"
+  },
+  "links": {
+    "endpoint": "https://hostedagent.net/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}
