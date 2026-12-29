@@ -215,6 +215,7 @@ Servers providing web search capabilities or interfacing with specialized search
 - [afrise/academic-search-mcp-server](https://github.com/afrise/academic-search-mcp-server): Facilitates real-time academic paper searches and metadata retrieval from Semantic Scholar and Crossref for Claude Desktop integration.
 - [jaacob/perplexity-mcp](https://github.com/jaacob/perplexity-mcp): Enables Claude Desktop to perform web searches using Perplexity's API for enhanced information retrieval.
 - [adenot/mcp-google-search](https://github.com/adenot/mcp-google-search): Facilitates web searches and webpage content extraction using Google Custom Search API.
+- [Skyteo Stroller Catalog](https://skyteo-kolyaska.ru/mcp/): Find and compare Skyteo strollers and variants with live product page checks and source links.
 - [arben-adm/brave-mcp-search](https://github.com/arben-adm/brave-mcp-search): Facilitates integration with AI assistants by enabling Brave Search capabilities through an MCP server.
 - [Employer Job Change Monitor | HTF Agentic](https://apify.com/apifmcpfactory/employer-job-change-monitor): Review public Lever jobs entering a saved search, changing or needing a source check. Connect its Apify Streamable HTTP endpoint using OAuth. See the [HTF product guide](https://howthtechnologyfactory.pro/products/employer-job-change-monitor.html). Actor execution may be charged.
 - [Milashiny Sny Nursery Bedding](https://www.milashinisny.ru/mcp/): Browse baby bedding collections with materials and product notes from the manufacturer.
