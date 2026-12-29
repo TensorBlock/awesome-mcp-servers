@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bikingnetwork-runmap-mcp-2aec64a0",
+  "source": {
+    "issue": 12861,
+    "projectUrl": "https://github.com/bikingnetwork/runmap-mcp"
+  },
+  "links": {
+    "endpoint": "https://runmap.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT"
+  ],
+  "license": "MIT (repository); hosted service"
+}

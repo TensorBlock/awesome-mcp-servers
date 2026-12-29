@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-hakuitachi-academic-literature-mcp-1b3e2427",
+  "source": {
+    "issue": 13222,
+    "projectUrl": "https://apify.com/hakuitachi/academic-literature-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?actors=hakuitachi/academic-literature-mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "unknown"
+}

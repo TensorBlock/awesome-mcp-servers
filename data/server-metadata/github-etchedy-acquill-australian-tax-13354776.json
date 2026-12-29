@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-etchedy-acquill-australian-tax-13354776",
+  "source": {
+    "issue": 13549,
+    "projectUrl": "https://github.com/Etchedy/acquill-australian-tax"
+  },
+  "links": {
+    "endpoint": "https://tax-au.acquill.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code and other clients that take remote MCP servers"
+  ],
+  "license": "unknown"
+}

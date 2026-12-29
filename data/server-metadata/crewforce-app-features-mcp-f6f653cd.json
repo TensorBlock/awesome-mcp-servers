@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "crewforce-app-features-mcp-f6f653cd",
+  "source": {
+    "issue": 13423,
+    "projectUrl": "https://crewforce.app/features/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.crewforce.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Gemini CLI",
+    "Grok",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

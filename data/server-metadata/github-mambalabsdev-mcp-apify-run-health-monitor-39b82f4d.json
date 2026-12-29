@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-apify-run-health-monitor-39b82f4d",
+  "source": {
+    "issue": 13603,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-apify-run-health-monitor"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-apify-run-health-monitor"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}

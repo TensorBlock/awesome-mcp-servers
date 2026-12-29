@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "itwalks",
+  "links": {
+    "homepage": "https://abdumutalipabay0.github.io/itwalks/",
+    "docs": "https://github.com/abdumutalipabay0/itwalks/blob/main/docs/mcp.md"
+  },
+  "id": "github-abdumutalipabay0-itwalks-23334d27",
+  "source": {
+    "issue": 13139,
+    "projectUrl": "https://github.com/abdumutalipabay0/itwalks"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @abdumutalipabay0 in #13139 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13139: @abdumutalipabay0 is the owner of https://github.com/abdumutalipabay0/itwalks and opened #13102, which added this profile.",
+      "Requested profile metadata in #13139: Name: itwalks Website: https://abdumutalipabay0.github.io/itwalks/ Docs URL: https://github.com/abdumutalipabay0/itwalks/blob/main/docs/mcp.md"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@abdumutalipabay0"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

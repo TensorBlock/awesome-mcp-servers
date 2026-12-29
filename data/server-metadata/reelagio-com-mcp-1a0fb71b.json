@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "reelagio-com-mcp-1a0fb71b",
+  "source": {
+    "issue": 13364,
+    "projectUrl": "https://reelagio.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://reelagio.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Proprietary hosted service (source not public)"
+}

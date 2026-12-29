@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-apimaster-ai-apimaster-mcp-2a19d365",
+  "source": {
+    "issue": 13338,
+    "projectUrl": "https://github.com/apimaster-ai/apimaster-mcp"
+  },
+  "links": {
+    "endpoint": "https://apimaster.ai/mcp"
+  },
+  "install": {
+    "commands": [
+      "npm ci --ignore-scripts",
+      "node /absolute/path/to/apimaster-mcp/bin/apimaster-mcp.mjs"
+    ],
+    "env": [
+      "APIMASTER_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Cline"
+  ],
+  "license": "MIT (local connector)"
+}
