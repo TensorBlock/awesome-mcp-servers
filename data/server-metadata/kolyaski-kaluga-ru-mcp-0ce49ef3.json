@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kolyaski-kaluga-ru-mcp-0ce49ef3",
+  "source": {
+    "issue": 13756,
+    "projectUrl": "https://kolyaski-kaluga.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://kolyaski-kaluga.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
