@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "Radar",
+  "links": {
+    "homepage": "https://radarscreener.xyz",
+    "docs": "https://radarscreener.xyz/agents"
+  },
+  "id": "github-radardexhq-radar-mcp-99fa9026",
+  "source": {
+    "issue": 13570,
+    "projectUrl": "https://github.com/RadarDexHQ/radar-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @RadarDexHQ in #13570 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13570: @RadarDexHQ owns https://github.com/RadarDexHQ/radar-mcp and opened #12610, which added this profile. The server's discovery document at https://radarscreener.xyz/.well-known/mcp.json links back to the same repository.",
+      "Requested profile metadata in #13570: Name: Radar Website: https://radarscreener.xyz Docs URL: https://radarscreener.xyz/agents"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@RadarDexHQ"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
