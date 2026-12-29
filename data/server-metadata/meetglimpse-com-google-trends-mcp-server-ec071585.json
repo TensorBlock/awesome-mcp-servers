@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "meetglimpse-com-google-trends-mcp-server-ec071585",
+  "source": {
+    "issue": 13699,
+    "projectUrl": "https://meetglimpse.com/google-trends-mcp-server/"
+  },
+  "links": {
+    "endpoint": "https://api.meetglimpse.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}
