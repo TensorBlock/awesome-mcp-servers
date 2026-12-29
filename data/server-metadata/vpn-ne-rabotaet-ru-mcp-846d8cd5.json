@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "vpn-ne-rabotaet-ru-mcp-846d8cd5",
+  "source": {
+    "issue": 13727,
+    "projectUrl": "https://vpn-ne-rabotaet.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://vpn-ne-rabotaet.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
