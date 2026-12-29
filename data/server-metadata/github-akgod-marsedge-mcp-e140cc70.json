@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-akgod-marsedge-mcp-e140cc70",
+  "source": {
+    "issue": 13678,
+    "projectUrl": "https://github.com/akgod/marsedge-mcp"
+  },
+  "links": {
+    "endpoint": "https://marsedge.vip/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "OpenAI Codex",
+    "Gemini CLI",
+    "VS Code",
+    "Cline",
+    "MCP TypeScript SDK"
+  ],
+  "license": "MIT"
+}
