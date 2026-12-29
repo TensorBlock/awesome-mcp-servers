@@ -87,7 +87,6 @@ Servers or systems that deliver core runtime functionalities for MCP, such as pr
 - [alexei-led/k8s-mcp-server](https://github.com/alexei-led/k8s-mcp-server): Facilitates secure execution of Kubernetes commands by AI assistants, bridging language models with Kubernetes CLI tools for efficient cluster management.
 - [GGEDeveloper/servers](https://github.com/GGEDeveloper/servers): A comprehensive collection of reference implementations for the Model Context Protocol, showcasing secure and controlled access to tools and data sources for Large Language Models.
 - [AdsPower/local-api-mcp-typescript](https://github.com/AdsPower/local-api-mcp-typescript): Facilitates interaction with AdsPower's LocalAPI for browser management via MCP, enabling LLMs to create, update, and manage browser instances.
-- [tomtev/remote-mcp-server](https://github.com/tomtev/remote-mcp-server): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool invocation.
 - [dpk83/adomcpserver](https://github.com/dpk83/adomcpserver): Facilitates seamless interaction with Azure DevOps using natural language queries via the REST API.
 - [Kostya-Zhdanovich/Mcp-server-test](https://github.com/Kostya-Zhdanovich/Mcp-server-test): Facilitates weather updates, currency conversion, and news retrieval through an MCP server with Claude Desktop integration.
 - [lupuletic/onyx-mcp-server](https://github.com/lupuletic/onyx-mcp-server): Connects MCP-compatible clients to Onyx AI knowledge bases for semantic search and chat capabilities.
@@ -106,7 +105,6 @@ Servers or systems that deliver core runtime functionalities for MCP, such as pr
 - [oenius/servers](https://github.com/oenius/servers): A comprehensive collection of reference implementations for the Model Context Protocol, showcasing secure and controlled tool access for LLMs using TypeScript and Python SDKs.
 - [tekorex/umcp-php](https://github.com/tekorex/umcp-php): μMCP offers a minimalist PHP library for building MCP servers with zero dependencies, enabling quick tool creation for MCP clients.
 - [BitteProtocol/mcp](https://github.com/BitteProtocol/mcp): Facilitates AI integrations through MCP servers, leveraging a monorepo structure for efficient service management.
-- [tmizuma/mcp-server](https://github.com/tmizuma/mcp-server): A Node.js-based MCP server designed for executing and managing frequent word analysis tasks on AWS.
 - [pavanjava/kafka_mcp_server](https://github.com/pavanjava/kafka_mcp_server): Integrates Apache Kafka with AI models for seamless message publishing and consumption through a standardized interface.
 - [jkf87/mcp-google-calendar](https://github.com/jkf87/mcp-google-calendar): Facilitates Claude's integration with Google Calendar using MCP, enabling seamless event management through OAuth authentication.
 - [abhijeetka/mcp-k8s-server](https://github.com/abhijeetka/mcp-k8s-server): Facilitates Kubernetes cluster management through natural language interactions with LLMs, leveraging the Model Context Protocol for seamless integration.
@@ -134,7 +132,6 @@ Servers or systems that deliver core runtime functionalities for MCP, such as pr
 - [tavily-ai/tavily-mcp](https://github.com/tavily-ai/tavily-mcp): Tavily MCP server enables seamless integration with AI clients like Claude, offering real-time web search and intelligent data extraction capabilities.
 - [waldur/waldur-mcp-server](https://github.com/waldur/waldur-mcp-server): Facilitates seamless interaction between Waldur and Claude Desktop through the Model Context Protocol.
 - [tuananh/hyper-mcp](https://github.com/tuananh/hyper-mcp): A fast, secure MCP server enhanced with WebAssembly plugins for versatile AI integration across platforms.
-- [PoliTwit1984/second-opinion-mcp-server](https://github.com/PoliTwit1984/second-opinion-mcp-server): Provides AI-powered coding assistance by integrating insights from Google's Gemini AI, Stack Overflow, and Perplexity AI.
 - [asbloom-py/mcp-servers](https://github.com/asbloom-py/mcp-servers): Facilitates GitHub API interactions with advanced file operations, repository management, and search capabilities.
 - [AgentWong/optimized-memory-mcp-server](https://github.com/AgentWong/optimized-memory-mcp-server): A Python-based MCP server utilizing a local knowledge graph for persistent memory, enabling Claude AI to remember user information across interactions.
 - [zentu-co/mcp-servers](https://github.com/zentu-co/mcp-servers): A monorepo of MCP server implementations, including a server for accessing Svelte 5 documentation, managed with pnpm workspaces.
@@ -142,7 +139,6 @@ Servers or systems that deliver core runtime functionalities for MCP, such as pr
 - [TaichiHo/k8s-interactive-mcp](https://github.com/TaichiHo/k8s-interactive-mcp): Facilitates Kubernetes command execution and interpretation via MCP tools, enhancing command line flexibility and error handling.
 - [gxjansen/MCP](https://github.com/gxjansen/MCP): Enhance Cline's functionality with specialized MCP servers for Astro documentation access and file comparison.
 - [Bina-man/modelcontextprotocol](https://github.com/Bina-man/modelcontextprotocol): A comprehensive collection of reference implementations for the Model Context Protocol, showcasing secure and controlled access to tools and data sources for LLMs.
-- [toolhouse-community/mcp-server-toolhouse](https://github.com/toolhouse-community/mcp-server-toolhouse): Connects MCP clients with Toolhouse's tools for enhanced capabilities using Groq's API for fast inference.
 - [metoro-io/metoro-mcp-server](https://github.com/metoro-io/metoro-mcp-server): Facilitates interaction with Kubernetes clusters via the Claude Desktop App, leveraging eBPF-based telemetry for deep observability.
 - [Flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes): Facilitates Kubernetes cluster management through a robust MCP server, enabling seamless interaction with Kubernetes resources and Helm charts.
 - [netcaster1/e2b-mcp](https://github.com/netcaster1/e2b-mcp): A secure sandbox environment for executing code using the Model Context Protocol, tailored for integration with Claude Desktop.

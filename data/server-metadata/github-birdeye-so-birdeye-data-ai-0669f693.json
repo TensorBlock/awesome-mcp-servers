@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-birdeye-so-birdeye-data-ai-0669f693",
+  "source": {
+    "issue": 13540,
+    "projectUrl": "https://github.com/birdeye-so/birdeye-data-ai"
+  },
+  "links": {
+    "endpoint": "https://mcp.birdeye.so/connector/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ]
+}

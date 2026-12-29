@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-oya-browser-oya-browser-a1bbdcad",
+  "source": {
+    "issue": 13554,
+    "projectUrl": "https://github.com/oya-browser/oya-browser"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "OYA_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Sustainable Use License"
+}
