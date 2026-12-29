@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "wndsoftware-com-ai-agents-e440d50b",
+  "source": {
+    "issue": 13816,
+    "projectUrl": "https://wndsoftware.com/ai-agents"
+  },
+  "links": {
+    "endpoint": "https://wndsoftware.com/docs/mcp"
+  },
+  "install": {
+    "commands": [
+      "wnd-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Copilot Studio",
+    "LangChain",
+    "n8n"
+  ],
+  "license": "Commercial (Free Personal / Home-Lab License + 30-Day Enterprise Trial)"
+}
