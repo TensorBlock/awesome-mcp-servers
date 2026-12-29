@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "krovatki-tula-ru-mcp-1686f46f",
+  "source": {
+    "issue": 13758,
+    "projectUrl": "https://krovatki-tula.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://krovatki-tula.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
