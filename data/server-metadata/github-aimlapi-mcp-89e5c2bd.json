@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aimlapi-mcp-89e5c2bd",
+  "source": {
+    "issue": 13711,
+    "projectUrl": "https://github.com/aimlapi/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.aimlapi.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_AIMLAPI_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Gemini CLI",
+    "Qwen Code",
+    "Qoder CLI",
+    "Cline",
+    "Codex"
+  ],
+  "license": "Apache-2.0"
+}
