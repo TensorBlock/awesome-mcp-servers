@@ -19,8 +19,10 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "bearer",
+    "notes": [
+      "Model and image generation calls require an AIRoute bearer API key and incur usage charges. Model listing and skill discovery are available without a key."
+    ]
   },
   "clients": [
     "Claude Desktop",
