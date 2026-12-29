@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-vchernega-koliaski-krovatki-mcp-880043e2",
   "source": {
-    "issue": 13715,
+    "issue": 13820,
     "projectUrl": "https://github.com/vchernega/koliaski-krovatki-mcp"
   },
   "transport": [
@@ -11,5 +11,25 @@
   "auth": {
     "type": "none",
     "notes": []
+  },
+  "links": {
+    "docs": "https://github.com/vchernega/koliaski-krovatki-mcp",
+    "endpoint": "https://www.koliaski-krovatki.ru/mcp/api.php"
+  },
+  "tools": {
+    "count": 4,
+    "names": [
+      "search_products",
+      "select_products",
+      "scenario_products",
+      "compare_products"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13820. Source: The structured profile created from #13715 is missing links.endpoint. A tools/list request to https://www.koliaski-krovatki.ru/mcp/api.php returned HTTP 200 without credentials and listed these four tools on..."
+    ]
   }
 }
