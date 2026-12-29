@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "milashinisny-ru-mcp-7e3882ad",
+  "source": {
+    "issue": 13744,
+    "projectUrl": "https://www.milashinisny.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://www.milashinisny.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
