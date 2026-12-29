@@ -200,6 +200,7 @@ Servers providing web search capabilities or interfacing with specialized search
 - [suhail-ak-s/mcp-typesense-server](https://github.com/suhail-ak-s/mcp-typesense-server): Empower AI models with Typesense search capabilities, enabling efficient data discovery and analysis within Typesense collections.
 - [devlimelabs/meilisearch-ts-mcp](https://github.com/devlimelabs/meilisearch-ts-mcp): Facilitates AI-driven interactions with Meilisearch through a standardized MCP interface, offering comprehensive index, document, and search management capabilities.
 - [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server): Enhance your web search capabilities with this MCP server, offering DuckDuckGo integration, intelligent content parsing, and LLM-friendly output.
+- [El Nanio](https://www.elnanio.ru/mcp/): Explore El Nanio cribs, mattresses and nursery furniture from the brand’s collection.
 - [NightTrek/Serper-search-mcp](https://github.com/NightTrek/Serper-search-mcp): Provides Google search capabilities and AI-powered deep research tools for MCP-enabled applications using the Serper API.
 - [kevinwatt/mcp-server-searxng](https://github.com/kevinwatt/mcp-server-searxng): Integrates with SearXNG to offer privacy-focused meta search capabilities across multiple engines.
 - [wysh3/perplexity-mcp-zerver](https://github.com/wysh3/perplexity-mcp-zerver): A TypeScript-based MCP server enabling AI-driven research through Perplexity's web interface without API keys, featuring browser automation and persistent chat capabilities.
