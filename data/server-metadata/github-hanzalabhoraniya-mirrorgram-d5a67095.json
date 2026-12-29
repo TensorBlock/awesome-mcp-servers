@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-hanzalabhoraniya-mirrorgram-d5a67095",
+  "source": {
+    "issue": 13531,
+    "projectUrl": "https://github.com/HanzalaBhoraniya/MirrorGram"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Telegram API credentials and an authenticated Telegram session are required. A Gemini API key is only needed for Gemini-powered features."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Antigravity (plus any stdio MCP client)"
+  ],
+  "license": "GPL-3.0"
+}
