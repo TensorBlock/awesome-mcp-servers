@@ -891,4 +891,3 @@ Servers providing web search capabilities or interfacing with specialized search
 - [Koliaski Krovatki](https://github.com/vchernega/koliaski-krovatki-mcp): Compare baby products and match strollers to a family’s needs.
 - [Mamy s Nami](https://github.com/vchernega/mamisnami-mcp): Find resale offers and plan a set of baby essentials.
 - [AgentIII AI Marketplace](https://github.com/vchernega/agentiii-mcp): Search a Russian directory of AI agents by business function.
-- [PostLightning](https://postlightning.com/): This MCP server lets agents find real short videos that took off, by kind of business, with a first line and what to film. It turns three to five finished posts into a link that opens them as drafts in a free web planner, and makes a link where someone picks between two first lines. It does not post. Closest group: Social Media & Content Platforms.

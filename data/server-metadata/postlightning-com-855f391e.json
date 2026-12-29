@@ -19,5 +19,8 @@
     "Cursor",
     "Perplexity"
   ],
-  "license": "Proprietary. Hosted server, no public repository."
+  "license": "Proprietary. Hosted server, no public repository.",
+  "links": {
+    "endpoint": "https://postlightning.com/connect"
+  }
 }
