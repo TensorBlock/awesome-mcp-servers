@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "primetra-ai-developers-cd500276",
+  "source": {
+    "issue": 13509,
+    "projectUrl": "https://primetra.ai/developers"
+  },
+  "links": {
+    "endpoint": "https://primetra.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public tools require no key. Private workspace tools require a Primetra workspace API key."
+    ]
+  },
+  "clients": [
+    "MCP clients supporting remote Streamable HTTP"
+  ],
+  "license": "Closed source"
+}
