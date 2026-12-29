@@ -30,7 +30,8 @@
     "notes": [
       "Profile claimed by @olgaselivanisheva-del in #13670 under the community profile-claim process.",
       "Optional maintainer proof submitted in #13670: This account owns the public repository for Scopefind. Please associate this existing profile with the repository maintainer. The release manifest and the official registry identify the same hosted server....",
-      "Requested profile metadata in #13670: Name: Scopefind Website: https://scopefind-pilot.up.railway.app Docs URL: https://scopefind-pilot.up.railway.app/home-services-api Description: Compare US home service providers and visualization studios by..."
+      "Requested profile metadata in #13670: Name: Scopefind Website: https://scopefind-pilot.up.railway.app Docs URL: https://scopefind-pilot.up.railway.app/home-services-api Description: Compare US home service providers and visualization studios by...",
+      "Metadata updated from issue #13671. Source: The install config already points to the correct remote URL. Please recheck the low install confidence and tool list using tools/list and the read-only list_service_areas tool. The remote server requires no..."
     ]
   },
   "community": {
@@ -39,5 +40,19 @@
     ],
     "verifiedBy": [],
     "claimed": true
+  },
+  "tools": {
+    "count": 8,
+    "names": [
+      "free_room_layouts",
+      "list_service_areas",
+      "report_outcome",
+      "request_quote",
+      "search_capabilities",
+      "search_home_services",
+      "search_text",
+      "verify_offer"
+    ],
+    "source": "self_reported"
   }
 }

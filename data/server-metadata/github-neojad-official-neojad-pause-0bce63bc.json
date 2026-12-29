@@ -20,5 +20,8 @@
     "Genspark",
     "any remote MCP client"
   ],
-  "license": "MIT (README and mcp.json only, see NOTICE.md)"
+  "license": "MIT (README and mcp.json only, see NOTICE.md)",
+  "links": {
+    "endpoint": "https://neojad.fr/wp-json/neojad/v1/pause-mcp"
+  }
 }
