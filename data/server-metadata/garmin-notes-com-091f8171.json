@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "garmin-notes-com-091f8171",
+  "source": {
+    "issue": 13733,
+    "projectUrl": "https://garmin-notes.com/"
+  },
+  "links": {
+    "endpoint": "https://garmin-notes.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  }
+}

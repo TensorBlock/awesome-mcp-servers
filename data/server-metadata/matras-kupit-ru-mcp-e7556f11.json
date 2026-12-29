@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "matras-kupit-ru-mcp-e7556f11",
+  "source": {
+    "issue": 13765,
+    "projectUrl": "https://matras-kupit.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://matras-kupit.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

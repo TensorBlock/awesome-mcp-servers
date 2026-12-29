@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kakplatit-ru-mcp-8415dd00",
+  "source": {
+    "issue": 13732,
+    "projectUrl": "https://kakplatit.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://kakplatit.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
