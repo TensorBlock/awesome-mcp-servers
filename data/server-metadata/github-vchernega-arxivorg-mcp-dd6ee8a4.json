@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vchernega-arxivorg-mcp-dd6ee8a4",
+  "source": {
+    "issue": 13720,
+    "projectUrl": "https://github.com/vchernega/arxivorg-mcp"
+  },
+  "links": {
+    "endpoint": "https://arxivorg.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

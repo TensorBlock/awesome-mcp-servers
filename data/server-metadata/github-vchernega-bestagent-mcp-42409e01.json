@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vchernega-bestagent-mcp-42409e01",
+  "source": {
+    "issue": 13721,
+    "projectUrl": "https://github.com/vchernega/bestagent-mcp"
+  },
+  "links": {
+    "endpoint": "https://bestagent-ai.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

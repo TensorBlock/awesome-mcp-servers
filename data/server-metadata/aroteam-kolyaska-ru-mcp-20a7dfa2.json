@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "aroteam-kolyaska-ru-mcp-20a7dfa2",
+  "source": {
+    "issue": 13774,
+    "projectUrl": "https://aroteam-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://aroteam-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
