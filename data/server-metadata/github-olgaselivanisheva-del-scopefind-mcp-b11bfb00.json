@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-olgaselivanisheva-del-scopefind-mcp-b11bfb00",
+  "source": {
+    "issue": 13652,
+    "projectUrl": "https://github.com/olgaselivanisheva-del/scopefind-mcp"
+  },
+  "links": {
+    "endpoint": "https://scopefind-pilot.up.railway.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP TypeScript SDK (StreamableHTTPClientTransport",
+    "tested)",
+    "Claude Desktop (remote connector)"
+  ],
+  "license": "Hosted service. No open-source license declared for the server or data."
+}
