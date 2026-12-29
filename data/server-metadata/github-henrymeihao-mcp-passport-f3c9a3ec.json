@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-henrymeihao-mcp-passport-f3c9a3ec",
+  "source": {
+    "issue": 13637,
+    "projectUrl": "https://github.com/henrymeihao/mcp-passport"
+  },
+  "links": {
+    "endpoint": "https://mcp.example.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "OWNER_LOGIN_SECRET",
+      "VAULT_ENCRYPTION_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "claude.ai",
+    "Codex CLI",
+    "Cursor",
+    "ChatGPT"
+  ],
+  "license": "MIT"
+}
