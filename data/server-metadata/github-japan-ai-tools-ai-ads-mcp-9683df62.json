@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-japan-ai-tools-ai-ads-mcp-9683df62",
+  "source": {
+    "issue": 13560,
+    "projectUrl": "https://github.com/japan-ai-tools/ai-ads-mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "RAPIDAPI_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "MCP clients that start stdio servers"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-shenbushou-juzi-bridge-79765c96",
+  "source": {
+    "issue": 13615,
+    "projectUrl": "https://github.com/shenbushou/juzi_bridge"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Clients supporting Streamable HTTP with a user-supplied endpoint URL"
+  ],
+  "license": "Paid VSIX distribution. Full source code is not published."
+}
