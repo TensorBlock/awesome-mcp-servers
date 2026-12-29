@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "progulochnaya-kolyaska-ru-mcp-9c60873b",
+  "source": {
+    "issue": 13759,
+    "projectUrl": "https://progulochnaya-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://progulochnaya-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
