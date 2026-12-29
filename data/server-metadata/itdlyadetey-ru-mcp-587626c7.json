@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "itdlyadetey-ru-mcp-587626c7",
+  "source": {
+    "issue": 13751,
+    "projectUrl": "https://itdlyadetey.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://itdlyadetey.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
