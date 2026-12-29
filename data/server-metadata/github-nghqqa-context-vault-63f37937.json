@@ -5,17 +5,8 @@
     "issue": 13505,
     "projectUrl": "https://github.com/nghqqa/context-vault"
   },
-  "install": {
-    "commands": [
-      "MCP guide for Cursor & Claude Code: https://vault.nghqqa.cn/en/mcp-memory-server/"
-    ],
-    "env": [],
-    "confidence": "medium"
+  "links": {
+    "docs": "https://vault.nghqqa.cn/en/mcp-memory-server/"
   },
-  "auth": {
-    "type": "unknown",
-    "notes": [
-      "Website & setup guide: https://vault.nghqqa.cn/en/ MCP guide for Cursor & Claude Code: https://vault.nghqqa.cn/en/mcp-memory-server/ MIT-licensed Python local MCP server (installable from https://github.com/nghqqa/context-vault)."
-    ]
-  }
+  "license": "MIT"
 }
