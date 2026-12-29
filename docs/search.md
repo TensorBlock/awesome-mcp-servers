@@ -121,6 +121,7 @@ Servers providing web search capabilities or interfacing with specialized search
 - [Furafrafrfr/googler](https://github.com/Furafrafrfr/googler): Facilitates Google searches and compiles results using Gemini for command-line use.
 - [skeet-build/opensearch](https://github.com/skeet-build/opensearch): Facilitates read-only access to OpenSearch clusters, allowing LLMs to inspect indices and execute queries.
 - [qianlima365/zhipu-web-search-mcp](https://github.com/qianlima365/zhipu-web-search-mcp): Facilitates web network searches using Zhipu AI through an MCP tool.
+- [Wayback Machine Snapshots MCP](https://github.com/mambalabsdev/mcp-wayback-machine-snapshots): List archived captures for a URL or domain and optionally retrieve archived page text. Each query starts an Apify actor run, requires an Apify API token, and can incur Apify charges.
 - [KakPlatit Payment Guides](https://kakplatit.ru/mcp/): Look up subscription and card comparison guides.
 - [RmMargt/searchAPI-mcp](https://github.com/RmMargt/searchAPI-mcp): Facilitates AI assistants in accessing Google Maps, Flights, Hotels, and other services through a unified search API interface.
 - [zizzfizzix/mcp-server-indexnow](https://github.com/zizzfizzix/mcp-server-indexnow): Facilitates URL indexing requests via the IndexNow protocol, enhancing content discovery and indexing speed for MCP-compatible clients.
