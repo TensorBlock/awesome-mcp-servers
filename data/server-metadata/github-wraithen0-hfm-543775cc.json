@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-wraithen0-hfm-543775cc",
+  "source": {
+    "issue": 13581,
+    "projectUrl": "https://github.com/wraithen0/hfm"
+  },
+  "install": {
+    "commands": [
+      "uvx hfm@0.1.2 mcp --read-only"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "license": "MIT"
+}
