@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "beremennostirody-ru-mcp-1d9b532f",
+  "source": {
+    "issue": 13734,
+    "projectUrl": "https://beremennostirody.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://beremennostirody.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
