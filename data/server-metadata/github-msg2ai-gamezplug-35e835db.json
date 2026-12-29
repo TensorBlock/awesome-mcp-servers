@@ -19,5 +19,20 @@
     "ChatGPT",
     "Claude"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @bartrtl in #13478 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13478: Server: GamezPlug Server id: github-msg2ai-gamezplug-35e835db Maintainer proof: - GitHub org/repo access: - Preferred maintainer handle: - Notes:",
+      "Requested profile metadata in #13478: Category: Search Transport: streamable-http Auth: none Install confidence: low License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@bartrtl"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
