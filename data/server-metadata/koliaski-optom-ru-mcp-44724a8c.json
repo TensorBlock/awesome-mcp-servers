@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "koliaski-optom-ru-mcp-44724a8c",
+  "source": {
+    "issue": 13745,
+    "projectUrl": "https://www.koliaski-optom.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://www.koliaski-optom.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
