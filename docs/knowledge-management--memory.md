@@ -211,6 +211,7 @@ Servers connecting to personal knowledge bases, flashcard apps, building/queryin
 - [dragonjump/mcp-ARCknowledge](https://github.com/dragonjump/mcp-ARCknowledge): Bridge all your custom webhook endpoints into a unified configuration for efficient knowledge base management and querying.
 - [R3Wlad/mcp-notion-server](https://github.com/R3Wlad/mcp-notion-server): Facilitates interaction between Claude and Notion workspaces through a dedicated MCP server.
 - [sifue/zen-syllabus-mcp](https://github.com/sifue/zen-syllabus-mcp): Facilitates access to ZEN University's syllabus content through an MCP server implementation.
+- [SolvedList](https://github.com/solvedlist/solvedlist-mcp): Search a catalog of technical fixes by symptom and review the reported cause and verification steps. Public search is read-only and needs no key; contributing or updating entries requires an API key.
 - [D-lyw/ckb-docs-mcp](https://github.com/D-lyw/ckb-docs-mcp): Facilitates semantic search of CKB ecosystem documents and code using the NervePuppy API and vector database integration.
 - [SonLee369/mcpdemo](https://github.com/SonLee369/mcpdemo): A comprehensive collection of reference implementations for the Model Context Protocol, showcasing secure and controlled access to tools and data sources for LLMs.
 - [angelsen/grail](https://github.com/angelsen/grail): Grail is an AI-powered pattern management system for Claude Code, enabling efficient organization, discovery, and application of code patterns through semantic search and MCP server integration.
