@@ -2,11 +2,12 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-olgaselivanisheva-del-scopefind-mcp-b11bfb00",
   "source": {
-    "issue": 13652,
+    "issue": 13671,
     "projectUrl": "https://github.com/olgaselivanisheva-del/scopefind-mcp"
   },
   "links": {
-    "endpoint": "https://scopefind-pilot.up.railway.app/mcp"
+    "endpoint": "https://scopefind-pilot.up.railway.app/mcp",
+    "docs": "https://scopefind-pilot.up.railway.app/home-services-api"
   },
   "transport": [
     "streamable-http"
@@ -20,5 +21,26 @@
     "tested)",
     "Claude Desktop (remote connector)"
   ],
-  "license": "Hosted service. No open-source license declared for the server or data."
+  "license": "Hosted service. No open-source license declared for the server or data.",
+  "name": "Scopefind",
+  "tools": {
+    "count": 8,
+    "names": [
+      "free_room_layouts",
+      "list_service_areas",
+      "report_outcome",
+      "request_quote",
+      "search_capabilities",
+      "search_home_services",
+      "search_text",
+      "verify_offer"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13671. Source: The install config already points to the correct remote URL. Please recheck the low install confidence and tool list using tools/list and the read-only list_service_areas tool. The remote server requires no..."
+    ]
+  }
 }
