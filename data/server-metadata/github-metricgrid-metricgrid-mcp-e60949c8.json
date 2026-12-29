@@ -10,8 +10,7 @@
       "npx -y @metricgrid/mcp-server"
     ],
     "env": [
-      "APIFY_TOKEN",
-      "YOUR_APIFY_TOKEN"
+      "APIFY_TOKEN"
     ],
     "confidence": "medium"
   },
@@ -21,7 +20,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key The server needs the user's Apify token (`APIFY_TOKEN`). No government API key is required."
+      "Requires an Apify token; Apify bills actor usage per event."
     ]
   },
   "clients": [
