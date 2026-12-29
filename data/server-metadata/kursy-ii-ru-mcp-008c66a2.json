@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kursy-ii-ru-mcp-008c66a2",
+  "source": {
+    "issue": 13750,
+    "projectUrl": "https://kursy-ii.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://kursy-ii.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
