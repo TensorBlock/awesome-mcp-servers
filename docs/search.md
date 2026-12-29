@@ -887,3 +887,4 @@ Servers providing web search capabilities or interfacing with specialized search
 - [Koliaski Krovatki](https://github.com/vchernega/koliaski-krovatki-mcp): Compare baby products and match strollers to a family’s needs.
 - [Mamy s Nami](https://github.com/vchernega/mamisnami-mcp): Find resale offers and plan a set of baby essentials.
 - [AgentIII AI Marketplace](https://github.com/vchernega/agentiii-mcp): Search a Russian directory of AI agents by business function.
+- [Harber-Glaves/bookstorez](https://github.com/Harber-Glaves/bookstorez): This MCP server lets agents write an ebook with someone, turn it into a designed PDF with a cover, and leave it as a draft in that person's Bookstorez shop. They can also fill in a listing, add files and pictures, and say what each draft still needs. Nothing goes on sale until the person presses Publish.
