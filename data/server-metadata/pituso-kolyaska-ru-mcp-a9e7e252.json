@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "pituso-kolyaska-ru-mcp-a9e7e252",
+  "source": {
+    "issue": 13796,
+    "projectUrl": "https://pituso-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://pituso-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
