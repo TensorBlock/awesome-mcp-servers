@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-airalabs-hq-waconnect-fbf57d08",
+  "source": {
+    "issue": 13511,
+    "projectUrl": "https://github.com/airalabs-hq/waconnect"
+  },
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Antigravity",
+    "Cursor",
+    "Claude Desktop",
+    "Codex",
+    "Gemini CLI",
+    "VS Code",
+    "OpenClaw",
+    "Windsurf",
+    "OpenCode",
+    "Zed",
+    "Cline",
+    "Kiro",
+    "Trae",
+    "Roo Code",
+    "Amp",
+    "Goose",
+    "LM Studio"
+  ],
+  "license": "MIT"
+}
