@@ -6,7 +6,9 @@
     "projectUrl": "https://github.com/olgaselivanisheva-del/scopefind-mcp"
   },
   "links": {
-    "endpoint": "https://scopefind-pilot.up.railway.app/mcp"
+    "endpoint": "https://scopefind-pilot.up.railway.app/mcp",
+    "homepage": "https://scopefind-pilot.up.railway.app",
+    "docs": "https://scopefind-pilot.up.railway.app/home-services-api"
   },
   "transport": [
     "streamable-http"
@@ -20,5 +22,22 @@
     "tested)",
     "Claude Desktop (remote connector)"
   ],
-  "license": "Hosted service. No open-source license declared for the server or data."
+  "license": "Hosted service. No open-source license declared for the server or data.",
+  "name": "Scopefind",
+  "description": "Compare US home service providers and visualization studios by coverage, scope, published prices and reported durations. Oakfold Studio operates the index and is listed in it.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @olgaselivanisheva-del in #13670 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13670: This account owns the public repository for Scopefind. Please associate this existing profile with the repository maintainer. The release manifest and the official registry identify the same hosted server....",
+      "Requested profile metadata in #13670: Name: Scopefind Website: https://scopefind-pilot.up.railway.app Docs URL: https://scopefind-pilot.up.railway.app/home-services-api Description: Compare US home service providers and visualization studios by..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@olgaselivanisheva-del"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
