@@ -8,13 +8,6 @@
   "links": {
     "endpoint": "https://dzialkopedia.pl/mcp"
   },
-  "install": {
-    "commands": [
-      "npx skills add Dzialkopedia/dzialkopedia-mcp"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "streamable-http"
   ],
