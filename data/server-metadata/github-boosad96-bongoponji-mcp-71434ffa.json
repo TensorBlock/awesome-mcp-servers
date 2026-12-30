@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-boosad96-bongoponji-mcp-71434ffa",
+  "source": {
+    "issue": 14004,
+    "projectUrl": "https://github.com/Boosad96/bongoponji-mcp"
+  },
+  "links": {
+    "endpoint": "https://bongoponji.com/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "ChatGPT"
+  ],
+  "license": "MIT"
+}
