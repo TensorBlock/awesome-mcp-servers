@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-longfellow1-penpal-5dd678ca",
+  "source": {
+    "issue": 13966,
+    "projectUrl": "https://github.com/Longfellow1/penpal"
+  },
+  "install": {
+    "commands": [
+      "uvx penpal-mcp==0.6.0"
+    ],
+    "env": [
+      "PENPAL_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex CLI (MCP protocol-level simulated client tests)",
+    "Cursor (documented configuration",
+    "not real-device verified). Other stdio clients require manual configuration and scoped grants."
+  ],
+  "license": "Apache-2.0"
+}
