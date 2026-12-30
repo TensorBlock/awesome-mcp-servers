@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "uvx --from git+https://github.com/liuke2017-creator/smartcheck-global-mcp smartcheck-global-mcp (or python smartcheck_mcp_server.py; zero third-party dependencies, no API keys required)"
+      "uvx --from git+https://github.com/liuke2017-creator/smartcheck-global-mcp smartcheck-global-mcp"
     ],
     "env": [],
     "confidence": "medium"
