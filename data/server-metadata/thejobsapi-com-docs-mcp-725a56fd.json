@@ -14,7 +14,7 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "oauth",
+    "type": "api-key",
     "notes": [
       "API key in the X-API-Key header at the endpoint above. For OAuth clients use https://thejobsapi.com/mcp/oauth instead."
     ]
