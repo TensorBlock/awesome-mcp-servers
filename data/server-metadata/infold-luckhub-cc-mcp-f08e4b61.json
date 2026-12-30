@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "infold-luckhub-cc-mcp-f08e4b61",
+  "source": {
+    "issue": 13953,
+    "projectUrl": "https://infold.luckhub.cc/mcp"
+  },
+  "links": {
+    "endpoint": "https://infold.luckhub.cc/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_INFOLD_MCP_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
