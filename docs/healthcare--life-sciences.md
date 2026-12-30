@@ -1,6 +1,7 @@
 ## ❤️ Healthcare & Life Sciences
 
 Servers integrating with healthcare standards, medical literature databases, bioinformatics resources, or specific healthcare platforms.
+- [CPAPcompare.com](https://cpapcompare.com/data): Free, read-only US cash-pay CPAP price, Medicare CMS HCPCS billing code (E0601, A7030-A7046, A4604), and 10-retailer return-policy comparison MCP server (`com.cpapcompare/us-cpap-prices`). Covers 95 official OEM MPNs across ResMed, Philips Respironics DreamWear, Fisher & Paykel, React Health Luna G3, and Transcend with delivered order math (shipping counted once per shop) and per-seller unopened restocking fees vs. complete-mask fit guarantees. 5 tools (`compare_cpap_machines`, `compare_cpap_masks`, `lookup_resmed_mpn`, `lookup_hcpcs_code`, `compare_cpap_basket`). Remote Streamable HTTP at `https://cpapcompare.com/api/mcp`; no authentication or API key; zero PHI. [Website](https://cpapcompare.com) · [Open Dataset](https://github.com/founden-bot/us-cpap-prices-mcp) · [Return Policies JSON](https://cpapcompare.com/return-policies.json).
 - [FDA Clearance and Recall Monitor MCP](https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor): Search openFDA for 510(k) clearances, PMA approvals, and device, drug, or food recalls by company, product code, or date. The stdio server runs a billed Apify actor and requires an Apify API token.
 
 
