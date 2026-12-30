@@ -7,7 +7,8 @@
   },
   "links": {
     "repo": "https://github.com/meetglimpse/google-trends-mcp-server",
-    "endpoint": "https://api.meetglimpse.com/mcp"
+    "endpoint": "https://api.meetglimpse.com/mcp",
+    "docs": "https://github.com/meetglimpse/google-trends-mcp-server#connect-your-assistant"
   },
   "transport": [
     "streamable-http"
@@ -17,5 +18,15 @@
     "notes": [
       "oauth"
     ]
-  }
+  },
+  "install": {
+    "confidence": "medium"
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex",
+    "Grok Build"
+  ]
 }
