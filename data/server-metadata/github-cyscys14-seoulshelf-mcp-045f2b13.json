@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cyscys14-seoulshelf-mcp-045f2b13",
+  "source": {
+    "issue": 13936,
+    "projectUrl": "https://github.com/CYSCYS14/seoulshelf-mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "MIT for the docs and client examples; the hosted server source is not public"
+}
