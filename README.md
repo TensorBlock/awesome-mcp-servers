@@ -43,7 +43,6 @@ Choose the path that matches what you want to do.
 
 **If you maintain an MCP server:**
 
-- [AdValorem Starknet MCP](https://github.com/ValoremFoundation/advalorem-starknet-civic/tree/main/mcp) - Zero-dependency Starknet Mainnet MCP server (v2.2.0, 13 tools) for 2.00% STRK & BTC staking/delegation pools, live validator/delegator leaderboard, Hyperliquid perps funding scanner, AVNU Paymaster swaps, AgentNet, and Civic RWA/UBI vaults.
 - Share your public MCP profile from [https://www.tensorblock.co/mcp](https://www.tensorblock.co/mcp) so users can inspect metadata, install configs, source links, and badges without reading the raw markdown.
 - Add your server to the best category under [Browse by Category](#browse-by-category), or use the [Add MCP server issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=add-mcp-server.yml).
 - Improve your existing entry with install command, transport, auth requirements, supported clients, docs URL, license, endpoint, and tool details. Use the [metadata issue form](https://github.com/TensorBlock/awesome-mcp-servers/issues/new?template=improve-metadata.yml) if you do not want to open a PR directly; when the profile id and structured values are clear, automation drafts a metadata sidecar PR for maintainer review.
