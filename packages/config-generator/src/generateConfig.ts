@@ -267,6 +267,10 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
     return firstArg === "start" || firstArg === "connect";
   }
 
+  if (binaryName === "waconnect") {
+    return firstArg === "stdio" && parts.length === 2;
+  }
+
   if (binaryName === "localcloud" || binaryName === "lc") {
     return firstArg === "mcp" && parts[2] !== "install";
   }
