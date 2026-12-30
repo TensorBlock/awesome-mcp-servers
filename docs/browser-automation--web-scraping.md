@@ -684,4 +684,3 @@ Servers using tools for browser control, automation, and extracting content from
 - [India Mca Company Data MCP (mambalabsdev/mcp-india-mca-company-data)](https://github.com/mambalabsdev/mcp-india-mca-company-data): India Mca Company Data. It runs a Mamba Labs actor on Apify and returns structured JSON.
 - [Spain Company Directory MCP (mambalabsdev/mcp-spain-company-directory)](https://github.com/mambalabsdev/mcp-spain-company-directory): Spain Company Directory. It runs a Mamba Labs actor on Apify and returns structured JSON.
 - [Europages Suppliers MCP (mambalabsdev/mcp-europages-suppliers)](https://github.com/mambalabsdev/mcp-europages-suppliers): Europages Suppliers. It runs a Mamba Labs actor on Apify and returns structured JSON.
-- [Sec Form4 Insider Trades MCP (mambalabsdev/mcp-sec-form4-insider-trades)](https://github.com/mambalabsdev/mcp-sec-form4-insider-trades): Sec Form4 Insider Trades. It runs a Mamba Labs actor on Apify and returns structured JSON.
