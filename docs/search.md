@@ -892,4 +892,5 @@ Servers providing web search capabilities or interfacing with specialized search
 - [Mamy s Nami](https://github.com/vchernega/mamisnami-mcp): Find resale offers and plan a set of baby essentials.
 - [AgentIII AI Marketplace](https://github.com/vchernega/agentiii-mcp): Search a Russian directory of AI agents by business function.
 - [HeatmapSEO](https://github.com/BennettBlackCode/heatmapseo): Scan Google Maps rankings across a grid, compare competitors, and retrieve PNG heatmaps. Agents can start scans and schedule recurring checks, which can incur usage charges. The hosted MCP requires OAuth or an API key to call tools.
+- [itjustclicked](https://github.com/listerai/itjustclicked): Ask for a category and get a shortlist of software or agencies in groups by buyer need, with a short reason for each pick. It can also show every list a company is on.
 - [Lister](https://github.com/listerai/lister-mcp): Search top 10 rankings of software, AI tools and agencies by topic, read all ten companies in order with a verdict on each, or look up one company to see every ranking it appears in.
