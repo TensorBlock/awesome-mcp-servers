@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "blendicons-com-mcp-f8a63237",
+  "source": {
+    "issue": 13950,
+    "projectUrl": "https://blendicons.com/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.blendicons.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
