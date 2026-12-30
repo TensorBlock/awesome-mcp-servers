@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npx -y github:wifi-x-be/WE-Crawl"
+      "npx -y github:wifi-x-be/WE-Crawl mcp"
     ],
     "env": [],
     "confidence": "medium"
