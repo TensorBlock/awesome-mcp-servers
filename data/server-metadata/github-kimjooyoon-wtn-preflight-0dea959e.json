@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kimjooyoon-wtn-preflight-0dea959e",
+  "source": {
+    "issue": 14006,
+    "projectUrl": "https://github.com/kimjooyoon/wtn-preflight"
+  },
+  "links": {
+    "endpoint": "https://wtn.global/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "unknown"
+}
