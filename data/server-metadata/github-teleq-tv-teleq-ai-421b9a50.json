@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-teleq-tv-teleq-ai-421b9a50",
+  "source": {
+    "issue": 13945,
+    "projectUrl": "https://github.com/teleq-tv/teleq-ai",
+    "previousProjectUrls": [
+      "https://github.com/max4et/teleq-ai"
+    ]
+  },
+  "links": {
+    "docs": "https://teleq.online/ai/",
+    "endpoint": "https://relay.teleq.online/mcp"
+  },
+  "transport": ["stdio", "streamable-http"],
+  "auth": {
+    "type": "oauth",
+    "notes": ["OAuth 2.1 for the remote relay; local stdio requires pairing with a code shown on the TV."]
+  },
+  "clients": ["Claude Code", "Claude Desktop", "ChatGPT", "Cursor", "Gemini CLI", "VS Code"],
+  "license": "MIT"
+}
