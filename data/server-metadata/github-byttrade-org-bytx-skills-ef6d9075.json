@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-byttrade-org-bytx-skills-ef6d9075",
+  "source": {
+    "issue": 14039,
+    "projectUrl": "https://github.com/byttrade-org/bytx-skills"
+  },
+  "install": {
+    "commands": [
+      "uvx --from bytx-trader@latest bytx-trader-mcp"
+    ],
+    "env": [
+      "BYTX_API_KEY",
+      "BYTX_SECRET"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "MIT (depends on the bytx library, which is source-available)"
+}
