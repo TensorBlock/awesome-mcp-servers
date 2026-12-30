@@ -2,6 +2,8 @@
 - [mcp-switchboard](https://github.com/oguzhan-yildirim/mcp-switchboard): One-click MCP server profiles, context-token budgets, dry-run diffs, atomic rollback backups, and cross-agent config sync. Install: `npx -y @oguzhan-yildirim/mcp-switchboard`. Transport: stdio. Auth: none. License: MIT.
 ## 🛠️ Developer Productivity & Utilities
 
+- [Vibesmena MCP](https://github.com/skarndb/vibesmena-mcp): Zero-dependency read-only stdio MCP server for 38 Russian vibe-coding guides, AGENTS.md practices, live anonymized community stats, and @VibechangeBot partner matching info. Tools (4): `search_vibesmena_guides`, `get_vibesmena_guide`, `get_vibesmena_stats`, `get_vibesmena_bot_link`. Install: `npx -y github:skarndb/vibesmena-mcp`. Transport: stdio. Auth: none. Clients: Cursor, Claude Code, Codex, Claude Desktop. Docs: https://vibesmena.ru/en/. License: MIT.
+
 Servers enhancing developer workflows, integrating with IDEs, accessing documentation, API exploration, code generation helpers, or general dev utilities.
 
 - [ada-pdf-mcp](https://github.com/ww1049282751/ada-pdf-mcp): Zero-dependency local MCP server for deterministic ISO 14289-1 (PDF/UA) accessibility auditing, DOJ ADA Title II 3-bucket triage ($5–$25/page remediation cost estimation), and single-column WCAG 2.1 AA HTML5 + WordPress Gutenberg reflow with strict SSRF and `--allowed-dir` local sandbox protection. Tools (2): `audit_pdf_accessibility`, `reflow_pdf_to_wcag_html`. Install: `npx -y github:ww1049282751/ada-pdf-mcp`. Transport: stdio. Auth: none. Clients: Claude Desktop, Cursor, Windsurf, Antigravity. License: MIT.
