@@ -5,12 +5,11 @@
     "issue": 14116,
     "projectUrl": "https://github.com/KCommader/eternal-context-engine"
   },
-  "links": {
-    "endpoint": "http://127.0.0.1:8766/mcp"
-  },
   "install": {
     "commands": [
-      "MCP stdio: `ece mcp` (or HTTP on `http://127.0.0.1:8766/mcp` with optional `OMNI_MCP_KEY` bearer token)."
+      "uv tool install git+https://github.com/KCommader/eternal-context-engine",
+      "ece setup",
+      "ece mcp"
     ],
     "env": [
       "OMNI_MCP_KEY"
@@ -23,7 +22,9 @@
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "Local stdio does not require authentication. The optional self-hosted HTTP server supports bearer-token authentication."
+    ]
   },
   "clients": [
     "Claude Code",
