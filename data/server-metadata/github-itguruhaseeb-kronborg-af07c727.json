@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-itguruhaseeb-kronborg-af07c727",
+  "source": {
+    "issue": 14083,
+    "projectUrl": "https://github.com/itguruhaseeb/kronborg"
+  },
+  "install": {
+    "commands": [
+      "docker compose --profile demo up -d (see README)"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "docker compose --profile demo up -d (see README)"
+    ]
+  },
+  "license": "AGPL-3.0"
+}
