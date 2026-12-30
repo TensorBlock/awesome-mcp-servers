@@ -18,5 +18,8 @@
     "ChatGPT",
     "Cursor"
   ],
-  "license": "MIT for the docs and client examples; the hosted server source is not public"
+  "license": "MIT for the docs and client examples; the hosted server source is not public",
+  "links": {
+    "endpoint": "https://tripshelf.pages.dev/mcp/all"
+  }
 }
