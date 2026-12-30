@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-valoremfoundation-agentnet-dff4c3a4",
+  "source": {
+    "issue": 14088,
+    "projectUrl": "https://github.com/ValoremFoundation/agentnet"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Bundled Node.js and Python clients"
+  ],
+  "license": "Unknown"
+}
