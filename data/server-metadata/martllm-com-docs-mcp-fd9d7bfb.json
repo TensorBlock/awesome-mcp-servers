@@ -2,10 +2,10 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "martllm-com-docs-mcp-fd9d7bfb",
   "source": {
-    "issue": 5351,
-    "projectUrl": "https://martllm.com/docs/mcp?ref=agent:awesome-mcp-servers"
+    "issue": 14131,
+    "projectUrl": "https://github.com/AL-Global-Org/martllm"
   },
-  "description": "Make videos, pictures, music and speech from one API key over MCP. A quote call prices a request before it runs; browsing models and quoting need no key.",
+  "description": "Make videos, pictures, music, speech and 3D models from one API key over MCP. A quote call prices a request before it runs; browsing models and quoting need no key.",
   "category": "AI & LLM Integration",
   "links": {
     "repo": "https://github.com/AL-Global-Org/martllm",
@@ -38,11 +38,23 @@
       "generate_image",
       "edit_image",
       "start_video",
+      "start_videos",
       "start_music",
+      "start_3d",
       "make_speech",
+      "upload_link",
       "get_job",
-      "wait_job"
+      "wait_job",
+      "list_library",
+      "list_kits"
     ],
-    "source": "self_reported"
+    "source": "self_reported",
+    "count": 15
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #14131. Source: - Tool list on the docs page: https://martllm.com/docs/mcp - 3D models (list_models type 3d) were added to the server on 2026-12-29, along with start_3d, start_videos, upload_link, list_library and list_kits. The..."
+    ]
   }
 }
