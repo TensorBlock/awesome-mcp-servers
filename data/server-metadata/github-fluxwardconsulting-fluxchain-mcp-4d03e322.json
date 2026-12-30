@@ -12,8 +12,10 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "unknown",
+    "notes": [
+      "Public routing examples work without sign-in. Some operations require additional access."
+    ]
   },
   "clients": [
     "Claude Desktop",
