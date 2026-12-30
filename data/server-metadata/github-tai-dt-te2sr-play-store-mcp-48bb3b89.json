@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "TE2SR Play Store & App Store Release",
+  "description": "Free, zero-auth, read-only Streamable HTTP MCP server for Google Play 12x14 closed testing timelines, April 2027 foldable screenshot validation (1:1, 4:3, 10:16), Production Access Questionnaire linting, and App Store release checklists.",
+  "links": {
+    "homepage": "https://te2sr.com",
+    "docs": "https://te2sr.com/tools/mcp-server"
+  },
+  "id": "github-tai-dt-te2sr-play-store-mcp-48bb3b89",
+  "source": {
+    "issue": 14129,
+    "projectUrl": "https://github.com/Tai-DT/te2sr-play-store-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @Tai-DT in #14129 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14129: I am the owner of https://github.com/Tai-DT/te2sr-play-store-mcp and te2sr.com. Official MCP Registry listing (domain-verified via Ed25519 /.well-known/mcp-registry-auth): com.te2sr/play-store-release Server Card...",
+      "Requested profile metadata in #14129: Name: TE2SR Play Store & App Store Release Website: https://te2sr.com Docs URL: https://te2sr.com/tools/mcp-server Description: Free, zero-auth, read-only Streamable HTTP MCP server for Google Play 12x14 closed..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@Tai-DT"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
