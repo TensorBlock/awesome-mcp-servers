@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kcommader-eternal-context-engine-fdae0d0a",
+  "source": {
+    "issue": 14116,
+    "projectUrl": "https://github.com/KCommader/eternal-context-engine"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:8766/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP stdio: `ece mcp` (or HTTP on `http://127.0.0.1:8766/mcp` with optional `OMNI_MCP_KEY` bearer token)."
+    ],
+    "env": [
+      "OMNI_MCP_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Grok",
+    "Gemini CLI",
+    "Cursor",
+    "Zed",
+    "any MCP client"
+  ],
+  "license": "AGPL-3.0-only"
+}
