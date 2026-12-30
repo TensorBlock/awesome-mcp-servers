@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "agentstack-optifusehq-com-24f5c42b",
+  "source": {
+    "issue": 14062,
+    "projectUrl": "https://agentstack.optifusehq.com/"
+  },
+  "links": {
+    "endpoint": "https://agentstack.optifusehq.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "unknown"
+}
