@@ -9,10 +9,7 @@
     "commands": [
       "uvx --from bytx-trader@latest bytx-trader-mcp"
     ],
-    "env": [
-      "BYTX_API_KEY",
-      "BYTX_SECRET"
-    ],
+    "env": [],
     "confidence": "medium"
   },
   "transport": [
@@ -20,7 +17,9 @@
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "Paper trading requires no credentials. Exchange demo mode requires exchange demo credentials."
+    ]
   },
   "clients": [
     "Claude Desktop",
