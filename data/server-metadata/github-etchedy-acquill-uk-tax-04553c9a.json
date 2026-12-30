@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-etchedy-acquill-uk-tax-04553c9a",
+  "source": {
+    "issue": 13900,
+    "projectUrl": "https://github.com/Etchedy/acquill-uk-tax"
+  },
+  "links": {
+    "endpoint": "https://tax-uk.acquill.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code and other clients that take remote MCP servers"
+  ],
+  "license": "unknown"
+}
