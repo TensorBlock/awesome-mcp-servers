@@ -10,6 +10,7 @@
       "uvx penpal-mcp==0.6.0"
     ],
     "env": [
+      "PENPAL_CLIENT",
       "PENPAL_TOKEN"
     ],
     "confidence": "medium"
@@ -20,14 +21,14 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "PENPAL_CLIENT and PENPAL_TOKEN must match the same locally issued grant. Scope the grant to the categories the client needs.",
+      "Requires macOS 12 or later and the matching Penpal 0.6.0 daemon, installed and initialized separately. The uvx command starts only the MCP server."
     ]
   },
   "clients": [
     "Claude Code",
-    "Codex CLI (MCP protocol-level simulated client tests)",
-    "Cursor (documented configuration",
-    "not real-device verified). Other stdio clients require manual configuration and scoped grants."
+    "Codex CLI",
+    "Cursor"
   ],
   "license": "Apache-2.0"
 }
