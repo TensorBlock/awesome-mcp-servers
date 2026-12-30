@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "cs2-sh-docs-quickstart-0f252b26",
+  "source": {
+    "projectUrl": "https://cs2.sh/docs/quickstart#connect-the-docs-mcp-server"
+  },
+  "name": "cs2.sh Docs",
+  "description": "Search and read the cs2.sh docs, the price API for Counter-Strike 2 skins.",
+  "links": {
+    "docs": "https://cs2.sh/docs/quickstart#connect-the-docs-mcp-server",
+    "homepage": "https://cs2.sh/",
+    "endpoint": "https://cs2.sh/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http cs2sh-docs https://cs2.sh/mcp",
+      "codex mcp add cs2sh-docs --url https://cs2.sh/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "It needs no API key."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "search_docs",
+      "get_doc_page",
+      "list_doc_pages"
+    ],
+    "source": "self_reported"
+  }
+}
