@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "juntio-app-ai-assistants-8d6b622d",
+  "source": {
+    "issue": 14085,
+    "projectUrl": "https://juntio.app/ai-assistants"
+  },
+  "links": {
+    "endpoint": "https://api.juntio.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Grok",
+    "Vibe",
+    "Perplexity"
+  ],
+  "license": "unknown"
+}
