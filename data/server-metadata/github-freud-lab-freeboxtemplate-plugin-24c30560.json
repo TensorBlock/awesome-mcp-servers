@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-freud-lab-freeboxtemplate-plugin-24c30560",
+  "source": {
+    "issue": 14048,
+    "projectUrl": "https://github.com/Freud-Lab/freeboxtemplate-plugin"
+  },
+  "links": {
+    "endpoint": "https://freeboxtemplate.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT for the linked repository (setup notes and manifests). The server is hosted and its code is not public."
+}
