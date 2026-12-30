@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ralegal-com-tr-tools-ai-assistant-a11bd9e7",
+  "source": {
+    "issue": 13993,
+    "projectUrl": "https://ralegal.com.tr/tools/ai-assistant"
+  },
+  "links": {
+    "endpoint": "https://mcp.ralegal.com.tr/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "and other MCP clients that connect to remote servers"
+  ]
+}
