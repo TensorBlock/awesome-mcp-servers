@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "thejobsapi-com-docs-mcp-725a56fd",
+  "source": {
+    "issue": 14115,
+    "projectUrl": "https://thejobsapi.com/docs/mcp"
+  },
+  "description": "Search jobs by title and location, read the original posting by ID and compare counts by region or hiring system.",
+  "links": {
+    "docs": "https://thejobsapi.com/docs/mcp",
+    "endpoint": "https://api.thejobsapi.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "API key in the X-API-Key header at the endpoint above. For OAuth clients use https://thejobsapi.com/mcp/oauth instead."
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "search_jobs",
+      "get_job",
+      "job_stats"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #14115. Source: I maintain The [Jobs API](https://thejobsapi.com). The [official server card](https://thejobsapi.com/mcp/server-card) lists both hosted connection methods. The [setup guide](https://thejobsapi.com/docs/mcp) shows..."
+    ]
+  }
+}
