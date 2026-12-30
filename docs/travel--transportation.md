@@ -210,3 +210,5 @@ Servers providing data or services related to flights, trains, transportation AP
 - [HostPOP Stays](https://gethostpop.com/stays): Read-only search for HostPOP Stays, a 50-state directory of direct-booking vacation rentals where guests book straight with independent hosts. HostPOP does not charge booking fees. Connect to Streamable HTTP MCP endpoint `https://gethostpop.com/api/mcp/stays` (no authentication). Docs URL: https://gethostpop.com/llms.txt.
 
 - [FluxChain Global MCP](https://github.com/fluxwardconsulting/fluxchain-mcp): Compare sea, air and road freight routes, estimate transport emissions, check pallet capacity and model landed costs. Public routing examples work without sign-in; some operations require additional access, and the server advertises actions that can change state.
+
+- [HaoToo Trip Planner](https://github.com/haotoo-travel/skills): Create and update day-by-day itineraries, look up places and public trips, save stops and transport details, and optimize daily routes. Connect over Streamable HTTP with a HaoToo account and OAuth. Some planning operations use credits; some features require Pro.
