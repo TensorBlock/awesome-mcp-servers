@@ -8,20 +8,13 @@
   "links": {
     "endpoint": "https://howtoplanatrip.app/api/mcp"
   },
-  "install": {
-    "commands": [
-      "npx skills add haotoo-travel/skills"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "streamable-http"
   ],
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "OAuth with a HaoToo account."
     ]
   }
 }
