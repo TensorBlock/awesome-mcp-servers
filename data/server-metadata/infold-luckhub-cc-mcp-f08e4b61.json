@@ -19,7 +19,9 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "bearer",
+    "notes": [
+      "Generate a personal bearer token in Infold and send it in the Authorization header."
+    ]
   }
 }
