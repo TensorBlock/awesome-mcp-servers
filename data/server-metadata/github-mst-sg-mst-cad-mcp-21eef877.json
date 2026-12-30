@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npx -y @mst-sg/mst-cad-mcp"
+      "npx -y github:mst-sg/mst-cad-mcp"
     ],
     "env": [],
     "confidence": "medium"
