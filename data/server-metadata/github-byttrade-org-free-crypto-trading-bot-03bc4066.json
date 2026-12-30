@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "MCP command: uvx --with \"mcp>=1.2\" free-crypto-trading-bot mcp"
+      "uvx --with \"mcp>=1.2\" free-crypto-trading-bot mcp"
     ],
     "env": [
       "TREND4H_TOKEN",
@@ -16,13 +16,12 @@
     "confidence": "medium"
   },
   "transport": [
-    "stdio",
-    "streamable-http"
+    "stdio"
   ],
   "auth": {
     "type": "bearer",
     "notes": [
-      "bearer"
+      "The MCP server connects to the self-hosted bot panel with a read-only or demo-control token."
     ]
   },
   "clients": [
