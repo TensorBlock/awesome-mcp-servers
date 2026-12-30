@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "Best MCP",
+  "description": "Search 70,000+ Model Context Protocol servers in 72 categories, with install commands, remote endpoints and auth type. Updated every day.",
+  "links": {
+    "homepage": "https://bestmcp.it"
+  },
+  "id": "github-best-mcp-best-mcp-servers-940daa16",
+  "source": {
+    "issue": 14096,
+    "projectUrl": "https://github.com/best-mcp/best-mcp-servers"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @lucapiccinotti in #14096 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14096: I am the owner of the best-mcp GitHub organization and of the best-mcp/best-mcp-servers repository, and I am submitting this claim from the maintainer account @lucapiccinotti. The project website is...",
+      "Requested profile metadata in #14096: Name: Best MCP Website: https://bestmcp.it Category: Search Transport: streamable-http Endpoint: https://bestmcp.it/mcp Auth: none License: MIT Verification: verified Description: Search 70,000+ Model Context..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@lucapiccinotti"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
