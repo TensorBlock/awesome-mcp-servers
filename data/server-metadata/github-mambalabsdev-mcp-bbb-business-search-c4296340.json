@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-bbb-business-search-c4296340",
+  "source": {
+    "issue": 13970,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-bbb-business-search"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-bbb-business-search"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Requires an Apify API token. Tool calls are subject to Apify usage and actor charges."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
