@@ -2,6 +2,8 @@
 
 Servers interacting with social networks, content platforms, or feed aggregators.
 
+- [SMM RED (io.github.myRed-orbit/smm-red-mcp)](https://smm.red/api?tab=mcp): Official hosted remote MCP server for SMM RED: live SMM services catalog, extended Private Catalog, Market Stability Index, Digital Store quotes, and authenticated reseller tools (balance, orders, audits, refills, cancels, support). 28 tools total; remote Streamable HTTP at `https://smm.red/mcp`. 11 public read-only tools work without authentication and 17 account tools use an optional Bearer `smmred_mcp_` key with separate ops/order toggles and USD spend caps. Official MCP Registry id `io.github.myRed-orbit/smm-red-mcp`. Hosted implementation is proprietary; the [listing repository](https://github.com/myRed-orbit/smm-red-mcp) holds MIT-licensed docs and the registry manifest.
+
 - [MuseOn Social Growth (ai.museon.mcp/social-growth)](https://www.museon.ai/integrations): Social media growth MCP server for TikTok, Instagram, YouTube, and Xiaohongshu — competitor & Meta/TikTok ad intelligence, video hook search and scene breakdown, creator discovery and UGC briefs, authorized publishing/scheduling, and campaign analytics. 30 tools (`ugc_*`). Hosted Streamable HTTP at `https://mcp.museon.ai/mcp?toolset=ugc-ops` with OAuth 2.1 (PKCE, dynamic client registration) or Bearer API key. CLI & Agent Skills: [Museon-AI/museon-cli](https://github.com/Museon-AI/museon-cli). Docs: https://www.museon.ai/integrations.
 
 - [ContentOS](https://github.com/Ada-The-AI-Secretary-For-Phones/contentos-mcp): Review LinkedIn and X engagement, turn saved ideas into drafts and schedule posts. Connect via Streamable HTTP at `https://trycos.ai/api/mcp` with OAuth or a ContentOS API key.
