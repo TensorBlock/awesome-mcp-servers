@@ -1,6 +1,7 @@
 ## ❤️ Healthcare & Life Sciences
 
 Servers integrating with healthcare standards, medical literature databases, bioinformatics resources, or specific healthcare platforms.
+- [CPAPcompare.com](https://cpapcompare.com/data): Read-only tools for comparing US cash-pay CPAP equipment prices, shipping costs and retailer return policies, looking up OEM part numbers and Medicare HCPCS codes, and checking battery runtime and prescription rules. Hosted Streamable HTTP at `https://cpapcompare.com/api/mcp`, with no API key required. Official MCP Registry: `com.cpapcompare/us-cpap-prices`. [Open dataset](https://github.com/founden-bot/us-cpap-prices-mcp).
 - [FDA Clearance and Recall Monitor MCP](https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor): Search openFDA for 510(k) clearances, PMA approvals, and device, drug, or food recalls by company, product code, or date. The stdio server runs a billed Apify actor and requires an Apify API token.
 
 
