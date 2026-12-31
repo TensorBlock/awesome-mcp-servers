@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "didoo-ai-mcp-a9b37d72",
+  "source": {
+    "issue": 14308,
+    "projectUrl": "https://didoo.ai/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.didoo.ai"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Grok Build",
+    "other MCP clients"
+  ],
+  "license": "Hosted service is proprietary; the public Didoo Skill repository is MIT."
+}
