@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-guptaprakhariitr-web-to-markdown-mcp-f05b6592",
+  "source": {
+    "issue": 14338,
+    "projectUrl": "https://github.com/guptaprakhariitr/web-to-markdown-mcp"
+  },
+  "links": {
+    "endpoint": "https://reader.citrel.ai/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y web-to-markdown-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
