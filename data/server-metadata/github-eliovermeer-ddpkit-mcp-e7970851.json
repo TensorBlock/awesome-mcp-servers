@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-eliovermeer-ddpkit-mcp-e7970851",
+  "source": {
+    "issue": 14232,
+    "projectUrl": "https://github.com/eliovermeer/ddpkit-mcp"
+  },
+  "links": {
+    "endpoint": "https://ddpkit.online/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT"
+}
