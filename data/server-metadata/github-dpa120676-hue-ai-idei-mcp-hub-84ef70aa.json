@@ -6,7 +6,8 @@
     "projectUrl": "https://github.com/dpa120676-hue/ai-idei-mcp-hub"
   },
   "links": {
-    "endpoint": "https://ai-idei.ru/mcp/"
+    "docs": "https://ai-idei.ru/mcp/",
+    "endpoint": "https://agent-api-hub.m.ai-idei.ru/mcp/v1"
   },
   "install": {
     "commands": [],
