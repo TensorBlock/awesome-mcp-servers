@@ -2,6 +2,7 @@
 
 Servers for interacting with email, chat platforms, SMS, or notification services.
 
+- [blureshot/smsrec-mcp](https://github.com/blureshot/smsrec-mcp): Checks SMS test number prices, availability and success rates. Streamable HTTP: `https://smsrec.com/mcp`. MIT.
 - [CloseTG Channels (io.github.ardour11121231/closetg-channels)](https://github.com/ardour11121231/awesome-telegram-channels): Zero-auth hosted Streamable HTTP MCP server (`https://channels.closetg.cc/mcp`) and web search engine for 98,000+ public Chinese Telegram channels and recent 7-day posts (`search_channels`, `get_channel`, `list_topic_channels`).
 
 - [ChatAPI WeChat MCP (chatapi-site/wechat-mcp)](https://github.com/chatapi-site/wechat-mcp): Open-source zero-dependency Node.js MCP server for WeChat (29 tools, 2 resources) built on the ChatAPI REST API — read and send WeChat messages, summarize group chats, group `@mentions`, quote replies, HD images & files, contacts, QR login lifecycle, and HMAC-signed webhooks. Transport: local stdio (`node ./src/index.mjs`, Docker) and hosted Streamable HTTP (`https://chatapi.site/mcp`). Auth: `CHATAPI_API_KEY` or OAuth 2.1. Docs: https://chatapi.site/docs. License: MIT.
