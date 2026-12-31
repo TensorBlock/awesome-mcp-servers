@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mcp-focusfin-co-il-3840a3ee",
+  "source": {
+    "issue": 14140,
+    "projectUrl": "https://mcp.focusfin.co.il/"
+  },
+  "links": {
+    "endpoint": "https://mcp.focusfin.co.il/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Muse",
+    "Claude",
+    "ChatGPT (Business",
+    "Enterprise",
+    "Edu)"
+  ],
+  "license": "proprietary hosted service"
+}
