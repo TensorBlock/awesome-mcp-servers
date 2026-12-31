@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-caskeycoding-caskeycoding-public-mcp-898843fd",
+  "source": {
+    "issue": 14031,
+    "projectUrl": "https://github.com/CaskeyCoding/caskeycoding-public-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.caskeycoding.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "MIT (source code); published prose under public_mcp/data/ is Copyright (c) Eric Caskey, All Rights Reserved"
+}

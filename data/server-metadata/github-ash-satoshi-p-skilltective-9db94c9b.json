@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ash-satoshi-p-skilltective-9db94c9b",
+  "source": {
+    "issue": 14097,
+    "projectUrl": "https://github.com/Ash-Satoshi-p/skilltective"
+  },
+  "links": {
+    "endpoint": "https://www.skilltective.com/mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Grok",
+    "Copilot"
+  ],
+  "license": "PolyForm Noncommercial 1.0.0 (source available, free to use)"
+}

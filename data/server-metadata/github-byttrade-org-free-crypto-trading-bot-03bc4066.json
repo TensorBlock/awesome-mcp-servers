@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-byttrade-org-free-crypto-trading-bot-03bc4066",
+  "source": {
+    "issue": 14041,
+    "projectUrl": "https://github.com/byttrade-org/free-crypto-trading-bot"
+  },
+  "install": {
+    "commands": [
+      "uvx --with \"mcp>=1.2\" free-crypto-trading-bot mcp"
+    ],
+    "env": [
+      "TREND4H_TOKEN",
+      "TREND4H_URL"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "The MCP server connects to the self-hosted bot panel with a read-only or demo-control token."
+    ]
+  },
+  "clients": [
+    "Any MCP client with stdio support"
+  ],
+  "license": "Source-available (BYTtrade Source-Available License, not OSI open source)"
+}

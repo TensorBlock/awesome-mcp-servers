@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vsaranyuk-youtube-transcript-mcp-51c9fea3",
+  "source": {
+    "issue": 14078,
+    "projectUrl": "https://github.com/vsaranyuk/youtube-transcript-mcp"
+  },
+  "links": {
+    "endpoint": "https://subtextapi.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SUBTEXT_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-thomasaradea-eng-letterara-font-finder-mcp-6688a67f",
+  "source": {
+    "issue": 14108,
+    "projectUrl": "https://github.com/thomasaradea-eng/letterara-font-finder-mcp"
+  },
+  "links": {
+    "endpoint": "https://letterarastudio.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude.ai",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "any MCP client with remote HTTP support"
+  ],
+  "license": "unknown"
+}
