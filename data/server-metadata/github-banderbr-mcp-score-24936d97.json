@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-banderbr-mcp-score-24936d97",
+  "source": {
+    "issue": 14199,
+    "projectUrl": "https://github.com/banderBR/mcp-score"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP-compatible client (stdio)"
+  ],
+  "license": "MIT"
+}
