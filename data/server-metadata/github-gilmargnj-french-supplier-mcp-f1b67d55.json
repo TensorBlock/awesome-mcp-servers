@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gilmargnj-french-supplier-mcp-f1b67d55",
+  "source": {
+    "issue": 14348,
+    "projectUrl": "https://github.com/gilmarGNJ/french-supplier-mcp"
+  },
+  "install": {
+    "commands": [
+      "node server.mjs --check",
+      "node"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "unknown"
+}
