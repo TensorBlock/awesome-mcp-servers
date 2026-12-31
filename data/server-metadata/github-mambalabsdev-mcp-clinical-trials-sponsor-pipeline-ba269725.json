@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-clinical-trials-sponsor-pipeline-ba269725",
+  "source": {
+    "issue": 14328,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-clinical-trials-sponsor-pipeline"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-clinical-trials-sponsor-pipeline"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}
