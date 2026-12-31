@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "praxisai-legal-10f0afa1",
+  "source": {
+    "issue": 14373,
+    "projectUrl": "https://praxisai.legal"
+  },
+  "links": {
+    "endpoint": "https://praxisai.legal/a/public/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude"
+  ],
+  "license": "unknown"
+}
