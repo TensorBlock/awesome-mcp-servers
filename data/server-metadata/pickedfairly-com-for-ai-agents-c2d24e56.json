@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "pickedfairly-com-for-ai-agents-c2d24e56",
+  "source": {
+    "issue": 14342,
+    "projectUrl": "https://pickedfairly.com/for-ai-agents"
+  },
+  "links": {
+    "endpoint": "https://pickedfairly.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Proprietary"
+}

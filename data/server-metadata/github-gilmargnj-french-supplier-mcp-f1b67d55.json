@@ -5,14 +5,6 @@
     "issue": 14348,
     "projectUrl": "https://github.com/gilmarGNJ/french-supplier-mcp"
   },
-  "install": {
-    "commands": [
-      "node server.mjs --check",
-      "node"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "stdio"
   ],
