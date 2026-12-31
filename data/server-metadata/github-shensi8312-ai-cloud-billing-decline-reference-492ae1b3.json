@@ -6,17 +6,10 @@
     "projectUrl": "https://github.com/shensi8312/ai-cloud-billing-decline-reference"
   },
   "links": {
-    "endpoint": "https://yunviacard.com/api/v1/mcp"
-  },
-  "install": {
-    "commands": [
-      "npx -y -p checkout-billing-guard yunviacard-finops-mcp"
-    ],
-    "env": [],
-    "confidence": "medium"
+    "endpoint": "https://yunviacard.com/api/v1/mcp",
+    "docs": "https://yunviacard.com/en/mcp"
   },
   "transport": [
-    "stdio",
     "streamable-http"
   ],
   "auth": {
