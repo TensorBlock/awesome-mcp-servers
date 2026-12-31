@@ -54,7 +54,23 @@
     "status": "self_reported",
     "notes": [
       "self_reported — The maintainer tested initialize and tools/list with the published 0.8.1 stdio bridge in isolation. All 16 tools were returned. No terminal commands were executed in this check.",
-      "Metadata updated from issue #14167. Source: Setup: https://github.com/fortunatex-init/tabby-mcp-jc#install-and-connect Tool reference: https://github.com/fortunatex-init/tabby-mcp-jc#mcp-tools Stdio bridge:..."
+      "Metadata updated from issue #14167. Source: Setup: https://github.com/fortunatex-init/tabby-mcp-jc#install-and-connect Tool reference: https://github.com/fortunatex-init/tabby-mcp-jc#mcp-tools Stdio bridge:...",
+      "Profile claimed by @fortunatex-init in #14165 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14165: I maintain this repository and am submitting from its owner account. Release: https://github.com/fortunatex-init/tabby-mcp-jc/releases/tag/v0.8.1 Original listing:...",
+      "Requested profile metadata in #14165: Name: Tabby MCP by JC Website: https://github.com/fortunatex-init/tabby-mcp-jc Docs URL: https://github.com/fortunatex-init/tabby-mcp-jc#install-and-connect Description: Tabby MCP by JC connects AI assistants to..."
     ]
+  },
+  "name": "Tabby MCP by JC",
+  "description": "Tabby MCP by JC connects AI assistants to your open Tabby terminals. Search output in existing SSH sessions, review commands before pressing Enter, and transfer files over SFTP with separate permissions. Install tabby-mcp-jc in Tabby Settings → Plugins, restart Tabby, then open MCP Server → Clients to connect Claude Desktop, Codex or Grok Build.",
+  "links": {
+    "homepage": "https://github.com/fortunatex-init/tabby-mcp-jc",
+    "docs": "https://github.com/fortunatex-init/tabby-mcp-jc#install-and-connect"
+  },
+  "community": {
+    "maintainedBy": [
+      "@fortunatex-init"
+    ],
+    "verifiedBy": [],
+    "claimed": true
   }
 }
