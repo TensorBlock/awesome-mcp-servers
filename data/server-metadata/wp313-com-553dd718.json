@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "wp313-com-553dd718",
+  "source": {
+    "issue": 14319,
+    "projectUrl": "https://wp313.com/"
+  },
+  "links": {
+    "endpoint": "https://{site}/wp-json/wp313/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "GPL-2.0-or-later"
+}
