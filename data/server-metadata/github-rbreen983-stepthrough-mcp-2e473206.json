@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-rbreen983-stepthrough-mcp-2e473206",
+  "source": {
+    "issue": 14158,
+    "projectUrl": "https://github.com/rbreen983/stepthrough-mcp/tree/main/servers/careers"
+  },
+  "links": {
+    "endpoint": "https://ynteractive.com/mcp?set=careers"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}
