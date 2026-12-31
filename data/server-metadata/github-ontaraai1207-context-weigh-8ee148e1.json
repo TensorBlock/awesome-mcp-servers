@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ontaraai1207-context-weigh-8ee148e1",
+  "source": {
+    "issue": 14276,
+    "projectUrl": "https://github.com/ontaraai1207/context-weigh"
+  },
+  "install": {
+    "commands": [
+      "python -m pip install \".[mcp]\"",
+      "context-weigh-mcp --root /absolute/path/to/trusted/repo"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex",
+    "Claude Code",
+    "Cursor (configuration examples in the guide)"
+  ],
+  "license": "MIT"
+}
