@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "flettu-is-cf064a1f",
+  "source": {
+    "issue": 14250,
+    "projectUrl": "https://flettu.is"
+  },
+  "links": {
+    "endpoint": "https://flettu.is/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Gemini",
+    "Gemini CLI",
+    "Cursor",
+    "VS Code",
+    "v0",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Proprietary (hosted service; free beta)"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "polery-com-connector-html-2a8180f9",
+  "source": {
+    "issue": 13930,
+    "projectUrl": "https://polery.com/connector.html"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @wolfqing in #13930 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13930: Server: Polery Server id: polery-com-connector-html-2a8180f9 Maintainer proof: - GitHub org/repo access: @wolfqing - Preferred maintainer handle: @wolfqing - Notes: I maintain Polery...",
+      "Requested profile metadata in #13930: Category: Knowledge Management & Memory Transport: streamable-http Auth: oauth Install confidence: low License: unknown Verification: partial"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@wolfqing"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

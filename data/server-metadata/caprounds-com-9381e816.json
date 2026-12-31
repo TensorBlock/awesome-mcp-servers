@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "caprounds-com-9381e816",
+  "source": {
+    "issue": 14138,
+    "projectUrl": "https://caprounds.com/"
+  },
+  "links": {
+    "endpoint": "https://api.caprounds.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "Unknown"
+}

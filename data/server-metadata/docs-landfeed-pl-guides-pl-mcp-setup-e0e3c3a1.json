@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "docs-landfeed-pl-guides-pl-mcp-setup-e0e3c3a1",
+  "source": {
+    "issue": 14236,
+    "projectUrl": "https://docs.landfeed.pl/guides/pl/mcp-setup"
+  },
+  "links": {
+    "endpoint": "https://api.landfeed.pl/mcp",
+    "docs": "https://docs.landfeed.pl/guides/pl/mcp-setup"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Codex CLI",
+    "Gemini CLI",
+    "Windsurf",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}

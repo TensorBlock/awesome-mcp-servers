@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-goofmake-goofmake-mcp-2fa4da07",
+  "source": {
+    "issue": 14225,
+    "projectUrl": "https://github.com/Goofmake/goofmake-mcp"
+  },
+  "links": {
+    "endpoint": "https://goofmake.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  }
+}
