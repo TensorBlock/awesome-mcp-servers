@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "pgser-x402-micro-apis-otcmgrove-workers-dev-415341ea",
+  "source": {
+    "issue": 14362,
+    "projectUrl": "https://pgser-x402-micro-apis.otcmgrove.workers.dev/"
+  },
+  "links": {
+    "endpoint": "https://pgser-x402-micro-apis.otcmgrove.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Proprietary (closed source)"
+}
