@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yashh1323-aion-memory-fa8a5ae1",
+  "source": {
+    "issue": 14330,
+    "projectUrl": "https://github.com/yashh1323/aion-memory"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @yashh1323 in #14330 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14330: Server: AION Memory Server id: github-yashh1323-aion-memory-fa8a5ae1 Maintainer proof: - GitHub org/repo access: - Preferred maintainer handle: - Notes:",
+      "Requested profile metadata in #14330: Category: Knowledge Management & Memory Transport: stdio, streamable-http Auth: unknown Install confidence: medium License: MIT Verification: unknown"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@yashh1323"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
