@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bolotstudio-com-d65d7460",
+  "source": {
+    "issue": 14214,
+    "projectUrl": "https://bolotstudio.com"
+  },
+  "links": {
+    "endpoint": "https://bolotstudio.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
