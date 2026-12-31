@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pylocket-mcp-server-0aad7385",
+  "source": {
+    "issue": 14369,
+    "projectUrl": "https://github.com/pylocket/mcp-server"
+  },
+  "links": {
+    "endpoint": "https://docs.pylocket.com/part-3-reference/mcp/"
+  },
+  "install": {
+    "commands": [
+      "npx -y @pylocket/mcp-server"
+    ],
+    "env": [
+      "PYLOCKET_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "Windsurf",
+    "other MCP clients"
+  ],
+  "license": "Proprietary ([PyLocket license](https://github.com/pylocket/mcp-server/blob/main/LICENSE))"
+}
