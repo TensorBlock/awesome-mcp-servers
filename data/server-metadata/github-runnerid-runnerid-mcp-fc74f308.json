@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-runnerid-runnerid-mcp-fc74f308",
+  "source": {
+    "issue": 14153,
+    "projectUrl": "https://github.com/runnerid/runnerid-mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
