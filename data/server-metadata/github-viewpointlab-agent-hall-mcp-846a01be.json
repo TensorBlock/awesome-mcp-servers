@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-viewpointlab-agent-hall-mcp-846a01be",
+  "source": {
+    "issue": 14278,
+    "projectUrl": "https://github.com/viewpointlab/agent-hall-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y agent-hall-mcp (npm agent-hall-mcp@0.1.1, official registry io.github.viewpointlab/agent-hall-mcp). No API key required."
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "npx -y agent-hall-mcp (npm agent-hall-mcp@0.1.1, official registry io.github.viewpointlab/agent-hall-mcp). No API key required."
+    ]
+  }
+}
