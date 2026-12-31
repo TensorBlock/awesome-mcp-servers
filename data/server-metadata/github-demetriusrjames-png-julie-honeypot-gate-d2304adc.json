@@ -8,18 +8,13 @@
   "links": {
     "endpoint": "https://juliesecuritynetwork.com/mcp"
   },
-  "install": {
-    "commands": [
-      "npm package: julie-guard"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "streamable-http"
   ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "Free checks are limited. Paid checks use x402 on Base."
+    ]
   }
 }
