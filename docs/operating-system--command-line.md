@@ -1,6 +1,7 @@
 ## 🖥️ Operating System & Command Line
 
 Servers providing access to the host operating system's command line/shell, executing OS commands, or managing system information.
+- [Model Input Protocol (MIP)](https://github.com/SayBanzai/modelinputprotocol): Open JSON-RPC 2.0 protocol, MCP bridge (8 tools: `mip_observe`, `mip_act`, `mip_fence`, `mip_verify`, `mip_receipt`, `mip_isolate`, `mip_release`, `mip_human_status`), conformance suite, and cross-platform Playwright Chromium host (`mip host-web`) for accessibility-tree UI control, host-enforced fences, Ed25519 receipts, and human-agent coexistence. Install: `npx -y modelinputprotocol bridge -- npx -y modelinputprotocol host-web`. Transport: stdio. Clients: Claude Code, Claude Desktop, Cursor, Codex, Antigravity. License: Apache-2.0. Docs: https://modelinputprotocol.org.
 - [AstraDesk](https://github.com/Moresyl/AstraDesk): Lets agents inspect native controls, capture screenshots and send input in a separate Windows child session. For observation only, launch the installed server with `AstraDesk.exe mcp --read-only`. Transport: stdio. License: MIT.
 
 - [developerz-ai/mcp-ssh](https://github.com/developerz-ai/mcp-ssh): Gives an authenticated agent shell and file access on the host running the server. Uses OAuth; the default installer grants passwordless administrator access to the service user. Transport: Streamable HTTP. License: MIT.
