@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bellwetherpartners-mandatebench-sample-15-63758a0e",
+  "source": {
+    "issue": 14201,
+    "projectUrl": "https://github.com/bellwetherpartners/mandatebench-sample-15"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "any MCP-compatible client (stdio)"
+  ],
+  "license": "MIT (code) / CC BY 4.0 (sample data)"
+}
