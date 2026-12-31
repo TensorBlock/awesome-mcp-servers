@@ -6,7 +6,15 @@
     "projectUrl": "https://github.com/runnerid/runnerid-mcp"
   },
   "auth": {
-    "type": "none",
-    "notes": []
-  }
+    "type": "bearer",
+    "notes": [
+      "API key as a Bearer token; OAuth is also available in supported clients."
+    ]
+  },
+  "links": {
+    "endpoint": "https://api.runnerid.torchrunner.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ]
 }
