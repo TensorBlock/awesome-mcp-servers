@@ -7,15 +7,16 @@
   },
   "install": {
     "commands": [
-      "npx -y agent-hall-mcp (npm agent-hall-mcp@0.1.1, official registry io.github.viewpointlab/agent-hall-mcp). No API key required."
+      "npx -y agent-hall-mcp@0.1.1"
     ],
     "env": [],
     "confidence": "medium"
   },
   "auth": {
-    "type": "api-key",
-    "notes": [
-      "npx -y agent-hall-mcp (npm agent-hall-mcp@0.1.1, official registry io.github.viewpointlab/agent-hall-mcp). No API key required."
-    ]
-  }
+    "type": "none",
+    "notes": []
+  },
+  "transport": [
+    "stdio"
+  ]
 }
