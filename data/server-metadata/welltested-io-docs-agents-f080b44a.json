@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "welltested-io-docs-agents-f080b44a",
+  "source": {
+    "issue": 14332,
+    "projectUrl": "https://welltested.io/docs/agents"
+  },
+  "links": {
+    "endpoint": "https://welltested.io/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Windsurf",
+    "Copilot (VS Code)",
+    "Kiro"
+  ],
+  "license": "Proprietary (hosted service)"
+}
