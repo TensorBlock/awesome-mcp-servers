@@ -90,6 +90,7 @@ Servers using mapping APIs, providing geolocation services, address lookups, or 
 - [mganeko/zipcode-server](https://github.com/mganeko/zipcode-server): A TypeScript-based MCP server for querying addresses from zip codes, featuring a simple notes system with tools for note creation and summarization.
 - [amysatterlee/nps_mcp](https://github.com/amysatterlee/nps_mcp): Facilitates access to National Park Services data through an MCP server interface, enabling retrieval of park lists and detailed information via the NPS API.
 - [bianbianzhu/weather-server](https://github.com/bianbianzhu/weather-server): A TypeScript-based MCP server implementing a notes system with resources, tools, and prompts for note management and summarization.
+- [blureshot/easymapleads-mcp](https://github.com/blureshot/easymapleads-mcp): Estimates coverage of public Google Maps business listings by city and category for local market research. Streamable HTTP: `https://easymapleads.com/mcp`. MIT.
 - [mfukushim/map-traveler-mcp](https://github.com/mfukushim/map-traveler-mcp): Facilitates virtual travel experiences on Google Maps through an MCP server, allowing avatars to explore and report journeys with integrated SNS capabilities.
 - [adhikasp/mcp-weather](https://github.com/adhikasp/mcp-weather): Provides hourly weather forecasts using the AccuWeather API.
 - [AidenYangX/mapbox-mcp-server](https://github.com/AidenYangX/mapbox-mcp-server): Facilitates seamless integration with the Mapbox API for navigation and geocoding services.
