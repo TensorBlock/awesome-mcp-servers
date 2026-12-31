@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-utilityfueled-vivalatax-sdk-9be13977",
+  "source": {
+    "issue": 14336,
+    "projectUrl": "https://github.com/utilityfueled/vivalatax-sdk"
+  },
+  "links": {
+    "endpoint": "https://vivalatax.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "vivalatax-mcp"
+    ],
+    "env": [
+      "TAX_ENGINE_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Codex",
+    "VS Code",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
