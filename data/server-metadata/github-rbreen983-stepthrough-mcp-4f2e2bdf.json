@@ -12,8 +12,10 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "api-key",
+    "notes": [
+      "Public previews need no key; full maker data results require a free API key requested by email."
+    ]
   },
   "clients": [
     "Claude Code",

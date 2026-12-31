@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-fortunatex-init-tabby-mcp-jc-37476862",
+  "source": {
+    "issue": 14149,
+    "projectUrl": "https://github.com/fortunatex-init/tabby-mcp-jc"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Codex",
+    "Grok Build"
+  ],
+  "license": "MIT"
+}
