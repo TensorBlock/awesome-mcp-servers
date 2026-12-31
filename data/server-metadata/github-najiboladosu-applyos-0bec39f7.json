@@ -7,10 +7,6 @@
   },
   "install": {
     "commands": [
-      "npm install --global applyos-mcp",
-      "applyos-mcp login --google",
-      "applyos-mcp login",
-      "applyos-mcp status",
       "applyos-mcp"
     ],
     "env": [],
@@ -22,7 +18,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Sign in to an ApplyOS account before connecting. Set APPLYOS_ACCESS=read for read-only access; the default full mode can write to the account."
     ]
   },
   "clients": [
