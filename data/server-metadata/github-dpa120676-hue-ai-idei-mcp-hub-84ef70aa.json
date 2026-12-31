@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dpa120676-hue-ai-idei-mcp-hub-84ef70aa",
+  "source": {
+    "issue": 14269,
+    "projectUrl": "https://github.com/dpa120676-hue/ai-idei-mcp-hub"
+  },
+  "links": {
+    "endpoint": "https://ai-idei.ru/mcp/"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_AI_IDEI_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "Open WebUI",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
