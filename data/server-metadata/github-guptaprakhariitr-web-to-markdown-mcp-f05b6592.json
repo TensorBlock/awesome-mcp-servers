@@ -16,9 +16,9 @@
     "confidence": "medium"
   },
   "auth": {
-    "type": "api-key",
+    "type": "bearer",
     "notes": [
-      "api-key"
+      "Hosted endpoint offers limited unauthenticated reads; sign-in or bearer key for additional access. The local package can register for a trial and store credentials on disk."
     ]
   },
   "clients": [
@@ -27,5 +27,9 @@
     "Cursor",
     "VS Code"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ]
 }
