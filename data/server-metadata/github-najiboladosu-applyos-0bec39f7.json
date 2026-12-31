@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-najiboladosu-applyos-0bec39f7",
+  "source": {
+    "issue": 14197,
+    "projectUrl": "https://github.com/NajibOladosu/ApplyOS/tree/main/mcp"
+  },
+  "install": {
+    "commands": [
+      "npm install --global applyos-mcp",
+      "applyos-mcp login --google",
+      "applyos-mcp login",
+      "applyos-mcp status",
+      "applyos-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}
