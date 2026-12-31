@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pq402-pq402-1fdffc59",
+  "source": {
+    "issue": 14261,
+    "projectUrl": "https://github.com/pq402/pq402"
+  },
+  "name": "PQ402",
+  "description": "Lets AI agents pay HTTP 402 requests under a spending limit, with post-quantum signatures (ML-DSA) on the Solana Edgenet test network. Also verifies receipts and checks whether a Solana wallet exposes its public key. Beta.",
+  "links": {
+    "homepage": "https://pq402.com",
+    "docs": "https://pq402.com/docs/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @pq402xyz/mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor"
+  ],
+  "tools": {
+    "count": 7,
+    "names": [
+      "pq402_check_wallet",
+      "pq402_status",
+      "pq402_keygen",
+      "pq402_verify_receipt",
+      "pq402_pay_edgenet",
+      "pq402_policy_status",
+      "pq402_stop_payments"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #14261. Source: https://github.com/pq402/pq402/blob/main/packages/mcp/README.md https://www.npmjs.com/package/@pq402xyz/mcp Checked against version 0.12.0. Five tools are always listed. `pq402_policy_status` and..."
+    ]
+  }
+}
