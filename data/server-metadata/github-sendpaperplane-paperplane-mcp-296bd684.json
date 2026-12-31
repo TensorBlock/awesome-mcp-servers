@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sendpaperplane-paperplane-mcp-296bd684",
+  "source": {
+    "issue": 14264,
+    "projectUrl": "https://github.com/sendpaperplane/paperplane-mcp"
+  },
+  "links": {
+    "endpoint": "https://sendpaperplane.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "any client with streamable HTTP"
+  ],
+  "license": "MIT"
+}
