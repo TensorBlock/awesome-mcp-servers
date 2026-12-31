@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "vibeapihub-com-agents-76cb93de",
+  "source": {
+    "issue": 14313,
+    "projectUrl": "https://vibeapihub.com/agents/"
+  },
+  "links": {
+    "endpoint": "https://vibeapihub.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
