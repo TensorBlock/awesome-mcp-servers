@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "PQ402",
+  "description": "Lets AI agents pay HTTP 402 requests under a spending limit, with post-quantum signatures (ML-DSA) on the Solana Edgenet test network. Also verifies receipts and checks whether a Solana wallet exposes its public key. Beta.",
+  "links": {
+    "homepage": "https://pq402.com",
+    "docs": "https://pq402.com/docs/mcp"
+  },
+  "id": "github-pq402-pq402-1fdffc59",
+  "source": {
+    "issue": 14260,
+    "projectUrl": "https://github.com/pq402/pq402"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @pq402 in #14260 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14260: Opened by @pq402-core, a member of the pq402 GitHub organization, who also opened #14246, which added this profile. The project's own README links back to it:...",
+      "Requested profile metadata in #14260: Name: PQ402 Website: https://pq402.com Docs URL: https://pq402.com/docs/mcp Description: Lets AI agents pay HTTP 402 requests under a spending limit, with post-quantum signatures (ML-DSA) on the Solana Edgenet test..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@pq402"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
