@@ -1,4 +1,5 @@
 import { execFileSync } from "node:child_process";
+import { setTimeout as delay } from "node:timers/promises";
 import { pathToFileURL } from "node:url";
 
 const repo = "TensorBlock/awesome-mcp-servers";
@@ -18,12 +19,21 @@ function api(path, method = "GET") {
   return data && JSON.parse(data);
 }
 
+function intakeRun(run, pr) {
+  const branch = /^mcp\/(?:add-server|claim-profile|improve-metadata|broken-entry|client-config)-issue-([1-9]\d*)$/.exec(pr.head?.ref);
+  return !!branch && pr.head.repo?.full_name === repo && pr.head.repo.id === pr.base.repo.id &&
+    pr.user?.id === 295316864 && pr.user.login === "tensorblock-mcp-automation[bot]" &&
+    run.actor?.id === 41898282 && run.actor.login === "github-actions[bot]" &&
+    Number.isSafeInteger(pr.id) && run.pull_requests?.length === 1 && run.pull_requests[0].id === pr.id &&
+    pr.body?.trimEnd().endsWith("\nCloses #" + branch[1]);
+}
+
 export function matches(run, pr) {
   return run.repository?.full_name === repo && run.event === "pull_request" &&
     run.path === workflow && run.run_attempt === 1 && run.status === "completed" &&
     run.conclusion === "action_required" && Number.isSafeInteger(run.id) &&
     pr.state === "open" && pr.draft === false && pr.base?.ref === "main" &&
-    pr.base.repo?.full_name === repo && pr.head?.repo?.fork === true &&
+    pr.base.repo?.full_name === repo && (pr.head?.repo?.fork === true || intakeRun(run, pr)) &&
     pr.head.repo.private === false && pr.head.repo.id === run.head_repository?.id &&
     pr.head.ref === run.head_branch && sha.test(run.head_sha) && pr.head.sha === run.head_sha &&
     Date.parse(pr.created_at) <= Date.parse(run.created_at) &&
@@ -75,7 +85,10 @@ export function inspect(pr, read = git) {
 export function approve(run, number, write, request = api, check = inspect) {
   const path = "/pulls/" + number;
   const pr = request(path);
-  if (!matches(run, pr) || !check(pr)) return "skip";
+  if (!matches(run, pr)) return "skip: run no longer matches PR";
+  if (pr.mergeable === null) return "pending: GitHub computing merge";
+  if (pr.mergeable === false) return "skip: merge conflict";
+  if (!check(pr)) return "skip: merge ref or catalog diff not verified";
   const latest = request(path);
   const target = "/actions/runs/" + run.id;
   const current = request(target);
@@ -97,7 +110,15 @@ function pages(path) {
   }
 }
 
-function main(args) {
+export async function approveWhenReady(run, number, write, request = api, check = inspect, wait = delay) {
+  const result = approve(run, number, write, request, check);
+  if (result !== "pending: GitHub computing merge") return result;
+  console.log("#" + number, run.id, result);
+  await wait(2000);
+  return approve(run, number, write, request, check);
+}
+
+async function main(args) {
   const write = args[0] === "--approve";
   const only = (write ? args.slice(1) : args).map(Number);
   if (!only.every(n => Number.isSafeInteger(n) && n > 0)) throw Error("Invalid PR number");
@@ -109,7 +130,7 @@ function main(args) {
     if (matchesForRun.length !== 1) continue;
     const { number } = matchesForRun[0];
     try {
-      console.log("#" + number, run.id, approve(run, number, write));
+      console.log("#" + number, run.id, await approveWhenReady(run, number, write));
     } catch (error) {
       console.error("#" + number, run.id, "unable to verify or approve", error.status);
       process.exitCode = 1;
@@ -117,4 +138,4 @@ function main(args) {
   }
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) main(process.argv.slice(2));
+if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) await main(process.argv.slice(2));
