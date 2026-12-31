@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-editlock-editlock-mcp-311bc029",
+  "source": {
+    "issue": 14280,
+    "projectUrl": "https://github.com/Editlock/editlock-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.editlock.io/mcp"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
