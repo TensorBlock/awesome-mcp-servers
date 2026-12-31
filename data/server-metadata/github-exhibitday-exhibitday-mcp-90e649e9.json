@@ -6,7 +6,9 @@
     "projectUrl": "https://github.com/exhibitday/exhibitday-mcp"
   },
   "links": {
-    "endpoint": "https://mcp.exhibitday.com/mcp"
+    "endpoint": "https://mcp.exhibitday.com/mcp",
+    "homepage": "https://www.exhibitday.com/",
+    "docs": "https://mcp.exhibitday.com/"
   },
   "transport": [
     "streamable-http"
@@ -27,5 +29,22 @@
     "Codex",
     "VS Code"
   ],
-  "license": "MIT (repository files only; the hosted service is proprietary)"
+  "license": "MIT (repository files only; the hosted service is proprietary)",
+  "name": "ExhibitDay",
+  "description": "ExhibitDay is trade show planning, project management, and event team collaboration software for exhibitors. Its MCP server lets AI assistants find and update events, tasks, booth services, staff travel, shipments, booth assets and budgets.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @AEDay in #13862 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13862: Server: exhibitday/exhibitday-mcp Server id: github-exhibitday-exhibitday-mcp-90e649e9 Maintainer proof: - GitHub org/repo access: AEDay owns the exhibitday organization and this repository - Preferred maintainer...",
+      "Requested profile metadata in #13862: Name: ExhibitDay Website: https://www.exhibitday.com/ Docs URL: https://mcp.exhibitday.com/ Description: ExhibitDay is trade show planning, project management, and event team collaboration software for exhibitors...."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@AEDay"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
