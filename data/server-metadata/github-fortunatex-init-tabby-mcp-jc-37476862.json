@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-fortunatex-init-tabby-mcp-jc-37476862",
   "source": {
-    "issue": 14149,
+    "issue": 14167,
     "projectUrl": "https://github.com/fortunatex-init/tabby-mcp-jc"
   },
   "transport": [
@@ -12,7 +12,7 @@
   "auth": {
     "type": "bearer",
     "notes": [
-      "bearer"
+      "Bearer token for local Streamable HTTP. Use Tabby’s Clients panel for the active port and credentials. For manual stdio, replace the example path with the installed plugin’s absolute path. Keep Tabby running."
     ]
   },
   "clients": [
@@ -21,19 +21,50 @@
     "Grok Build"
   ],
   "license": "MIT",
+  "install": {
+    "commands": [
+      "node /absolute/path/to/tabby-mcp-jc/dist/shim.js"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "tools": {
+    "count": 16,
+    "names": [
+      "list_tabs",
+      "list_profiles",
+      "connect_tab",
+      "close_tab",
+      "read_terminal",
+      "search_terminal",
+      "await_output",
+      "write_terminal",
+      "send_keys",
+      "await_enter",
+      "list_files",
+      "upload_file",
+      "download_file",
+      "list_skills",
+      "read_skill",
+      "save_skill"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "self_reported — The maintainer tested initialize and tools/list with the published 0.8.1 stdio bridge in isolation. All 16 tools were returned. No terminal commands were executed in this check.",
+      "Metadata updated from issue #14167. Source: Setup: https://github.com/fortunatex-init/tabby-mcp-jc#install-and-connect Tool reference: https://github.com/fortunatex-init/tabby-mcp-jc#mcp-tools Stdio bridge:...",
+      "Profile claimed by @fortunatex-init in #14165 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14165: I maintain this repository and am submitting from its owner account. Release: https://github.com/fortunatex-init/tabby-mcp-jc/releases/tag/v0.8.1 Original listing:...",
+      "Requested profile metadata in #14165: Name: Tabby MCP by JC Website: https://github.com/fortunatex-init/tabby-mcp-jc Docs URL: https://github.com/fortunatex-init/tabby-mcp-jc#install-and-connect Description: Tabby MCP by JC connects AI assistants to..."
+    ]
+  },
   "name": "Tabby MCP by JC",
   "description": "Tabby MCP by JC connects AI assistants to your open Tabby terminals. Search output in existing SSH sessions, review commands before pressing Enter, and transfer files over SFTP with separate permissions. Install tabby-mcp-jc in Tabby Settings → Plugins, restart Tabby, then open MCP Server → Clients to connect Claude Desktop, Codex or Grok Build.",
   "links": {
     "homepage": "https://github.com/fortunatex-init/tabby-mcp-jc",
     "docs": "https://github.com/fortunatex-init/tabby-mcp-jc#install-and-connect"
-  },
-  "verification": {
-    "status": "self_reported",
-    "notes": [
-      "Profile claimed by @fortunatex-init in #14165 under the community profile-claim process.",
-      "Optional maintainer proof submitted in #14165: I maintain this repository and am submitting from its owner account. Release: https://github.com/fortunatex-init/tabby-mcp-jc/releases/tag/v0.8.1 Original listing:...",
-      "Requested profile metadata in #14165: Name: Tabby MCP by JC Website: https://github.com/fortunatex-init/tabby-mcp-jc Docs URL: https://github.com/fortunatex-init/tabby-mcp-jc#install-and-connect Description: Tabby MCP by JC connects AI assistants to..."
-    ]
   },
   "community": {
     "maintainedBy": [
