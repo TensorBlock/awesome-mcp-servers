@@ -20,13 +20,12 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "Tool calls require an Apify API token and incur pay-per-event Apify charges."
     ]
   },
   "clients": [
     "Claude Desktop",
-    "Cursor",
-    "and other MCP clients that run stdio servers"
+    "Cursor"
   ],
   "license": "MIT"
 }
