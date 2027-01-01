@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-loruorg-comply-wiki-0feb5e5a",
+  "source": {
+    "issue": 14583,
+    "projectUrl": "https://github.com/loruorg/comply-wiki"
+  },
+  "links": {
+    "endpoint": "https://comply.wiki/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "AGPL-3.0"
+}
