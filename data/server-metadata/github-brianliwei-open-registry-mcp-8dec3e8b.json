@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-brianliwei-open-registry-mcp-8dec3e8b",
+  "source": {
+    "issue": 14477,
+    "projectUrl": "https://github.com/BrianLiWei/open-registry-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=open-registry-labs/us-sam-gov-contracts"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
