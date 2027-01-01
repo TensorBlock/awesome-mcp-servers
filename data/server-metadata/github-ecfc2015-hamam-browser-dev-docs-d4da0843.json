@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ecfc2015-hamam-browser-dev-docs-d4da0843",
+  "source": {
+    "issue": 14547,
+    "projectUrl": "https://github.com/ecfc2015/hamam-browser-dev-docs"
+  },
+  "install": {
+    "commands": [
+      "npx -y hamam-browser-mcp@1.1.9 --headless --turbo"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Stdio does not require an API key; loopback HTTP can use bearer authentication."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "OpenAI Codex",
+    "Windsurf",
+    "VS Code",
+    "Google Antigravity"
+  ],
+  "license": "MIT"
+}
