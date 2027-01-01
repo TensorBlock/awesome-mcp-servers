@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "Gloom",
+  "description": "Hosted MCP server for market data and company research: quotes, price history, financial statements, SEC filing text, earnings calendar, macro data and news. Paid plans add live data, options, ownership and earnings call transcripts. A free account gets 50 calls a day on delayed data.",
+  "links": {
+    "homepage": "https://gloom.sh",
+    "docs": "https://gloom.sh/docs/mcp"
+  },
+  "id": "gloom-sh-docs-mcp-ea4f05ea",
+  "source": {
+    "issue": 13238,
+    "projectUrl": "https://gloom.sh/docs/mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @vincelwt in #13238 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13238: - I submitted this entry in #12384 and work on Gloom. - Main contributor on the project's repository: https://github.com/gloom-sh/gloomberb/graphs/contributors - MCP Registry entry: `io.github.gloom-sh/gloom`,...",
+      "Requested profile metadata in #13238: Name: Gloom Website: https://gloom.sh Docs URL: https://gloom.sh/docs/mcp Description: Hosted MCP server for market data and company research: quotes, price history, financial statements, SEC filing text, earnings..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@vincelwt"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

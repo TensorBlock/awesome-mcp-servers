@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-andriishramko-shramko-million-moves-cf3e029e",
+  "source": {
+    "issue": 13559,
+    "projectUrl": "https://github.com/AndriiShramko/shramko-million-moves"
+  },
+  "links": {
+    "endpoint": "https://moves.flyreelstudio.eu/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude on the web",
+    "Claude on the phone",
+    "Claude desktop app"
+  ],
+  "license": "AGPL-3.0"
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apexhierarchy-com-research-9a7c7cec",
+  "source": {
+    "issue": 14178,
+    "projectUrl": "https://apexhierarchy.com/research"
+  },
+  "links": {
+    "endpoint": "https://apexhierarchy.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "ChatGPT",
+    "Glama",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "unknown"
+}

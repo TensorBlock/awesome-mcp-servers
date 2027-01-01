@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-shinjukustaition-shinjuku-shield-b9624abe",
+  "source": {
+    "projectUrl": "https://github.com/ShinjukuStaition/shinjuku-shield",
+    "previousProjectUrls": [
+      "https://github.com/ShinjukuStaition/shinjuku-mcp"
+    ]
+  }
+}

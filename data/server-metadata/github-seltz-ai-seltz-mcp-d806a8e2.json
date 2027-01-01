@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "nucmesh-com-c7aeedd6",
+  "id": "github-seltz-ai-seltz-mcp-d806a8e2",
   "source": {
-    "issue": 11995,
-    "projectUrl": "https://nucmesh.com"
+    "issue": 12836,
+    "projectUrl": "https://github.com/seltz-ai/seltz-mcp"
   },
   "links": {
-    "endpoint": "https://nucmesh.com/mcp"
+    "endpoint": "https://mcp.seltz.ai/mcp"
   },
   "transport": [
     "streamable-http"
@@ -18,11 +18,13 @@
     ]
   },
   "clients": [
+    "Claude",
     "Claude Code",
-    "Claude Desktop",
+    "ChatGPT",
+    "Codex",
     "Cursor",
-    "VS Code (GitHub Copilot)",
-    "Windsurf",
-    "any Streamable HTTP MCP client"
+    "VS Code",
+    "Antigravity",
+    "Hermes Agent"
   ]
 }

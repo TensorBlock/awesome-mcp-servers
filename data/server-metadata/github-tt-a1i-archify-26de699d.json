@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tt-a1i-archify-26de699d",
+  "source": {
+    "projectUrl": "https://github.com/tt-a1i/archify"
+  },
+  "name": "Archify MCP",
+  "description": "Zero-runtime-dependency Node.js (>=18) local stdio MCP server for validating, rendering, comparing, and exporting interactive architecture diagrams (10 native types plus explainers) and running local static code analysis across 8 languages.",
+  "category": "Code Analysis & Quality",
+  "links": {
+    "repo": "https://github.com/tt-a1i/archify",
+    "docs": "https://github.com/tt-a1i/archify/blob/main/docs/mcp.md",
+    "homepage": "https://archify.si"
+  },
+  "install": {
+    "commands": [
+      "node archify/bin/archify.mjs mcp",
+      "node archify/mcp/server.mjs"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Runs locally offline with no API key or authentication required."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex CLI",
+    "Cursor",
+    "any stdio MCP client"
+  ],
+  "tools": {
+    "count": 6,
+    "names": [
+      "archify_validate",
+      "archify_render",
+      "archify_export_excalidraw",
+      "archify_code_analysis",
+      "archify_story_pptx",
+      "archify_compare"
+    ],
+    "source": "verified"
+  },
+  "license": "Apache-2.0"
+}

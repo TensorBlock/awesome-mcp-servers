@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-caskeycoding-second-mind-mcp-95e4e97f",
+  "source": {
+    "issue": 14379,
+    "projectUrl": "https://github.com/CaskeyCoding/second-mind-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/CaskeyCoding/second-mind-mcp@v0.1.0 second-mind-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "Kimi Code CLI",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

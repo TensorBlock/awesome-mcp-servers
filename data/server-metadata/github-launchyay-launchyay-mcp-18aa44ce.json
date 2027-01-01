@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-launchyay-launchyay-mcp-18aa44ce",
+  "source": {
+    "issue": 13301,
+    "projectUrl": "https://github.com/LaunchYay/launchyay-mcp"
+  },
+  "links": {
+    "endpoint": "https://launchyay.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Any client that connects to a remote server over Streamable HTTP and signs in with OAuth"
+  ],
+  "license": "MIT for the repository with the description; the service itself is not open source"
+}

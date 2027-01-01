@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ganttpro-mcp-f267cfaf",
+  "source": {
+    "issue": 13811,
+    "projectUrl": "https://github.com/GanttPRO/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.ganttpro.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Gemini",
+    "Microsoft Copilot",
+    "Cursor"
+  ],
+  "license": "MIT (repository files); the hosted service is proprietary"
+}

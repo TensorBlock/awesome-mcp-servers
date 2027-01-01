@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "lulupackaging-com-for-ai-agents-1f4ae08b",
+  "source": {
+    "issue": 14182,
+    "projectUrl": "https://www.lulupackaging.com/for-ai-agents"
+  },
+  "links": {
+    "endpoint": "https://www.lulupackaging.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "Hosted service, source not public"
+}

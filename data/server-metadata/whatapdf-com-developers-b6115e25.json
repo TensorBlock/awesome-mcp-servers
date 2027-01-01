@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "whatapdf-com-developers-b6115e25",
+  "source": {
+    "issue": 13982,
+    "projectUrl": "https://whatapdf.com/developers"
+  },
+  "links": {
+    "endpoint": "https://whatapdf.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Node.js MCP SDK (Streamable HTTP with custom headers and file transfers)"
+  ],
+  "license": "Proprietary hosted service"
+}

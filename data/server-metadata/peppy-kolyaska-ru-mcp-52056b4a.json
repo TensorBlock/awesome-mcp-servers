@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "peppy-kolyaska-ru-mcp-52056b4a",
+  "source": {
+    "issue": 13795,
+    "projectUrl": "https://peppy-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://peppy-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

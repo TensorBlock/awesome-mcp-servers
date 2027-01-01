@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tienhiep-lyvuha-com-guides-mcp-and-ai-agents-html-67fe49b5",
+  "source": {
+    "issue": 14300,
+    "projectUrl": "https://tienhiep.lyvuha.com/guides/mcp-and-ai-agents.html"
+  },
+  "links": {
+    "endpoint": "https://tienhiep.lyvuha.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "MCP Server Card: https://tienhiep.lyvuha.com/.well-known/mcp-server.json"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude.ai",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Windsurf",
+    "ChatGPT"
+  ],
+  "license": "MIT"
+}

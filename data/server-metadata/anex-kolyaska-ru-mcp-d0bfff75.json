@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "anex-kolyaska-ru-mcp-d0bfff75",
+  "source": {
+    "issue": 13773,
+    "projectUrl": "https://anex-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://anex-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

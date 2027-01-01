@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-fluxwardconsulting-fluxchain-mcp-4d03e322",
+  "source": {
+    "issue": 13922,
+    "projectUrl": "https://github.com/fluxwardconsulting/fluxchain-mcp"
+  },
+  "links": {
+    "endpoint": "https://fluxchain.fluxward.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Public routing examples work without sign-in. Some operations require additional access."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT for the repository files. The hosted service is separate."
+}

@@ -41,7 +41,7 @@ body:
     id: changes
     attributes:
       label: Correct metadata
-      description: Include exact values using labels like Install, Transport, Auth, Docs URL, License, Tools, Tool count, or Verification.
+      description: Include exact values using labels like Name, Website, Description, Install, Transport, Auth, Docs URL, License, Tools, Tool count, or Verification.
       placeholder: |
         Description: Short profile description to show in search results.
         Transport: stdio

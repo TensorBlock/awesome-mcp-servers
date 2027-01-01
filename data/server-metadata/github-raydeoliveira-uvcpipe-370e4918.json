@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-raydeoliveira-uvcpipe-370e4918",
+  "source": {
+    "projectUrl": "https://github.com/raydeoliveira/uvcpipe"
+  },
+  "description": "Capture a JPEG of a second computer’s boot screen through a UVC HDMI capture card. Live keyboard and mouse input requires a CH9329 bridge and Pro.",
+  "links": {
+    "docs": "https://raydeoliveira.github.io/scoop-hardware/uvcpipe.html?src=tensorblock#en/f2",
+    "homepage": "https://www.raymonddeoliveira.com/software/uvcpipe?src=tensorblock"
+  },
+  "install": {
+    "commands": [
+      "brew install raydeoliveira/tap/uvcpipe",
+      "uvcpipe mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Viewing and input previews are free. Live keyboard and mouse control requires Pro."
+    ]
+  },
+  "tools": {
+    "count": 6,
+    "names": [
+      "uvcpipe_probe",
+      "uvcpipe_capture_frame",
+      "uvcpipe_hid_key",
+      "uvcpipe_hid_type",
+      "uvcpipe_hid_mouse",
+      "uvcpipe_hid_release_all"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Proprietary (Free Core and optional Pro)"
+}

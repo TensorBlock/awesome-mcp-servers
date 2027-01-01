@@ -14,6 +14,10 @@ const DEFAULT_BASE_BRANCH = "main";
 const DEFAULT_SCHEMA = "../../schemas/server-metadata.schema.json";
 
 const FIELD_ALIASES = new Map([
+  ["name", "name"],
+  ["website", "homepage"],
+  ["homepage", "homepage"],
+  ["what it does", "description"],
   ["description", "description"],
   ["summary", "description"],
   ["category", "category"],
@@ -68,7 +72,7 @@ export function validateMetadataSubmission(submission, entry, existingMetadata) 
     errors.push("A valid TensorBlock profile URL or server id is required.");
   }
 
-  if (!entry) {
+  if (submission.serverId && !entry) {
     errors.push(`Indexed profile not found for server id "${submission.serverId || submission.profileReference}".`);
   }
 
@@ -106,6 +110,7 @@ export function buildImproveMetadataSidecar({ issue, submission, entry, existing
     source,
   };
 
+  if (patch.name) metadata.name = patch.name;
   if (patch.description) metadata.description = patch.description;
   if (patch.category) metadata.category = patch.category;
 
@@ -164,7 +169,13 @@ export function buildIssueComment({ issue, submission, pullRequest, errors }) {
       "What needs attention:",
       ...errors.map((error) => `- ${error}`),
       "",
-      "Update this issue with the corrected profile id and structured metadata fields. The automation will try again when the issue is edited.",
+      "Edit this issue instead of opening another. Replace the examples below with your profile and corrections. A badge alone isn't a metadata change.",
+      "```md",
+      "### TensorBlock profile URL or server id",
+      "https://www.tensorblock.co/mcp/servers/YOUR-SERVER-ID",
+      "### Correct metadata",
+      "Description: Your corrected description",
+      "```",
     ].join("\n");
   }
 
@@ -227,6 +238,41 @@ export function buildPrBody({ issue, submission, entry, sidecar }) {
   ].join("\n");
 }
 
+function displayUrl(value = "") {
+  const url = extractFirstUrl(value);
+  try {
+    const { username, password } = new URL(url);
+    return username || password ? null : url;
+  } catch {
+    return null;
+  }
+}
+
+function displayFields(values) {
+  const patch = {};
+  const name = compactText(values.get("name") ?? "", 120);
+  const description = compactText(values.get("description") ?? "", 520);
+  const links = definedObject({
+    homepage: displayUrl(values.get("homepage")),
+    docs: displayUrl(values.get("docs")),
+  });
+  if (name) patch.name = name;
+  if (description) patch.description = description;
+  if (Object.keys(links).length) patch.links = links;
+  return patch;
+}
+
+// Claims can propose display fields, never connection or verification changes.
+export function claimDisplayFields(text) {
+  const values = new Map();
+  for (const line of text.split(/\r?\n/)) {
+    const match = line.trim().match(/^([A-Za-z ]+):\s*(.+)$/);
+    if (!match || /^(?:keep |leave |unchanged\b|no change\b)/i.test(match[2])) continue;
+    values.set(canonicalFieldName(match[1]), cleanMetadataLine(match[2]));
+  }
+  return displayFields(values);
+}
+
 function parseMetadataPatch(submission) {
   const values = labeledValues(submission.changes);
 
@@ -237,12 +283,10 @@ function parseMetadataPatch(submission) {
     }
   }
 
-  const patch = {};
-  const description = compactText(values.get("description") ?? "", 520);
+  const patch = displayFields(values);
   const category = normalizeCategory(values.get("category") ?? "");
   const installValue = values.get("install") ?? "";
   const envValue = values.get("env") ?? "";
-  const docsValue = values.get("docs") ?? "";
   const endpointValue = values.get("endpoint") ?? "";
   const transport = parseTransportMetadata(values.get("transport") ?? installValue);
   const auth = buildAuthMetadata(values.get("auth") ?? "");
@@ -252,11 +296,10 @@ function parseMetadataPatch(submission) {
   const verification = buildVerificationMetadata(values.get("verification") ?? "");
   const install = buildInstallMetadata(installValue, envValue);
   const links = definedObject({
-    docs: extractFirstUrl(docsValue),
+    ...patch.links,
     endpoint: extractFirstUrl(endpointValue),
   });
 
-  if (description) patch.description = description;
   if (category) patch.category = category;
   if (Object.keys(links).length > 0) patch.links = links;
   if (install) patch.install = install;
@@ -272,6 +315,7 @@ function parseMetadataPatch(submission) {
 
 function hasStructuredPatch(patch) {
   return [
+    "name",
     "description",
     "category",
     "links",

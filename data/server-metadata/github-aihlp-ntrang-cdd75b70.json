@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aihlp-ntrang-cdd75b70",
+  "source": {
+    "issue": 13633,
+    "projectUrl": "https://github.com/aihlp/ntrang"
+  },
+  "links": {
+    "endpoint": "https://api.ntrang.ru/@/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "license": "unknown"
+}

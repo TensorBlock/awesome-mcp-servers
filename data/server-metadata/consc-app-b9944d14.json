@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "consc-app-b9944d14",
+  "source": {
+    "issue": 12782,
+    "projectUrl": "https://consc.app"
+  },
+  "links": {
+    "endpoint": "https://consc.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}

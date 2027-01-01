@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bijack-ir-mcp-9a0fa350",
+  "source": {
+    "issue": 13619,
+    "projectUrl": "https://bijack.ir/mcp/"
+  },
+  "links": {
+    "endpoint": "https://mcp.bijack.ir/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Remote MCP clients supporting Streamable HTTP"
+  ],
+  "license": "Unknown (hosted service; no source-code license claimed)"
+}

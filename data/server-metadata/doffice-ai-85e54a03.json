@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "doffice-ai-85e54a03",
+  "source": {
+    "issue": 12796,
+    "projectUrl": "https://doffice.ai"
+  },
+  "links": {
+    "endpoint": "https://doffice.ai/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx github:YaakovTzedek/doffice"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "ChatGPT",
+    "Grok",
+    "Muse"
+  ],
+  "license": "MIT"
+}

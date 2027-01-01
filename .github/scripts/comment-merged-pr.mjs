@@ -173,9 +173,25 @@ async function main() {
   await followUp(request, pullRequest, repository);
 }
 
+// The PR file list may include stale branch changes that never reached main.
+export async function mergedFiles(request, { merge_commit_sha: sha, commits, number }) {
+  if (!/^[a-f0-9]{40}$/.test(sha)) throw new Error("Missing merge commit SHA.");
+  const files = [];
+  let usePrFiles = false;
+  for (let page = 1; ; page++) {
+    const query = `?per_page=100&page=${page}`;
+    const commit = usePrFiles ? null : await request(`/commits/${sha}${query}`);
+    // A multi-commit rebase has no merge diff: its tip covers only the last commit.
+    if (page === 1 && commit.parents?.length === 1 && commits > 1) usePrFiles = true;
+    const rows = usePrFiles ? await request(`/pulls/${number}/files${query}`) : commit.files;
+    files.push(...rows);
+    if (rows.length < 100) return files;
+  }
+}
+
 export async function followUp(request, pullRequest, repository) {
   if (!pullRequest.merged || pullRequest.base.ref !== "main") return;
-  const files = await request(`/pulls/${pullRequest.number}/files?per_page=100`);
+  const files = await mergedFiles(request, pullRequest);
   const entries = profileChanges(files);
 
   if (!entries.length) {

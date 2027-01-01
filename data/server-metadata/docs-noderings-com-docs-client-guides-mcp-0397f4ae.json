@@ -5,7 +5,11 @@
     "issue": 6518,
     "projectUrl": "https://docs.noderings.com/docs/client-guides/mcp"
   },
+  "name": "NodeRings",
+  "description": "Search and compare hosting plans, manage virtual machines, deploy one-click apps and manage GeoDNS records on NodeRings.",
   "links": {
+    "homepage": "https://noderings.com",
+    "docs": "https://docs.noderings.com/docs/client-guides/mcp",
     "endpoint": "https://mcp.noderings.com/mcp"
   },
   "transport": [

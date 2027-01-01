@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-general1000old-bit-famulum-63073fae",
+  "source": {
+    "issue": 12749,
+    "projectUrl": "https://github.com/general1000old-bit/famulum"
+  },
+  "links": {
+    "endpoint": "https://famulum.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude"
+  ],
+  "license": "Hosted service, server code is not open source"
+}

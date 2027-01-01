@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "aitraining-jobs-data-42e31c2c",
+  "source": {
+    "issue": 14420,
+    "projectUrl": "https://aitraining.jobs/data#mcp"
+  },
+  "links": {
+    "endpoint": "https://aitraining.jobs/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

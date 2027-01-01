@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-demetriusrjames-png-julie-honeypot-gate-d2304adc",
+  "source": {
+    "issue": 14241,
+    "projectUrl": "https://github.com/demetriusrjames-png/julie-honeypot-gate"
+  },
+  "links": {
+    "endpoint": "https://juliesecuritynetwork.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Free checks are limited. Paid checks use x402 on Base."
+    ]
+  }
+}

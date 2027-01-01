@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-plindacom-plinda-mcp-265d771a",
+  "source": {
+    "issue": 13410,
+    "projectUrl": "https://github.com/plindacom/plinda-mcp"
+  },
+  "links": {
+    "endpoint": "https://app.plinda.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Claude Code",
+    "Codex",
+    "VS Code",
+    "Cline",
+    "Grok Build"
+  ],
+  "license": "MIT"
+}

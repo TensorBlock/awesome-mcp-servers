@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-0x57-1-start-vibing-stacks-48ffcd4d",
+  "source": {
+    "issue": 13677,
+    "projectUrl": "https://github.com/0x57-1/start-vibing-stacks"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "GROKBOT_WEBHOOK_URL",
+      "GROKBOT_WEBHOOK_SECRET"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex CLI",
+    "Kimi Code",
+    "Grok Build",
+    "and any stdio MCP client"
+  ],
+  "license": "MIT"
+}

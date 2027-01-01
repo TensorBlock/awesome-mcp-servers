@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "aiscope-app-en-developers-9b794c70",
+  "source": {
+    "issue": 13566,
+    "projectUrl": "https://aiscope.app/en/developers"
+  },
+  "links": {
+    "endpoint": "https://aiscope.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "other"
+  ],
+  "license": "unknown"
+}

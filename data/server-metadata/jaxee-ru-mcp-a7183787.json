@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "jaxee-ru-mcp-a7183787",
+  "source": {
+    "issue": 13735,
+    "projectUrl": "https://www.jaxee.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://www.jaxee.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

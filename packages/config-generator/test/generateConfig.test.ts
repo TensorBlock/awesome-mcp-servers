@@ -276,6 +276,85 @@ describe("generateClientConfig", () => {
     });
   });
 
+  it.each(["uvcpipe", "pdprobe", "keel", "/usr/local/bin/keel"])("launches only the stdio subcommand for %s", command => {
+    const commands = [`brew install raydeoliveira/tap/${command}`, `${command} mcp`];
+    const entry = createEntry({ install: { commands, env: [], confidence: "high" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command, args: ["mcp"] });
+  });
+
+  it.each(["uvcpipe key", "pdprobe trigger", "uvcpipe mcp install", "pdprobe mcp --help", "pdprobe mcp install",
+    "keel", "keel check", "keel mcp install", "keel mcp --version"])(
+    "does not turn %s into a server launch",
+    command => {
+      const entry = createEntry({ install: { commands: [command], env: [], confidence: "medium" } });
+      expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+        command: "<command>", args: ["<args>"],
+      });
+    },
+  );
+
+  it.each([["spacelaunch", []], ["spacelaunch --text", ["--text"]]])("recognizes %s as a stdio launch command", (command, args) => {
+    const commands = ["cargo install --locked --git https://github.com/RitvikDayal/spacelaunch", command];
+    const entry = createEntry({ install: { commands, env: [], confidence: "high" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command: "spacelaunch", args });
+  });
+
+  it.each(["spacelaunch orb", "spacelaunch settings", "spacelaunch run --model qwen3 task"])(
+    "does not turn %s into a server launch",
+    command => {
+      const entry = createEntry({ install: { commands: [command], env: [], confidence: "medium" } });
+      expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+        command: "<command>", args: ["<args>"],
+      });
+    },
+  );
+
+  it.each(["waconnect", "/opt/homebrew/bin/waconnect", "/home/linuxbrew/.linuxbrew/bin/waconnect"])(
+    "recognizes %s stdio as a stdio launch command",
+    command => {
+      const commands = ["brew install airalabs-hq/tap/waconnect", `${command} stdio`];
+      const entry = createEntry({
+        install: { commands, env: [], confidence: "high" },
+        transport: ["stdio", "streamable-http"],
+      });
+      for (const client of ["claude", "cursor", "codex", "vscode", "claude-code", "windsurf", "cline"] as const) {
+        expect(generateClientConfig(entry, client).config.mcpServers[entry.id]).toEqual({
+          command,
+          args: ["stdio"],
+        });
+      }
+    },
+  );
+
+  it.each([
+    "waconnect setup",
+    "waconnect pair",
+    "waconnect start",
+    "waconnect stop",
+    "waconnect stdio install",
+    "waconnect stdio --help",
+  ])("keeps %s out of the waconnect launch config", command => {
+    const entry = createEntry({ install: { commands: [command], env: [], confidence: "medium" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+      command: "<command>",
+      args: ["<args>"],
+    });
+  });
+
+  it("generates runnable waconnect stdio configs from the actual catalog entry and metadata", () => {
+    const path = "docs/communication--messaging.md";
+    const result = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = result.entries.find(item => item.id === "github-airalabs-hq-waconnect-fbf57d08")!;
+    expect(entry.installReady).toBe(true);
+    expect(entry.links.endpoint).toBeNull();
+    for (const client of CLIENTS) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({ command: "waconnect", args: ["stdio"] });
+      expect(generated.confidence).toBe("high");
+      expect(generated.nativeConfig).toBeDefined();
+    }
+  });
+
   it.each(["localcloud", "lc", "/opt/homebrew/bin/localcloud", "/home/linuxbrew/.linuxbrew/bin/localcloud"])("recognizes %s mcp as a stdio launch command", (command) => {
     const entry = createEntry({ install: { commands: [`${command} mcp`], env: [], confidence: "high" } });
     expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({command, args: ["mcp"]});

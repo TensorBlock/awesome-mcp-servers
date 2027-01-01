@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "postlightning-com-855f391e",
+  "source": {
+    "issue": 13835,
+    "projectUrl": "https://postlightning.com/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Perplexity"
+  ],
+  "license": "Proprietary. Hosted server, no public repository.",
+  "links": {
+    "endpoint": "https://postlightning.com/connect"
+  }
+}
