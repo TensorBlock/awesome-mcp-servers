@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "business-mcp-pclab-24-com-ff55b63f",
+  "source": {
+    "issue": 14416,
+    "projectUrl": "https://business-mcp.pclab-24.com/"
+  },
+  "links": {
+    "endpoint": "https://business-mcp.pclab-24.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Proprietary hosted service"
+}
