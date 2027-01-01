@@ -1,9 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-awehq-awe-mcp-68102265",
+  "id": "awe-run-mcp-a1a4d82b",
   "source": {
     "issue": 9395,
-    "projectUrl": "https://github.com/awehq/awe-mcp"
+    "projectUrl": "https://awe.run/mcp/",
+    "previousProjectUrls": [
+      "https://github.com/awehq/awe-mcp"
+    ]
   },
   "links": {
     "endpoint": "https://mcp.awe.run/mcp"
