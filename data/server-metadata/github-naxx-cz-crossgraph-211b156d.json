@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "uvx crossgraph scan --config crossgraph.yaml, then uvx crossgraph serve --transport stdio. Docker: ghcr.io/naxx-cz/crossgraph:latest (Streamable HTTP at /mcp)."
+      "uvx crossgraph serve --transport stdio"
     ],
     "env": [],
     "confidence": "medium"
@@ -17,9 +17,9 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "bearer",
+    "type": "none",
     "notes": [
-      "bearer"
+      "Local stdio requires no authentication. Non-loopback HTTP requires a token by default."
     ]
   },
   "clients": [
