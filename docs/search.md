@@ -939,3 +939,4 @@ Servers providing web search capabilities or interfacing with specialized search
 - [PC LAB 24 Business Services](https://business-mcp.pclab-24.com/): Browse PC LAB 24 services and prices in Dushanbe and check a consultation handoff.
 
 - [ReachRove Remote MCP Server](https://github.com/amitcis-droid/reachrove-mcp): Check sites for technical SEO and AI search visibility, and review brand sources, campaign briefs, creative assets, and usage. Authorized tools can create sources or briefs and queue site checks against plan allowances. Hosted Streamable HTTP with OAuth 2.1; requires a ReachRove plan.
+- [Bibijia](https://bibijia.xn--9kq20j616b.com): This MCP server lets agents compare prices for AI subscriptions and digital accounts across 70+ merchants. Tools: search_offers (keyword search for lowest-price offers), list_categories (browse product categories/specs). Price comparison only, no transactions. Disclosure: I run this server.
