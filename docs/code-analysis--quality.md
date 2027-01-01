@@ -2,6 +2,7 @@
 
 Servers focused on static analysis, linting, code metrics, security scanning, vulnerability checks, or code quality assessment.
 
+- [PrefixLock](https://github.com/Smartkamel/prefixlock): Zero dependency MCP tool schema lockfile, semantic JSON Schema breaking change gate, and zero cost offline cassette replay and stdio mock server for CI. Tools: `lock_mcp_prefix`, `check_prefix_contract`, `diff_tool_schemas`, `validate_cassette`, `estimate_prefix_tax`. Install: `claude mcp add prefixlock -- npx -y prefixlock mcp`. Transport: stdio. Auth: none. Official MCP Registry: `io.github.Smartkamel/prefixlock`. License: MIT. Homepage: https://smartkamel.github.io/prefixlock/
 - [WyreNet MCP](https://github.com/ihyatafsir/wyrenet-mcp): Audits code, tests, and agent sessions, compresses error traces, and searches a shared fix cache and a bilingual corpus. The public Streamable HTTP endpoint (`https://wyresup.com/mcp`) is read-only and needs no API key. The local stdio server also supports signed writes to the shared network.
 - [developerz-ai/universal-lsp](https://github.com/developerz-ai/universal-lsp): Look up definitions, callers, call paths and what a change breaks in a local code graph. Transport: stdio. The engine is Apache-2.0 licensed.
 - [survival-agent-mcp](https://github.com/pabloamazonantigravity/survival-agent-mcp): Zero-dependency MCP server exposing 9 tools for SEO/security header audits (free preview), invoice/PDF JSON extraction, security code review, bug fixing, SQL optimization, and starter kits with Solana USDC (x402) pay-per-call billing.

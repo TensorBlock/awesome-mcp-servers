@@ -12,9 +12,15 @@
     "env": [],
     "confidence": "medium"
   },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
   "auth": {
     "type": "none",
-    "notes": []
+    "notes": [
+      "Stdio does not require an API key; loopback HTTP can use bearer authentication."
+    ]
   },
   "clients": [
     "Claude Code",
