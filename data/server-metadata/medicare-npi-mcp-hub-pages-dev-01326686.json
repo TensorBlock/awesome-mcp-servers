@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "medicare-npi-mcp-hub-pages-dev-01326686",
+  "source": {
+    "issue": 14504,
+    "projectUrl": "https://medicare-npi-mcp-hub.pages.dev/"
+  },
+  "links": {
+    "endpoint": "https://medicare-npi-mcp.mcpize.run/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_MCPIZE_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ]
+}
