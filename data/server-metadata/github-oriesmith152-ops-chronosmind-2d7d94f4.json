@@ -5,16 +5,6 @@
     "issue": 14452,
     "projectUrl": "https://github.com/oriesmith152-ops/chronosmind"
   },
-  "install": {
-    "commands": [
-      "npx github:oriesmith152-ops/chronosmind install --client antigravity",
-      "MCP client config (from README):",
-      "Python alternative (from README):",
-      "uvx --from git+https://github.com/oriesmith152-ops/chronosmind chronosmind install --client antigravity"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "stdio"
   ],

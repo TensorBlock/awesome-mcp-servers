@@ -5,5 +5,18 @@
     "issue": 14083,
     "projectUrl": "https://github.com/itguruhaseeb/kronborg"
   },
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @itguruhaseeb in #14440 under the community profile-claim process."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@itguruhaseeb"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
