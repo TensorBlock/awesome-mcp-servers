@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yungsnat-plutarchpages-12122319",
+  "source": {
+    "issue": 14428,
+    "projectUrl": "https://github.com/yungSNAT/PlutarchPages"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "any local stdio MCP client"
+  ],
+  "license": "MIT OR Apache-2.0"
+}
