@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-billbear-rowrivet-mcp-f74a030a",
+  "source": {
+    "issue": 14401,
+    "projectUrl": "https://github.com/BillBear/rowrivet-mcp"
+  },
+  "install": {
+    "commands": [
+      "node tools/rowrivet-local.mjs --config",
+      "node tools/rowrivet-local.mjs --mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP clients supporting local stdio"
+  ],
+  "license": "Proprietary (free local distribution, no open-source license)"
+}
