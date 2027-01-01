@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-suranyx-intelligence-suranyx-ledger-core-778bcd02",
+  "source": {
+    "issue": 14562,
+    "projectUrl": "https://github.com/Suranyx-Intelligence/suranyx-ledger-core"
+  },
+  "install": {
+    "commands": [
+      "npx -y @suranyx/ledger-core@0.3.2 init-agent --with-skills --with-claude-hooks"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Codex",
+    "Antigravity",
+    "OpenCode",
+    "Cline",
+    "Pi"
+  ],
+  "license": "MIT"
+}
