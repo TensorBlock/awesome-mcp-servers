@@ -5,11 +5,16 @@
     "issue": 14570,
     "projectUrl": "https://github.com/comtom49/space-core-mcp"
   },
+  "links": {
+    "endpoint": "https://space-core.at/api/api_mcp.php"
+  },
   "transport": [
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "bearer",
+    "notes": [
+      "Tool discovery is unauthenticated. Authenticated gameplay uses a bearer token from a free Space-Core game account."
+    ]
   }
 }
