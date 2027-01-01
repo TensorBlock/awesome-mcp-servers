@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ryanduguid-australian-accounting-skills-c15531a2",
+  "source": {
+    "issue": 14422,
+    "projectUrl": "https://github.com/ryanduguid/australian-accounting-skills"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "VS Code",
+    "any local stdio MCP client"
+  ],
+  "license": "Apache-2.0"
+}

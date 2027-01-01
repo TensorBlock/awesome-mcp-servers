@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "dataroute-dev-mcp-docs-4dc04ac2",
+  "source": {
+    "issue": 14148,
+    "projectUrl": "https://dataroute.dev/mcp-docs"
+  },
+  "links": {
+    "endpoint": "https://dataroute.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "OpenClaw",
+    "n8n"
+  ],
+  "license": "Hosted service"
+}

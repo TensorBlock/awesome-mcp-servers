@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "nucmesh-com-c7aeedd6",
+  "id": "github-fluum-ai-fluum-mcp-a68e9d2f",
   "source": {
-    "issue": 11995,
-    "projectUrl": "https://nucmesh.com"
+    "issue": 14056,
+    "projectUrl": "https://github.com/fluum-ai/fluum-mcp"
   },
   "links": {
-    "endpoint": "https://nucmesh.com/mcp"
+    "endpoint": "https://api.fluum.ai/v1/mcp"
   },
   "transport": [
     "streamable-http"
@@ -18,11 +18,12 @@
     ]
   },
   "clients": [
+    "Claude",
     "Claude Code",
-    "Claude Desktop",
+    "ChatGPT",
     "Cursor",
-    "VS Code (GitHub Copilot)",
-    "Windsurf",
-    "any Streamable HTTP MCP client"
-  ]
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
 }

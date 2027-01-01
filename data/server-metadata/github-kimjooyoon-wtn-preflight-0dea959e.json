@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kimjooyoon-wtn-preflight-0dea959e",
+  "source": {
+    "issue": 14006,
+    "projectUrl": "https://github.com/kimjooyoon/wtn-preflight"
+  },
+  "links": {
+    "endpoint": "https://wtn.global/mcp",
+    "homepage": "https://wtn.global/v1",
+    "docs": "https://raw.githubusercontent.com/kimjooyoon/wtn-preflight/main/server.json"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "unknown",
+  "description": "Compare tool bundles after a partial retry. Use wtn_quote_read to distinguish missing work from free reuse, wtn_fee_read to check fee rounding and wtn_net_read to estimate net savings. Use public numeric inputs only. No wallet or payment required.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @kimjooyoon in #14015 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14015: Submitted by WTN Entry through the public repository owner's account. The published descriptor matches the endpoint and repository in the official MCP Registry....",
+      "Requested profile metadata in #14015: Website: https://wtn.global/v1 Docs URL: https://raw.githubusercontent.com/kimjooyoon/wtn-preflight/main/server.json Description: Compare tool bundles after a partial retry. Use wtn_quote_read to distinguish missing..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@kimjooyoon"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

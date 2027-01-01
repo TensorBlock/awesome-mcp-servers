@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-shensi8312-ai-cloud-billing-decline-reference-492ae1b3",
+  "source": {
+    "issue": 14284,
+    "projectUrl": "https://github.com/shensi8312/ai-cloud-billing-decline-reference"
+  },
+  "links": {
+    "endpoint": "https://yunviacard.com/api/v1/mcp",
+    "docs": "https://yunviacard.com/en/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "MCP Inspector"
+  ],
+  "license": "MIT"
+}

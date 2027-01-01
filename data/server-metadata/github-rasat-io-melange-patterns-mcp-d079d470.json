@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-rasat-io-melange-patterns-mcp-d079d470",
+  "source": {
+    "issue": 14357,
+    "projectUrl": "https://github.com/rasat-io/melange-patterns-mcp"
+  },
+  "links": {
+    "endpoint": "https://patterns.melangeyarns.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "VS Code"
+  ],
+  "license": "Hosted service"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "whattoplaynow-com-submit-with-ai-31552dfe",
+  "source": {
+    "issue": 14230,
+    "projectUrl": "https://whattoplaynow.com/submit-with-ai"
+  },
+  "links": {
+    "endpoint": "https://whattoplaynow.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Cursor"
+  ],
+  "license": "Hosted service, no public source"
+}

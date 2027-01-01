@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tidebuildlabs-tide-tools-d0b329c7",
+  "source": {
+    "issue": 14388,
+    "projectUrl": "https://github.com/TideBuildLabs/tide-tools"
+  },
+  "install": {
+    "commands": [
+      "node cli.js --online mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP clients supporting local stdio"
+  ],
+  "license": "Apache-2.0"
+}

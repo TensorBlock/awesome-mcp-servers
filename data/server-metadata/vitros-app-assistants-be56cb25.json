@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "vitros-app-assistants-be56cb25",
+  "source": {
+    "issue": 14094,
+    "projectUrl": "https://vitros.app/assistants"
+  },
+  "links": {
+    "endpoint": "https://vitros.app/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Perplexity",
+    "Cursor",
+    "Gemini CLI"
+  ],
+  "license": "Proprietary"
+}

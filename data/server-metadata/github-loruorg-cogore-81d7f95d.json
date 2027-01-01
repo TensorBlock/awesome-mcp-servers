@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-loruorg-cogore-81d7f95d",
+  "source": {
+    "issue": 14409,
+    "projectUrl": "https://github.com/loruorg/cogore"
+  },
+  "links": {
+    "endpoint": "https://cogore.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

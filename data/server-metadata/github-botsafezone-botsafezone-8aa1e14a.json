@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-botsafezone-botsafezone-8aa1e14a",
+  "source": {
+    "issue": 14411,
+    "projectUrl": "https://github.com/botsafezone/botsafezone"
+  },
+  "links": {
+    "endpoint": "https://botsafezone.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

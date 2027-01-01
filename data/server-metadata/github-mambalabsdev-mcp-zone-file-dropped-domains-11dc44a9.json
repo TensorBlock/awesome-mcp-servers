@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-zone-file-dropped-domains-11dc44a9",
+  "source": {
+    "issue": 14267,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-zone-file-dropped-domains"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-zone-file-dropped-domains"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "and other MCP clients that run stdio servers"
+  ],
+  "license": "MIT"
+}

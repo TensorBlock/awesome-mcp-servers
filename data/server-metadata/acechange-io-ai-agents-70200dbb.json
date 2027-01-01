@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "acechange-io-ai-agents-70200dbb",
+  "source": {
+    "issue": 14008,
+    "projectUrl": "https://www.acechange.io/ai-agents/"
+  },
+  "links": {
+    "endpoint": "https://www.acechange.io/wp-json/acechange-agent/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "any MCP client that supports remote Streamable HTTP servers with a custom header"
+  ],
+  "license": "MIT (SDK repository); the hosted server is not open source"
+}
