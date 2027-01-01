@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-oriesmith152-ops-chronosmind-2d7d94f4",
+  "source": {
+    "issue": 14452,
+    "projectUrl": "https://github.com/oriesmith152-ops/chronosmind"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Antigravity",
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "MIT"
+}
