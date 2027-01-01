@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gavin1995hitchen-eng-accessledger-cli-55543426",
+  "source": {
+    "issue": 14577,
+    "projectUrl": "https://github.com/gavin1995hitchen-eng/accessledger-cli"
+  },
+  "description": "Zero-dependency, read-only Python 3.10+ stdio MCP server for SOC 2 (CC6.1-CC6.3) and ISO/IEC 27001:2022 (A.5.15, A.5.18) quarterly access reviews. Extracts live GitHub and AWS IAM bundles (plus offline dry-run fixtures across GitHub, AWS IAM, Google Workspace, and Slack) into deterministic CSVs with manifest.json and SHA256SUMS.txt checksum verification; companion CLI also normalizes Google Workspace and Slack CSV exports. Operational utility only, not an attestation or certification.",
+  "links": {
+    "docs": "https://accessledger.cojenapps.workers.dev"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #14577. Source: Removes literal Markdown backticks currently rendering in the hosted profile description and clarifies that the MCP tool accepts live github_org and aws_iam_live sources (plus dry-run fixtures), while Google..."
+    ]
+  }
+}
