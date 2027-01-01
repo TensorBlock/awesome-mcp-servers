@@ -5,11 +5,12 @@
     "issue": 14083,
     "projectUrl": "https://github.com/itguruhaseeb/kronborg"
   },
-  "license": "AGPL-3.0",
+  "license": "AGPL-3.0-only",
   "verification": {
     "status": "self_reported",
     "notes": [
-      "Profile claimed by @itguruhaseeb in #14440 under the community profile-claim process."
+      "Profile claimed by @itguruhaseeb in #14440 under the community profile-claim process.",
+      "Metadata updated from issue #14442."
     ]
   },
   "community": {
@@ -18,5 +19,27 @@
     ],
     "verifiedBy": [],
     "claimed": true
+  },
+  "links": {
+    "docs": "https://github.com/itguruhaseeb/kronborg/blob/main/docs/getting-started.md",
+    "endpoint": "http://localhost:8080/mcp/<name>"
+  },
+  "install": {
+    "commands": [
+      "docker run -d --name kronborg -p 8080:8080 -v kronborg:/data -e KRONBORG_PUBLIC_URL=http://localhost:8080 ghcr.io/itguruhaseeb/kronborg:0.1.0"
+    ],
+    "env": [
+      "KRONBORG_PUBLIC_URL"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "bearer token, an agent key that the gateway issues, or OAuth with your own identity provider"
+    ]
   }
 }
