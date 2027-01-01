@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tony-amt-matchmestudio-mcp-42849a0b",
+  "source": {
+    "issue": 14176,
+    "projectUrl": "https://github.com/tony-amt/matchmestudio-mcp"
+  },
+  "links": {
+    "endpoint": "https://matchmestudio.com/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_MCP_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}

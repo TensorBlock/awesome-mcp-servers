@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-najiboladosu-applyos-0bec39f7",
+  "source": {
+    "issue": 14197,
+    "projectUrl": "https://github.com/NajibOladosu/ApplyOS/tree/main/mcp"
+  },
+  "install": {
+    "commands": [
+      "applyos-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in to an ApplyOS account before connecting. Set APPLYOS_ACCESS=read for read-only access; the default full mode can write to the account."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}

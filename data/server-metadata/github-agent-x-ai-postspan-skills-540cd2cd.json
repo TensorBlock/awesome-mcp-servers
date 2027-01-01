@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-agent-x-ai-postspan-skills-540cd2cd",
+  "source": {
+    "issue": 13502,
+    "projectUrl": "https://github.com/Agent-X-AI/postspan-skills"
+  },
+  "links": {
+    "endpoint": "https://mcp.postspan.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Gemini CLI"
+  ],
+  "license": "Hosted service: proprietary. Skills repo: MIT"
+}

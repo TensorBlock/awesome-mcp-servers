@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dldkhy-starhall-tarot-mcp-411b50dc",
+  "source": {
+    "issue": 13514,
+    "projectUrl": "https://github.com/dldkhy/starhall-tarot-mcp"
+  },
+  "links": {
+    "endpoint": "https://starhalltarot.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Antigravity"
+  ],
+  "license": "MIT"
+}

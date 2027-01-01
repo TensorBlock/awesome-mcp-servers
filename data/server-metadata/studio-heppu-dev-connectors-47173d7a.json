@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "studio-heppu-dev-connectors-47173d7a",
+  "source": {
+    "projectUrl": "https://studio.heppu.dev/connectors"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 (S256 PKCE, Dynamic Client Registration, and Client ID Metadata Documents)"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "Proprietary",
+  "links": {
+    "homepage": "https://heppu.dev",
+    "docs": "https://studio.heppu.dev/connectors",
+    "endpoint": "https://mcp.heppu.dev/mcp",
+    "repo": "https://github.com/Heppu-AI-Oy/heppu-dev"
+  }
+}

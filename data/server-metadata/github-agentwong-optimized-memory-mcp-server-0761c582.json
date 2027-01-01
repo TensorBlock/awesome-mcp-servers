@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-agentwong-optimized-memory-mcp-server-0761c582",
+  "source": {
+    "issue": 13493,
+    "projectUrl": "https://github.com/AgentWong/optimized-memory-mcp-server"
+  },
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "The public source repository was archived by its owner; last checked 2026-12-29. The entry remains indexed because the source is still available."
+    ]
+  }
+}

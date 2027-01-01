@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-majidasgharitabrizi-cmdproof-822ae043",
+  "source": {
+    "issue": 14344,
+    "projectUrl": "https://github.com/MajidAsghariTabrizi/cmdproof"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/MajidAsghariTabrizi/cmdproof@v0.3.0 cmdproof mcp serve --transport stdio"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "OpenCode",
+    "Cursor",
+    "VS Code/Copilot",
+    "Gemini CLI",
+    "Cline",
+    "Kilo Code",
+    "Goose",
+    "any MCP stdio host"
+  ],
+  "license": "MIT"
+}

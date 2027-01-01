@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-pactkept-pactkept-mcp-91beae8d",
+  "source": {
+    "issue": 13353,
+    "projectUrl": "https://github.com/pactkept/pactkept-mcp"
+  },
+  "links": {
+    "endpoint": "https://pactkept.com/mcp/open"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP clients supporting Streamable HTTP"
+  ],
+  "license": "Proprietary hosted service (docs repo only)"
+}

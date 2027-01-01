@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "luxmom-kolyaska-ru-mcp-7b2db945",
+  "source": {
+    "issue": 13786,
+    "projectUrl": "https://luxmom-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://luxmom-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-manganate006-openlmnp-d2421b59",
+  "source": {
+    "issue": 13624,
+    "projectUrl": "https://github.com/manganate006/openlmnp"
+  },
+  "links": {
+    "endpoint": "https://app.openlmnp.fr/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "license": "AGPL-3.0"
+}

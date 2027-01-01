@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "eaglevirtual-com-mcp-e23bd40d",
   "source": {
-    "issue": 2515,
+    "issue": 13859,
     "projectUrl": "https://eaglevirtual.com/mcp"
   },
   "links": {
@@ -23,5 +23,17 @@
     "Cursor",
     "VS Code"
   ],
-  "license": "Not applicable: hosted service, no public code repository"
+  "license": "Not applicable: hosted service, no public code repository",
+  "description": "Check a crypto wallet for stablecoin blacklists, freezes and seizures, and against official government sanctions lists. Free, no account needed. Hosted Streamable HTTP at `https://mcp.eaglevirtual.com/mcp`; no key required.",
+  "tools": {
+    "count": 6,
+    "names": [],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13859. Source: https://eaglevirtual.com/mcp"
+    ]
+  }
 }

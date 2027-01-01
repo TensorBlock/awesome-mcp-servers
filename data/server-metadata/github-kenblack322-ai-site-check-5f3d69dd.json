@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kenblack322-ai-site-check-5f3d69dd",
+  "source": {
+    "issue": 13332,
+    "projectUrl": "https://github.com/kenblack322/ai-site-check"
+  },
+  "links": {
+    "endpoint": "https://misharin.dev/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Gemini CLI",
+    "Cline",
+    "Zed",
+    "Goose"
+  ],
+  "license": "MIT"
+}

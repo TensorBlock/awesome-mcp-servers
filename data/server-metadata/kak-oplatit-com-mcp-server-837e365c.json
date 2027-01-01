@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kak-oplatit-com-mcp-server-837e365c",
+  "source": {
+    "issue": 13818,
+    "projectUrl": "https://kak-oplatit.com/mcp-server/"
+  },
+  "description": "Search Russian-language guides to online subscriptions, compare payment options and estimate costs. This public read-only service does not process payments.",
+  "links": {
+    "docs": "https://kak-oplatit.com/mcp-server/",
+    "endpoint": "https://kak-oplatit.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "tools": {
+    "count": 8,
+    "names": [
+      "find_guides",
+      "read_guide",
+      "list_services",
+      "estimate_payment",
+      "convert_currency",
+      "calculate_remaining",
+      "card_for_task",
+      "payment_steps"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13818. Source: The listing from #13714 currently shows api-key. A public initialize request and tools/list both returned HTTP 200 without credentials on 2026-12-29. The service identified itself as com.kak-oplatit/payment-guide..."
+    ]
+  }
+}

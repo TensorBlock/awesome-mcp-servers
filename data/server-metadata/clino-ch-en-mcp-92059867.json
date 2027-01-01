@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "clino-ch-en-mcp-92059867",
+  "source": {
+    "issue": 13336,
+    "projectUrl": "https://clino.ch/en/mcp"
+  },
+  "links": {
+    "endpoint": "https://clino.ch/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "unknown"
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-benbetterai-org-cookiest-mcp-c018d8d3",
+  "source": {
+    "issue": 13706,
+    "projectUrl": "https://github.com/benbetterai-org/cookiest-mcp"
+  },
+  "links": {
+    "endpoint": "https://cookiestapi.com/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "COOKIEST_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "other Streamable HTTP MCP clients"
+  ],
+  "license": "unknown"
+}

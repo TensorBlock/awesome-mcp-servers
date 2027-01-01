@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { approve, inspect, matches } from "./approve-catalog-ci.mjs";
+import { approve, approveWhenReady, inspect, matches } from "./approve-catalog-ci.mjs";
 
 const repo = { full_name: "TensorBlock/awesome-mcp-servers" };
 const fork = { id: 5, fork: true, private: false };
@@ -25,6 +25,37 @@ test("requires the exact public fork, branch, SHA, repository, event and initial
   }
   for (const change of [{ draft: true }, { state: "closed" }, { base: { ...pr.base, ref: "other" } }]) {
     assert.ok(!matches(run, { ...pr, ...change }));
+  }
+});
+
+test("only linked same-repository intake bot runs reach the same diff inspection", () => {
+  const project = { ...repo, id: 10, fork: false, private: false };
+  const ref = "mcp/claim-profile-issue-41";
+  const bot = { ...pr, id: 99, body: "Claim\nCloses #41", user: {id:295316864,login:"tensorblock-mcp-automation[bot]"},
+    head: { repo: project, sha: head, ref }, base: { ...pr.base, repo: project } };
+  const job = { ...run, actor:{id:41898282,login:"github-actions[bot]"}, head_branch:ref,
+    head_repository:project, pull_requests:[{number:42,id:99}] };
+  assert.ok(matches(job, bot));
+  for (const change of [{ user:{} }, { body:"Closes #99" }, { draft:true },
+    { head:{...bot.head, repo:{...project, full_name:"other/repo"}} }])
+    assert.ok(!matches(job, {...bot,...change}));
+  for (const change of [{actor:{}},{pull_requests:[]},{pull_requests:[{number:42,id:100}]}])
+    assert.ok(!matches({...job,...change},bot));
+  assert.match(approve(job,42,true,()=>bot,()=>false),/^skip/);
+});
+
+test("recheck only unknown mergeability, never a conflict, changed head or a POST", async () => {
+  for (const [first, second, expected] of [[null,pr,1],[null,{...pr,mergeable:null},0],
+    [null,{...pr,head:{...pr.head,sha:base}},0],[false,pr,0]]) {
+    let reads = 0, posts = 0, waits = 0;
+    const api = (path, method) => {
+      if (method) return posts++;
+      if (path === "/pulls/42") return reads++ ? second : {...pr,mergeable:first};
+      return run;
+    };
+    await approveWhenReady(run,42,true,api,()=>true,()=>waits++);
+    assert.equal(posts,expected);
+    assert.equal(waits,first === null ? 1 : 0);
   }
 });
 

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "thedreamlabinnovations-com-mcp-cloud-6cd3f523",
+  "source": {
+    "projectUrl": "https://thedreamlabinnovations.com/mcp-cloud"
+  },
+  "links": {
+    "docs": "https://thedreamlabinnovations.com/notes/rbai-mcp-cloud-reference",
+    "endpoint": "https://mcp.thedreamlabinnovations.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth sign-in with an email code, or an API key in the x-api-key header or as Authorization: Bearer. A free key allows 20 tool calls a day."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Gemini",
+    "Grok Build (Cursor)",
+    "VS Code"
+  ],
+  "license": "Proprietary (closed-source hosted service)"
+}

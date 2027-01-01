@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ckmoonunit-surfacing-feelings-mcp-e99af525",
+  "source": {
+    "issue": 13854,
+    "projectUrl": "https://github.com/ckmoonunit/surfacing-feelings-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.surfacingapp.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude (custom connector)",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "any Streamable HTTP client"
+  ],
+  "license": "unknown"
+}

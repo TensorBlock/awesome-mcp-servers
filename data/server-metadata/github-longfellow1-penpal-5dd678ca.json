@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-longfellow1-penpal-5dd678ca",
+  "source": {
+    "issue": 13966,
+    "projectUrl": "https://github.com/Longfellow1/penpal"
+  },
+  "install": {
+    "commands": [
+      "uvx penpal-mcp==0.6.0"
+    ],
+    "env": [
+      "PENPAL_CLIENT",
+      "PENPAL_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "PENPAL_CLIENT and PENPAL_TOKEN must match the same locally issued grant. Scope the grant to the categories the client needs.",
+      "Requires macOS 12 or later and the matching Penpal 0.6.0 daemon, installed and initialized separately. The uvx command starts only the MCP server."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex CLI",
+    "Cursor"
+  ],
+  "license": "Apache-2.0"
+}

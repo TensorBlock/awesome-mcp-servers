@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-arshiaxbt-wireseal-8ccce542",
+  "source": {
+    "projectUrl": "https://github.com/arshiaxbt/wireseal"
+  },
+  "links": {
+    "homepage": "https://wireseal.dev",
+    "docs": "https://wireseal.dev/developers",
+    "endpoint": "https://api.wireseal.dev/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx @wireseal/cli mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 PKCE or Bearer API key on https://api.wireseal.dev/mcp; zero-auth read-only docs, catalog, Observatory, and receipt verification at https://api.wireseal.dev/docs/mcp"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Cursor",
+    "Cline",
+    "Codex CLI",
+    "Windsurf"
+  ],
+  "license": "AGPL-3.0-only"
+}

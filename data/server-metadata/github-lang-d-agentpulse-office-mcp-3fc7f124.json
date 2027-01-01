@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-lang-d-agentpulse-office-mcp-3fc7f124",
+  "source": {
+    "issue": 13825,
+    "projectUrl": "https://github.com/lang-d/agentpulse-office-mcp"
+  },
+  "install": {
+    "commands": [
+      "node /path/to/agentpulse-office-mcp/index.js"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "The free daily tier needs no key. The optional AGENTPULSE_LICENSE_KEY unlocks Pro exports; validating it makes an outbound request."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "VS Code",
+    "Antigravity"
+  ],
+  "license": "Proprietary (free daily tier, optional one-time Pro lifetime key)"
+}

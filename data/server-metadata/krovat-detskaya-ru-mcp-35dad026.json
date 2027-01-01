@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "krovat-detskaya-ru-mcp-35dad026",
+  "source": {
+    "issue": 13760,
+    "projectUrl": "https://krovat-detskaya.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://krovat-detskaya.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

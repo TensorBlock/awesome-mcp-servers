@@ -1,0 +1,39 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-canhdinh484-afk-fastdata-api-mcp-n8n-kits-cc01c454",
+  "source": {
+    "issue": 13962,
+    "projectUrl": "https://github.com/canhdinh484-afk/fastdata-api-mcp-n8n-kits"
+  },
+  "links": {
+    "endpoint": "https://fastdata-api--ats-career-jobs-api-mcp.apify.actor/mcp"
+  },
+  "install": {
+    "commands": [
+      "docker build -t fastdata-api-mcp . && docker run -i --rm -e APIFY_TOKEN=YOUR_APIFY_TOKEN fastdata-api-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN",
+      "YOUR_APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "n8n AI Agents"
+  ],
+  "license": "MIT"
+}

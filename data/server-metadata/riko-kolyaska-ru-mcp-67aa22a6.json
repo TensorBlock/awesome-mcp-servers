@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "riko-kolyaska-ru-mcp-67aa22a6",
+  "source": {
+    "issue": 13798,
+    "projectUrl": "https://riko-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://riko-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

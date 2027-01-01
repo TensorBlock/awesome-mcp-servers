@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "hproxy-com-proxies-for-ai-agents-72302682",
+  "source": {
+    "issue": 13831,
+    "projectUrl": "https://hproxy.com/proxies-for-ai-agents"
+  },
+  "links": {
+    "endpoint": "https://mcp.hproxy.com/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}

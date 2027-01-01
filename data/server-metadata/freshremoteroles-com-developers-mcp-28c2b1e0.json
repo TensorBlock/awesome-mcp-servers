@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "freshremoteroles-com-developers-mcp-28c2b1e0",
+  "source": {
+    "issue": 13928,
+    "projectUrl": "https://freshremoteroles.com/developers/mcp"
+  },
+  "links": {
+    "endpoint": "https://freshremoteroles.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex CLI",
+    "Gemini CLI",
+    "ChatGPT"
+  ],
+  "license": "Proprietary"
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "anewfn-com-api-mcp-1e800031",
+  "source": {
+    "issue": 14340,
+    "projectUrl": "https://anewfn.com/api/mcp"
+  },
+  "links": {
+    "endpoint": "https://market-data.anewfn.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude"
+  ],
+  "license": "unknown"
+}

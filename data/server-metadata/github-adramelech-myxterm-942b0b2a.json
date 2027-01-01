@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-adramelech-myxterm-942b0b2a",
+  "source": {
+    "issue": 14073,
+    "projectUrl": "https://github.com/adramelech/MyXterm"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Install MyXterm (macOS or Linux): https://myxterm.org/download Turn on AI agents in Settings and pair the tool there; the app shows the command with your own client name, for example: claude mcp add myxterm -- myxterm mcp --client..."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "OpenCode"
+  ],
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-leafen-org-leafen-e2b7f8cc",
+  "source": {
+    "issue": 13841,
+    "projectUrl": "https://github.com/leafen-org/leafen/blob/main/MCP.md"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex"
+  ],
+  "license": "AGPL-3.0-only"
+}

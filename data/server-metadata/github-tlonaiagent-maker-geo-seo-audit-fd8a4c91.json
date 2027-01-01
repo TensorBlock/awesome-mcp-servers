@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tlonaiagent-maker-geo-seo-audit-fd8a4c91",
+  "source": {
+    "issue": 13702,
+    "projectUrl": "https://github.com/tlonaiagent-maker/geo-seo-audit"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:tlonaiagent-maker/geo-seo-audit --mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "any MCP stdio client"
+  ],
+  "license": "MIT"
+}
