@@ -939,3 +939,4 @@ Servers providing web search capabilities or interfacing with specialized search
 - [PC LAB 24 Business Services](https://business-mcp.pclab-24.com/): Browse PC LAB 24 services and prices in Dushanbe and check a consultation handoff.
 
 - [ReachRove Remote MCP Server](https://github.com/amitcis-droid/reachrove-mcp): Check sites for technical SEO and AI search visibility, and review brand sources, campaign briefs, creative assets, and usage. Authorized tools can create sources or briefs and queue site checks against plan allowances. Hosted Streamable HTTP with OAuth 2.1; requires a ReachRove plan.
+- [Open Registry Labs](https://github.com/BrianLiWei/open-registry-mcp): Search public datasets for US federal contract opportunities, SEC Form D filings, US building permits, US healthcare provider records, and UK licensed visa sponsors. Five hosted Streamable HTTP endpoints require an Apify API token and are subject to Apify usage charges.

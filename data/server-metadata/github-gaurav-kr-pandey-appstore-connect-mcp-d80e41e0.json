@@ -7,11 +7,12 @@
   },
   "install": {
     "commands": [
-      "npx -y @gaurav-kr-pandey/appstore-connect-mcp",
-      "npx -y @gaurav-kr-pandey/appstore-connect-mcp init"
+      "npx -y @gaurav-kr-pandey/appstore-connect-mcp"
     ],
     "env": [
-      "ASC_PRIVATE_KEY"
+      "ASC_ISSUER_ID",
+      "ASC_KEY_ID",
+      "ASC_PRIVATE_KEY_PATH"
     ],
     "confidence": "medium"
   },
@@ -21,7 +22,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "Live API access requires an App Store Connect issuer ID, key ID and private key; offline tools need no credentials."
     ]
   },
   "clients": [
