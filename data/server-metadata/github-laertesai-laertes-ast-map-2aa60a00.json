@@ -1,6 +1,6 @@
 {
-  "$schema": "https://tensorblock.co/schemas/mcp-server-metadata.json",
-  "id": "laertes-ast-map",
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-laertesai-laertes-ast-map-2aa60a00",
   "source": {
     "projectUrl": "https://github.com/LaertesAI/laertes-ast-map"
   },
@@ -12,18 +12,33 @@
     "docs": "https://github.com/LaertesAI/laertes-ast-map#readme"
   },
   "install": {
-    "commands": ["cargo install --git https://github.com/LaertesAI/laertes-ast-map"],
-    "confidence": "high"
+    "commands": [
+      "laertes-ast-map --serve"
+    ],
+    "confidence": "low"
   },
-  "transport": ["stdio"],
+  "transport": [
+    "stdio"
+  ],
   "auth": {
     "type": "none",
-    "notes": ["Read-only; zero network calls and zero dependencies."]
+    "notes": [
+      "Read-only; zero network calls and zero dependencies."
+    ]
   },
-  "clients": ["Claude Desktop", "Cursor", "Penelope", "Any stdio MCP client"],
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Penelope",
+    "Any stdio MCP client"
+  ],
   "tools": {
     "count": 3,
-    "names": ["repo_map", "find_symbol", "read_symbol_context"],
+    "names": [
+      "repo_map",
+      "find_symbol",
+      "read_symbol_context"
+    ],
     "source": "self_reported"
   },
   "license": "MIT"

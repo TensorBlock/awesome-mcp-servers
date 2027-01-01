@@ -1,6 +1,6 @@
 {
-  "$schema": "https://tensorblock.co/schemas/mcp-server-metadata.json",
-  "id": "laertes-budget-mcp",
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-laertesai-laertes-budget-mcp-a0903e62",
   "source": {
     "projectUrl": "https://github.com/LaertesAI/laertes-budget-mcp"
   },
@@ -12,18 +12,33 @@
     "docs": "https://github.com/LaertesAI/laertes-budget-mcp#readme"
   },
   "install": {
-    "commands": ["cargo install --git https://github.com/LaertesAI/laertes-budget-mcp"],
-    "confidence": "high"
+    "commands": [
+      "laertes-budget --mcp"
+    ],
+    "confidence": "low"
   },
-  "transport": ["stdio"],
+  "transport": [
+    "stdio"
+  ],
   "auth": {
     "type": "none",
-    "notes": ["No API keys or network access; run_and_compress executes local commands without a shell."]
+    "notes": [
+      "No API keys or network access; run_and_compress executes local commands without a shell."
+    ]
   },
-  "clients": ["Claude Desktop", "Cursor", "Penelope", "Any stdio MCP client"],
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Penelope",
+    "Any stdio MCP client"
+  ],
   "tools": {
     "count": 3,
-    "names": ["compress_output", "run_and_compress", "read_run_slice"],
+    "names": [
+      "compress_output",
+      "run_and_compress",
+      "read_run_slice"
+    ],
     "source": "self_reported"
   },
   "license": "MIT"
