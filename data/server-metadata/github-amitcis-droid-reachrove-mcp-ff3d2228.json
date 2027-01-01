@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-amitcis-droid-reachrove-mcp-ff3d2228",
+  "source": {
+    "issue": 14459,
+    "projectUrl": "https://github.com/amitcis-droid/reachrove-mcp"
+  },
+  "links": {
+    "endpoint": "https://app.reachrove.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Glama"
+  ],
+  "license": "MIT"
+}

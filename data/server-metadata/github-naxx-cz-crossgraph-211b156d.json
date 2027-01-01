@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-naxx-cz-crossgraph-211b156d",
+  "source": {
+    "issue": 14499,
+    "projectUrl": "https://github.com/naxx-cz/crossgraph"
+  },
+  "install": {
+    "commands": [
+      "uvx crossgraph serve --transport stdio"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Local stdio requires no authentication. Non-loopback HTTP requires a token by default."
+    ]
+  },
+  "clients": [
+    "Cursor",
+    "Claude",
+    "other MCP clients"
+  ],
+  "license": "MIT"
+}

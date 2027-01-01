@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mew-io-cobalt-crane-mcp-0e010da3",
+  "source": {
+    "issue": 14461,
+    "projectUrl": "https://github.com/mew-io/cobalt-crane-mcp"
+  },
+  "links": {
+    "endpoint": "https://cobaltcrane.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT for the listing files; the server is closed source"
+}

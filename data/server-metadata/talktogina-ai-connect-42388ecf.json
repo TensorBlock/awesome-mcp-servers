@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "talktogina-ai-connect-42388ecf",
+  "source": {
+    "issue": 14528,
+    "projectUrl": "https://talktogina.ai/connect/"
+  },
+  "links": {
+    "endpoint": "https://app.talktogina.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cavalryterminal-cavalry-mcp-70f9f0dc",
+  "source": {
+    "issue": 14334,
+    "projectUrl": "https://github.com/cavalryterminal/cavalry-mcp"
+  },
+  "links": {
+    "endpoint": "https://cavalryterminal.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "license": "unknown"
+}

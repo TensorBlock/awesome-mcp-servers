@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yungsnat-laconic-4e65be91",
+  "source": {
+    "issue": 14427,
+    "projectUrl": "https://github.com/yungSNAT/Laconic"
+  },
+  "install": {
+    "commands": [
+      "npm install -g @yungsnat/laconic-check"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "any local stdio MCP client"
+  ],
+  "license": "Apache-2.0"
+}

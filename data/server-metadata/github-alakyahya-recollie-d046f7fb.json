@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alakyahya-recollie-d046f7fb",
+  "source": {
+    "issue": 14390,
+    "projectUrl": "https://github.com/alakyahya/recollie"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "GitHub Copilot",
+    "Antigravity",
+    "OpenCode",
+    "Hermes"
+  ],
+  "license": "MIT"
+}

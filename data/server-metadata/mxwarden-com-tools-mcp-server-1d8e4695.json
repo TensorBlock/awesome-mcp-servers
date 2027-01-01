@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mxwarden-com-tools-mcp-server-1d8e4695",
+  "source": {
+    "issue": 14396,
+    "projectUrl": "https://mxwarden.com/tools/mcp-server"
+  },
+  "links": {
+    "endpoint": "https://mxwarden.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "Free public hosted endpoint"
+}

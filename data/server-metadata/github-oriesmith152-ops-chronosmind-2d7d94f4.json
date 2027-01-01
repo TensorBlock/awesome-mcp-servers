@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mattbusel-corescout-6297c01d",
+  "id": "github-oriesmith152-ops-chronosmind-2d7d94f4",
   "source": {
-    "issue": 6193,
-    "projectUrl": "https://github.com/Mattbusel/corescout"
+    "issue": 14452,
+    "projectUrl": "https://github.com/oriesmith152-ops/chronosmind"
   },
   "transport": [
     "stdio"
@@ -13,10 +13,11 @@
     "notes": []
   },
   "clients": [
+    "Antigravity",
     "Claude Code",
     "Claude Desktop",
     "Cursor",
-    "any stdio MCP client"
+    "Codex"
   ],
-  "license": "MIT OR Apache-2.0"
+  "license": "MIT"
 }

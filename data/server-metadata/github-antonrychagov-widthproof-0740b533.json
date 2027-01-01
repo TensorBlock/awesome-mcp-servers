@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-antonrychagov-widthproof-0740b533",
+  "source": {
+    "issue": 14540,
+    "projectUrl": "https://github.com/AntonRychagov/widthproof"
+  },
+  "install": {
+    "commands": [
+      "node dist/mcp.js --demo"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Codex CLI",
+    "Cursor"
+  ],
+  "license": "MIT"
+}

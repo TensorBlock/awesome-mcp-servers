@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "changoo-io-developers-62faddba",
+  "source": {
+    "issue": 14353,
+    "projectUrl": "https://changoo.io/developers"
+  },
+  "links": {
+    "endpoint": "https://changoo.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT and other clients that take remote MCP servers"
+  ],
+  "license": "proprietary (hosted service)"
+}
