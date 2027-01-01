@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bibijia-xn-9kq20j616b-com-cf342d8d",
+  "source": {
+    "issue": 14493,
+    "projectUrl": "https://bibijia.xn--9kq20j616b.com"
+  },
+  "links": {
+    "endpoint": "https://bibijia.xn--9kq20j616b.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "other"
+  ],
+  "license": "unknown"
+}

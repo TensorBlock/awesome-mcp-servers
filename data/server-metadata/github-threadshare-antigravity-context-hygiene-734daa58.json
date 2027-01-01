@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-threadshare-antigravity-context-hygiene-734daa58",
+  "source": {
+    "projectUrl": "https://github.com/threadshare/antigravity-context-hygiene"
+  },
+  "links": {
+    "repo": "https://github.com/threadshare/antigravity-context-hygiene",
+    "docs": "https://github.com/threadshare/antigravity-context-hygiene#readme"
+  },
+  "install": {
+    "commands": [
+      "agy plugin install https://github.com/threadshare/antigravity-context-hygiene"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "100% local/offline; no API key or account required"
+    ]
+  },
+  "clients": [
+    "Google Antigravity"
+  ],
+  "tools": {
+    "count": 13,
+    "names": [
+      "open_context_hygiene"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}

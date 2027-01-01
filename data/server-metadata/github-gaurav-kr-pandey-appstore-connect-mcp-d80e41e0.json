@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gaurav-kr-pandey-appstore-connect-mcp-d80e41e0",
+  "source": {
+    "issue": 14489,
+    "projectUrl": "https://github.com/gaurav-kr-pandey/appstore-connect-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @gaurav-kr-pandey/appstore-connect-mcp"
+    ],
+    "env": [
+      "ASC_ISSUER_ID",
+      "ASC_KEY_ID",
+      "ASC_PRIVATE_KEY_PATH"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Live API access requires an App Store Connect issuer ID, key ID and private key; offline tools need no credentials."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "OpenAI Codex",
+    "Antigravity"
+  ],
+  "license": "Apache-2.0"
+}
