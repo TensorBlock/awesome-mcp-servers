@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-amitcis-droid-orelynx-mcp-1e41f67b",
+  "source": {
+    "issue": 14464,
+    "projectUrl": "https://github.com/amitcis-droid/orelynx-mcp"
+  },
+  "links": {
+    "endpoint": "https://web.orelynx.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "VS Code",
+    "Cursor",
+    "Codex",
+    "Glama Inspector"
+  ],
+  "license": "MIT"
+}
