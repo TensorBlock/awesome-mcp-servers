@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "munimcp-com-b0a5b3a7",
+  "source": {
+    "projectUrl": "https://munimcp.com",
+    "previousProjectUrls": ["https://github.com/datagoosedev/munimcp-docs"]
+  },
+  "links": {
+    "docs": "https://munimcp.com/docs",
+    "endpoint": "https://munimcp.com/v1/mcp/municipal_permits_v1"
+  }
+}

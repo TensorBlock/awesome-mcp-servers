@@ -5,13 +5,6 @@
     "issue": 14423,
     "projectUrl": "https://github.com/ryanduguid/MonthEndgame/blob/main/packages/monthly-close-control-plane/docs/mcp-server.md"
   },
-  "install": {
-    "commands": [
-      "MCP server documentation: https://github.com/ryanduguid/MonthEndgame/blob/main/packages/monthly-close-control-plane/docs/mcp-server.md"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "stdio"
   ],
@@ -26,5 +19,8 @@
     "VS Code",
     "any local stdio MCP client"
   ],
-  "license": "AGPL-3.0"
+  "license": "AGPL-3.0",
+  "links": {
+    "docs": "https://github.com/ryanduguid/MonthEndgame/blob/main/packages/monthly-close-control-plane/docs/mcp-server.md"
+  }
 }
