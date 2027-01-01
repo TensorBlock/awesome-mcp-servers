@@ -3,6 +3,8 @@
 
 Servers interacting with APIs for museums, media databases, image/video hosting, or creative content platforms.
 
+- [MechLink (online.mechlink/mechlink)](https://github.com/Kishoreravi2007/mechlink-mcp): AI-to-CAD MCP server connecting Claude, ChatGPT, Gemini, and Cursor to Autodesk Fusion 360 and Blender (4.2 LTS+/5.x) with 227 tools, built-in multi-industry CAD/DFM standards, native B-Rep manufacturability checks, live design auditing, and 1-click Fusion-to-Blender handoff. Remote Streamable HTTP endpoint: `https://mechlink.online/mcp` (OAuth 2.1 + PKCE S256 + RFC 7591 DCR) and local stdio (`mechlink`). Clients: Claude.ai, Claude Desktop, Claude Code, ChatGPT, Cursor, VS Code. Official MCP Registry: `online.mechlink/mechlink`. Website: https://mechlink.online. Docs: https://mechlink.online/support. License: MIT.
+
 
 - [Orvado MCP Server (SwiftAdviser/orvado-mcp-server)](https://github.com/SwiftAdviser/orvado-mcp-server): Official MCP server for [Orvado](https://orvado.dev) AI Gateway — generate AI videos (Kling 4.0, MAGI-2, Seedance 2.6, Runway Gen-4.5), 1K/2K/4K images (GPT Image 2.6, Nano Banana 3, Nano Banana Pro), and query live public USD pricing (4 tools: `orvado_list_pricing`, `orvado_generate_video`, `orvado_get_video_task`, `orvado_generate_image`). Failed generations are automatically refunded. Install: `npx -y github:SwiftAdviser/orvado-mcp-server`. Transport: stdio & Streamable HTTP/SSE (`https://mcp.orvado.dev/mcp`). Auth: none for pricing, `ORVADO_API_KEY` for generation. Docs: https://docs.orvado.dev/mcp. License: MIT.
 
