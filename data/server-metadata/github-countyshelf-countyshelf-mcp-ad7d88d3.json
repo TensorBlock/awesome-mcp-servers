@@ -1,0 +1,72 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "links": {
+    "homepage": "https://countyshelf.com",
+    "docs": "https://countyshelf.com/docs/mcp",
+    "endpoint": "https://countyshelf.com/mcp"
+  },
+  "id": "github-countyshelf-countyshelf-mcp-ad7d88d3",
+  "source": {
+    "issue": 14555,
+    "projectUrl": "https://github.com/countyshelf/countyshelf-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @cartik1 in #14554 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14554: I am the owner and maintainer of the `countyshelf` GitHub organization, `countyshelf/countyshelf-mcp`, and `https://countyshelf.com`. Verification links: - Maintainer manifest (`glama.json`):...",
+      "Requested profile metadata in #14554: Category: Real Estate & Home Services Transport: streamable-http Endpoint: https://countyshelf.com/mcp Auth: bearer (Authorization: Bearer <COUNTYSHELF_API_KEY>, scope mcp:read) License: MIT Docs URL:...",
+      "The publisher reports endpoint reachability and lists ten tools in the project documentation. This is not independent runtime verification.",
+      "Metadata updated from issue #14555. Source: - Repository README & setup: https://github.com/countyshelf/countyshelf-mcp#quick-setup-1-minute - Official MCP Registry manifest (`server.json`): https://github.com/countyshelf/countyshelf-mcp/blob/main/server.json..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@cartik1"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "name": "CountyShelf",
+  "description": "Hosted MCP server for US municipal building permits, licensed commercial contractors, zoning rules, commercial county deeds, permit approval benchmarks, and pre-permit signals. It can also configure lead-monitor alerts and record lead feedback. Data tool calls require a scoped API key and available credits.",
+  "install": {
+    "commands": [],
+    "env": [
+      "COUNTYSHELF_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Requires COUNTYSHELF_API_KEY with mcp:read scope and an available credit balance."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "n8n"
+  ],
+  "tools": {
+    "count": 10,
+    "names": [
+      "search_permits",
+      "get_contractor_profile",
+      "get_zoning_rules",
+      "get_parcel_history",
+      "search_deeds",
+      "search_business_events",
+      "manage_lead_monitor",
+      "record_lead_feedback",
+      "get_approval_benchmarks",
+      "search_prepermit_triggers"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}
