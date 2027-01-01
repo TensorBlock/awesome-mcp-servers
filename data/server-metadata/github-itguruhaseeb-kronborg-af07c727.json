@@ -2,10 +2,24 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-itguruhaseeb-kronborg-af07c727",
   "source": {
-    "issue": 14442,
+    "issue": 14083,
     "projectUrl": "https://github.com/itguruhaseeb/kronborg"
   },
   "license": "AGPL-3.0-only",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @itguruhaseeb in #14440 under the community profile-claim process.",
+      "Metadata updated from issue #14442."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@itguruhaseeb"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
   "links": {
     "docs": "https://github.com/itguruhaseeb/kronborg/blob/main/docs/getting-started.md",
     "endpoint": "http://localhost:8080/mcp/<name>"
@@ -17,28 +31,15 @@
     "env": [
       "KRONBORG_PUBLIC_URL"
     ],
-    "confidence": "medium"
+    "confidence": "low"
   },
   "transport": [
     "streamable-http"
   ],
   "auth": {
-    "type": "oauth",
+    "type": "unknown",
     "notes": [
       "bearer token, an agent key that the gateway issues, or OAuth with your own identity provider"
-    ]
-  },
-  "tools": {
-    "names": [
-      "no fixed list. The gateway compiles tools from the OpenAPI definitions and MCP servers you register",
-      "and publishes them after a person has reviewed them."
-    ],
-    "source": "self_reported"
-  },
-  "verification": {
-    "status": "self_reported",
-    "notes": [
-      "Metadata updated from issue #14442."
     ]
   }
 }
