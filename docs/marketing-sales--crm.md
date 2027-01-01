@@ -971,3 +971,5 @@ Servers integrating with CRM platforms, marketing analytics, customer data platf
 - [Rynix Lighting MCP](https://rynixlighting.com/llms.txt): Look up shipping terms, return policies and answers to customer questions from Rynix Lighting. Streamable HTTP at `https://rynixlighting.com/api/mcp`. No authentication required.
 
 - [XPlamps Lighting MCP](https://xplamps.com/llms.txt): Retrieve XPlamps shipping and refund policies and search its storefront FAQs. Streamable HTTP at `https://xplamps.com/api/mcp`. No authentication required.
+
+- [Zolivart Lighting MCP](https://zolivart.com/llms.txt): Check Zolivart’s shipping and return policies and search its store FAQs. Streamable HTTP at `https://zolivart.com/api/mcp`. No authentication required.
