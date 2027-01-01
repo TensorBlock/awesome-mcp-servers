@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-global-robot-index-robot-data-mcp-69753862",
+  "source": {
+    "issue": 14508,
+    "projectUrl": "https://github.com/global-robot-index/robot-data-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:global-robot-index/robot-data-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Tested with Node.js over stdio. Claude Desktop bundle included."
+  ],
+  "license": "MIT (data: CC BY 4.0)"
+}
