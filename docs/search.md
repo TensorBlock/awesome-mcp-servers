@@ -945,4 +945,3 @@ Servers providing web search capabilities or interfacing with specialized search
 
 - [Peptides For Pets](https://github.com/PeptidesFor/pet-peptide-check): This MCP server lets agents check shops that sell peptides for dogs, cats and horses against seven facts, and look up peptides and pet conditions with their sources. Read-only. It gives no doses.
 - [EspeleoWorld](https://github.com/planadecu/espeleoworld-plugins): Search European cave records by location, depth or length, compare regional rankings, and retrieve photos, topographic surveys and exploration history. Endpoint: `https://espeleoworld.com/mcp`. Transport: streamable-http. Auth: none. Free, read-only. Official MCP Registry id `com.espeleoworld/catalogue`.
-- [Talk To Gina](https://talktogina.ai/connect/): Send tasks to Gina and read its work from any AI tool. Gina is one AI assistant for your whole company, set up with you by real people.
