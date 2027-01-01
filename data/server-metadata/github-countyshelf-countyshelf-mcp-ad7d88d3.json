@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-countyshelf-countyshelf-mcp-ad7d88d3",
+  "source": {
+    "issue": 14555,
+    "projectUrl": "https://github.com/countyshelf/countyshelf-mcp"
+  },
+  "name": "CountyShelf",
+  "description": "Official hosted remote Streamable HTTP MCP server for Zero-PII US municipal building permits, licensed commercial contractors, PostGIS zoning rules, commercial county deeds, approval-velocity benchmarks, and explainable pre-permit triggers.",
+  "links": {
+    "homepage": "https://countyshelf.com",
+    "docs": "https://countyshelf.com/docs/mcp",
+    "endpoint": "https://countyshelf.com/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "COUNTYSHELF_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "bearer, requires COUNTYSHELF_API_KEY (header Authorization: Bearer <token>, scope mcp:read)"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "n8n"
+  ],
+  "tools": {
+    "count": 10,
+    "names": [
+      "search_permits",
+      "get_contractor_profile",
+      "get_zoning_rules",
+      "get_parcel_history",
+      "search_deeds",
+      "search_business_events",
+      "manage_lead_monitor",
+      "record_lead_feedback",
+      "get_approval_benchmarks",
+      "search_prepermit_triggers"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "verified",
+    "notes": [
+      "self_reported — Official hosted Streamable HTTP endpoint https://countyshelf.com/mcp verified reachable; initialize and tools/list return all 10 titled tools while tools/call enforces scoped Bearer authentication.",
+      "Metadata updated from issue #14555. Source: - Repository README & setup: https://github.com/countyshelf/countyshelf-mcp#quick-setup-1-minute - Official MCP Registry manifest (`server.json`): https://github.com/countyshelf/countyshelf-mcp/blob/main/server.json..."
+    ]
+  }
+}
