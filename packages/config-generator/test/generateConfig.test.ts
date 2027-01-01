@@ -293,6 +293,22 @@ describe("generateClientConfig", () => {
     },
   );
 
+  it.each([["spacelaunch", []], ["spacelaunch --text", ["--text"]]])("recognizes %s as a stdio launch command", (command, args) => {
+    const commands = ["cargo install --locked --git https://github.com/RitvikDayal/spacelaunch", command];
+    const entry = createEntry({ install: { commands, env: [], confidence: "high" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command: "spacelaunch", args });
+  });
+
+  it.each(["spacelaunch orb", "spacelaunch settings", "spacelaunch run --model qwen3 task"])(
+    "does not turn %s into a server launch",
+    command => {
+      const entry = createEntry({ install: { commands: [command], env: [], confidence: "medium" } });
+      expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+        command: "<command>", args: ["<args>"],
+      });
+    },
+  );
+
   it.each(["waconnect", "/opt/homebrew/bin/waconnect", "/home/linuxbrew/.linuxbrew/bin/waconnect"])(
     "recognizes %s stdio as a stdio launch command",
     command => {
