@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yungsnat-reformed-agent-6c33bea2",
+  "source": {
+    "issue": 14392,
+    "projectUrl": "https://github.com/yungSNAT/reformed-agent"
+  },
+  "install": {
+    "commands": [
+      "MCP client config:"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}
