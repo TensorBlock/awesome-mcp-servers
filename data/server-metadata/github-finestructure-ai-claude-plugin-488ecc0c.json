@@ -14,7 +14,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Tool calls require a Fine Structure account via OAuth 2.1 or a user-created bearer token."
     ]
   },
   "clients": [
