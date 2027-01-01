@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-laertesai-laertes-search-bd64c062",
+  "source": {
+    "issue": 14538,
+    "projectUrl": "https://github.com/LaertesAI/laertes-search"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "SEARXNG_URL"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Penelope",
+    "any stdio MCP client"
+  ],
+  "license": "MIT"
+}
