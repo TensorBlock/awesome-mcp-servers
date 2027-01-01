@@ -7,7 +7,7 @@
   },
   "install": {
     "commands": [
-      "npx -y @suranyx/ledger-core@0.3.2 init-agent --with-skills --with-claude-hooks"
+      "npx -y @suranyx/ledger-core@0.3.2 mcp"
     ],
     "env": [],
     "confidence": "medium"
