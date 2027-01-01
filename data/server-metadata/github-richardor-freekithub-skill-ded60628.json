@@ -17,5 +17,12 @@
     "Codex",
     "VS Code"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "links": {
+    "endpoint": "https://freekithub.com/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ]
 }
