@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "muse-automations-dev-developers-75ce66b7",
+  "source": {
+    "issue": 14534,
+    "projectUrl": "https://muse-automations.dev/developers/"
+  },
+  "links": {
+    "endpoint": "https://muse-automations.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "Gemini",
+    "Grok",
+    "Muse",
+    "Pickle"
+  ],
+  "license": "unknown"
+}
