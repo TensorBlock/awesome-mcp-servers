@@ -255,7 +255,7 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
   const normalizedBinary = binary.toLowerCase();
 
   const binaryName = normalizedBinary.split("/").pop();
-  if (binary === "uvcpipe" || binary === "pdprobe") {
+  if (binary === "uvcpipe" || binary === "pdprobe" || binaryName === "keel") {
     return firstArg === "mcp" && parts.length === 2;
   }
 
