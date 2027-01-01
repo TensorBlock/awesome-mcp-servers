@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zhom-gitdebt-d9309a99",
+  "source": {
+    "issue": 14517,
+    "projectUrl": "https://github.com/zhom/gitdebt"
+  },
+  "links": {
+    "endpoint": "https://api.gitdebt.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
