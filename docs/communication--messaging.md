@@ -2,6 +2,8 @@
 
 Servers for interacting with email, chat platforms, SMS, or notification services.
 
+- [BulkPhoneValidator (io.github.DAYEGE118/bulkphonevalidator)](https://github.com/DAYEGE118/bulkphonevalidator): Official zero-dependency MCP server (6 tools, protocol `2025-06-18`) for E.164 phone validation across 245+ countries, North American live NPAC LRN carrier porting, cell vs. landline classification, 0–100 disposable VoIP/TextNow risk scoring, and US state TCPA screening. Transport: hosted Streamable HTTP (`https://api.bulkphonevalidator.com/mcp`) and local stdio (`npx -y bulkphonevalidator-mcp`). Auth: Bearer `BPV_API_KEY` or zero-signup `$0` sandbox key via `provision_sandbox_key` (100 free live checks on signup). Docs: https://bulkphonevalidator.com/mcp-server. License: MIT.
+
 - [blureshot/smsrec-mcp](https://github.com/blureshot/smsrec-mcp): Checks SMS test number prices, availability and success rates. Streamable HTTP: `https://smsrec.com/mcp`. MIT.
 - [CloseTG Channels (io.github.ardour11121231/closetg-channels)](https://github.com/ardour11121231/awesome-telegram-channels): Zero-auth hosted Streamable HTTP MCP server (`https://channels.closetg.cc/mcp`) and web search engine for 98,000+ public Chinese Telegram channels and recent 7-day posts (`search_channels`, `get_channel`, `list_topic_channels`).
 
