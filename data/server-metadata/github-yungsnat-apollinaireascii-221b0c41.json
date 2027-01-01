@@ -5,13 +5,6 @@
     "issue": 14425,
     "projectUrl": "https://github.com/yungSNAT/ApollinaireASCII"
   },
-  "install": {
-    "commands": [
-      "npm install -g apollinaire-ascii"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "stdio"
   ],
