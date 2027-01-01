@@ -1,9 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "github-mattbusel-corescout-6297c01d",
+  "id": "gitlab-com-mattbusel-corescout-964ada46",
   "source": {
     "issue": 6193,
-    "projectUrl": "https://github.com/Mattbusel/corescout"
+    "projectUrl": "https://gitlab.com/mattbusel/corescout",
+    "previousProjectUrls": [
+      "https://github.com/Mattbusel/corescout"
+    ]
   },
   "transport": [
     "stdio"
