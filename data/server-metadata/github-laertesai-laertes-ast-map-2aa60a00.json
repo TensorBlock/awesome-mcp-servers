@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-laertesai-laertes-ast-map-2aa60a00",
+  "source": {
+    "projectUrl": "https://github.com/LaertesAI/laertes-ast-map"
+  },
+  "name": "laertes-ast-map",
+  "description": "Compact repo and symbol maps within a hard byte budget; deterministic symbol extraction for Rust, Python, TypeScript/JavaScript and Go with line numbers and signatures.",
+  "category": "Code Analysis & Quality",
+  "links": {
+    "repo": "https://github.com/LaertesAI/laertes-ast-map",
+    "docs": "https://github.com/LaertesAI/laertes-ast-map#readme"
+  },
+  "install": {
+    "commands": [
+      "laertes-ast-map --serve"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Read-only; zero network calls and zero dependencies."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Penelope",
+    "Any stdio MCP client"
+  ],
+  "tools": {
+    "count": 3,
+    "names": [
+      "repo_map",
+      "find_symbol",
+      "read_symbol_context"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}
