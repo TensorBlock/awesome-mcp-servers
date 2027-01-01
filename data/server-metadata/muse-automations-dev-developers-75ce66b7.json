@@ -12,8 +12,10 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "bearer",
+    "notes": [
+      "Public read tools do not require credentials; write tools require a free club token."
+    ]
   },
   "clients": [
     "Claude",
