@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "heartbell-dev-a16dc51a",
+  "source": {
+    "issue": 13998,
+    "projectUrl": "https://heartbell.dev/?ref=tensorblock"
+  },
+  "links": {
+    "endpoint": "https://heartbell.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "any client with remote Streamable HTTP"
+  ],
+  "license": "Hosted service; docs, skill and examples MIT"
+}

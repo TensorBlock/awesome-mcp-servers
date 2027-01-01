@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bitemporal-dev-cb0a5b37",
+  "source": {
+    "projectUrl": "https://bitemporal.dev",
+    "previousProjectUrls": [
+      "https://github.com/datagoosedev/bitemporal-docs"
+    ]
+  },
+  "links": {
+    "endpoint": "https://bitemporal.dev/mcp"
+  }
+}

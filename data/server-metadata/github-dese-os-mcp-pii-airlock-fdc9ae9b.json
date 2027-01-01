@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "MCP PII Airlock",
+  "description": "Deterministic, #![forbid(unsafe_code)] Rust MCP stdio PII/secret redaction airlock with SHA-256 hash-chained audit logs.",
+  "links": {
+    "homepage": "https://deseos.cloud/en",
+    "docs": "https://github.com/dese-os/mcp-pii-airlock#readme"
+  },
+  "id": "github-dese-os-mcp-pii-airlock-fdc9ae9b",
+  "source": {
+    "issue": 14469,
+    "projectUrl": "https://github.com/dese-os/mcp-pii-airlock"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @tlgselvi in #14469 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14469: Repository is owned by GitHub organization `@dese-os` (maintained by `@tlgselvi`). Repository metadata files `glama.json` (`maintainers: [\"tlgselvi\"]`) and Official MCP Registry `server.json`...",
+      "Requested profile metadata in #14469: Name: MCP PII Airlock Website: https://deseos.cloud/en Docs URL: https://github.com/dese-os/mcp-pii-airlock#readme Description: Deterministic, #![forbid(unsafe_code)] Rust MCP stdio PII/secret redaction airlock with..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@tlgselvi"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

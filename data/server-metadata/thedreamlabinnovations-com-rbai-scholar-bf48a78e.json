@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "thedreamlabinnovations-com-rbai-scholar-bf48a78e",
+  "source": {
+    "issue": 14067,
+    "projectUrl": "https://thedreamlabinnovations.com/rbai-scholar"
+  },
+  "links": {
+    "endpoint": "https://scholar.thedreamlabinnovations.com/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "Proprietary (closed-source hosted service)"
+}

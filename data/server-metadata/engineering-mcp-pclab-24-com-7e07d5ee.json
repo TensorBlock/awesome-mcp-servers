@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "engineering-mcp-pclab-24-com-7e07d5ee",
+  "source": {
+    "issue": 14414,
+    "projectUrl": "https://engineering-mcp.pclab-24.com/"
+  },
+  "links": {
+    "endpoint": "https://engineering-mcp.pclab-24.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Proprietary hosted service"
+}

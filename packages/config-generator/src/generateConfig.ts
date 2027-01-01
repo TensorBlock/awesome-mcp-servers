@@ -255,12 +255,24 @@ const isLaunchCommand = (command: string, parts: string[]): boolean => {
   const normalizedBinary = binary.toLowerCase();
 
   const binaryName = normalizedBinary.split("/").pop();
+  if (binary === "uvcpipe" || binary === "pdprobe" || binaryName === "keel") {
+    return firstArg === "mcp" && parts.length === 2;
+  }
+
+  if (binaryName === "spacelaunch") {
+    return parts.length === 1 || (firstArg === "--text" && parts.length === 2);
+  }
+
   if (binaryName === "999k") {
     return firstArg === "stdio-mcp";
   }
 
   if (binaryName === "action-hub") {
     return firstArg === "start" || firstArg === "connect";
+  }
+
+  if (binaryName === "waconnect") {
+    return firstArg === "stdio" && parts.length === 2;
   }
 
   if (binaryName === "localcloud" || binaryName === "lc") {

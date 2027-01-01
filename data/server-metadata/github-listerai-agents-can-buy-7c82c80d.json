@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-listerai-agents-can-buy-7c82c80d",
+  "source": {
+    "issue": 13868,
+    "projectUrl": "https://github.com/listerai/agents-can-buy"
+  },
+  "links": {
+    "endpoint": "https://agentscanbuy.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client that connects to a remote Streamable HTTP server"
+  ],
+  "license": "MIT"
+}

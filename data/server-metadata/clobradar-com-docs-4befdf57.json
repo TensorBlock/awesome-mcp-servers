@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "clobradar-com-docs-4befdf57",
+  "source": {
+    "projectUrl": "https://clobradar.com/docs/",
+    "previousProjectUrls": [
+      "https://github.com/basedrick/clobradar-mcp"
+    ]
+  },
+  "links": {
+    "endpoint": "https://api.clobradar.com/mcp"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-breeznode-vless-reality-client-matrix-55fb159b",
+  "source": {
+    "issue": 14323,
+    "projectUrl": "https://github.com/breeznode/vless-reality-client-matrix"
+  },
+  "links": {
+    "endpoint": "https://breeznode.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}

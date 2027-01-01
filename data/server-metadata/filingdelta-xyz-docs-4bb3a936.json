@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "filingdelta-xyz-docs-4bb3a936",
+  "source": {
+    "issue": 13082,
+    "projectUrl": "https://filingdelta.xyz/docs"
+  },
+  "links": {
+    "endpoint": "https://filingdelta.xyz/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

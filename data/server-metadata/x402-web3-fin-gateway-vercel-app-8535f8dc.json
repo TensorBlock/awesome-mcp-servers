@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "x402-web3-fin-gateway-vercel-app-8535f8dc",
+  "source": {
+    "projectUrl": "https://x402-web3-fin-gateway.vercel.app/",
+    "previousProjectUrls": [
+      "https://github.com/2848823170/x402-web3-fin-gateway"
+    ]
+  },
+  "links": {
+    "endpoint": "https://x402-web3-fin-gateway.vercel.app/mcp"
+  }
+}

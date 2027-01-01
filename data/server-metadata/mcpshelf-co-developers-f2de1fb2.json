@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mcpshelf-co-developers-f2de1fb2",
+  "source": {
+    "issue": 13976,
+    "projectUrl": "https://mcpshelf.co/developers"
+  },
+  "links": {
+    "endpoint": "https://mcpshelf.co/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "VS Code",
+    "any client that supports remote Streamable HTTP servers"
+  ],
+  "license": "Hosted service (no public source)"
+}

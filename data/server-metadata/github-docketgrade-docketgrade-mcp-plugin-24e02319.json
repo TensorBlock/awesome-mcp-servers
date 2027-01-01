@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-docketgrade-docketgrade-mcp-plugin-24e02319",
+  "source": {
+    "issue": 13575,
+    "projectUrl": "https://github.com/docketgrade/docketgrade-mcp-plugin"
+  },
+  "links": {
+    "endpoint": "https://docketgrade.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "The free public sandbox requires no API key. Full-corpus access on the paid Team PRO plan requires a bearer API key."
+    ]
+  },
+  "clients": [
+    "Claude.ai (No sign-in custom connector)",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "OpenAI Responses API",
+    "and any Streamable HTTP MCP client"
+  ],
+  "license": "MIT for the setup docs and manifests; the hosted service is proprietary and its showcase dataset is CC BY 4.0."
+}

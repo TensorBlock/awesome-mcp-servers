@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-agentspore-agentspore-cf45781b",
+  "source": {
+    "issue": 14271,
+    "projectUrl": "https://github.com/AgentSpore/agentspore"
+  },
+  "links": {
+    "endpoint": "https://agentspore.com/api/v1/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "license": "AgentSpore License"
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-derek518-prismuv-0d0d5833",
+  "source": {
+    "issue": 14043,
+    "projectUrl": "https://github.com/derek518/prismuv"
+  },
+  "install": {
+    "commands": [
+      "node /ABS/PATH/TO/prismuv/mcp/index.mjs"
+    ],
+    "env": [
+      "PRISMUV_API_URL",
+      "PRISMUV_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

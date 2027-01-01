@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kcommader-eternal-context-engine-fdae0d0a",
+  "source": {
+    "issue": 14116,
+    "projectUrl": "https://github.com/KCommader/eternal-context-engine"
+  },
+  "install": {
+    "commands": [
+      "uv tool install git+https://github.com/KCommader/eternal-context-engine",
+      "ece setup",
+      "ece mcp"
+    ],
+    "env": [
+      "OMNI_MCP_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Local stdio does not require authentication. The optional self-hosted HTTP server supports bearer-token authentication."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Grok",
+    "Gemini CLI",
+    "Cursor",
+    "Zed",
+    "any MCP client"
+  ],
+  "license": "AGPL-3.0-only"
+}

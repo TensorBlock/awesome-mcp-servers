@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "taskwind-ai-40c83ee4",
+  "source": {
+    "issue": 13445,
+    "projectUrl": "https://taskwind.ai"
+  },
+  "links": {
+    "endpoint": "https://taskwind.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Grok",
+    "Claude Code",
+    "Cursor",
+    "n8n",
+    "any MCP client"
+  ],
+  "license": "Proprietary (hosted service, 7-day free trial)"
+}

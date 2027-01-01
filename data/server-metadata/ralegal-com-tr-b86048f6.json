@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ralegal-com-tr-b86048f6",
+  "source": {
+    "issue": 13995,
+    "projectUrl": "https://ralegal.com.tr"
+  },
+  "links": {
+    "endpoint": "https://intake.ralegal.com.tr/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "and other MCP clients that connect to remote servers"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "getturbolift-com-mcp-f3b311f1",
+  "source": {
+    "projectUrl": "https://getturbolift.com/mcp/"
+  },
+  "name": "Turbolift Strength Standards",
+  "description": "Free stateless read-only remote Streamable HTTP MCP server for Epley and Brzycki barbell 1RM math, lb/kg per-side plate loading, and OpenPowerlifting CC0 strength standards across 323,617 drug-tested raw adult lifters.",
+  "category": "Sports",
+  "links": {
+    "docs": "https://getturbolift.com/mcp/",
+    "homepage": "https://getturbolift.com/",
+    "endpoint": "https://getturbolift.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http turbolift-strength https://getturbolift.com/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public read-only MCP server with no API key or OAuth required."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Cline",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 4,
+    "names": [
+      "calculate_1rm",
+      "get_strength_level",
+      "calculate_barbell_plates",
+      "get_strength_standards"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Free hosted service (OpenPowerlifting CC0 dataset)"
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-xxxkilicxxx-repoxray-8dd6d54d",
+  "source": {
+    "issue": 13346,
+    "projectUrl": "https://github.com/XXXKILICXXX/repoxray"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Windsurf",
+    "Antigravity",
+    "Codex"
+  ],
+  "license": "MIT"
+}

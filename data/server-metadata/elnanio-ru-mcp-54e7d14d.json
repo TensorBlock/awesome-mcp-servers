@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "elnanio-ru-mcp-54e7d14d",
+  "source": {
+    "issue": 13743,
+    "projectUrl": "https://www.elnanio.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://www.elnanio.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

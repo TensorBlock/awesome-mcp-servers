@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-iranrouter-iranrouter-mcp-server-38890138",
+  "source": {
+    "issue": 14386,
+    "projectUrl": "https://github.com/IranRouter/iranrouter-mcp-server"
+  },
+  "install": {
+    "commands": [
+      "npx -y @iranrouter/mcp-server"
+    ],
+    "env": [
+      "IRANROUTER_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "Cline"
+  ],
+  "license": "MIT"
+}

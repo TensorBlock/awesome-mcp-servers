@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "coletto-kolyaska-ru-mcp-d75aaa8d",
+  "source": {
+    "issue": 13777,
+    "projectUrl": "https://coletto-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://coletto-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

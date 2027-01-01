@@ -1,0 +1,74 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "Kosha Model Discovery",
+  "description": "MCP server for comparing AI models and prices and checking provider availability and quotas. Public discovery works without keys. The project also provides an OpenAI-compatible proxy that can forward requests to configured providers and record spending.",
+  "links": {
+    "homepage": "https://kosha.srinivas.dev",
+    "docs": "https://kosha.srinivas.dev/docs/mcp/"
+  },
+  "id": "github-sriinnu-kosha-discovery-2e0bce56",
+  "source": {
+    "issue": 13594,
+    "projectUrl": "https://github.com/sriinnu/kosha-discovery"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @sriinnu in #13594 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13594: I am the owner and sole maintainer of https://github.com/sriinnu/kosha-discovery, the npm package `@sriinnu/kosha-discovery`, and the Official MCP Registry entry `io.github.sriinnu/kosha-discovery` (v1.21.1,...",
+      "Requested profile metadata in #13594: Name: Kosha Model Discovery Website: https://kosha.srinivas.dev Docs URL: https://kosha.srinivas.dev/docs/mcp/ Description: AI model registry, pricing, OpenAI-compatible proxy, and off-peak quota routing across 48...",
+      "Metadata updated from issue #13595. Source: - v1.21.1 release (added `bin[\"kosha-discovery\"]`, `mcp` subcommand, `server.json` `packageArguments: [\"mcp\"]`, and 15/15 MCP tool annotations): https://github.com/sriinnu/kosha-discovery/releases/tag/v1.21.1 -..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@sriinnu"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "install": {
+    "commands": [
+      "npx -y @sriinnu/kosha-discovery mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Cline",
+    "Windsurf",
+    "any stdio MCP client"
+  ],
+  "tools": {
+    "count": 15,
+    "names": [
+      "kosha_cheapest_model",
+      "kosha_compare_models",
+      "kosha_context_strategy",
+      "kosha_estimate_cost",
+      "kosha_list_providers",
+      "kosha_model_detail",
+      "kosha_model_routes",
+      "kosha_newest_models",
+      "kosha_offpeak_status",
+      "kosha_pricing_anomalies",
+      "kosha_provider_health",
+      "kosha_query_models",
+      "kosha_ranked_routes",
+      "kosha_refresh_registry",
+      "kosha_resolve_alias"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}

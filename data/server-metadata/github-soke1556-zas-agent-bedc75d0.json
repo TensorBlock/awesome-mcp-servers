@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-soke1556-zas-agent-bedc75d0",
+  "source": {
+    "issue": 13334,
+    "projectUrl": "https://github.com/soke1556/zas-agent"
+  },
+  "install": {
+    "commands": [
+      "npx -y zas-agent@latest pair --profile claude-code",
+      "npx -y zas-agent@latest --profile claude-code"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "Browser pairing requires the user to approve selected Zas channels. No API key is entered; the paired agent uses its own identity."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex and other MCP clients"
+  ],
+  "license": "MIT"
+}

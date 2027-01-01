@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-reenva-shiqu-mcp-46b29a74",
+  "source": {
+    "issue": 13372,
+    "projectUrl": "https://github.com/reenva/shiqu-MCP"
+  },
+  "links": {
+    "endpoint": "https://www.shiqu.net/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "and other Streamable HTTP MCP clients"
+  ],
+  "license": "MIT"
+}

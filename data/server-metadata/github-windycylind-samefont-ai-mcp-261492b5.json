@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-windycylind-samefont-ai-mcp-261492b5",
+  "source": {
+    "issue": 14468,
+    "projectUrl": "https://github.com/windycylind/samefont-ai-mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

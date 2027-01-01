@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gitlab-com-mattbusel-corescout-964ada46",
+  "source": {
+    "issue": 6193,
+    "projectUrl": "https://gitlab.com/mattbusel/corescout",
+    "previousProjectUrls": [
+      "https://github.com/Mattbusel/corescout"
+    ]
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "any stdio MCP client"
+  ],
+  "license": "MIT OR Apache-2.0"
+}

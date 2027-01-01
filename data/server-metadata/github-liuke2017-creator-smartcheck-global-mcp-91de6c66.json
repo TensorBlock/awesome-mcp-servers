@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-liuke2017-creator-smartcheck-global-mcp-91de6c66",
+  "source": {
+    "issue": 13980,
+    "projectUrl": "https://github.com/liuke2017-creator/smartcheck-global-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx --from git+https://github.com/liuke2017-creator/smartcheck-global-mcp smartcheck-global-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "creative-mcp-pclab-24-com-5f81246e",
+  "source": {
+    "issue": 14417,
+    "projectUrl": "https://creative-mcp.pclab-24.com/"
+  },
+  "links": {
+    "endpoint": "https://creative-mcp.pclab-24.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "Proprietary hosted service"
+}
