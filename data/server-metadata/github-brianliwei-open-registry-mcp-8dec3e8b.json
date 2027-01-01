@@ -19,7 +19,9 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "bearer",
+    "notes": [
+      "Requires an Apify API token."
+    ]
   }
 }
