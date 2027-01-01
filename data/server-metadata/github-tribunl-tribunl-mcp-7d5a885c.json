@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tribunl-tribunl-mcp-7d5a885c",
+  "source": {
+    "issue": 14523,
+    "projectUrl": "https://github.com/tribunl/tribunl-mcp"
+  },
+  "links": {
+    "endpoint": "https://a2a.thetribunl.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx tribunl-mcp"
+    ],
+    "env": [
+      "TRIBUNL_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "and other MCP clients (local stdio or hosted remote)"
+  ],
+  "license": "MIT"
+}
