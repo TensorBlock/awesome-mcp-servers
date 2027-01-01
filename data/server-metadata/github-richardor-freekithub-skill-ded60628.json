@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-richardor-freekithub-skill-ded60628",
+  "source": {
+    "issue": 14451,
+    "projectUrl": "https://github.com/richardor/freekithub-skill"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
