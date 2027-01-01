@@ -7,8 +7,7 @@
   },
   "install": {
     "commands": [
-      "node tools/rowrivet-local.mjs --config",
-      "node tools/rowrivet-local.mjs --mcp"
+      "node /absolute/path/to/rowrivet-mcp/tools/rowrivet-local.mjs --mcp"
     ],
     "env": [],
     "confidence": "medium"
@@ -23,5 +22,8 @@
   "clients": [
     "MCP clients supporting local stdio"
   ],
-  "license": "Proprietary (free local distribution, no open-source license)"
+  "license": "Proprietary (free local distribution, no open-source license)",
+  "links": {
+    "docs": "https://github.com/BillBear/rowrivet-mcp#connect-a-local-mcp-client"
+  }
 }
