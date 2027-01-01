@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-comtom49-space-core-mcp-bf97709c",
+  "source": {
+    "issue": 14570,
+    "projectUrl": "https://github.com/comtom49/space-core-mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
