@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kkhomej33-netizen-github-io-noctua-open-index-mcp-workday-jobs-html-39e541d0",
+  "source": {
+    "issue": 14502,
+    "projectUrl": "https://kkhomej33-netizen.github.io/noctua-open-index/mcp/workday-jobs.html"
+  },
+  "links": {
+    "endpoint": "https://kkhome--workday-jobs-scraper.apify.actor/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "OpenAI Responses API",
+    "Glama"
+  ],
+  "license": "MIT"
+}
