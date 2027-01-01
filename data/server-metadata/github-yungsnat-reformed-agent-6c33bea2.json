@@ -5,13 +5,6 @@
     "issue": 14392,
     "projectUrl": "https://github.com/yungSNAT/reformed-agent"
   },
-  "install": {
-    "commands": [
-      "MCP client config:"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
     "stdio"
   ],
@@ -27,5 +20,8 @@
     "VS Code",
     "any stdio MCP client"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "links": {
+    "docs": "https://github.com/yungSNAT/reformed-agent/blob/main/docs/mcp.md"
+  }
 }
