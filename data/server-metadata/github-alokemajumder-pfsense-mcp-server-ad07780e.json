@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-alokemajumder-pfsense-mcp-server-ad07780e",
+  "source": {
+    "issue": 11362,
+    "projectUrl": "https://github.com/alokemajumder/pfsense-mcp-server"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @alokemajumder in #11362 under the community profile-claim process.",
+      "Requested profile metadata in #11362: - Transport: stdio (default); Streamable HTTP with `--transport streamable-http` (default `127.0.0.1:3000`, bearer token via `MCP_API_KEY`) - Auth to pfSense: `AUTH_METHOD` = `api_key` (default), `basic` or `jwt` -..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@alokemajumder"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

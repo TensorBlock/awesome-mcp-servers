@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-logunderscoren-remote-ats-jobs-mcp-0f5b8e09",
+  "source": {
+    "issue": 12300,
+    "projectUrl": "https://apify.com/logunderscoren/remote-ats-jobs-mcp"
+  },
+  "links": {
+    "endpoint": "https://logunderscoren--remote-ats-jobs-mcp.apify.actor/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop (via mcp-remote)",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "unknown"
+}

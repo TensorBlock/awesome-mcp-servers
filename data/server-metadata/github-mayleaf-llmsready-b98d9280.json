@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mayleaf-llmsready-b98d9280",
+  "source": {
+    "issue": 11471,
+    "projectUrl": "https://github.com/mayleaf/llmsready"
+  },
+  "links": {
+    "endpoint": "https://llmsready.mayleaf.dev/api/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex CLI",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

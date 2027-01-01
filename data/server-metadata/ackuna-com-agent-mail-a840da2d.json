@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "ackuna-com-agent-mail-a840da2d",
+  "source": {
+    "issue": 12033,
+    "projectUrl": "https://ackuna.com/agent-mail/"
+  },
+  "links": {
+    "endpoint": "https://agentmail.ackuna.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  }
+}

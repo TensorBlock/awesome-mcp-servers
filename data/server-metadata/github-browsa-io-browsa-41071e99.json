@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-browsa-io-browsa-41071e99",
+  "source": {
+    "issue": 14071,
+    "projectUrl": "https://github.com/browsa-io/browsa"
+  },
+  "install": {
+    "commands": [
+      "npx -y @browsa/mcp"
+    ],
+    "env": [
+      "BROWSA_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-vchernega-kalendar-beremennost-mcp-235a20e0",
+  "source": {
+    "issue": 13719,
+    "projectUrl": "https://github.com/vchernega/kalendar-beremennost-mcp"
+  },
+  "links": {
+    "endpoint": "https://kalendar-beremennost.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

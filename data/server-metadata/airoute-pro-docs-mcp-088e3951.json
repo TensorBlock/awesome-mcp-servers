@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "airoute-pro-docs-mcp-088e3951",
+  "source": {
+    "issue": 13655,
+    "projectUrl": "https://airoute.pro/docs/mcp"
+  },
+  "links": {
+    "endpoint": "https://airoute.pro/api/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_AIROUTE_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Model and image generation calls require an AIRoute bearer API key and incur usage charges. Model listing and skill discovery are available without a key."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "OpenAI Codex",
+    "Antigravity",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "Hosted Service (MIT CLI at github.com/ShawnDarke/airoute-cli)"
+}

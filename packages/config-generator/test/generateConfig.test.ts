@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { generateClientConfig } from "../src/generateConfig.js";
+import { CLIENTS, generateClientConfig } from "../src/generateConfig.js";
 import type { CatalogEntry } from "../../catalog-builder/src/types.js";
 import { readFileSync } from "node:fs";
 import { buildCatalogFromMarkdown } from "../../catalog-builder/src/buildCatalog.js";
@@ -60,6 +60,36 @@ const createEntry = (overrides: Partial<CatalogEntry> = {}): CatalogEntry => ({
 });
 
 describe("generateClientConfig", () => {
+  it("generates an Action Hub stdio launch from the actual catalog entry", () => {
+    const path = "docs/developer-productivity--utilities.md";
+    const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = catalog.entries.find(item => item.id === "github-1solomonwakhungu-action-hub-4d5146b9")!;
+    expect(entry.installReady).toBe(true);
+
+    for (const client of ["claude", "cursor", "codex", "vscode"] as const) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({ command: "action-hub", args: ["start"] });
+      expect(generated.confidence).toBe("high");
+    }
+  });
+
+  it.each([
+    "action-hub start", "action-hub connect", "/usr/local/bin/action-hub start",
+    "action-hub start --config /etc/action-hub/servers.json",
+  ])("recognizes %s as a stdio launch command", (command) => {
+    const [binary, ...args] = command.split(" ");
+    const entry = createEntry({ install: { commands: [command], env: [], confidence: "high" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command: binary, args });
+  });
+
+  it.each([
+    "action-hub serve --port 6290", "action-hub init --harness cursor",
+    "action-hub harness cursor install --write", "action-hub daemon start",
+  ])("keeps %s out of the launch config", (command) => {
+    const entry = createEntry({ install: { commands: [command], env: [], confidence: "low" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command: "<command>", args: ["<args>"] });
+  });
+
   it("keeps Atto Wallet setup in the terminal, not the four client launch configs", () => {
     const path = "docs/finance--crypto.md";
     const catalog = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
@@ -246,6 +276,85 @@ describe("generateClientConfig", () => {
     });
   });
 
+  it.each(["uvcpipe", "pdprobe", "keel", "/usr/local/bin/keel"])("launches only the stdio subcommand for %s", command => {
+    const commands = [`brew install raydeoliveira/tap/${command}`, `${command} mcp`];
+    const entry = createEntry({ install: { commands, env: [], confidence: "high" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command, args: ["mcp"] });
+  });
+
+  it.each(["uvcpipe key", "pdprobe trigger", "uvcpipe mcp install", "pdprobe mcp --help", "pdprobe mcp install",
+    "keel", "keel check", "keel mcp install", "keel mcp --version"])(
+    "does not turn %s into a server launch",
+    command => {
+      const entry = createEntry({ install: { commands: [command], env: [], confidence: "medium" } });
+      expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+        command: "<command>", args: ["<args>"],
+      });
+    },
+  );
+
+  it.each([["spacelaunch", []], ["spacelaunch --text", ["--text"]]])("recognizes %s as a stdio launch command", (command, args) => {
+    const commands = ["cargo install --locked --git https://github.com/RitvikDayal/spacelaunch", command];
+    const entry = createEntry({ install: { commands, env: [], confidence: "high" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command: "spacelaunch", args });
+  });
+
+  it.each(["spacelaunch orb", "spacelaunch settings", "spacelaunch run --model qwen3 task"])(
+    "does not turn %s into a server launch",
+    command => {
+      const entry = createEntry({ install: { commands: [command], env: [], confidence: "medium" } });
+      expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+        command: "<command>", args: ["<args>"],
+      });
+    },
+  );
+
+  it.each(["waconnect", "/opt/homebrew/bin/waconnect", "/home/linuxbrew/.linuxbrew/bin/waconnect"])(
+    "recognizes %s stdio as a stdio launch command",
+    command => {
+      const commands = ["brew install airalabs-hq/tap/waconnect", `${command} stdio`];
+      const entry = createEntry({
+        install: { commands, env: [], confidence: "high" },
+        transport: ["stdio", "streamable-http"],
+      });
+      for (const client of ["claude", "cursor", "codex", "vscode", "claude-code", "windsurf", "cline"] as const) {
+        expect(generateClientConfig(entry, client).config.mcpServers[entry.id]).toEqual({
+          command,
+          args: ["stdio"],
+        });
+      }
+    },
+  );
+
+  it.each([
+    "waconnect setup",
+    "waconnect pair",
+    "waconnect start",
+    "waconnect stop",
+    "waconnect stdio install",
+    "waconnect stdio --help",
+  ])("keeps %s out of the waconnect launch config", command => {
+    const entry = createEntry({ install: { commands: [command], env: [], confidence: "medium" } });
+    expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({
+      command: "<command>",
+      args: ["<args>"],
+    });
+  });
+
+  it("generates runnable waconnect stdio configs from the actual catalog entry and metadata", () => {
+    const path = "docs/communication--messaging.md";
+    const result = buildCatalogFromMarkdown("", new Map([[path, readFileSync(path, "utf8")]]), readMetadataSidecars());
+    const entry = result.entries.find(item => item.id === "github-airalabs-hq-waconnect-fbf57d08")!;
+    expect(entry.installReady).toBe(true);
+    expect(entry.links.endpoint).toBeNull();
+    for (const client of CLIENTS) {
+      const generated = generateClientConfig(entry, client);
+      expect(generated.config.mcpServers[entry.id]).toEqual({ command: "waconnect", args: ["stdio"] });
+      expect(generated.confidence).toBe("high");
+      expect(generated.nativeConfig).toBeDefined();
+    }
+  });
+
   it.each(["localcloud", "lc", "/opt/homebrew/bin/localcloud", "/home/linuxbrew/.linuxbrew/bin/localcloud"])("recognizes %s mcp as a stdio launch command", (command) => {
     const entry = createEntry({ install: { commands: [`${command} mcp`], env: [], confidence: "high" } });
     expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({command, args: ["mcp"]});
@@ -375,12 +484,28 @@ describe("native install targets", () => {
   const local = createEntry({ install: { commands: ["npx demo-mcp"], env: ["API_KEY"], confidence: "medium" } });
   const remote = createEntry({ links: { ...local.links, endpoint: "https://example.org/mcp" }, transport: ["streamable-http"] });
 
-  it.each(["claude", "cursor", "vscode"] as const)("renders %s local JSON without changing the API object", client => {
+  it.each(["claude", "cursor", "vscode", "claude-code", "windsurf", "cline"] as const)("renders %s local JSON without changing the API object", client => {
     const output = generateClientConfig(local, client);
     const target = { command: "npx", args: ["demo-mcp"], env: { API_KEY: "<API_KEY>" } };
     expect(output.config.mcpServers[local.id]).toEqual(target);
     expect(JSON.parse(output.nativeConfig!.content).mcpServers[local.id]).toEqual(
-      client === "vscode" ? { type: "stdio", ...target } : target);
+      client === "vscode" || client === "claude-code" ? { type: "stdio", ...target } : target);
+  });
+
+  it.each(["streamable-http", "sse"] as const)("preserves %s transport in client files", transport => {
+    const url = "https://mcp.dubwarz.live/MCP";
+    const entry = { ...remote, links: { ...remote.links, endpoint: url }, transport: [transport] };
+    const sse = transport === "sse";
+    for (const [client, filename, target] of [
+      ["claude-code", ".mcp.json", { type: sse ? "sse" : "http", url }],
+      ["windsurf", "mcp_config.json", { serverUrl: url }],
+      ["cline", "cline_mcp_settings.json", { type: sse ? "sse" : "streamableHttp", url }],
+    ] as const) {
+      const output = generateClientConfig(entry, client);
+      expect(output.config.mcpServers[entry.id]).toEqual({ url });
+      expect(output.nativeConfig).toMatchObject({ filename, format: "json" });
+      expect(JSON.parse(output.nativeConfig!.content)).toEqual({ mcpServers: { [entry.id]: target } });
+    }
   });
 
   it("distinguishes Claude connector URLs from desktop JSON and local-only endpoints", () => {
@@ -401,7 +526,7 @@ describe("native install targets", () => {
     }
   });
 
-  it.each(["claude", "cursor", "codex", "vscode"] as const)("omits placeholder output for %s", client => {
+  it.each(CLIENTS)("omits placeholder output for %s", client => {
     expect(generateClientConfig(createEntry(), client).nativeConfig).toBeUndefined();
   });
 });

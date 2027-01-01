@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mayleaf-secheader-66a89e85",
+  "source": {
+    "issue": 11473,
+    "projectUrl": "https://github.com/mayleaf/secheader"
+  },
+  "links": {
+    "endpoint": "https://secheader.mayleaf.dev/api/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex CLI",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

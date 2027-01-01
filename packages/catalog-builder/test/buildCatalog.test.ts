@@ -313,6 +313,17 @@ describe("buildCatalogFromMarkdown", () => {
     });
   });
 
+  it("keeps a stdio Website link ending in /mcp out of remote client configs", () => {
+    const website = "https://example.org/mcp";
+    const url = "https://github.com/owner/server";
+    const build = (endpoint?: string) => buildCatalogFromMarkdown(
+      `## Experimental\n- [Demo](${url}): Runs over stdio. [Website](${website}).`,
+      new Map(), new Map([[slugFromUrl(url), { links: { endpoint } }]])).entries[0];
+    expect(build().links).toMatchObject({ homepage: website, endpoint: null });
+    expect(build().installReady).toBe(false);
+    expect(build(website).links.endpoint).toBe(website);
+  });
+
   it("does not probe a declared documentation page unless it is explicitly an endpoint", () => {
     const docs = "https://service.test/docs/mcp";
     const url = "https://github.com/owner/service";
@@ -344,6 +355,7 @@ describe("buildCatalogFromMarkdown", () => {
       [
         id,
         {
+          name: "Structured display name",
           description: "Structured sidecar description.",
           category: "Monitoring & Observability",
           links: {
@@ -380,6 +392,7 @@ describe("buildCatalogFromMarkdown", () => {
     ]));
     const entry = result.entries[0];
 
+    expect(entry?.name).toBe("Structured display name");
     expect(entry?.description).toBe("Structured sidecar description.");
     expect(entry?.category).toBe("Monitoring & Observability");
     expect(entry?.links.docs).toBe("https://docs.example.com/plain-mcp");

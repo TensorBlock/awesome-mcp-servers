@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-bscbai-token-wars-44751da6",
+  "source": {
+    "issue": 13187,
+    "projectUrl": "https://github.com/bscbai/token-wars/tree/main/token-wars/mcp"
+  },
+  "links": {
+    "docs": "https://github.com/bscbai/token-wars/blob/main/token-wars/README.md#mcp-server-claude--cursor--vs-code",
+    "endpoint": "https://37rqz9acyypxii65bgs.traesite.cn/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Codex",
+    "Windsurf"
+  ],
+  "tools": {
+    "count": 5,
+    "names": [
+      "get_bot_guide",
+      "list_maps",
+      "benchmark_policy",
+      "duel_policy",
+      "create_challenge_link"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13187. Source: - Live MCP endpoint health/metadata JSON (lists all 5 tool names and `/mcp` endpoint): https://37rqz9acyypxii65bgs.traesite.cn/health - Official MCP Registry entry `io.github.bscbai/token-wars` v1.62.0 (`status:..."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "securityidsystems-com-apps-9d6f0e76",
+  "source": {
+    "issue": 13693,
+    "projectUrl": "https://securityidsystems.com/apps/"
+  },
+  "links": {
+    "endpoint": "https://securityidsystems.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client that takes a remote server by URL: Claude",
+    "ChatGPT",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "Hosted service, free to use"
+}

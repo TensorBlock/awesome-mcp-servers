@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-editlock-editlock-mcp-311bc029",
+  "source": {
+    "issue": 14280,
+    "projectUrl": "https://github.com/Editlock/editlock-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.editlock.io/mcp",
+    "docs": "https://editlock.io/ai-connector/"
+  },
+  "transport": ["streamable-http"],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Sign in with an Editlock account. Available on all Editlock plans, including Free."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "MIT"
+}

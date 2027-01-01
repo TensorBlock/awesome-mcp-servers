@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "film-fm-llms-txt-a80e75a3",
+  "source": {
+    "issue": 13406,
+    "projectUrl": "https://www.film.fm/llms.txt"
+  },
+  "links": {
+    "endpoint": "https://www.film.fm/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

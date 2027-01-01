@@ -268,6 +268,9 @@ function toCatalogEntry(
     const label = index < 0 ? "" : entry.description.slice(0, index);
     if (/^https:\/\/mcp\.apify\.com\/?\?(actors|tools)=/.test(endpoint) || /hosted(?: endpoint(?: at)?)?[: ]+\x60?$/i.test(label)) {
       merged.transport.push("streamable-http");
+    } else if (/\[website\]\($/i.test(label)) {
+      merged.links.homepage ??= endpoint;
+      merged.links.endpoint = null;
     } else if (merged.links.docs === endpoint || /(?:docs:\s*|\[(?:docs|mcp reference|setup guide)\]\()$/i.test(label)) {
       merged.links.docs ??= endpoint;
       merged.links.endpoint = null;
@@ -290,6 +293,7 @@ function applyMetadataOverride(
 
   return {
     ...entry,
+    name: nonEmptyString(metadata.name) ?? entry.name,
     description: nonEmptyString(metadata.description) ?? entry.description,
     category: nonEmptyString(metadata.category) ?? entry.category,
     links: {

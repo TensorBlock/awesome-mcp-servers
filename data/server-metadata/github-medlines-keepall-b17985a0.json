@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-medlines-keepall-b17985a0",
+  "source": {
+    "issue": 11058,
+    "projectUrl": "https://github.com/MedLines/keepall/tree/main/packages/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @keepall/mcp@1 --code <setup code>"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bebetto-kolyaska-ru-mcp-090f1952",
+  "source": {
+    "issue": 13775,
+    "projectUrl": "https://bebetto-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://bebetto-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

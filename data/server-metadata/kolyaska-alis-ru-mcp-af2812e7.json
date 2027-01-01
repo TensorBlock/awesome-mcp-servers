@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "kolyaska-alis-ru-mcp-af2812e7",
+  "source": {
+    "issue": 13782,
+    "projectUrl": "https://kolyaska-alis.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://kolyaska-alis.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

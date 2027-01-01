@@ -1,0 +1,87 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-airalabs-hq-waconnect-fbf57d08",
+  "source": {
+    "issue": 13511,
+    "projectUrl": "https://github.com/airalabs-hq/waconnect"
+  },
+  "name": "waconnect",
+  "description": "Single-binary pure-Go local WhatsApp MCP hub (9 tools) over stdio (waconnect stdio) or loopback Streamable HTTP (127.0.0.1:18742/mcp). Connects AI clients to a paired personal WhatsApp account for FTS5 search, media/PDF/Whisper audio inspection, messaging, group and contact management, 1:1 WebRTC voice and video calls with local recording, in-chat QR/code pairing, a local privacy firewall, and read-only mode.",
+  "category": "Communication & Messaging",
+  "links": {
+    "repo": "https://github.com/airalabs-hq/waconnect",
+    "docs": "https://github.com/airalabs-hq/waconnect/blob/master/llms.txt",
+    "homepage": "https://github.com/airalabs-hq/waconnect"
+  },
+  "install": {
+    "commands": [
+      "waconnect stdio"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Pairing a personal WhatsApp account (QR code or 8-digit phone pairing code) is required on first use.",
+      "Local stdio mode (waconnect stdio) auto-connects to the local daemon using the locally stored bearer token without manual environment variables.",
+      "Loopback Streamable HTTP mode (http://127.0.0.1:18742/mcp) requires an Authorization: Bearer token generated during local setup."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Antigravity",
+    "Cursor",
+    "Claude Desktop",
+    "Codex",
+    "Gemini CLI",
+    "VS Code",
+    "OpenClaw",
+    "Windsurf",
+    "OpenCode",
+    "Zed",
+    "Cline",
+    "Kiro",
+    "Trae",
+    "Roo Code",
+    "Amp",
+    "Goose",
+    "LM Studio"
+  ],
+  "tools": {
+    "count": 9,
+    "names": [
+      "wa_brief",
+      "wa_chat",
+      "wa_search",
+      "wa_media",
+      "wa_send",
+      "wa_manage",
+      "wa_call",
+      "wa_pair",
+      "wa_firewall"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Maintainer profile claim and metadata update from repository owner @anandakrishnone (AiRA Labs).",
+      "Install the standalone binary via the curl/PowerShell installer, Homebrew (brew install airalabs-hq/tap/waconnect), MCPB desktop bundle, or GitHub Releases (latest v2.0.7), then launch via waconnect stdio.",
+      "Published on the Official MCP Registry (io.github.airalabs-hq/waconnect) and Glama (airalabs-hq/waconnect, TDQS Tier A 4.9/5.0).",
+      "Optional environment variables: WACONNECT_TRANSCRIBE_CMD (custom local audio transcription command) and WACONNECT_HOME (multi-profile state directory). No required environment variables."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@anandakrishnone"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

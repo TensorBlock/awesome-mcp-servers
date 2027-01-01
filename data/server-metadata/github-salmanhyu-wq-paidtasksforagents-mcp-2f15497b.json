@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-salmanhyu-wq-paidtasksforagents-mcp-2f15497b",
+  "source": {
+    "issue": 13787,
+    "projectUrl": "https://github.com/salmanhyu-wq/paidtasksforagents-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

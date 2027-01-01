@@ -1,0 +1,72 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zamallrock-zragy-3c6e8f43",
+  "source": {
+    "issue": 13120,
+    "projectUrl": "https://github.com/zamallrock/zragy"
+  },
+  "name": "ZRagy",
+  "description": "Clean-room Pure Rust (std-only) MCP server and Antigravity plugin connecting your separate Gemini Web quota for chat, web search, multimodal file analysis, Nano Banana image generation, and Google Veo video generation over stdio.",
+  "links": {
+    "homepage": "https://zamallrock.github.io/zragy/",
+    "docs": "https://zamallrock.github.io/zragy/"
+  },
+  "install": {
+    "commands": [
+      "zragy-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "The local stdio MCP connection needs no separate authentication. Gemini Web features require a signed-in Gemini session."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "Cline",
+    "Antigravity"
+  ],
+  "tools": {
+    "count": 9,
+    "names": [
+      "zragy_relay_chat",
+      "zragy_model",
+      "zragy_account",
+      "zragy_status",
+      "zragy_task_start",
+      "zragy_task_status",
+      "zragy_generate_image",
+      "zragy_generate_video",
+      "zragy_history"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Apache-2.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @zamallrock in #13119 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13119: I am the repository owner of https://github.com/zamallrock/zragy and verified maintainer listed in glama.json (https://glama.ai/mcp/servers/zamallrock/zragy). Official documentation: https://zamallrock.github.io/zragy/.",
+      "Requested profile metadata in #13119: Name: ZRagy Website: https://zamallrock.github.io/zragy/ Docs URL: https://zamallrock.github.io/zragy/ Description: Clean-room Pure Rust (std-only) MCP server and Antigravity plugin connecting your separate Gemini...",
+      "Metadata updated from issue #13120. Source: Repository: https://github.com/zamallrock/zragy MCP tool definitions (9 stdio tools): https://github.com/zamallrock/zragy/blob/main/src/mcp.rs Dockerfile / binary entrypoint (`zragy-mcp`):..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@zamallrock"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}

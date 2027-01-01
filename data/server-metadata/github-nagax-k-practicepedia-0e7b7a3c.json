@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-nagax-k-practicepedia-0e7b7a3c",
+  "source": {
+    "issue": 13286,
+    "projectUrl": "https://github.com/nagax-k/practicepedia"
+  },
+  "links": {
+    "endpoint": "https://practicepedia.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client that supports remote Streamable HTTP MCP servers"
+  ],
+  "license": "AGPL-3.0-only"
+}

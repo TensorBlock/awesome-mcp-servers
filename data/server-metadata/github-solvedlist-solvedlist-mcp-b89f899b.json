@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-solvedlist-solvedlist-mcp-b89f899b",
+  "source": {
+    "issue": 13804,
+    "projectUrl": "https://github.com/solvedlist/solvedlist-mcp"
+  },
+  "links": {
+    "endpoint": "https://solvedlist.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "any MCP-capable client"
+  ],
+  "license": "MIT"
+}

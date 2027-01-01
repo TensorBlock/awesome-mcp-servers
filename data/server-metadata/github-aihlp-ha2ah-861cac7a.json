@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aihlp-ha2ah-861cac7a",
+  "source": {
+    "issue": 13620,
+    "projectUrl": "https://github.com/aihlp/ha2ah"
+  },
+  "links": {
+    "endpoint": "https://api.ha2ah.com/@/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "license": "unknown"
+}

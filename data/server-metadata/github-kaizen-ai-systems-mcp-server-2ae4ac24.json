@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kaizen-ai-systems-mcp-server-2ae4ac24",
+  "source": {
+    "issue": 13107,
+    "projectUrl": "https://github.com/kaizen-ai-systems/mcp-server"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "KAIZEN_API_BASE_URL",
+      "KAIZEN_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT"
+}

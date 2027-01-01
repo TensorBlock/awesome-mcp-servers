@@ -4,7 +4,7 @@
   "source": {
     "projectUrl": "https://github.com/daiki-lova/remolova-releases"
   },
-  "description": "Local Apple Silicon macOS app, Chrome extension, and Skills over MCP server for background tabs of your everyday signed-in Chrome with zero-LLM replay, 33 blocked sensitive domains, and CDP network Dry Run.",
+  "description": "Remolova connects AI clients to background tabs in signed-in Chrome on Apple Silicon Macs. Remolova runs saved steps without calling an AI model. Confirm mode asks before sending, buying or deleting.",
   "category": "Browser Automation & Web Scraping",
   "links": {
     "repo": "https://github.com/daiki-lova/remolova-releases",
@@ -23,7 +23,8 @@
   "auth": {
     "type": "none",
     "notes": [
-      "Runs 100% locally on Apple Silicon macOS 14+ at http://127.0.0.1:9400/mcp with a local Chrome extension bridge. Free forever (up to 3 saved procedures); optional $14 one-time Pro upgrade."
+      "The MCP server runs on the Mac at http://127.0.0.1:9400/mcp. Pair the Chrome extension with the Mac app. The optional remote endpoint at https://remolova.com/mcp uses OAuth or a separate key and relays requests and results via remolova.com.",
+      "The Mac app has a 30-day free trial with unlimited saved procedures starting at first sign-in. Pro costs $19 once and includes one year of updates. See https://remolova.com/ai#facts for current terms."
     ]
   },
   "clients": [
@@ -34,7 +35,7 @@
     "Cursor"
   ],
   "tools": {
-    "count": 22,
+    "count": 28,
     "source": "self_reported"
   },
   "license": "Proprietary"

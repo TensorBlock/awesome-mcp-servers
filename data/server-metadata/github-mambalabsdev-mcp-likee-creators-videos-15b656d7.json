@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mambalabsdev-mcp-likee-creators-videos-15b656d7",
+  "source": {
+    "issue": 14242,
+    "projectUrl": "https://github.com/mambalabsdev/mcp-likee-creators-videos"
+  },
+  "install": {
+    "commands": [
+      "npx -y @mambalabsdev/mcp-likee-creators-videos"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Tool calls require an Apify API token and incur pay-per-event Apify charges."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT"
+}

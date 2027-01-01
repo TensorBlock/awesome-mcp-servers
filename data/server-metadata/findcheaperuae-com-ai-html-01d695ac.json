@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "FindCheaperUAE",
+  "links": {
+    "homepage": "https://findcheaperuae.com",
+    "docs": "https://findcheaperuae.com/ai.html"
+  },
+  "id": "findcheaperuae-com-ai-html-01d695ac",
+  "source": {
+    "issue": 13589,
+    "projectUrl": "https://findcheaperuae.com/ai.html"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @findcheaperuae in #13577 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13577: @findcheaperuae is the project's own GitHub account and opened #13534, which added this profile. It also owns https://github.com/findcheaperuae/findcheaperuae-mcp, the documentation of the same server.",
+      "Requested profile metadata in #13577: Name: FindCheaperUAE Website: https://findcheaperuae.com Docs URL: https://findcheaperuae.com/ai.html",
+      "Metadata updated from issue #13589. Source: https://findcheaperuae.com/ai.html https://github.com/findcheaperuae/findcheaperuae-mcp Official MCP Registry: com.findcheaperuae/prices"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@findcheaperuae"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "none"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "and any client that supports remote streamable HTTP servers"
+  ],
+  "tools": {
+    "count": 8,
+    "names": [
+      "search_uae_products",
+      "compare_uae_prices",
+      "calculate_best_deal",
+      "find_uae_coupons",
+      "get_product_price_history",
+      "get_trending_uae_deals",
+      "list_uae_stores",
+      "list_uae_categories"
+    ],
+    "source": "self_reported"
+  }
+}

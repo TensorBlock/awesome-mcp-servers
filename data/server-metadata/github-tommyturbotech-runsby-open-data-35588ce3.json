@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tommyturbotech-runsby-open-data-35588ce3",
+  "source": {
+    "projectUrl": "https://github.com/TommyTurboTech/runsby-open-data"
+  },
+  "name": "RunsBy.ai",
+  "description": "Free, read-only remote Streamable HTTP and Python stdio MCP server for 241 tracked AI businesses, verified vs. founder-reported MRR, live revenue benchmarks, and 98 current A0-A5 autonomy grades under CC BY 4.0.",
+  "category": "Data Analysis & Business Intelligence",
+  "links": {
+    "repo": "https://github.com/TommyTurboTech/runsby-open-data",
+    "docs": "https://www.runsby.ai/mcp/",
+    "homepage": "https://www.runsby.ai/",
+    "endpoint": "https://www.runsby.ai/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http runsby https://www.runsby.ai/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http",
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public read-only MCP server with no API key or OAuth required."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Cline",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 7,
+    "names": [
+      "list_levels",
+      "get_level",
+      "level_counts",
+      "search_ai_businesses",
+      "get_business_revenue",
+      "get_revenue_benchmarks",
+      "compare_ai_businesses"
+    ],
+    "source": "self_reported"
+  },
+  "license": "CC-BY-4.0 (data), MIT (code)"
+}

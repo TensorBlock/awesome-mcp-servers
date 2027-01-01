@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-isaiasmariano148-eng-desktopcontrolnexus-2320318b",
+  "source": {
+    "issue": 14127,
+    "projectUrl": "https://github.com/isaiasmariano148-eng/DesktopControlNexus"
+  },
+  "install": {
+    "commands": [
+      "npx -y desktop-control-nexus"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sambahq-samba-mcp-a597d20c",
+  "source": {
+    "issue": 11956,
+    "projectUrl": "https://github.com/sambahq/samba-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.sambahq.com"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code"
+  ],
+  "license": "MIT (repo with docs and manifests; the server itself is hosted by Samba)"
+}

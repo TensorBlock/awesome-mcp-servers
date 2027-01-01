@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aihlp-allahub-ddec4386",
+  "source": {
+    "issue": 13634,
+    "projectUrl": "https://github.com/aihlp/allahub"
+  },
+  "links": {
+    "endpoint": "https://api.allahub.com/@/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "license": "unknown"
+}

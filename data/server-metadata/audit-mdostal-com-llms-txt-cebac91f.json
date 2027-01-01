@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "audit-mdostal-com-llms-txt-cebac91f",
+  "source": {
+    "issue": 12774,
+    "projectUrl": "https://audit.mdostal.com/llms.txt"
+  },
+  "links": {
+    "homepage": "https://audit.mdostal.com",
+    "docs": "https://github.com/mdostal/business-checkup-mcp",
+    "endpoint": "https://audit.mdostal.com/mcp"
+  },
+  "transport": ["streamable-http"],
+  "auth": { "type": "none", "notes": [] },
+  "tools": {
+    "count": 10,
+    "names": [
+      "list_offers",
+      "quote",
+      "request_site_check",
+      "create_order",
+      "get_status",
+      "confirm_business",
+      "get_context",
+      "submit_context",
+      "start_report",
+      "get_report_links"
+    ],
+    "source": "verified"
+  }
+}

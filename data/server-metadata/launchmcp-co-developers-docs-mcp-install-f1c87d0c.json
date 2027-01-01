@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "launchmcp-co-developers-docs-mcp-install-f1c87d0c",
+  "source": {
+    "issue": 13843,
+    "projectUrl": "https://launchmcp.co/developers/docs/mcp-install"
+  },
+  "links": {
+    "endpoint": "https://launchmcp.co/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Cursor",
+    "VS Code",
+    "any client that supports remote Streamable HTTP servers"
+  ],
+  "license": "Hosted service (no public source)"
+}

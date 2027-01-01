@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-guptaprakhariitr-web-to-markdown-mcp-f05b6592",
+  "source": {
+    "issue": 14338,
+    "projectUrl": "https://github.com/guptaprakhariitr/web-to-markdown-mcp"
+  },
+  "links": {
+    "endpoint": "https://reader.citrel.ai/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y web-to-markdown-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Hosted endpoint offers limited unauthenticated reads; sign-in or bearer key for additional access. The local package can register for a trial and store credentials on disk."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code"
+  ],
+  "license": "MIT",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ]
+}

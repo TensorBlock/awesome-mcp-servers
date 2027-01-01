@@ -2,7 +2,7 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-jjingofarouk-opicalc-mcp-ffc13569",
   "source": {
-    "issue": 10655,
+    "issue": 10935,
     "projectUrl": "https://github.com/jjingofarouk/opicalc-mcp"
   },
   "install": {
@@ -26,5 +26,14 @@
   "clients": [
     "MCP-compatible clients supporting stdio"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "links": {
+    "docs": "https://www.opicalc.com/developers/docs"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #10935. Source: https://www.opicalc.com/developers/docs I maintain OpiCalc and am submitting this correction for its existing profile."
+    ]
+  }
 }

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "blazonagency-com-developers-md-52d222e0",
+  "source": {
+    "issue": 13665,
+    "projectUrl": "https://blazonagency.com/developers.md"
+  },
+  "links": {
+    "endpoint": "https://blazonagency.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client that takes remote MCP servers over Streamable HTTP",
+    "including Claude and Claude Code"
+  ],
+  "license": "Proprietary hosted service"
+}

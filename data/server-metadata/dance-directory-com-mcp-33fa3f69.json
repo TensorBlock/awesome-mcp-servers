@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "dance-directory-com-mcp-33fa3f69",
+  "source": {
+    "projectUrl": "https://dance-directory.com/mcp/"
+  },
+  "name": "NY Latin Dance Directory",
+  "description": "Free stateless read-only remote Streamable HTTP MCP server for live approved NYC and Long Island salsa, bachata, cumbia, and merengue socials, clubs, classes, live music, and weekend schedules in 12-hour Eastern Time.",
+  "category": "Art, Culture & Media",
+  "links": {
+    "repo": "https://github.com/TommyTurboTech/ny-latin-dance-mcp",
+    "docs": "https://dance-directory.com/mcp/",
+    "homepage": "https://dance-directory.com/",
+    "endpoint": "https://dance-directory.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http ny-latin-dance https://dance-directory.com/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Public read-only MCP server with no API key or OAuth required."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Desktop",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor",
+    "Windsurf",
+    "Cline",
+    "VS Code"
+  ],
+  "tools": {
+    "count": 4,
+    "names": [
+      "find_salsa_bachata_tonight",
+      "get_weekend_socials",
+      "search_nyc_dance_events",
+      "get_borough_schedule"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dream77r-endurance-hunters-3e68b1f6",
+  "source": {
+    "issue": 13008,
+    "projectUrl": "https://github.com/dream77r/endurance-hunters"
+  },
+  "links": {
+    "endpoint": "https://endurance-hunters.org/api/mcp",
+    "docs": "https://endurance-hunters.ru/en/ai"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Codex",
+    "OpenCode",
+    "Cursor",
+    "BB"
+  ],
+  "license": "AGPL-3.0-only",
+  "tools": {
+    "count": 4,
+    "names": [
+      "get_training_history",
+      "get_state_window",
+      "get_methodology_guide",
+      "propose_plan_diff"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #13008. Source: The client parser in #13006 included surrounding prose in two client names. The client list refers to documented configurations. Tool discovery is permission-dependent, so a history-only session exposes only..."
+    ]
+  }
+}

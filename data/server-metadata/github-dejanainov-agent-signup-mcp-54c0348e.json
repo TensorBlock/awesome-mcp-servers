@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dejanainov-agent-signup-mcp-54c0348e",
+  "source": {
+    "issue": 13450,
+    "projectUrl": "https://github.com/dejanainov/agent-signup-mcp"
+  },
+  "install": {
+    "commands": [
+      "node server.js"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}

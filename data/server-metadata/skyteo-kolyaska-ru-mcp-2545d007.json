@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "skyteo-kolyaska-ru-mcp-2545d007",
+  "source": {
+    "issue": 13800,
+    "projectUrl": "https://skyteo-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://skyteo-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

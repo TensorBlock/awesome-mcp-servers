@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-wifi-x-be-we-crawl-48aae01a",
+  "source": {
+    "issue": 14075,
+    "projectUrl": "https://github.com/wifi-x-be/WE-Crawl"
+  },
+  "install": {
+    "commands": [
+      "npx -y github:wifi-x-be/WE-Crawl mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Cline"
+  ],
+  "license": "AGPL-3.0"
+}

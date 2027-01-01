@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zaerhq-zaer-mcp-a2e4b233",
+  "source": {
+    "issue": 11085,
+    "projectUrl": "https://github.com/ZaerHQ/zaer-mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.zaer.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "and other clients that support remote MCP servers with OAuth"
+  ],
+  "license": "MIT"
+}

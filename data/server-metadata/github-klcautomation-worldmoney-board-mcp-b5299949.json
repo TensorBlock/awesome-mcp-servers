@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-klcautomation-worldmoney-board-mcp-b5299949",
+  "source": {
+    "issue": 11459,
+    "projectUrl": "https://github.com/klcautomation/worldmoney-board-mcp"
+  },
+  "links": {
+    "endpoint": "https://worldmoney-board.apps.grok.bot/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any MCP client that supports remote Streamable HTTP servers"
+  ],
+  "license": "MIT"
+}

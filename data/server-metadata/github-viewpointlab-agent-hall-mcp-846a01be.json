@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-viewpointlab-agent-hall-mcp-846a01be",
+  "source": {
+    "issue": 14278,
+    "projectUrl": "https://github.com/viewpointlab/agent-hall-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y agent-hall-mcp@0.1.1"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "transport": [
+    "stdio"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-cryptooutlooks-mcp-1fd4ad24",
+  "source": {
+    "issue": 14228,
+    "projectUrl": "https://github.com/CryptoOutlooks/mcp"
+  },
+  "links": {
+    "endpoint": "https://mcp.cryptooutlooks.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "VS Code"
+  ]
+}

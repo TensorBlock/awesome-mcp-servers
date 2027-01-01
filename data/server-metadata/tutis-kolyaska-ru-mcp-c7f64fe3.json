@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "tutis-kolyaska-ru-mcp-c7f64fe3",
+  "source": {
+    "issue": 13805,
+    "projectUrl": "https://tutis-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://tutis-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

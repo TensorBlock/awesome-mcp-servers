@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-airportransferise-transferise-mcp-5cea80e6",
+  "source": {
+    "issue": 12109,
+    "projectUrl": "https://github.com/airportransferise/transferise-mcp"
+  },
+  "links": {
+    "endpoint": "https://transferise.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude"
+  ],
+  "license": "Proprietary"
+}

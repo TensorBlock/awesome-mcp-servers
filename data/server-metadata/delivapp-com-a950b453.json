@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "delivapp-com-a950b453",
+  "source": {
+    "issue": 13403,
+    "projectUrl": "https://delivapp.com"
+  },
+  "links": {
+    "endpoint": "https://ai.delivapp.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "unknown"
+    ]
+  }
+}
