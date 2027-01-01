@@ -711,3 +711,4 @@ Servers using tools for browser control, automation, and extracting content from
 - [Noctua Fortune 500 Workday Jobs MCP (io.github.kkhomej33-netizen/workday-jobs-mcp)](https://kkhomej33-netizen.github.io/noctua-open-index/mcp/workday-jobs.html): Search public job postings and look up employer portals across Workday tenants. Hosted Streamable HTTP on Apify; requires an Apify API token.
 
 - [Black Label Browser](https://github.com/mthburnsbarber-web/black-label-plugins/tree/main/black-label-browser): Lets an agent run web tasks in a hidden Chromium or WebKit on macOS, with its own profile, mouse and keyboard, separate from the user's screen and browser. Local stdio. License: MIT.
+- [Wikidata Company Facts MCP (mambalabsdev/mcp-wikidata-company-facts)](https://github.com/mambalabsdev/mcp-wikidata-company-facts): Wikidata Company Facts. It runs a Mamba Labs actor on Apify and returns structured JSON.
