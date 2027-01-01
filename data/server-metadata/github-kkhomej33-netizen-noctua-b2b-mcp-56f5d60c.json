@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-kkhomej33-netizen-noctua-b2b-mcp-56f5d60c",
+  "source": {
+    "issue": 14473,
+    "projectUrl": "https://github.com/kkhomej33-netizen/noctua-b2b-mcp"
+  },
+  "install": {
+    "commands": [
+      "noctua-b2b-mcp",
+      "python3 server.py"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "Glama Inspector"
+  ],
+  "license": "MIT"
+}
