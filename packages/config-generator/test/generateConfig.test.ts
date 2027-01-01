@@ -276,13 +276,14 @@ describe("generateClientConfig", () => {
     });
   });
 
-  it.each(["uvcpipe", "pdprobe"])("launches only the stdio subcommand for %s", command => {
+  it.each(["uvcpipe", "pdprobe", "keel", "/usr/local/bin/keel"])("launches only the stdio subcommand for %s", command => {
     const commands = [`brew install raydeoliveira/tap/${command}`, `${command} mcp`];
     const entry = createEntry({ install: { commands, env: [], confidence: "high" } });
     expect(generateClientConfig(entry, "cursor").config.mcpServers[entry.id]).toEqual({ command, args: ["mcp"] });
   });
 
-  it.each(["uvcpipe key", "pdprobe trigger", "uvcpipe mcp install", "pdprobe mcp --help", "pdprobe mcp install"])(
+  it.each(["uvcpipe key", "pdprobe trigger", "uvcpipe mcp install", "pdprobe mcp --help", "pdprobe mcp install",
+    "keel", "keel check", "keel mcp install", "keel mcp --version"])(
     "does not turn %s into a server launch",
     command => {
       const entry = createEntry({ install: { commands: [command], env: [], confidence: "medium" } });
