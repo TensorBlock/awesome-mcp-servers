@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "stmtverify-com-tools-mcp-server-039c95ce",
+  "source": {
+    "issue": 14399,
+    "projectUrl": "https://stmtverify.com/tools/mcp-server"
+  },
+  "links": {
+    "endpoint": "https://stmtverify.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf",
+    "VS Code",
+    "Codex"
+  ],
+  "license": "Free public hosted endpoint"
+}
