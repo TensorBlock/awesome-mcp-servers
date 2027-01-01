@@ -13,8 +13,7 @@
     "confidence": "low"
   },
   "transport": [
-    "stdio",
-    "streamable-http"
+    "stdio"
   ],
   "auth": {
     "type": "none",
