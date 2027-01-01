@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gaurav-kr-pandey-appstore-connect-mcp-d80e41e0",
+  "source": {
+    "issue": 14489,
+    "projectUrl": "https://github.com/gaurav-kr-pandey/appstore-connect-mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @gaurav-kr-pandey/appstore-connect-mcp",
+      "npx -y @gaurav-kr-pandey/appstore-connect-mcp init"
+    ],
+    "env": [
+      "ASC_PRIVATE_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Windsurf",
+    "OpenAI Codex",
+    "Antigravity"
+  ],
+  "license": "Apache-2.0"
+}
