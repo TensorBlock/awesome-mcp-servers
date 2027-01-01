@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "gitlab-com-feraterra-mcp-server-feraterra-78d017c3",
+  "source": {
+    "projectUrl": "https://gitlab.com/feraterra/mcp-server-feraterra",
+    "previousProjectUrls": [
+      "https://github.com/FeraTerra/mcp-server-feraterra",
+      "https://github.com/FeraTerra/feraterra-sdk"
+    ]
+  },
+  "links": {
+    "endpoint": "https://mcp.feraterra.app/mcp"
+  }
+}
