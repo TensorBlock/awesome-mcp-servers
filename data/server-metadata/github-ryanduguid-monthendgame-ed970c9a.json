@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ryanduguid-monthendgame-ed970c9a",
+  "source": {
+    "issue": 14423,
+    "projectUrl": "https://github.com/ryanduguid/MonthEndgame/blob/main/packages/monthly-close-control-plane/docs/mcp-server.md"
+  },
+  "install": {
+    "commands": [
+      "MCP server documentation: https://github.com/ryanduguid/MonthEndgame/blob/main/packages/monthly-close-control-plane/docs/mcp-server.md"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Codex",
+    "VS Code",
+    "any local stdio MCP client"
+  ],
+  "license": "AGPL-3.0"
+}
