@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "keywords-geoz-ai-docs-ebe058d7",
+  "source": {
+    "issue": 14406,
+    "projectUrl": "https://keywords.geoz.ai/docs#mcp"
+  },
+  "links": {
+    "endpoint": "https://keywords.geoz.ai/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "GEO_API_KEY"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Kilo CLI",
+    "ChatGPT (Custom MCP setup)",
+    "other MCP clients supporting Streamable HTTP and custom authorization headers"
+  ],
+  "license": "Proprietary"
+}
