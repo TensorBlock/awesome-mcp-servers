@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-threadshare-antigravity-model-watchdog-01227a92",
+  "source": {
+    "projectUrl": "https://github.com/threadshare/antigravity-model-watchdog"
+  },
+  "links": {
+    "repo": "https://github.com/threadshare/antigravity-model-watchdog",
+    "docs": "https://github.com/threadshare/antigravity-model-watchdog#readme"
+  },
+  "install": {
+    "commands": [
+      "agy plugin install https://github.com/threadshare/antigravity-model-watchdog"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "100% local/offline; no API key or account required"
+    ]
+  },
+  "clients": [
+    "Google Antigravity"
+  ],
+  "tools": {
+    "count": 7,
+    "names": [
+      "open_watchdog",
+      "app_get_dashboard",
+      "app_update_config",
+      "app_save_custom_rule",
+      "app_delete_custom_rule",
+      "app_backtest_rule",
+      "app_clear_events"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT"
+}
