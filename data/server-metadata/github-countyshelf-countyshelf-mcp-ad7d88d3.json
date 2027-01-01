@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "links": {
+    "homepage": "https://countyshelf.com",
+    "docs": "https://countyshelf.com/docs/mcp"
+  },
+  "id": "github-countyshelf-countyshelf-mcp-ad7d88d3",
+  "source": {
+    "issue": 14554,
+    "projectUrl": "https://github.com/countyshelf/countyshelf-mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @cartik1 in #14554 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14554: I am the owner and maintainer of the `countyshelf` GitHub organization, `countyshelf/countyshelf-mcp`, and `https://countyshelf.com`. Verification links: - Maintainer manifest (`glama.json`):...",
+      "Requested profile metadata in #14554: Category: Real Estate & Home Services Transport: streamable-http Endpoint: https://countyshelf.com/mcp Auth: bearer (Authorization: Bearer <COUNTYSHELF_API_KEY>, scope mcp:read) License: MIT Docs URL:..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@cartik1"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
