@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-peptidesfor-pet-peptide-check-ca63eb64",
+  "source": {
+    "issue": 14481,
+    "projectUrl": "https://github.com/PeptidesFor/pet-peptide-check"
+  },
+  "links": {
+    "endpoint": "https://peptidesfor.dog/api/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code"
+  ],
+  "license": "MIT (the skills repository)"
+}
