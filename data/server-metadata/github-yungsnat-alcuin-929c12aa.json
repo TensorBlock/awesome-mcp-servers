@@ -26,5 +26,11 @@
     "Claude Code",
     "Codex"
   ],
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "verification": {
+    "status": "partial",
+    "notes": [
+      "The repository was archived by its owner and remains publicly accessible. The entry remains indexed; the source is no longer maintained."
+    ]
+  }
 }
