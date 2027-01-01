@@ -18,12 +18,13 @@
     "confidence": "medium"
   },
   "transport": [
-    "stdio"
+    "stdio",
+    "streamable-http"
   ],
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "Local stdio uses TRIBUNL_API_KEY for tools that require authentication; hosted read tools need no authentication and hosted evaluation supports OAuth."
     ]
   },
   "clients": [
