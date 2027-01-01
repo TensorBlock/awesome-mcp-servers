@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-finestructure-ai-claude-plugin-488ecc0c",
+  "source": {
+    "issue": 14568,
+    "projectUrl": "https://github.com/finestructure-ai/claude-plugin"
+  },
+  "links": {
+    "endpoint": "https://finestructure.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cline",
+    "Cursor"
+  ],
+  "license": "Hosted server is proprietary. The setup guide and Claude Code plugin are MIT licensed."
+}
