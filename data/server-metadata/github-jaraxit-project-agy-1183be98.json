@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-jaraxit-project-agy-1183be98",
+  "source": {
+    "issue": 14574,
+    "projectUrl": "https://github.com/Jaraxit/project-agy"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Google Antigravity CLI / App"
+  ],
+  "license": "MIT"
+}
