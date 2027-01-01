@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yungsnat-apollinaireascii-221b0c41",
+  "source": {
+    "issue": 14425,
+    "projectUrl": "https://github.com/yungSNAT/ApollinaireASCII"
+  },
+  "install": {
+    "commands": [
+      "npm install -g apollinaire-ascii"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "any local stdio MCP client"
+  ],
+  "license": "MIT"
+}
