@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-aamstuff-nomyparts-mcp-server-7f8752f2",
+  "source": {
+    "issue": 14572,
+    "projectUrl": "https://github.com/aamstuff/nomyparts-mcp-server"
+  },
+  "links": {
+    "endpoint": "https://nomyparts-open-data.nomyparts.workers.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "MIT"
+}
