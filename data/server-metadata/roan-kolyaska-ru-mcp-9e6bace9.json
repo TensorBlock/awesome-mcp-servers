@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "roan-kolyaska-ru-mcp-9e6bace9",
+  "source": {
+    "issue": 13799,
+    "projectUrl": "https://roan-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://roan-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

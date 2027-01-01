@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-landfeed-landfeed-mcp-a3fc2d09",
+  "source": {
+    "issue": 14237,
+    "projectUrl": "https://github.com/Landfeed/landfeed-mcp"
+  },
+  "links": {
+    "endpoint": "https://api.landfeed.de/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx skills add Landfeed/landfeed-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Codex CLI",
+    "Gemini CLI",
+    "Windsurf",
+    "any Streamable HTTP MCP client"
+  ],
+  "license": "MIT"
+}

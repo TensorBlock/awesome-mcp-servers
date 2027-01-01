@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "benchgecko-ai-api-docs-3d92a5ba",
+  "source": {
+    "issue": 13447,
+    "projectUrl": "https://benchgecko.ai/api-docs#mcp"
+  },
+  "links": {
+    "endpoint": "https://benchgecko.ai/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Any client with Streamable HTTP",
+    "for example Claude",
+    "Claude Code",
+    "Cursor and VS Code"
+  ],
+  "license": "Hosted service; data BenchGecko collects is CC BY 4.0"
+}

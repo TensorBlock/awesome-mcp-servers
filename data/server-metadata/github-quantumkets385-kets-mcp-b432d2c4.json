@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-quantumkets385-kets-mcp-b432d2c4",
+  "source": {
+    "issue": 13893,
+    "projectUrl": "https://github.com/quantumkets385/kets-mcp"
+  },
+  "links": {
+    "endpoint": "https://kets.gg/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "OpenClaw"
+  ],
+  "license": "MIT"
+}

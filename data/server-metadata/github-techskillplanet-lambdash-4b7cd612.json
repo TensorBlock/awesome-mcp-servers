@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-techskillplanet-lambdash-4b7cd612",
+  "source": {
+    "issue": 14248,
+    "projectUrl": "https://github.com/techskillplanet/lambdash"
+  },
+  "links": {
+    "endpoint": "https://www.lambdash.qd.je/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Codex",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI",
+    "Grok",
+    "Muse"
+  ],
+  "license": "MIT"
+}

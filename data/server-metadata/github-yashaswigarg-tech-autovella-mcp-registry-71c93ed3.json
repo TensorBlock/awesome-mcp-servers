@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-yashaswigarg-tech-autovella-mcp-registry-71c93ed3",
+  "source": {
+    "issue": 13303,
+    "projectUrl": "https://github.com/yashaswigarg-tech/autovella-mcp-registry"
+  },
+  "links": {
+    "endpoint": "https://mcp.autovella.cloud/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth for web assistants; personal access token for coding tools."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code"
+  ],
+  "license": "unknown"
+}

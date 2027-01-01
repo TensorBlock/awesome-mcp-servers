@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-stacksona-stacksona-connect-mcp-70f9f1e6",
+  "source": {
+    "issue": 13452,
+    "projectUrl": "https://github.com/stacksona/stacksona-connect-mcp"
+  },
+  "links": {
+    "endpoint": "https://connect.stacksona.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Codex CLI"
+  ],
+  "license": "Proprietary (Hosted SaaS)"
+}

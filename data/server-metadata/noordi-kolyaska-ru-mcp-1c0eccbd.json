@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "noordi-kolyaska-ru-mcp-1c0eccbd",
+  "source": {
+    "issue": 13794,
+    "projectUrl": "https://noordi-kolyaska.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://noordi-kolyaska.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

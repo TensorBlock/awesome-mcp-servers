@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-haotoo-travel-skills-89778ef1",
+  "source": {
+    "issue": 13926,
+    "projectUrl": "https://github.com/haotoo-travel/skills"
+  },
+  "links": {
+    "endpoint": "https://howtoplanatrip.app/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth with a HaoToo account."
+    ]
+  }
+}

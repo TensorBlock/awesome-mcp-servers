@@ -1,0 +1,32 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "meetglimpse-com-google-trends-mcp-server-ec071585",
+  "source": {
+    "issue": 13699,
+    "projectUrl": "https://meetglimpse.com/google-trends-mcp-server/"
+  },
+  "links": {
+    "repo": "https://github.com/meetglimpse/google-trends-mcp-server",
+    "endpoint": "https://api.meetglimpse.com/mcp",
+    "docs": "https://github.com/meetglimpse/google-trends-mcp-server#connect-your-assistant"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "install": {
+    "confidence": "medium"
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Claude Code",
+    "Codex",
+    "Grok Build"
+  ]
+}

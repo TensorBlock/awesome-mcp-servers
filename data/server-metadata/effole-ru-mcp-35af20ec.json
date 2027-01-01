@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "effole-ru-mcp-35af20ec",
+  "source": {
+    "issue": 13737,
+    "projectUrl": "https://www.effole.ru/mcp/"
+  },
+  "links": {
+    "endpoint": "https://www.effole.ru/mcp/"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}

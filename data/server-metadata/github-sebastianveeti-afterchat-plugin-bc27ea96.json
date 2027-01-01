@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-sebastianveeti-afterchat-plugin-bc27ea96",
+  "source": {
+    "issue": 13876,
+    "projectUrl": "https://github.com/sebastianveeti/afterchat-plugin"
+  },
+  "links": {
+    "endpoint": "https://afterchat.chat/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Gemini CLI",
+    "Antigravity"
+  ],
+  "license": "MIT (the plugin repo); the server is hosted"
+}

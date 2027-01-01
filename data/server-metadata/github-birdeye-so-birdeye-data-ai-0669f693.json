@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "nucmesh-com-c7aeedd6",
+  "id": "github-birdeye-so-birdeye-data-ai-0669f693",
   "source": {
-    "issue": 11995,
-    "projectUrl": "https://nucmesh.com"
+    "issue": 13540,
+    "projectUrl": "https://github.com/birdeye-so/birdeye-data-ai"
   },
   "links": {
-    "endpoint": "https://nucmesh.com/mcp"
+    "endpoint": "https://mcp.birdeye.so/connector/mcp"
   },
   "transport": [
     "streamable-http"
@@ -18,11 +18,11 @@
     ]
   },
   "clients": [
+    "Claude",
+    "ChatGPT",
     "Claude Code",
-    "Claude Desktop",
+    "Codex",
     "Cursor",
-    "VS Code (GitHub Copilot)",
-    "Windsurf",
-    "any Streamable HTTP MCP client"
+    "VS Code"
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-rbreen983-stepthrough-mcp-4f2e2bdf",
+  "source": {
+    "issue": 14156,
+    "projectUrl": "https://github.com/rbreen983/stepthrough-mcp/tree/main/servers/data"
+  },
+  "links": {
+    "endpoint": "https://ynteractive.com/mcp?set=data"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Public previews need no key; full maker data results require a free API key requested by email."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "Windsurf"
+  ],
+  "license": "MIT"
+}

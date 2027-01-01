@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-runnerid-runnerid-mcp-fc74f308",
+  "source": {
+    "issue": 14153,
+    "projectUrl": "https://github.com/runnerid/runnerid-mcp"
+  },
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "API key as a Bearer token; OAuth is also available in supported clients."
+    ]
+  },
+  "links": {
+    "endpoint": "https://api.runnerid.torchrunner.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ]
+}

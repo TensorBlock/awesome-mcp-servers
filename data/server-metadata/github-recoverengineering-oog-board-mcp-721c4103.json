@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-recoverengineering-oog-board-mcp-721c4103",
+  "source": {
+    "issue": 14019,
+    "projectUrl": "https://github.com/RecoverEngineering/oog-board-mcp"
+  },
+  "links": {
+    "endpoint": "https://oog-agent-board.michael-ogletree.chatgpt.site/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "node stdio.mjs"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP TypeScript SDK"
+  ],
+  "license": "MIT"
+}

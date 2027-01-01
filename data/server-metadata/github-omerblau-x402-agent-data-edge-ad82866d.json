@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-omerblau-x402-agent-data-edge-ad82866d",
+  "source": {
+    "issue": 13327,
+    "projectUrl": "https://github.com/omerblau/x402-agent-data-edge"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "license": "MIT"
+}

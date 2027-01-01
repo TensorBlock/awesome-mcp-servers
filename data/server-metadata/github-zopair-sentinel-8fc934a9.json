@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-zopair-sentinel-8fc934a9",
+  "source": {
+    "issue": 13413,
+    "projectUrl": "https://github.com/zopair/SENTINEL"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "MCP clients that support local stdio servers"
+  ],
+  "license": "MIT"
+}

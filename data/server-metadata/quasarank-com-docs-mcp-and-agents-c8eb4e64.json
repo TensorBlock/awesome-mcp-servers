@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "quasarank-com-docs-mcp-and-agents-c8eb4e64",
+  "source": {
+    "issue": 13434,
+    "projectUrl": "https://quasarank.com/docs/mcp-and-agents"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:7810/mcp"
+  },
+  "install": {
+    "commands": [
+      "quasarank mcp --stdio"
+    ],
+    "env": [],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Local stdio and loopback HTTP do not require authentication. The optional cloud MCP endpoint requires a Quasarank bearer API key."
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "any standard MCP client"
+  ],
+  "license": "MIT"
+}

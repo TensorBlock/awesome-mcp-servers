@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "promisedate-feraldaemon-com-mcp-1c170184",
+  "name": "Promise Date: PO Acknowledgment Deadline",
+  "description": "When a supplier's acknowledgment of a purchase order was due, from 20 companies' own published supplier manuals, supplier instructions and PO terms, each quoted with its source link. Read-only, no auth, no customer data. Not legal advice.",
+  "category": "Utilities & Helpers",
+  "source": {
+    "projectUrl": "https://promisedate.feraldaemon.com/mcp"
+  },
+  "links": {
+    "docs": "https://promisedate.feraldaemon.com/mcp",
+    "homepage": "https://promisedate.feraldaemon.com/",
+    "endpoint": "https://promisedate.feraldaemon.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "claude mcp add --transport http promisedate https://promisedate.feraldaemon.com/mcp"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No key, no account. Answers initialize and tools/list anonymously."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "Cline"
+  ],
+  "tools": {
+    "count": 2,
+    "names": [
+      "po_ack_deadline",
+      "list_ack_rules"
+    ],
+    "source": "self_reported"
+  },
+  "license": "Proprietary (hosted service)",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "initialize (protocol 2025-06-18) and tools/list answered anonymously with HTTP 200 on 2026-12-29.",
+      "Official MCP Registry: com.feraldaemon.promisedate/po-ack-deadline (active).",
+      "Glama connector: https://glama.ai/mcp/connectors/com.feraldaemon.promisedate/po-ack-deadline"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "Feral Daemon"
+    ],
+    "claimed": false
+  }
+}

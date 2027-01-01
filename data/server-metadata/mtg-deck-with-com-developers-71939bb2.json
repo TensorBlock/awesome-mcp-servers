@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "mtg-deck-with-com-developers-71939bb2",
+  "source": {
+    "issue": 14220,
+    "projectUrl": "https://mtg.deck-with.com/developers"
+  },
+  "links": {
+    "endpoint": "https://mtg.deck-with.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code"
+  ]
+}

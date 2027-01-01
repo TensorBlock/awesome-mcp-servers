@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-mybx-io-mcp-b1bd27a0",
+  "source": {
+    "issue": 13684,
+    "projectUrl": "https://github.com/mybx-io/mcp"
+  },
+  "links": {
+    "endpoint": "https://mybx.io/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Cline (tested)",
+    "other clients with Streamable HTTP"
+  ],
+  "license": "Apache-2.0"
+}

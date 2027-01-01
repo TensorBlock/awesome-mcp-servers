@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "agent-rsvp-mcp-abc49f82",
+  "source": {
+    "issue": 13457,
+    "projectUrl": "https://agent.rsvp/mcp"
+  },
+  "links": {
+    "endpoint": "https://agent.rsvp/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor",
+    "Claude Code",
+    "Gemini"
+  ],
+  "license": "MIT (repository: connection files and client SDK). The server is hosted by Agent Authority, LLC."
+}

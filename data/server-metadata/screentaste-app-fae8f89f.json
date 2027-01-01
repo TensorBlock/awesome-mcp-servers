@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "screentaste-app-fae8f89f",
+  "source": {
+    "issue": 13398,
+    "projectUrl": "https://screentaste.app"
+  },
+  "links": {
+    "endpoint": "https://my.screentaste.app/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+  ],
+  "license": "Proprietary (hosted service)"
+}
