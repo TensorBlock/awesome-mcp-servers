@@ -21,7 +21,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "OAuth 2.0 or Brevily API key ID and secret via x-api-key and x-api-secret."
     ]
   },
   "clients": [
