@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "agent-manager-dev-docs-mcp-0d194244",
+  "source": {
+    "issue": 14382,
+    "projectUrl": "https://agent-manager.dev/docs/mcp/"
+  },
+  "links": {
+    "endpoint": "https://agent-manager.dev/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Clients that support remote Streamable HTTP servers"
+  ],
+  "license": "unknown (hosted service, the agent-manager app itself is Apache-2.0)"
+}
