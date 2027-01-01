@@ -1,66 +1,66 @@
 {
-  "$schema": "../../schemas/server-metadata.schema.json",
-  "id": "polery-com-connector-html-2a8180f9",
-  "source": {
-    "issue": 13930,
-    "projectUrl": "https://polery.com/connector.html"
-  },
-  "name": "Polery",
-  "category": "Knowledge Management & Memory",
-  "links": {
-    "docs": "https://polery.com/connector.html",
-    "homepage": "https://polery.com/connector.html",
-    "endpoint": "https://docs.polery.com/mcp"
-  },
-  "install": {
-    "commands": [
-      "codex mcp add polery --url https://docs.polery.com/mcp && codex mcp login polery"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
-  "transport": [
-    "streamable-http"
-  ],
-  "auth": {
-    "type": "oauth",
-    "notes": [
-      "OAuth 2.1 (PKCE S256, CIMD & DCR); 0 documents shared by default"
-    ]
-  },
-  "clients": [
-    "Claude",
-    "Claude Desktop",
-    "Cursor",
-    "Codex",
-    "ChatGPT"
-  ],
-  "tools": {
-    "count": 6,
-    "names": [
-      "list_documents",
-      "search_documents",
-      "read_document",
-      "create_document",
-      "propose_edits",
-      "get_proposal"
-    ],
-    "source": "self_reported"
-  },
-  "license": "AGPL-3.0",
-  "verification": {
-    "status": "self_reported",
-    "notes": [
-      "Profile claimed by @wolfqing in #13930 under the community profile-claim process.",
-      "Optional maintainer proof submitted in #13930: Server: Polery Server id: polery-com-connector-html-2a8180f9 Maintainer proof: - GitHub org/repo access: @wolfqing - Preferred maintainer handle: @wolfqing - Notes: I maintain Polery...",
-      "Requested profile metadata in #13930: Category: Knowledge Management & Memory Transport: streamable-http Auth: oauth Install confidence: low License: unknown Verification: partial"
-    ]
-  },
-  "community": {
-    "maintainedBy": [
-      "@wolfqing"
-    ],
-    "verifiedBy": [],
-    "claimed": true
-  }
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "polery-com-connector-html-2a8180f9",
+  "source": {
+    "issue": 13930,
+    "projectUrl": "https://polery.com/connector.html"
+  },
+  "name": "Polery",
+  "category": "Knowledge Management & Memory",
+  "links": {
+    "docs": "https://polery.com/connector.html",
+    "homepage": "https://polery.com/connector.html",
+    "endpoint": "https://docs.polery.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "codex mcp add polery --url https://docs.polery.com/mcp && codex mcp login polery"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "OAuth 2.1 (PKCE S256, CIMD & DCR); 0 documents shared by default"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "ChatGPT"
+  ],
+  "tools": {
+    "count": 6,
+    "names": [
+      "list_documents",
+      "search_documents",
+      "read_document",
+      "create_document",
+      "propose_edits",
+      "get_proposal"
+    ],
+    "source": "self_reported"
+  },
+  "license": "AGPL-3.0",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @wolfqing in #13930 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #13930: Server: Polery Server id: polery-com-connector-html-2a8180f9 Maintainer proof: - GitHub org/repo access: @wolfqing - Preferred maintainer handle: @wolfqing - Notes: I maintain Polery...",
+      "Requested profile metadata in #13930: Category: Knowledge Management & Memory Transport: streamable-http Auth: oauth Install confidence: low License: unknown Verification: partial"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@wolfqing"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
