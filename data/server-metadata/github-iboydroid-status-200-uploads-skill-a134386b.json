@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-iboydroid-status-200-uploads-skill-a134386b",
+  "source": {
+    "issue": 14621,
+    "projectUrl": "https://github.com/iBoyDroid/status-200-uploads-skill"
+  },
+  "links": {
+    "endpoint": "https://mcp.status200uploads.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor",
+    "OpenClaw"
+  ],
+  "license": "Proprietary"
+}
