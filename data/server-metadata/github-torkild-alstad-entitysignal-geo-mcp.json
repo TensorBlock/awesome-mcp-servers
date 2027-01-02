@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-torkild-alstad-entitysignal-geo-mcp",
+  "source": {
+    "projectUrl": "https://github.com/torkild-alstad/entitysignal-geo-mcp"
+  },
+  "links": {
+    "registry": "https://registry.modelcontextprotocol.io/v0/servers?search=entitysignal-geo-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "Local zero-dependency pure-Python stdio server; no API key required."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}
