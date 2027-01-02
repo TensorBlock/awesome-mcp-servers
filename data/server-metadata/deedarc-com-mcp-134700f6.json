@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "deedarc-com-mcp-134700f6",
+  "source": {
+    "issue": 14743,
+    "projectUrl": "https://deedarc.com/mcp/"
+  },
+  "links": {
+    "endpoint": "https://mcp.deedarc.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  }
+}
