@@ -25,5 +25,20 @@
     "OpenAI Responses API",
     "and any Streamable HTTP MCP client"
   ],
-  "license": "MIT for the setup docs and manifests; the hosted service is proprietary and its showcase dataset is CC BY 4.0."
+  "license": "MIT for the setup docs and manifests; the hosted service is proprietary and its showcase dataset is CC BY 4.0.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @docketgrade in #14667 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14667: Server: DocketGrade MCP Server id: github-docketgrade-docketgrade-mcp-plugin-24e02319 Maintainer proof: - GitHub org/repo access: - Preferred maintainer handle: - Notes:",
+      "Requested profile metadata in #14667: Category: Healthcare & Life Sciences Transport: streamable-http Auth: none Install confidence: low License: MIT for the setup docs and manifests; the hosted service is proprietary and its showcase dataset is CC BY..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@docketgrade"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }

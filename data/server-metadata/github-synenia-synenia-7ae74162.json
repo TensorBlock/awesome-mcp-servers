@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-synenia-synenia-7ae74162",
+  "source": {
+    "issue": 14662,
+    "projectUrl": "https://github.com/Synenia/synenia"
+  },
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Suggested category: Content Management Systems (CMS). Install the free Synenia plugin on your WordPress site (WordPress 6.9+, PHP 8.0+, HTTPS): https://synenia.com/download/ Turn on sign-in for AI apps in the plugin settings, then..."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "license": "GPL-2.0-or-later"
+}

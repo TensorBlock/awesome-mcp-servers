@@ -6,7 +6,7 @@
     "projectUrl": "https://apify.com/battery/naver-smartplace-search"
   },
   "links": {
-    "endpoint": "https://mcp.apify.com/?tools=battery/naver-smartplace-search"
+    "endpoint": "https://mcp.apify.com/?tools=battery/naver-smartplace-search,battery/naver-smartplace-detail,battery/naver-smartplace-reviews,battery/naver-smartplace-autocomplete"
   },
   "install": {
     "commands": [],
@@ -21,7 +21,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Requires Apify OAuth or an Apify API token. Actor calls are metered."
     ]
   },
   "clients": [
