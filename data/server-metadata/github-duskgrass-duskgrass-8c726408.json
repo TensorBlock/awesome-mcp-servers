@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-duskgrass-duskgrass-8c726408",
+  "source": {
+    "issue": 14716,
+    "projectUrl": "https://github.com/duskgrass/duskgrass"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "other MCP clients with the same command"
+  ],
+  "license": "MIT"
+}

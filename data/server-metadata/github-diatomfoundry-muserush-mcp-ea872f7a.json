@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-diatomfoundry-muserush-mcp-ea872f7a",
+  "source": {
+    "issue": 14727,
+    "projectUrl": "https://github.com/diatomfoundry/muserush-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.muserush.net/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "ChatGPT",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Gemini CLI",
+    "Kimi Code"
+  ],
+  "license": "MIT"
+}
