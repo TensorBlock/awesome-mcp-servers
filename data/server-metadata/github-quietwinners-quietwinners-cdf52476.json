@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-quietwinners-quietwinners-cdf52476",
+  "source": {
+    "issue": 14686,
+    "projectUrl": "https://github.com/quietwinners/quietwinners"
+  },
+  "links": {
+    "endpoint": "https://mcp.quietwinners.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y quietwinners"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Windsurf",
+    "OpenCode",
+    "Gemini CLI",
+    "OpenClaw"
+  ],
+  "license": "MIT"
+}
