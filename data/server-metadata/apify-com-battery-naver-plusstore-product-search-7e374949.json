@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-battery-naver-plusstore-product-search-7e374949",
+  "source": {
+    "issue": 14673,
+    "projectUrl": "https://apify.com/battery/naver-plusstore-product-search"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=battery/naver-plusstore-product-search,battery/naver-smartstore-product-info,battery/naver-smartstore-review-info,battery/naver-smartstore-window-product-info"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Requires Apify OAuth or an Apify API token. Actor calls are metered."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "unknown"
+}
