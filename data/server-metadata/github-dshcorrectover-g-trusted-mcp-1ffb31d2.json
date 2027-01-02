@@ -25,7 +25,7 @@
   "auth": {
     "type": "api-key",
     "notes": [
-      "api-key"
+      "API key required only for the census snapshot. The hosted verdict tool is metered."
     ]
   },
   "clients": [

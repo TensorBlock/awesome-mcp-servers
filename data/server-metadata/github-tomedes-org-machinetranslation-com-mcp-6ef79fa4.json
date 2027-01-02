@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tomedes-org-machinetranslation-com-mcp-6ef79fa4",
+  "source": {
+    "issue": 14729,
+    "projectUrl": "https://github.com/Tomedes-Org/machinetranslation.com-mcp"
+  },
+  "links": {
+    "endpoint": "https://www.machinetranslation.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT",
+    "Cursor"
+  ]
+}
