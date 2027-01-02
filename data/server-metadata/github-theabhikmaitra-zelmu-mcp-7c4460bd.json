@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-theabhikmaitra-zelmu-mcp-7c4460bd",
+  "source": {
+    "issue": 14748,
+    "projectUrl": "https://github.com/THEabhikmaitra/zelmu-mcp"
+  },
+  "links": {
+    "endpoint": "https://reg-api.zelmu.com/mcp"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Local stdio requires no API key; hosted Streamable HTTP accepts OAuth or an API key."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}
