@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "name": "Opportify",
+  "description": "Check sign-ups, leads, emails and IPs for fraud and get a risk score with reasons",
+  "links": {
+    "homepage": "https://www.opportify.ai",
+    "docs": "https://www.opportify.ai/docs/integrations/mcp-connector/overview"
+  },
+  "id": "opportify-ai-integrations-mcp-3be07983",
+  "source": {
+    "issue": 14589,
+    "projectUrl": "https://www.opportify.ai/integrations/mcp"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @opportify-bb in #14589 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14589: I work at Opportify, the vendor of this server, and opened the pull request that added it (#14028). The server is published in the official MCP Registry as `ai.opportify/mcp`, a namespace verified through DNS on...",
+      "Requested profile metadata in #14589: Name: Opportify Website: https://www.opportify.ai Docs URL: https://www.opportify.ai/docs/integrations/mcp-connector/overview Description: Check sign-ups, leads, emails and IPs for fraud and get a risk score with reasons"
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@opportify-bb"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
+}
