@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ducrz-cupomdescontos-mcp-fcab8834",
+  "source": {
+    "issue": 14711,
+    "projectUrl": "https://github.com/ducrz/cupomdescontos-mcp"
+  },
+  "links": {
+    "endpoint": "https://cupomdescontos.com/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "Gemini CLI",
+    "VS Code",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
