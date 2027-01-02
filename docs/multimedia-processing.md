@@ -2,6 +2,7 @@
 
 Servers focused on generating or manipulating images, processing video, audio transcription, text-to-speech, or document conversion.
 
+- [BunCho](https://github.com/Industrial-Dream-inc/skills): Writes and checks stories, turns them into lettered manga or webtoons, and generates images and short videos in a BunCho account. Generation is paid; a free estimate is available first.
 - [blureshot/erapic-mcp](https://github.com/blureshot/erapic-mcp): Calculates photo print sizes, scan resolution and crop dimensions. Local stdio via GHCR (OCI). MIT.
 - [blureshot/wavstock-mcp](https://github.com/blureshot/wavstock-mcp): Estimates WAV file sizes and totals cue sheet durations. Local stdio via GHCR (OCI). MIT.
 - [lang-d/dousha-mcp-server](https://github.com/lang-d/dousha-mcp-server): Zero-dependency Node.js stdio MCP server and CLI for the Dousha AI video and image generation API (list models, create/poll video and image tasks). Install: `npx -y github:lang-d/dousha-mcp-server`.
