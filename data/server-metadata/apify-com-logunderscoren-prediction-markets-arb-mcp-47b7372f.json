@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-logunderscoren-prediction-markets-arb-mcp-47b7372f",
+  "source": {
+    "issue": 14613,
+    "projectUrl": "https://apify.com/logunderscoren/prediction-markets-arb-mcp"
+  },
+  "links": {
+    "endpoint": "https://logunderscoren--prediction-markets-arb-mcp.apify.actor/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
