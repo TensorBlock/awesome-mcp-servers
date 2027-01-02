@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "nextcv-net-en-mcp-495a4677",
+  "source": {
+    "issue": 14601,
+    "projectUrl": "https://nextcv.net/en/mcp"
+  },
+  "links": {
+    "endpoint": "https://nextcv.net/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "ChatGPT (developer mode). Other clients that accept a remote streamable-http server should work",
+    "we have not tested them."
+  ],
+  "license": "Hosted service, no package to install"
+}
