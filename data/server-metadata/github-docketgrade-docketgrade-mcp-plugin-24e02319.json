@@ -6,7 +6,9 @@
     "projectUrl": "https://github.com/docketgrade/docketgrade-mcp-plugin"
   },
   "links": {
-    "endpoint": "https://docketgrade.com/api/mcp"
+    "endpoint": "https://docketgrade.com/api/mcp",
+    "homepage": "https://docketgrade.com",
+    "docs": "https://docketgrade.com/mcp"
   },
   "transport": [
     "streamable-http"
@@ -19,11 +21,43 @@
   },
   "clients": [
     "Claude.ai (No sign-in custom connector)",
+    "Claude Desktop",
     "Claude Code",
     "Cursor",
     "VS Code",
     "OpenAI Responses API",
     "and any Streamable HTTP MCP client"
   ],
-  "license": "MIT for the setup docs and manifests; the hosted service is proprietary and its showcase dataset is CC BY 4.0."
+  "license": "MIT for the setup docs and manifests; the hosted service is proprietary and its showcase dataset is CC BY 4.0.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @docketgrade in #14667 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14667: Server: DocketGrade MCP Server id: github-docketgrade-docketgrade-mcp-plugin-24e02319 Maintainer proof: - GitHub org/repo access: - Preferred maintainer handle: - Notes:",
+      "Requested profile metadata in #14667: Category: Healthcare & Life Sciences Transport: streamable-http Auth: none Install confidence: low License: MIT for the setup docs and manifests; the hosted service is proprietary and its showcase dataset is CC BY...",
+      "Publisher documentation: https://docketgrade.com/mcp",
+      "Metadata updated from issue #14680."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@docketgrade"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  },
+  "description": "Read-only search and comparison of FDA warning letters, Title 21 CFR provisions, facility and manufacturer records, and open-access NIH PMC human clinical studies for supplements, functional foods and cosmetics.",
+  "tools": {
+    "count": 7,
+    "names": [
+      "docketgrade_search_clinical_evidence",
+      "docketgrade_compare_ingredients_versus",
+      "docketgrade_preview_claim_risk_teaser",
+      "docketgrade_lookup_challenged_claims",
+      "docketgrade_lookup_cfr_enforcement",
+      "docketgrade_lookup_facility_enforcement",
+      "docketgrade_inspect_source_anchor"
+    ],
+    "source": "self_reported"
+  }
 }

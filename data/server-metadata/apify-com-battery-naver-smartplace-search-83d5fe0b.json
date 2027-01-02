@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-battery-naver-smartplace-search-83d5fe0b",
+  "source": {
+    "issue": 14675,
+    "projectUrl": "https://apify.com/battery/naver-smartplace-search"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=battery/naver-smartplace-search,battery/naver-smartplace-detail,battery/naver-smartplace-reviews,battery/naver-smartplace-autocomplete"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Requires Apify OAuth or an Apify API token. Actor calls are metered."
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "unknown"
+}
