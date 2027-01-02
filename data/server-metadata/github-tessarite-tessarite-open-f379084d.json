@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-tessarite-tessarite-open-f379084d",
+  "source": {
+    "issue": 14714,
+    "projectUrl": "https://github.com/Tessarite/tessarite-open"
+  },
+  "links": {
+    "endpoint": "https://tessarite.app/mcp/"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Windsurf",
+    "VS Code"
+  ],
+  "license": "MIT (MCP schemas & configs); Proprietary (macOS app)"
+}
