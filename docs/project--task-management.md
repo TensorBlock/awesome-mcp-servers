@@ -329,3 +329,5 @@ Servers integrating with project management and task tracking tools.
 - [OreLynx MCP](https://github.com/amitcis-droid/orelynx-mcp): Search mining operations workspaces and review projects, sites, mineral rights, samples, lab requests, and work queues. Authorized tools can create, complete, and verify corrective actions with a paid entitlement. Hosted Streamable HTTP with OAuth 2.1.
 
 - [Talk To Gina](https://talktogina.ai/connect/): Read task threads, files, routines, and pending approvals in a Gina workspace. With the appropriate permissions, agents can send tasks, run routines, and approve or deny requests. Access to Gina is currently invite-only; the hosted MCP server accepts OAuth or a Gina agent key.
+
+- [Aurovia MCP](https://github.com/PeakProductivity/aurovia-mcp): Track dashboard tasks, project-scoped Pomodoro focus leases, and daily/weekly coding worklogs inside an Aurovia browser workspace. Local MIT stdio server and optional editor hooks using a revocable per-user API key; MCP tools remain free within core dashboard limits, with an optional paid Pro tier for unlimited tasks and parallel project streams.
