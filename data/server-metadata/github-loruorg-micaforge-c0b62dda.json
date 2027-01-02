@@ -1,0 +1,37 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-loruorg-micaforge-c0b62dda",
+  "source": {
+    "issue": 14655,
+    "projectUrl": "https://github.com/loruorg/micaforge"
+  },
+  "links": {
+    "endpoint": "https://api.micaforge.com/api/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y @micaforge/mcp"
+    ],
+    "env": [
+      "MICAFORGE_URL",
+      "MICAFORGE_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "AGPL-3.0"
+}
