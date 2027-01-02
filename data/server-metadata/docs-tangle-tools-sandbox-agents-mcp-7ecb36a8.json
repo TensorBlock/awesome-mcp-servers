@@ -6,14 +6,9 @@
     "projectUrl": "https://docs.tangle.tools/sandbox/agents-mcp"
   },
   "install": {
-    "commands": [
-      "npm install -g @tangle-network/sandbox-cli@latest @modelcontextprotocol/sdk",
-      "MCP client configuration:"
-    ],
     "env": [
       "TANGLE_API_KEY"
-    ],
-    "confidence": "medium"
+    ]
   },
   "transport": [
     "stdio"
