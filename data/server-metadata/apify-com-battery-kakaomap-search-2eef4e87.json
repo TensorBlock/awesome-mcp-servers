@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-battery-kakaomap-search-2eef4e87",
+  "source": {
+    "issue": 14676,
+    "projectUrl": "https://apify.com/battery/kakaomap-search"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=battery/kakaomap-search"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "unknown"
+}
