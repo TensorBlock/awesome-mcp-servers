@@ -16,8 +16,7 @@
     "notes": []
   },
   "clients": [
-    "ChatGPT (developer mode). Other clients that accept a remote streamable-http server should work",
-    "we have not tested them."
+    "ChatGPT"
   ],
   "license": "Hosted service, no package to install"
 }
