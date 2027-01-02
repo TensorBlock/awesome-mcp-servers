@@ -1,6 +1,7 @@
 ## 💰 Finance & Crypto
 
 Servers dealing with financial data, stock markets, cryptocurrency exchanges/data, trading bots, banking APIs, accounting software, or blockchain interactions.
+- [StunList ChainData API](https://chain.stunlist.com) - Multi-chain on-chain reads, token & DEX intelligence, ENS resolution, live crypto prices, and read-only JSON-RPC across 6 chains (Ethereum, Base, Arbitrum, Optimism, Polygon, Solana). Streamable HTTP MCP at `https://chain.stunlist.com/mcp` + x402 ($0.0005-$0.002 USDC).
 - [Suranyx Ledger Core](https://github.com/Suranyx-Intelligence/suranyx-ledger-core): Local stdio MCP server with 12 read-only tools for exact monetary calculations, journal checks, statement reconciliation, financial code analysis, and indicative tax and VAT estimates.
 - [blureshot/biiztools-mcp](https://github.com/blureshot/biiztools-mcp): Calculates cash runway, break-even sales and invoice tax. Local stdio via GHCR (OCI). MIT.
 - [Dissonance](https://github.com/dissonancefi/dissonance-mcp): Compare live Kalshi and Polymarket prediction-market spreads, read each venue's resolution rules, and calculate fees and slippage before acting. Install: `npx -y github:dissonancefi/dissonance-mcp`. Transport: stdio. Auth: five free tools need no key; two Pro tools use an optional Dissonance API key. Clients: Claude Code, Claude Desktop, Cursor. Docs: https://github.com/dissonancefi/dissonance-mcp#readme. License: MIT.
