@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-strelov1-freehandy-mcp-2f22acb0",
+  "source": {
+    "issue": 14598,
+    "projectUrl": "https://github.com/strelov1/freehandy-mcp"
+  },
+  "links": {
+    "endpoint": "https://freehandy.me/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "license": "MIT (plugin)"
+}
