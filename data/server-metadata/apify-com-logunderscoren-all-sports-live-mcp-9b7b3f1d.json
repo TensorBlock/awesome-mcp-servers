@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-logunderscoren-all-sports-live-mcp-9b7b3f1d",
+  "source": {
+    "issue": 14615,
+    "projectUrl": "https://apify.com/logunderscoren/all-sports-live-mcp"
+  },
+  "links": {
+    "endpoint": "https://logunderscoren--all-sports-live-mcp.apify.actor/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
