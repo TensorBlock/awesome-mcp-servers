@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-torkild-alstad-entitysignal-geo-mcp-85182ba9",
+  "source": {
+    "issue": 14752,
+    "projectUrl": "https://github.com/torkild-alstad/entitysignal-geo-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Antigravity",
+    "VS Code"
+  ],
+  "license": "MIT"
+}

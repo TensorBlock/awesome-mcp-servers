@@ -19,8 +19,10 @@
     "streamable-http"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "api-key",
+    "notes": [
+      "Optional: no key is needed to browse or install the three free themes. An account API key is required for saved themes; MCP write tools require Pro."
+    ]
   },
   "clients": [
     "Cursor",
