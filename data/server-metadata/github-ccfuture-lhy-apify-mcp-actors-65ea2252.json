@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ccfuture-lhy-apify-mcp-actors-65ea2252",
+  "source": {
+    "projectUrl": "https://github.com/CcFuture-lhy/apify-mcp-actors"
+  },
+  "links": {
+    "repo": "https://github.com/CcFuture-lhy/apify-mcp-actors",
+    "homepage": "https://apify.com/ccfuture-studio",
+    "endpoint": "https://mcp.apify.com/?tools=ccfuture-studio/agent-web-readiness-auditor,ccfuture-studio/biopharma-regulatory-intel,ccfuture-studio/b2b-website-lead-audit-scraper"
+  },
+  "install": {
+    "commands": [
+      "python mcp_server.py"
+    ],
+    "env": [],
+    "confidence": "high"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Local stdio requires no API key; hosted Apify Streamable HTTP endpoint supports OAuth or Apify Bearer API token."
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Windsurf"
+  ],
+  "tools": {
+    "count": 8,
+    "names": [
+      "audit_domain_agent_readiness",
+      "audit_domains_batch",
+      "check_ai_crawler_policy",
+      "get_drug_regulatory_dossier",
+      "screen_clinical_catalysts",
+      "search_fda_recalls",
+      "enrich_b2b_website",
+      "enrich_b2b_websites_batch"
+    ],
+    "source": "verified"
+  },
+  "license": "MIT"
+}
