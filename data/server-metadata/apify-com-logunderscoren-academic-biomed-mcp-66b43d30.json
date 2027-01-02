@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "apify-com-logunderscoren-academic-biomed-mcp-66b43d30",
+  "source": {
+    "issue": 14614,
+    "projectUrl": "https://apify.com/logunderscoren/academic-biomed-mcp"
+  },
+  "links": {
+    "endpoint": "https://logunderscoren--academic-biomed-mcp.apify.actor/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "YOUR_APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code"
+  ],
+  "license": "MIT"
+}
