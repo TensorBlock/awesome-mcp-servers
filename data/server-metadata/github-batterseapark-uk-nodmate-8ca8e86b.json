@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-batterseapark-uk-nodmate-8ca8e86b",
+  "source": {
+    "issue": 14625,
+    "projectUrl": "https://github.com/Batterseapark-UK/nodmate"
+  },
+  "links": {
+    "endpoint": "http://127.0.0.1:8787/mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "NODMATE_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor",
+    "Codex"
+  ],
+  "license": "Apache-2.0"
+}
