@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-hsthanb4-b2b-data-mcp-cookbook-755af5d9",
+  "source": {
+    "projectUrl": "https://github.com/hsthanb4/b2b-data-mcp-cookbook"
+  },
+  "links": {
+    "docs": "https://apify.com/arbordata",
+    "endpoint": "https://mcp.apify.com?tools=arbordata/ats-hiring-signals-api,arbordata/sec-form-d-funding-leads,arbordata/prediction-markets-spread-api,arbordata/domain-rdap-dns-ssl-intel,arbordata/us-federal-grants-awards-radar"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Apify OAuth or an Apify API token is required. Actor execution is billed by Apify."
+    ]
+  }
+}
