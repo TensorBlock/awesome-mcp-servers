@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-biubrave-totame-mcp-ae18d6b9",
+  "source": {
+    "issue": 14664,
+    "projectUrl": "https://github.com/biubrave/totame-mcp"
+  },
+  "install": {
+    "commands": [
+      "uvx totame-lead-outcome-audit-mcp@0.1.6"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Standard stdio MCP clients. The README documents Claude Desktop and Cursor",
+    "the linked plugin guide documents Codex",
+    "Claude Code and VS Code. Client configuration guidance does not imply every GUI was tested."
+  ],
+  "license": "MIT"
+}
