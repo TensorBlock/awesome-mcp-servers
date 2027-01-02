@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-montor727-yandex-direct-metrica-mcp-184eac54",
+  "source": {
+    "issue": 14691,
+    "projectUrl": "https://github.com/moNtor727/yandex-direct-metrica-mcp"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Codex",
+    "Claude Desktop",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
