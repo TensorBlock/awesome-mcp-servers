@@ -278,7 +278,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [perses/mcp-server](https://github.com/perses/mcp-server): Facilitates standardized interaction between LLM hosts and the Perses Application through a local MCP server.
 - [chendatony31/mcp-request](https://github.com/chendatony31/mcp-request): Facilitates seamless integration of multiple HTTP APIs into a single MCP server, streamlining API management and reducing setup overhead.
 - [help116114/hunter-mcp-server](https://github.com/help116114/hunter-mcp-server): Facilitates AI assistants in querying internet-connected devices and services via the Hunter API.
-- [DeemosTech/rodin-api-mcp](https://github.com/DeemosTech/rodin-api-mcp): Facilitates seamless interaction between AI models and the Rodin API through an MCP interface.
 - [thecodeartificer/notion-mcp-modified](https://github.com/thecodeartificer/notion-mcp-modified): Enables AI assistants to seamlessly interact with Notion's API for managing content through natural language commands.
 - [odinggg/weather-mcp](https://github.com/odinggg/weather-mcp): Provides weather forecasts and air quality data using OpenWeather API via an MCP server.
 - [Excoriate/mcp-terragrunt-docs](https://github.com/Excoriate/mcp-terragrunt-docs): Provides AI agents with contextual information on Terragrunt documentation and GitHub issues using Deno and TypeScript.
@@ -297,7 +296,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [dbsxortime/mcp-weather-server](https://github.com/dbsxortime/mcp-weather-server): Provides real-time weather information for South Korea using the Korean Meteorological Administration API.
 - [ErickMoraL/conexion_excel](https://github.com/ErickMoraL/conexion_excel): Facilitates remote Excel file editing via a REST API, integrating Claude Desktop, N8N, and Telegram for seamless CRUD operations.
 - [pleska/ham-radio-assistant](https://github.com/pleska/ham-radio-assistant): Facilitates AI-driven ham radio operations with tools for callsign lookup and antenna bearing calculations.
-- [drestrepom/mcp_graphql](https://github.com/drestrepom/mcp_graphql): Facilitates seamless interaction with GraphQL APIs by exposing each query as a distinct MCP tool, enabling standardized communication for MCP-compatible clients.
 - [tutumomo/MCP-civil-tools](https://github.com/tutumomo/MCP-civil-tools): A Python server utilizing the MCP protocol to provide civil engineering calculations and queries, including Manning's coefficient, soil pressure, drainage flow, slope stability, and coordinate conversion, tailored for AI integration.
 - [prathammanocha/wordpress-mcp-server](https://github.com/prathammanocha/wordpress-mcp-server): Facilitates AI-driven management of WordPress sites via REST API, enabling CRUD operations on posts, users, comments, and more.
 - [Aayush-prog/MCP](https://github.com/Aayush-prog/MCP): Facilitates the execution of AI-driven tasks using MCP commands for enhanced automation.
@@ -310,7 +308,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [revit-mcp/revit-mcp-python](https://github.com/revit-mcp/revit-mcp-python): Facilitates AI-driven interactions with Revit projects using the MCP protocol, enabling data retrieval and element manipulation.
 - [rinofitochs/plataforma-mcp](https://github.com/rinofitochs/plataforma-mcp): Integrates AI assistants with Odoo ERP systems via the Model Context Protocol, providing seamless access to Odoo data and functionality.
 - [Sirjoshodevelops/Main-Mem0--center-MCP](https://github.com/Sirjoshodevelops/Main-Mem0--center-MCP): A template MCP server integrated with Mem0 to provide AI agents with persistent memory capabilities through semantic search.
-- [mkusaka/cloudflare-workers-remote-mcp-uuid-kuji](https://github.com/mkusaka/cloudflare-workers-remote-mcp-uuid-kuji): A remote MCP server on Cloudflare Workers offering standardized UUID generation tools for AI assistants and other applications.
 - [lgazo/drawio-mcp-server](https://github.com/lgazo/drawio-mcp-server): Facilitates AI-driven diagram creation and management by integrating Draw.io's capabilities with MCP-compliant systems.
 - [jeyanthanperiyasamy/jey-mcp-server](https://github.com/jeyanthanperiyasamy/jey-mcp-server): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool integration.
 - [Premkumarbajaru/claude-MCP-server](https://github.com/Premkumarbajaru/claude-MCP-server): Provides real-time weather data integration with Claude for Desktop, featuring NWS alerts and 7-day forecasts.
@@ -405,7 +402,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [ramonlimaramos/mcpixir](https://github.com/ramonlimaramos/mcpixir): Mcpixir enables seamless integration of any LLM with MCP servers, allowing developers to build custom agents with tool access in Elixir.
 - [tuannvm/kafka-mcp-server](https://github.com/tuannvm/kafka-mcp-server): Enables LLM models to interact with Apache Kafka through a standardized interface, supporting message production, consumption, and cluster management.
 - [aiDotEngineer/aie-mcp](https://github.com/aiDotEngineer/aie-mcp): Facilitates AI Engineer World's Fair 2025 talk submissions through a Cloudflare-hosted MCP server.
-- [Bai-ee/Fimga_MCP_Alpha](https://github.com/Bai-ee/Fimga_MCP_Alpha): Facilitates seamless communication between Cursor AI and Figma for automated design modifications and interactions.
 - [rollbar/rollbar-mcp-server](https://github.com/rollbar/rollbar-mcp-server): Facilitates AI-driven diagnostics and deployment tracking for Rollbar projects using a Model Context Protocol server.
 - [swyxio/pls-ignore-remote-mcp-server](https://github.com/swyxio/pls-ignore-remote-mcp-server): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool integration.
 - [qq370226263/test-mcp-server](https://github.com/qq370226263/test-mcp-server): A test MCP server for personal website integration using NPX commands.
@@ -475,7 +471,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [HotTechStack/polars-docs-mcp](https://github.com/HotTechStack/polars-docs-mcp): Facilitates real-time Polars API documentation retrieval with seamless LLM integration, eliminating the need for web scraping.
 - [nooqta/custom-gitlab-server](https://github.com/nooqta/custom-gitlab-server): Facilitates AI-driven interactions with GitLab through natural language commands, enabling repository management, issue tracking, and user searches.
 - [roeisavion/remote-mcp-server](https://github.com/roeisavion/remote-mcp-server): Deploy a remote MCP server on Cloudflare Workers with OAuth login, enabling seamless integration with tools like Claude Desktop.
-- [Shudufhadzo/liquidium-mcp](https://github.com/Shudufhadzo/liquidium-mcp): Facilitates interaction with PostHog analytics by enabling project management and annotation creation through Claude Desktop or Smithery.
 - [keegancsmith/emacs-mcp-server](https://github.com/keegancsmith/emacs-mcp-server): Facilitates interaction between language models and Emacs by executing Lisp expressions and retrieving contextual information.
 - [aymbridge/remote-siteflow-mcp-server](https://github.com/aymbridge/remote-siteflow-mcp-server): Deploy and manage a remote MCP server on Cloudflare Workers with OAuth integration, enabling seamless connectivity with tools like Claude Desktop.
 - [aymbridge/mcp-siteflow-local](https://github.com/aymbridge/mcp-siteflow-local): A Python-based server that integrates with the Siteflow API, offering a command line interface for managing workflows and phases.
@@ -532,7 +527,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [beepfd/mcp](https://github.com/beepfd/mcp): Integrates BeePF observability interfaces into an MCP server for system data retrieval via large language models.
 - [aviz85/mcp-agents-orchestra](https://github.com/aviz85/mcp-agents-orchestra): A Python-based state machine for orchestrating agent actions using the Model Context Protocol, enabling seamless integration with Claude for Desktop.
 - [RJiazhen/api-auto-mcp-server](https://github.com/RJiazhen/api-auto-mcp-server): Automatically generates an MCP server from your server's OpenAPI specification, enabling AI to access APIs without manual coding.
-- [Novakiki/mcp-gemini-claude](https://github.com/Novakiki/mcp-gemini-claude): Integrates Gemini LLM with Claude models for advanced code repository analysis and understanding.
 - [AbhiTheModder/LYADI](https://github.com/AbhiTheModder/LYADI): Facilitates reverse engineering tasks with a focus on Android, integrating tools like APKEditor, Radare2, and ADB for decompilation and debugging.
 - [Rai220/think-mcp](https://github.com/Rai220/think-mcp): Facilitates structured reasoning in agentic AI workflows by implementing the 'think' tool for enhanced decision-making and policy compliance.
 - [veryfi/mcp-server](https://github.com/veryfi/mcp-server): Integrates with Veryfi for efficient document data extraction using the Model Context Protocol.
@@ -641,7 +635,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [chew-z/DeepseekMCP](https://github.com/chew-z/DeepseekMCP): A Golang-based MCP server that integrates with DeepSeek's API for advanced code review and file management.
 - [tappi287/ollama-mcpo-adapter](https://github.com/tappi287/ollama-mcpo-adapter): Facilitates the integration of MCPO tools with Ollama by providing a Python adapter and runtime service for seamless function exposure.
 - [ibakshay/perses-mcp](https://github.com/ibakshay/perses-mcp): Facilitates standardized interaction between LLM hosts and the Perses Application.
-- [slot181/openai-image-mcp](https://github.com/slot181/openai-image-mcp): Facilitates high-quality image generation through OpenAI APIs, offering a standardized interface for specifying image parameters.
 - [siarhei-belavus/gerrit-mcp](https://github.com/siarhei-belavus/gerrit-mcp): Integrates Gerrit code reviews with AI-powered IDEs for automated code reviews using the MCP protocol.
 - [x-challenger/mcp-server-hai](https://github.com/x-challenger/mcp-server-hai): Facilitates the management of Tencent HAI services through an MCP server, enabling instance creation, status querying, and network management.
 - [cdpath/mcp-server-chatgpt-app](https://github.com/cdpath/mcp-server-chatgpt-app): Facilitates ChatGPT integration on macOS through an MCP server, enabling streamlined communication via the 'Ask ChatGPT on Mac' shortcuts.
@@ -651,7 +644,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [srgio-es/teamcenter-mcp-server](https://github.com/srgio-es/teamcenter-mcp-server): Integrates with Teamcenter PLM via REST API to facilitate direct data interaction through Claude.
 - [zawster/MCP-Lab](https://github.com/zawster/MCP-Lab): Showcases integrations, custom toolchains, and real-world use cases for MCP-based systems.
 - [MiniMax-AI/MiniMax-MCP](https://github.com/MiniMax-AI/MiniMax-MCP): Facilitates seamless interaction with advanced Text to Speech and multimedia generation APIs, enabling voice cloning, video, and image creation.
-- [borawong/mcptest](https://github.com/borawong/mcptest): MCPHub consolidates multiple MCP servers into a single SSE endpoint, offering centralized management and real-time monitoring through an intuitive dashboard.
 - [chiisen/ClaudeLocalMCP.js](https://github.com/chiisen/ClaudeLocalMCP.js): A local JavaScript-based MCP server for Claude, enabling AI to query weather information via OpenWeatherMap API.
 - [unit-mesh/mcp-server-examples](https://github.com/unit-mesh/mcp-server-examples): Showcases various MCP server implementations for AutoDev, including filesystem, greeting, echo, and weather services.
 - [unionai-oss/union-mcp](https://github.com/unionai-oss/union-mcp): Facilitates the use of Union tasks, workflows, and apps as tools through an MCP server setup.
@@ -704,7 +696,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp): Enhance JADX decompiler with real-time AI-driven code analysis and reverse engineering capabilities through MCP integration.
 - [JaesungMoon/mcp](https://github.com/JaesungMoon/mcp): Facilitates local SQLite database access through the MCP protocol, integrating with Claude Desktop for seamless data querying.
 - [chainaim3003/mcp](https://github.com/chainaim3003/mcp): A custom MCP server implementation for Chainaim and Actus, featuring modules for OCR, weather simulation, and filesystem operations.
-- [pws-pm/MCP-ArmoniaPlus](https://github.com/pws-pm/MCP-ArmoniaPlus): Enables Claude AI to control ArmoníaPlus audio devices via a local MCP server.
 - [phoenixai-sw/mcp-agent-phoenix](https://github.com/phoenixai-sw/mcp-agent-phoenix): A Python-based MCP server for YouTube content analysis, integrating with OpenAI Agents SDK for enhanced AI-driven insights.
 - [rerost/mcp-graphql](https://github.com/rerost/mcp-graphql): Facilitates GraphQL queries to GitHub's API using a Go-based MCP server.
 - [wang-junjian/ragflow-mcp-server](https://github.com/wang-junjian/ragflow-mcp-server): Facilitates knowledge base searches and chat interactions through the RAGFlow API.
@@ -762,7 +753,6 @@ Servers integrating with other AI models, AI platforms, RAG tools, prompt manage
 - [JakePartusch/remote-mcp-server-2](https://github.com/JakePartusch/remote-mcp-server-2): Deploy a remote MCP server on Cloudflare Workers with OAuth login and connect it to Claude Desktop for seamless tool integration.
 - [moises-paschoalick/ai-agent-with-mcp](https://github.com/moises-paschoalick/ai-agent-with-mcp): An AI agent leveraging the Model Context Protocol to interact with external resources, providing user and messaging functionalities.
 - [Dreamatron/DreamatronAgent](https://github.com/Dreamatron/DreamatronAgent): An AI-driven plugin for Unreal Engine enabling remote control and scene manipulation through a TCP server using Model Context Protocol.
-- [Siedrix/hello-mcp-server](https://github.com/Siedrix/hello-mcp-server): A Model Context Protocol server enabling AI assistants to interact with external services and data sources, compatible with Claude and other MCP-compatible AI assistants.
 - [yumia-pretty/cursor-mcp-installer](https://github.com/yumia-pretty/cursor-mcp-installer): A meta-server designed for Cursor users to effortlessly install and configure other MCP servers, enhancing AI capabilities.
 - [TakahashiIkki/devin-mcp-uuid-sample](https://github.com/TakahashiIkki/devin-mcp-uuid-sample): Facilitates UUID generation and validation through an MCP server using TypeScript.
 - [Techiral/mcp](https://github.com/Techiral/mcp): OpenClient is a CLI-based universal AI application connector that enhances LLMs through standardized context provisioning, enabling seamless integration with various servers for next-gen AI applications.
