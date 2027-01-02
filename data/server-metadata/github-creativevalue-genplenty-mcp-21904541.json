@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-creativevalue-genplenty-mcp-21904541",
+  "source": {
+    "issue": 14682,
+    "projectUrl": "https://github.com/CreativeValue/genplenty-mcp"
+  },
+  "links": {
+    "endpoint": "https://genplenty.com/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Codex",
+    "Cursor"
+  ],
+  "license": "Proprietary hosted service. The repository provides configuration and examples."
+}
