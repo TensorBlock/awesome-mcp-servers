@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gojoshua8282-apify-public-data-mcp-and-n8n-17fd2f06",
+  "source": {
+    "issue": 14737,
+    "projectUrl": "https://github.com/gojoshua8282/apify-public-data-mcp-and-n8n"
+  },
+  "install": {
+    "commands": [
+      "npx -y @dooridoori/apify-public-data-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "Uses an Apify API token (APIFY_TOKEN); actor calls incur pay-per-event charges."
+    ]
+  },
+  "license": "MIT"
+}
