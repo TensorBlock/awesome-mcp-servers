@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-biubrave-x402-settlement-verifier-32201d62",
+  "source": {
+    "issue": 14694,
+    "projectUrl": "https://github.com/biubrave/x402-settlement-verifier"
+  },
+  "links": {
+    "endpoint": "https://api.usebiu.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y x402-settlement-verifier@0.6.0 --mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "Claude Code",
+    "VS Code",
+    "Windsurf",
+    "and any standard Streamable HTTP or stdio MCP client."
+  ],
+  "license": "MIT"
+}
