@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-looted-kibi-e81f8fcd",
+  "source": {
+    "issue": 14660,
+    "projectUrl": "https://github.com/Looted/kibi"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "OpenCode",
+    "VS Code",
+    "Antigravity"
+  ],
+  "license": "AGPL-3.0-or-later"
+}
