@@ -6,7 +6,15 @@
     "projectUrl": "https://bravabase.ai/docs/mcp/"
   },
   "auth": {
-    "type": "none",
-    "notes": []
-  }
+    "type": "oauth",
+    "notes": [
+      "Workspace tools require OAuth or a scoped bearer token; public pricing and benchmark tools do not require authentication."
+    ]
+  },
+  "links": {
+    "endpoint": "https://app.bravabase.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ]
 }
