@@ -8,20 +8,14 @@
   "links": {
     "endpoint": "https://reg-api.zelmu.com/mcp"
   },
-  "install": {
-    "commands": [
-      "npx -y zelmu-mcp"
-    ],
-    "env": [],
-    "confidence": "medium"
-  },
   "transport": [
+    "stdio",
     "streamable-http"
   ],
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Local stdio requires no API key; hosted Streamable HTTP accepts OAuth or an API key."
     ]
   },
   "clients": [

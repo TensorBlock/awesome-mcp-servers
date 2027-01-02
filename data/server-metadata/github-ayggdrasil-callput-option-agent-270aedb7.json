@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-ayggdrasil-callput-option-agent-270aedb7",
+  "source": {
+    "issue": 14741,
+    "projectUrl": "https://github.com/ayggdrasil/callput-option-agent"
+  },
+  "links": {
+    "endpoint": "https://mcp.callput.app/api/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "license": "unknown"
+}
