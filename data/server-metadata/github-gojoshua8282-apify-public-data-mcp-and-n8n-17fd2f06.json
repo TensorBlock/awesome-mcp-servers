@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-gojoshua8282-apify-public-data-mcp-and-n8n-17fd2f06",
+  "source": {
+    "issue": 14737,
+    "projectUrl": "https://github.com/gojoshua8282/apify-public-data-mcp-and-n8n"
+  },
+  "install": {
+    "commands": [
+      "npx -y @dooridoori/apify-public-data-mcp"
+    ],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "unknown",
+    "notes": [
+      "- Transport: `stdio` (Node.js >= 18) - npm package: `npx -y @dooridoori/apify-public-data-mcp` (`v1.0.2`, MIT) - Auth: `APIFY_TOKEN` environment variable (Apify Free plan includes `$5/mo` platform credit:..."
+    ]
+  }
+}
