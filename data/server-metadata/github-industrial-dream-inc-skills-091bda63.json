@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-industrial-dream-inc-skills-091bda63",
+  "source": {
+    "issue": 14708,
+    "projectUrl": "https://github.com/Industrial-Dream-inc/skills"
+  },
+  "links": {
+    "endpoint": "https://bun-cho.work/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Codex",
+    "Cursor"
+  ],
+  "license": "Hosted service, proprietary. The linked skills repository is MIT."
+}
