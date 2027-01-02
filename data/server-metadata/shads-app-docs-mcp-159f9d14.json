@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "shads-app-docs-mcp-159f9d14",
+  "source": {
+    "issue": 14754,
+    "projectUrl": "https://shads.app/docs/mcp/"
+  },
+  "links": {
+    "endpoint": "https://mcp.shads.app"
+  },
+  "install": {
+    "commands": [
+      "npx add-mcp https://mcp.shads.app"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Cursor",
+    "VS Code",
+    "Claude Code",
+    "Codex",
+    "Claude",
+    "Windsurf",
+    "Zed",
+    "Gemini CLI"
+  ],
+  "license": "unknown (hosted server, source is private)"
+}
