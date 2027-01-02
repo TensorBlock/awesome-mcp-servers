@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-krautdawg-vergabemeister-plugin-7f93c1d4",
+  "source": {
+    "issue": 14722,
+    "projectUrl": "https://github.com/krautdawg/vergabemeister-plugin"
+  },
+  "links": {
+    "endpoint": "https://mcp.vergabemeister.de/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Code",
+    "Claude",
+    "ChatGPT",
+    "Codex",
+    "Gemini CLI",
+    "Google Antigravity",
+    "Orca"
+  ],
+  "license": "MIT (plugin files)"
+}
