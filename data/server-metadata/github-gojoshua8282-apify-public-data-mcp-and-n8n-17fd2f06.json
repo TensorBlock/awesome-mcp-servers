@@ -18,9 +18,10 @@
     "stdio"
   ],
   "auth": {
-    "type": "unknown",
+    "type": "bearer",
     "notes": [
-      "- Transport: `stdio` (Node.js >= 18) - npm package: `npx -y @dooridoori/apify-public-data-mcp` (`v1.0.2`, MIT) - Auth: `APIFY_TOKEN` environment variable (Apify Free plan includes `$5/mo` platform credit:..."
+      "Uses an Apify API token (APIFY_TOKEN); actor calls incur pay-per-event charges."
     ]
-  }
+  },
+  "license": "MIT"
 }
