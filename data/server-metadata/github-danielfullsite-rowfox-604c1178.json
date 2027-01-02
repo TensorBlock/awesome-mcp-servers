@@ -19,7 +19,7 @@
     "stdio"
   ],
   "auth": {
-    "type": "api-key",
+    "type": "none",
     "notes": [
       "No API key or Rowfox account required for the local server."
     ]
