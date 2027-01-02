@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-dshcorrectover-g-trusted-mcp-1ffb31d2",
+  "source": {
+    "issue": 14739,
+    "projectUrl": "https://github.com/DSHCorrectover/g-trusted-mcp"
+  },
+  "links": {
+    "endpoint": "https://g-trusted-mcp.mcpize.run/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y g-trusted-mcp",
+      "g-trusted-mcp"
+    ],
+    "env": [
+      "GTRUSTED_API_KEY"
+    ],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "api-key"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "VS Code",
+    "any MCP client with streamable HTTP or stdio"
+  ],
+  "license": "MIT"
+}
