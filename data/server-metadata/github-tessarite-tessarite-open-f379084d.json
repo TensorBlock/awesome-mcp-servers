@@ -6,14 +6,16 @@
     "projectUrl": "https://github.com/Tessarite/tessarite-open"
   },
   "links": {
-    "endpoint": "https://tessarite.app/mcp/"
+    "docs": "https://tessarite.app/mcp/"
   },
   "transport": [
     "stdio"
   ],
   "auth": {
-    "type": "none",
-    "notes": []
+    "type": "unknown",
+    "notes": [
+      "Requires a scoped local Tessarite profile; the app manages credentials locally."
+    ]
   },
   "clients": [
     "Claude Desktop",
