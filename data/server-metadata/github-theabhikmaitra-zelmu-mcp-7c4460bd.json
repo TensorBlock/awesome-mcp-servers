@@ -1,0 +1,35 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-theabhikmaitra-zelmu-mcp-7c4460bd",
+  "source": {
+    "issue": 14748,
+    "projectUrl": "https://github.com/THEabhikmaitra/zelmu-mcp"
+  },
+  "links": {
+    "endpoint": "https://reg-api.zelmu.com/mcp"
+  },
+  "install": {
+    "commands": [
+      "npx -y zelmu-mcp"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude Desktop",
+    "Cursor",
+    "Codex",
+    "VS Code",
+    "Gemini CLI"
+  ],
+  "license": "MIT"
+}
