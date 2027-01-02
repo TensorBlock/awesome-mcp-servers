@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bravabase-ai-docs-mcp-4e3b3574",
+  "source": {
+    "issue": 14653,
+    "projectUrl": "https://bravabase.ai/docs/mcp/"
+  },
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "Workspace tools require OAuth or a scoped bearer token; public pricing and benchmark tools do not require authentication."
+    ]
+  },
+  "links": {
+    "endpoint": "https://app.bravabase.ai/mcp"
+  },
+  "transport": [
+    "streamable-http"
+  ]
+}
