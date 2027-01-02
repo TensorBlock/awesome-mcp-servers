@@ -1,0 +1,38 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "shads-app-docs-mcp-159f9d14",
+  "source": {
+    "issue": 14754,
+    "projectUrl": "https://shads.app/docs/mcp/"
+  },
+  "links": {
+    "endpoint": "https://mcp.shads.app"
+  },
+  "install": {
+    "commands": [
+      "npx add-mcp https://mcp.shads.app"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "api-key",
+    "notes": [
+      "Optional: no key is needed to browse or install the three free themes. An account API key is required for saved themes; MCP write tools require Pro."
+    ]
+  },
+  "clients": [
+    "Cursor",
+    "VS Code",
+    "Claude Code",
+    "Codex",
+    "Claude",
+    "Windsurf",
+    "Zed",
+    "Gemini CLI"
+  ],
+  "license": "unknown (hosted server, source is private)"
+}
