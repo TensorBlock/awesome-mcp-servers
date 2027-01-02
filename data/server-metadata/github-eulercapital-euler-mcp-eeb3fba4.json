@@ -6,7 +6,9 @@
     "projectUrl": "https://github.com/eulercapital/euler-mcp"
   },
   "links": {
-    "endpoint": "https://api.euler.capital/mcp"
+    "endpoint": "https://api.euler.capital/mcp",
+    "homepage": "https://euler.capital",
+    "docs": "https://euler.capital/mcp"
   },
   "transport": [
     "streamable-http"
@@ -25,5 +27,22 @@
     "VS Code",
     "Cline"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "name": "Euler",
+  "description": "Financial analysis platform for public SaaS companies — SEC filings, company-reported KPIs (ARR, RPO, NRR), peer benchmarks, growth outlook, and fair-value models over web, Google Sheets, REST API, Python SDK, and MCP.",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Profile claimed by @bjornstromeqt in #14703 under the community profile-claim process.",
+      "Optional maintainer proof submitted in #14703: I am an owner of the `eulercapital` GitHub organization, the `eulercapital/euler-mcp` repository, and `euler.capital` (verified on the Official MCP Registry as `capital.euler/euler`). Verification link:...",
+      "Requested profile metadata in #14703: Name: Euler Website: https://euler.capital Docs URL: https://euler.capital/mcp Description: Financial analysis platform for public SaaS companies — SEC filings, company-reported KPIs (ARR, RPO, NRR), peer..."
+    ]
+  },
+  "community": {
+    "maintainedBy": [
+      "@bjornstromeqt"
+    ],
+    "verifiedBy": [],
+    "claimed": true
+  }
 }
