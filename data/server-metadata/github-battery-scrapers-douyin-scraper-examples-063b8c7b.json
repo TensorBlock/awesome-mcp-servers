@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-battery-scrapers-douyin-scraper-examples-063b8c7b",
+  "source": {
+    "issue": 14671,
+    "projectUrl": "https://github.com/battery-scrapers/douyin-scraper-examples"
+  },
+  "links": {
+    "endpoint": "https://mcp.apify.com/?tools=battery/douyin-scraper"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "oauth",
+    "notes": [
+      "oauth"
+    ]
+  },
+  "clients": [
+    "Claude",
+    "Claude Code",
+    "ChatGPT",
+    "Cursor"
+  ],
+  "license": "MIT (setup repo)"
+}
