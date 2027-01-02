@@ -2,28 +2,49 @@
   "$schema": "../../schemas/server-metadata.schema.json",
   "id": "github-docketgrade-docketgrade-mcp-plugin-24e02319",
   "source": {
-    "issue": 13575,
+    "issue": 14680,
     "projectUrl": "https://github.com/docketgrade/docketgrade-mcp-plugin"
   },
   "links": {
-    "endpoint": "https://docketgrade.com/api/mcp"
+    "endpoint": "https://docketgrade.com/api/mcp",
+    "homepage": "https://docketgrade.com",
+    "docs": "https://docketgrade.com/mcp"
   },
   "transport": [
     "streamable-http"
   ],
   "auth": {
     "type": "none",
-    "notes": [
-      "The free public sandbox requires no API key. Full-corpus access on the paid Team PRO plan requires a bearer API key."
-    ]
+    "notes": []
   },
   "clients": [
-    "Claude.ai (No sign-in custom connector)",
+    "Claude.ai",
+    "Claude Desktop",
     "Claude Code",
     "Cursor",
     "VS Code",
-    "OpenAI Responses API",
-    "and any Streamable HTTP MCP client"
+    "OpenAI Responses API"
   ],
-  "license": "MIT for the setup docs and manifests; the hosted service is proprietary and its showcase dataset is CC BY 4.0."
+  "license": "MIT",
+  "description": "Deterministic US FDA Warning Letters, 21 CFR, CDMO aliases, and NIH PMC human clinical trial provenance Remote MCP for dietary supplements (DSHEA), functional foods, and cosmetics (MoCRA).",
+  "tools": {
+    "count": 7,
+    "names": [
+      "docketgrade_search_clinical_evidence",
+      "docketgrade_compare_ingredients_versus",
+      "docketgrade_preview_claim_risk_teaser",
+      "docketgrade_lookup_challenged_claims",
+      "docketgrade_lookup_cfr_enforcement",
+      "docketgrade_lookup_facility_enforcement",
+      "docketgrade_inspect_source_anchor"
+    ],
+    "source": "self_reported"
+  },
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "https://docketgrade.com/mcp",
+      "Metadata updated from issue #14680. Source: https://docketgrade.com/mcp https://github.com/docketgrade/docketgrade-mcp-plugin Official MCP Registry: com.docketgrade/mcp (DNS-verified on docketgrade.com; Claim issue #14667)"
+    ]
+  }
 }
