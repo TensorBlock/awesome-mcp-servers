@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-danielfullsite-rowfox-604c1178",
+  "source": {
+    "issue": 14591,
+    "projectUrl": "https://github.com/danielfullsite/rowfox"
+  },
+  "links": {
+    "docs": "https://github.com/danielfullsite/rowfox/blob/main/docs/mcp.md"
+  },
+  "install": {
+    "commands": [
+      "uvx --with 'rowfox[mcp]==0.7.7' rowfox==0.7.7 mcp --root /absolute/path/to/authorized/project"
+    ],
+    "env": [],
+    "confidence": "medium"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": [
+      "No API key or Rowfox account required for the local server."
+    ]
+  },
+  "tools": {
+    "count": 5,
+    "names": [
+      "gate_files",
+      "compare_tables",
+      "compare_group_totals",
+      "check_reviewed_contract",
+      "inspect_xlsx_integrity"
+    ],
+    "source": "self_reported"
+  },
+  "license": "MIT",
+  "verification": {
+    "status": "self_reported",
+    "notes": [
+      "Metadata updated from issue #14591. Source: https://github.com/danielfullsite/rowfox/blob/main/docs/mcp.md https://github.com/danielfullsite/rowfox/blob/main/LICENSE"
+    ]
+  }
+}
