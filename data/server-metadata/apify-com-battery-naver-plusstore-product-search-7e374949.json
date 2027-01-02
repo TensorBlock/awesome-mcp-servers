@@ -6,7 +6,7 @@
     "projectUrl": "https://apify.com/battery/naver-plusstore-product-search"
   },
   "links": {
-    "endpoint": "https://mcp.apify.com/?tools=battery/naver-plusstore-product-search"
+    "endpoint": "https://mcp.apify.com/?tools=battery/naver-plusstore-product-search,battery/naver-smartstore-product-info,battery/naver-smartstore-review-info,battery/naver-smartstore-window-product-info"
   },
   "install": {
     "commands": [],
@@ -21,7 +21,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Requires Apify OAuth or an Apify API token. Actor calls are metered."
     ]
   },
   "clients": [
