@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "bravabase-ai-docs-mcp-4e3b3574",
+  "source": {
+    "issue": 14653,
+    "projectUrl": "https://bravabase.ai/docs/mcp/"
+  },
+  "auth": {
+    "type": "none",
+    "notes": []
+  }
+}
