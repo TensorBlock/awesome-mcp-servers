@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-git2thechoppa-public-data-desk-examples-36361e59",
+  "source": {
+    "issue": 14651,
+    "projectUrl": "https://github.com/Git2TheChoppa/public-data-desk-examples/tree/main/public-data-mcp"
+  },
+  "install": {
+    "commands": [],
+    "env": [
+      "APIFY_TOKEN"
+    ],
+    "confidence": "low"
+  },
+  "transport": [
+    "stdio"
+  ],
+  "auth": {
+    "type": "none",
+    "notes": []
+  },
+  "clients": [
+    "Claude Desktop",
+    "Claude Code",
+    "Cursor"
+  ],
+  "license": "MIT"
+}
