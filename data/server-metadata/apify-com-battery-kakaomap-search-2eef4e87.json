@@ -6,7 +6,7 @@
     "projectUrl": "https://apify.com/battery/kakaomap-search"
   },
   "links": {
-    "endpoint": "https://mcp.apify.com/?tools=battery/kakaomap-search"
+    "endpoint": "https://mcp.apify.com/?tools=battery/kakaomap-search,battery/kakaomap-place-detail,battery/kakaomap-area-ranking,battery/kakaomap-autocomplete"
   },
   "install": {
     "commands": [],
@@ -21,7 +21,7 @@
   "auth": {
     "type": "oauth",
     "notes": [
-      "oauth"
+      "Requires Apify OAuth or an Apify API token. Actor calls are metered."
     ]
   },
   "clients": [
