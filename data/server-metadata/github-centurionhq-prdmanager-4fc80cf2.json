@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/server-metadata.schema.json",
+  "id": "github-centurionhq-prdmanager-4fc80cf2",
+  "source": {
+    "issue": 14604,
+    "projectUrl": "https://github.com/centurionhq/prdmanager"
+  },
+  "transport": [
+    "streamable-http"
+  ],
+  "auth": {
+    "type": "bearer",
+    "notes": [
+      "bearer"
+    ]
+  },
+  "clients": [
+    "Claude Code"
+  ],
+  "license": "Apache-2.0 (ee/ and enterprise/ folders reserved)"
+}
