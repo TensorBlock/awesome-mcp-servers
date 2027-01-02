@@ -2,6 +2,7 @@
 
 Servers for real estate data, home services, property operations, cleaning, housing workflows, or related booking and advisory tasks.
 
+- [DeedArc MCP Server](https://deedarc.com/mcp/): Provides indicative UK property bridging quotes, scenario calculations, and broker contact details to guests. Authorized borrowers and lenders can use OAuth to access role-scoped deal records; permitted borrowers can also update case answers. DeedArc is a broker, not a lender, and quotes are not lending decisions.
 - [blureshot/deedlots-mcp](https://github.com/blureshot/deedlots-mcp): Searches US tax deed, tax lien and delinquent property lists. Streamable HTTP: `https://deedlots.com/mcp`. MIT.
 - [blureshot/munialert-mcp](https://github.com/blureshot/munialert-mcp): Searches municipal code violations and estimates property distress. Streamable HTTP: `https://munialert.com/mcp`. MIT.
 - [blureshot/subpermits-mcp](https://github.com/blureshot/subpermits-mcp): Shows US commercial permit counts by city and trade. Streamable HTTP: `https://subpermits.com/mcp`. MIT.
